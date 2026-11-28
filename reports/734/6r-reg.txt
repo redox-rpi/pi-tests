@@ -1,0 +1,2 @@
+PASS oom: oomtest touch: SIGKILL after 560 MiB; oomtest -t 4: SIGKILL after 560 MiB; oomtest pipe: SIGKILL after 560 MiB; no oomtest context left; used memory +600 KB
+1 pass, 0 fail, 0 skip in 13 s

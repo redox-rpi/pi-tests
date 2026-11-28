@@ -169,7 +169,7 @@ waited for.
 
 | Date | Test | Build ID | Result |
 |---|---|---|---|
-| 2026-11-28 | 734 | v0.8.0-dev-6-gbd8e67c2+x9cc2 | **pass (steps 1–5)**: OOM kill logged by procmgr, ion says 'Killed: out of memory (process N)', /scheme/proc/oom numbered 1–3, no SIGCHLD failure with su; step 6 not run (oom check missing in my checkout). [Report](reports/734.md) |
+| 2026-11-28 | 734 | v0.8.0-dev-6-gbd8e67c2+x9cc2 | **pass**: OOM kill logged by procmgr, ion says 'Killed: out of memory (process N)', /scheme/proc/oom numbered 1–3, no SIGCHLD failure with su; step 6 regression oom PASS with the branch's script (main's check FAILs on the new message). [Report](reports/734.md) |
 | 2026-11-28 | 737 | v0.8.0-dev-9-gcf1da5ff+x9cc2 | **pass**: /scheme/sys/memory (KernelHeap 3072, Stacks 3120, PageTables 1728, UserPrivate 127736 ≤ MemUsed 152576 kB), ps PRIVATE/SHARED/VIRT consistent for 48 lines, AddressSpaces +2 with sleep, 200 ps loop fine; /usr/bin/redoxfs only 3.55 MB resident. [Report](reports/737.md) |
 | 2026-11-28 | 725 | v0.7.0-dev-120-g637c7514+x6a9f (release v0.7.0-rc1) | **pass**: Test 474 A steps 1–13 (1000 starts 0 failed, 1.4 GHz not throttled, 5 reboots, serial input 20/20 after a rerun on the right port, nowire 21/21, 100 MiB curl/nc SHA right, tcc 3×, desktop+Sopwith) and C poweroff (0 W, silent, file intact); panic 0. [Report](reports/725.md) |
 | 2026-11-28 | 740 | v0.7.0-7-gcb6b1955+x1e14 | **part A pass**: chip ID OK 0x4345 rev 6, firmware 7.45.241 running, MAC, CLM, radio up, 14 networks, OK; pi-test all PASS; part B not run (no settings file). [Report](reports/740.md) |
