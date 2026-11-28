@@ -1,0 +1,42 @@
+### desktop --yes &  (typing 2.3 s, total 42.5 s, NO PROMPT)
+root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &root:~# desktop --yes &
+ion: bg [0] 81
+⏎                                                                                root:~# root:~# Redox desktop (beta)
+
+  Super+F2   back to the text console
+  Super+F3   back to the desktop
+             (or type desktop on the console)
+  Super+T    a terminal
+
+Known limits:
+- Slow: everything draws in software; dragging a
+  window costs much of a core.
+- Once started, the desktop cannot be stopped; its
+  memory (40 to 80 MB) comes back only with a reboot.
+- No browser, one screen resolution, no HDMI hotplug.
+
+desktop: starting Orbital, its log goes to /tmp/desktop.log
+2026-11-28T16-21-36.985Z [@inputd:151 WARN] switch to non-existent VT #3 was requested
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+2026-11-28T16-21-38.078Z [@inputd:151 WARN] switch to non-existent VT #3 was requested
+desktop: Super+F2 goes back to the console, Super+F3 to the desktop
+ion: ([0] 81) exited with 0
+netstack-watch: alive at 180 s, idle for 0 s, 1758 events (1269 network), 1195 frames in
+### sleep 30  (typing 1.2 s, total 31.5 s)
+root:~# sleep 10root:~# sleep 10root:~# sleep 10root:~# sleep 10root:~# sleep 10root:~# sleep 10root:~# sleep 30root:~# sleep 30root:~# sleep 30
+⏎                                                                                root:~# root:~# 
+### ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'  (typing 9.3 s, total 9.6 s)
+root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'root:~# ps | grep 'lived\|fbbootlogd\|fbcond\|rpi-fbd\|vesad\|orbital'
+10    0     0     UB    #2    F          00:00:00.19 00:00:00.02 1.61 MB 4.00 KB /scheme/initfs/bin/lived
+14    0     0     UB    #1    F          00:00:00.24 00:00:00.06 1.74 MB 0 B     /scheme/initfs/bin/vesad
+16    0     0     UB    #3    F          00:00:00.58 00:00:00.84 11.6 MB 0 B     /scheme/initfs/bin/fbbootlogd
+20    0     0     UB    #0    F          00:00:00.33 00:00:01.42 22.4 MB 0 B     /scheme/initfs/bin/rpi-fbd
+28    0     0     UB    #3    F          00:00:00.07 00:00:00.08 6.71 MB 6.85 MB /usr/bin/fbcond
+88    0     0     UB    #0    F          00:00:00.10 00:00:00.12 26.5 MB 6.84 MB /usr/bin/orbital
+⏎                                                                                root:~# root:~# 
+### free  (typing 0.6 s, total 0.9 s)
+root:~# freeroot:~# freeroot:~# freeroot:~# freeroot:~# free
+             total      used      free
+Mem:        735760    206560    529200
+⏎                                                                                root:~# root:~# 
