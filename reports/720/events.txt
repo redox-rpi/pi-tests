@@ -1,0 +1,98 @@
+start 12:51:18
+power on 12:51:31.565
+M100 banner: redox-rpi bootcode nbs-682042e (M1, monitor, test build) 12:51:48.753
+M100-usbon: ok usbon 12:51:49.296
+M100-dhcp: ok dhcp 12:51:56.459
+eth: link up after 1837 ms, 100 full duplex (LPA CDE1, 1000 4000)
+net: DHCP in 2 ms: IP <lan-ip>, mask 255.255.255.0, router <lan-ip>, DHCP server <lan-ip>, next server <lan-ip>
+M100-tftp-5BC: ok tftp 00BB7240 12:52:05.157
+tftp: rof-n5/initramfs: 12284480 bytes (tsize 12284480) in 2441 ms, 5.03 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order, idle 1578 ms, 0 fragment drops, crc32 8C1E8C70
+M100-tftp-2000: ok tftp 00BB7240 12:52:12.832
+tftp: rof-n5/initramfs: 12284480 bytes (tsize 12284480) in 1281 ms, 9.58 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1160 ms, 0 fragment drops, crc32 8C1E8C70
+M100-tftp-4000: ok tftp 00BB7240 12:52:19.997
+tftp: rof-n5/initramfs: 12284480 bytes (tsize 12284480) in 1191 ms, 10.31 MB/s, blksize 16384, window 1, 0 timeouts, 0 out of order, idle 1143 ms, 0 fragment drops, crc32 8C1E8C70
+M100-tftp-8000: ok tftp 00BB7240 12:52:27.159
+tftp: rof-n5/initramfs: 12284480 bytes (tsize 12284480) in 1115 ms, 11.00 MB/s, blksize 32768, window 1, 0 timeouts, 0 out of order, idle 1081 ms, 0 fragment drops, crc32 8C1E8C70
+M100-tftp-FFB8: err tftp: timeout after 0 bytes 12:52:36.375
+err tftp: timeout after 0 bytes
+power on 12:52:51.510
+M1000 banner: redox-rpi bootcode nbs-682042e (M1, monitor, test build) 12:53:08.909
+M1000-usbon: ok usbon 12:53:09.454
+M1000-dhcp: ok dhcp 12:53:17.648
+eth: link up after 2911 ms, 1000 full duplex (LPA CDE1, 1000 3C00)
+net: DHCP in 2 ms: IP <lan-ip>, mask 255.255.255.0, router <lan-ip>, DHCP server <lan-ip>, next server <lan-ip>
+M1000-tftp-5BC: ok tftp 00BB7240 12:53:25.326
+tftp: rof-n5/initramfs: 12284480 bytes (tsize 12284480) in 1460 ms, 8.41 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order, idle 641 ms, 0 fragment drops, crc32 8C1E8C70
+M1000-tftp-2000: ok tftp 00BB7240 12:53:32.493
+tftp: rof-n5/initramfs: 12284480 bytes (tsize 12284480) in 860 ms, 14.28 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 759 ms, 0 fragment drops, crc32 8C1E8C70
+M1000-tftp-4000: ok tftp 00BB7240 12:53:39.657
+tftp: rof-n5/initramfs: 12284480 bytes (tsize 12284480) in 779 ms, 15.76 MB/s, blksize 16384, window 1, 0 timeouts, 0 out of order, idle 752 ms, 0 fragment drops, crc32 8C1E8C70
+M1000-tftp-FFB8: err tftp: timeout after 0 bytes 12:53:48.873
+err tftp: timeout after 0 bytes
+power on 12:54:04.895
+B rbc-load: ok chain 66312 bytes, start 0x80000200, SDRAM running 12:54:17.215
+found after 20 s
+B: banner redox-rpi bootcode nbs-682042e-B (release, boots from the SD card, boot screen o | login 1 | err 0 | panic 0 12:54:42.310
+eth: link up after 1749 ms, 100 full duplex (LPA CDE1, 1000 4000)
+net: DHCP in 7 ms: IP <lan-ip>, mask 255.255.255.0, router <lan-ip>, DHCP server <lan-ip>, next server <lan-ip>
+boot64: network up in 5136 ms, TFTP server <lan-ip>
+tftp: rof-n6/config.txt: 359 bytes (tsize 359) in 2 ms, 0.17 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+boot64: files from the TFTP server's directory rof-n6/
+boot64: config.txt: kernel kernel8.img, initramfs initramfs, armstub built-in, device_tree default, 2 overlays
+boot64: boot screen title from config.txt
+boot64: built-in armstub8, 3076 bytes at ARM 00000000
+tftp: rof-n6/kernel8.img: 1957888 bytes (tsize 1957888) in 206 ms, 9.49 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 186 ms, 0 fragment drops
+boot64: kernel8.img 1957888 bytes at ARM 00080000 in 219 ms
+boot64: board revision A020D3
+tftp: rof-n6/bcm2710-rpi-3-b-plus.dtb: 35252 bytes (tsize 35252) in 5 ms, 6.99 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 4 ms, 0 fragment drops
+boot64: bcm2710-rpi-3-b-plus.dtb 35252 bytes at ARM 02000000
+tftp: rof-n6/overlays/disable-bt.dtbo: 1073 bytes (tsize 1073) in 1 ms, 0.75 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/overlays/mmc.dtbo: 1221 bytes (tsize 1221) in 2 ms, 0.59 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/cmdline.txt: 22 bytes (tsize 22) in 1 ms, 0.01 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+boot64: bootargs from cmdline.txt, 21 bytes
+boot64: initramfs 0%, 0 of 48 MB
+boot64: initramfs 20%, 9 of 48 MB
+boot64: initramfs 40%, 19 of 48 MB
+boot64: initramfs 60%, 29 of 48 MB
+boot64: initramfs 80%, 39 of 48 MB
+boot64: initramfs 100%, 48 of 48 MB
+tftp: rof-n6/initramfs: 51363840 bytes (tsize 51363840) in 5404 ms, 9.50 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 4844 ms, 0 fragment drops
+boot64: initramfs 51363840 bytes at ARM 02100000 in 5418 ms (9480 KB/s)
+boot64: the armstub answers PSCI, /psci added (method smc)
+boot64: devicetree 35440 bytes at ARM 02000000, memory 0-3E000000
+B timeline:    14.09  redox-rpi bootcode nbs-682042e-B (release, boots from the SD card, boot screen on HDMI)|   33.76  redox login:| 12:54:42.319
+power on 12:54:55.460
+G rbc-load: ok chain 66316 bytes, start 0x80000200, SDRAM running 12:55:08.667
+found after 20 s
+G: banner redox-rpi bootcode nbs-682042e-G (release, boots from the SD card, boot screen o | login 1 | err 0 | panic 0 12:55:33.764
+eth: link up after 2922 ms, 1000 full duplex (LPA CDE1, 1000 3C00)
+net: DHCP in 2 ms: IP <lan-ip>, mask 255.255.255.0, router <lan-ip>, DHCP server <lan-ip>, next server <lan-ip>
+boot64: network up in 6303 ms, TFTP server <lan-ip>
+tftp: rof-n6/config.txt: 359 bytes (tsize 359) in 1 ms, 0.19 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+boot64: files from the TFTP server's directory rof-n6/
+boot64: config.txt: kernel kernel8.img, initramfs initramfs, armstub built-in, device_tree default, 2 overlays
+boot64: boot screen title from config.txt
+boot64: built-in armstub8, 3076 bytes at ARM 00000000
+tftp: rof-n6/kernel8.img: 1957888 bytes (tsize 1957888) in 138 ms, 14.10 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 122 ms, 0 fragment drops
+boot64: kernel8.img 1957888 bytes at ARM 00080000 in 151 ms
+boot64: board revision A020D3
+tftp: rof-n6/bcm2710-rpi-3-b-plus.dtb: 35252 bytes (tsize 35252) in 3 ms, 8.93 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 3 ms, 0 fragment drops
+boot64: bcm2710-rpi-3-b-plus.dtb 35252 bytes at ARM 02000000
+tftp: rof-n6/overlays/disable-bt.dtbo: 1073 bytes (tsize 1073) in 1 ms, 0.76 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/overlays/mmc.dtbo: 1221 bytes (tsize 1221) in 1 ms, 0.75 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/cmdline.txt: 22 bytes (tsize 22) in 1 ms, 0.01 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+boot64: bootargs from cmdline.txt, 21 bytes
+boot64: initramfs 0%, 0 of 48 MB
+boot64: initramfs 20%, 9 of 48 MB
+boot64: initramfs 40%, 19 of 48 MB
+boot64: initramfs 60%, 29 of 48 MB
+boot64: initramfs 80%, 39 of 48 MB
+boot64: initramfs 100%, 48 of 48 MB
+tftp: rof-n6/initramfs: 51363840 bytes (tsize 51363840) in 3651 ms, 14.06 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 3176 ms, 0 fragment drops
+boot64: initramfs 51363840 bytes at ARM 02100000 in 3666 ms (14010 KB/s)
+boot64: the armstub answers PSCI, /psci added (method smc)
+boot64: devicetree 35440 bytes at ARM 02000000, memory 0-3E000000
+G timeline:    14.04  redox-rpi bootcode nbs-682042e-G (release, boots from the SD card, boot screen on HDMI)|   33.08  redox login:| 12:55:33.773
+power on 12:55:45.938
+found after 35 s
+stable up 12:56:32.323
