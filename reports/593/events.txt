@@ -1,0 +1,49 @@
+start 11:28:32
+setup: power cycle into U-Boot 11:28:32
+power on 11:28:44
+at U-Boot prompt
+write crcs: 17a03c01 17a03c01 2c56dccb 2c56dccb 236a8da9 236a8da9 8e601924 8e601924 615e5e2f 615e5e2f 27df7fbe 27df7fbe  11:32:50
+power on 11:33:03
+A1 rbc-load: ok chain 49256 bytes, start 0x80000200, SDRAM running 11:33:13
+found after 10 s
+A1: redox-rpi bootcode 20261123-7e898c7-thermal-t-chain (release, boots from the SD card, boot |  | login 1 11:33:28
+serial A1-t1: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 37932  11:33:39
+serial A1-t2: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 37932  11:33:55
+serial A1-t3: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 38470  11:34:10
+serial A1-thr: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 0x00000000 arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1 11:34:21
+serial A1-load: ion: bg [0] 52 ion: bg [1] 55 ion: bg [2] 58 ion: bg [3] 61  11:35:08
+serial A1-m1: 54610 1200000000 0x00000000  11:36:15
+serial A1-m2: 57300 1200000000 0x00000000  11:37:22
+serial A1-m3: 56224 1200000000 0x00000000  11:38:28
+serial A1-m4: 57300 1200000000 0x00000000  11:39:35
+serial A1-m5: 57300 1200000000 0x00000000  11:40:41
+A1 load: thermal lines 0 11:40:41
+serial A1-ps: PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  NAME 0     0     0     RR    #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain] 0     0     0     RR    # 11:40:42
+A1 ion loops: 0 11:40:42
+power on 11:40:55
+A2 rbc-load: ok chain 49256 bytes, start 0x80000200, SDRAM running 11:41:05
+found after 10 s
+A2: redox-rpi bootcode 20261123-7e898c7-thermal-t-chain (release, boots from the SD card, boot |  | login 1 11:41:20
+serial A2-t1: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 44388  11:42:01
+serial A2-t2: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 44388  11:42:17
+serial A2-t3: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 44388  11:42:33
+serial A2-thr: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz Synchronous exception at EL1 with SPx ELR_EL1: FFFFFF000001B 11:43:43
+power on 11:43:56
+B rbc-load: ok chain 49256 bytes, start 0x80000200, SDRAM running 11:44:06
+found after 10 s
+B: redox-rpi bootcode 20261123-7e898c7-thermal-u-chain (release, boots from the SD card, boot | thermal: temp_limit 50 C, throttling from 45 C  | login 1 11:44:21
+serial B-t1: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 42236  11:44:33
+serial B-t2: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 42774  11:44:49
+serial B-t3: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 42236  11:45:04
+serial B-thr: arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz 0x00000000 arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1 11:45:15
+serial B-ps: PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  NAME 0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain] 0     0     0     RR+   # 11:45:16
+B: thermal 1, arm clock set 13, firmwared throttle 0 11:45:16
+all: UNHANDLED 0 panic 0 11:45:16
+restore: power cycle into U-Boot 11:45:16
+power on 11:45:28
+at U-Boot prompt
+restore crcs: 17a03c01 17a03c01  11:46:47
+fatls same as before 11:46:47
+power on 11:46:59
+found after 34 s
+stable up: redox-rpi v0.7.0-dev-83-g2fb1c217+x27b9 (netboot, 2026-11-26T03:31:59Z) 11:47:37

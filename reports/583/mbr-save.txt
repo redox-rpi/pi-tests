@@ -1,0 +1,76 @@
+### setenv autoload no
+setenv autoload no
+U-Boot>
+### usb start
+usb start
+U-Boot>
+### dhcp
+dhcp
+lan78xx_eth Waiting for PHY auto negotiation to complete........ done
+DHCP client bound to address <lan-ip> (2 ms)
+U-Boot>
+### mmc dev 2
+mmc dev 2
+switch to partitions #0, OK
+mmc2 is current device
+U-Boot>
+### mmc part
+mmc part
+
+Partition Map for mmc device 2  --   Partition Type: DOS
+
+Part	Start Sector	Num Sectors	UUID		Type
+  1	2048      	129024    	5f2953c5-01	0c Boot
+  2	131072    	1966080   	5f2953c5-02	da
+U-Boot>
+### mmc read 0x10000000 0 1
+mmc read 0x10000000 0 1
+MMC read: dev # 2, block # 0, count 1 ... 1 blocks read: OK
+U-Boot>
+### md.b 0x100001be 50
+md.b 0x100001be 50
+100001be: 80 20 21 00 0c 28 20 08 00 08 00 00 00 f8 01 00  . !..( .........
+100001ce: 00 28 21 08 da 8a 08 82 00 00 02 00 00 00 1e 00  .(!.............
+100001de: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+100001ee: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+100001fe: 55 aa 55 55 55 57 55 55 55 55 55 55 55 55 55 55  U.UUUWUUUUUUUUUU
+U-Boot>
+### fatwrite mmc 2:1 0x10000000 mbr583.bin 200
+fatwrite mmc 2:1 0x10000000 mbr583.bin 200
+512 bytes written in 83 ms (5.9 KiB/s)
+U-Boot>
+### fatls mmc 2:1
+fatls mmc 2:1
+    61376   bootcode.bin
+  3023104   start.elf
+     7381   fixup.dat
+   844380   start_cd.elf
+     3280   fixup_cd.dat
+     1594   LICENCE.broadcom
+    34731   bcm2710-rpi-3-b.dtb
+    35252   bcm2710-rpi-3-b-plus.dtb
+    33708   bcm2710-rpi-zero-2-w.dtb
+            overlays/
+      605   config.txt
+      675   .uuid
+   956952   u-boot.bin
+      278   boot.scr
+     4096   ._config.txt
+      256   armstub8-redox.bin
+            .fseventsd/
+     4096   ._.uuid
+     4096   ._bootcode.bin
+    60686   bootcode-selector.bin
+      512   mbr583.bin
+            .TemporaryItems/
+     4096   ._bootcode-selector.bin
+    52624   bootcode-broadcom.bin
+    61040   bootcode-selector-233c8c5.bin
+    61040   redox-rpi-bootselect-3bp-20261110c-bootcode.bin
+     4096   ._redox-rpi-bootselect-3bp-20261110c-bootcode.bin
+    60812   redox-rpi-bootselect-3bp-20261110b-bootcode.bin
+     4096   ._redox-rpi-bootselect-3bp-20261110b-bootcode.bin
+
+26 file(s), 3 dir(s)
+
+U-Boot>
