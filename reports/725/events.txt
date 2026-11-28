@@ -1,0 +1,117 @@
+start 16:50:12
+nc server pid 207974 on 18557 16:50:13
+staged rc1-netboot: build_id = "v0.7.0-dev-120-g637c7514+x6a9f" 16:50:14
+reboot from stable sent 16:50:25
+found after 26 s
+A up 16:50:55
+1 banner: redox-rpi v0.7.0-rc1 (v0.7.0-dev-120-g637c7514+x6a9f) (netboot, 2026-11-28T09:11:40Z) 16:51:15
+startup-sound: startup-sound: played  16:51:15
+step 1-boot 16:51:15
+step 1-boot rc=0 16:51:18
+pitest rc=0 16:53:39
+PASS version: v0.7.0-rc1 (v0.7.0-dev-120-g637c7514+x6a9f)
+PASS manifest: build ID and libc.so hash match manifest.toml
+PASS ps: 63 processes (piped)
+PASS ps-tty: 63 lines straight to the terminal, rc=0
+PASS sdcard: write, read back, delete on /scheme/data
+PASS starts: 0 of 1000 failed
+step 2-idle 16:53:45
+step 2-idle rc=0 16:54:03
+step 3-ntp 16:54:03
+step 3-ntp rc=0 16:54:04
+step 7-audio 16:54:04
+step 7-audio rc=0 16:54:10
+reboot 1 sent 16:54:22
+found after 12 s
+reboot 1 login 16:54:49
+reboot 1 devsh back 16:54:52
+reboot 1: played=1 volume-line: volume: 70 from /scheme/data/audio-volume 16:54:52
+reboot 2 sent 16:55:03
+found after 14 s
+reboot 2 login 16:55:32
+reboot 2 devsh back 16:55:35
+reboot 2: played=1 volume-line: volume: 70 from /scheme/data/audio-volume 16:55:35
+reboot 3 sent 16:55:46
+found after 11 s
+reboot 3 login 16:56:12
+reboot 3 devsh back 16:56:16
+reboot 3: played=1 volume-line: ⏎                                                                                redox login: redox login: volume: 70 fr 16:56:16
+reboot 4 sent 16:56:27
+found after 12 s
+reboot 4 login 16:56:54
+reboot 4 devsh back 16:56:59
+reboot 4: played=1 volume-line: volume: 70 from /scheme/data/audio-volume 16:56:59
+reboot 5 sent 16:57:10
+found after 14 s
+reboot 5 login 16:57:39
+reboot 5 devsh back 16:57:42
+reboot 5: played=1 volume-line: ⏎                                                                                redox login: redox login: volume: 70 fr 16:57:42
+step 7-volume-after 16:57:57
+step 7-volume-after rc=0 16:57:59
+serial login rc=0 16:58:03
+serial input rc=124 17:18:03
+step 6-ls 17:18:03
+step 6-ls rc=0 17:18:05
+nowire rc=0 17:18:17
+step 8-dd 17:18:17
+step 8-dd rc=0 17:18:19
+sd-stress rc=0 17:20:14
+step 9-pipe 17:20:14
+step 9-pipe rc=0 17:20:17
+step 9-curl 17:20:17
+step 9-curl rc=0 17:20:51
+step 9-nc 17:20:51
+step 9-nc rc=0 17:21:32
+step 9-nc-closed 17:21:32
+step 9-nc-closed rc=0 17:21:33
+step 10-dns 17:21:33
+step 10-dns rc=0 17:21:37
+step 11-ifconfig 17:21:37
+step 11-ifconfig rc=0 17:21:38
+step 12-tcc 17:21:38
+step 12-tcc rc=0 17:21:41
+12 regression tcc run 1 rc=0: 1 pass, 0 fail, 0 skip in 50 s  17:22:31
+12 regression tcc run 2 rc=0: 1 pass, 0 fail, 0 skip in 50 s  17:23:21
+12 regression tcc run 3 rc=0: 1 pass, 0 fail, 0 skip in 55 s  17:24:16
+step 13-desktop 17:24:16
+step 13-desktop rc=0 17:24:18
+step 13-ps1 17:24:38
+step 13-ps1 rc=0 17:24:39
+step 13-sop 17:24:39
+step 13-sop rc=0 17:24:40
+step 13-ps2 17:25:10
+step 13-ps2 rc=0 17:25:13
+A serial: panic=0 exc=0 stuck=0 pcid=0 rtcd=0 throttl=0 audiod-err=0 17:25:13
+found after 0 s
+C up 17:26:03
+step C1-file 17:26:03
+step C1-file rc=0 17:26:11
+C file sha 8abb98bea36c89edd9aa6d0290b2ec3a31004fae3c8449e5a31b5a306332045b 17:26:11
+C running power "apower":3.1 17:26:11
+C poweroff sent 17:26:19
+C power after poweroff: "apower":0.0 "apower":0.0 "apower":0.0 "apower":0.0 "apower":0.0 "apower":0.0 "apower":0.0 "apower":0.0 "apower":0.0 "apower":0.0 "apower":0.0 "apower":0.0  17:28:20
+C serial bytes in 120 s after: 0; poweroff log: ⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# p]0;root: /home/rootroot:~# po 17:30:20
+power cycle (fallback) 17:30:32
+found after 36 s
+C up after power cycle 17:31:12
+step C4-file 17:31:12
+step C4-file rc=0 17:31:14
+C file sha after: 8abb98bea36c89edd9aa6d0290b2ec3a31004fae3c8449e5a31b5a306332045b same=yes 17:31:14
+found after 26 s
+C reboot after wake: login 17:31:51
+step C5-clean 17:31:54
+step C5-clean rc=0 17:31:56
+C serial: panic=0 exc=0 17:31:56
+found after 0 s
+stable up 17:32:38
+staged now: build_id = "v0.7.0-dev-83-g2fb1c217+x27b9" 17:32:38
+step 5 rerun start 17:35:27
+staged build_id = "v0.7.0-dev-120-g637c7514+x6a9f" 17:35:28
+found after 26 s
+rc1 up for step 5 17:36:09
+banner: redox-rpi v0.7.0-rc1 (v0.7.0-dev-120-g637c7514+x6a9f) (netboot, 2026-11-28T09:11:40Z) 17:36:29
+serial login rc=0 17:36:33
+serial input rerun rc=0: 20 of 20 lines complete, 0 late, 0 lost 17:38:19
+5r serial: panic=0 exc=0 17:38:19
+found after 20 s
+stable up after step 5 rerun 17:38:59

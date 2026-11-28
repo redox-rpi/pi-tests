@@ -1,0 +1,119 @@
+### ps  (0.3 s)
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR    #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR    #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     UB    #1    F          00:00:00.03 00:00:00.00 28.4 MB 8.00 KB initfs
+0     0     0     UB    #3    F          00:00:01.12 00:00:00.04 1.37 MB 440 KB  procmgr
+0     0     0     UB    #3    F          00:00:00.44 00:00:00.00 1.37 MB 172 KB  initnsmgr
+1     0     0     UB    #1    F          00:00:00.20 00:00:00.35 1.86 MB 0 B     /scheme/initfs/bin/init
+2     0     0     UB    #3    F          00:00:00.00 00:00:00.00 3.64 MB 16.0 KB /scheme/initfs/bin/logd
+2     0     0     UB    #2    F          00:00:00.40 00:00:00.00 3.64 MB 16.0 KB /scheme/initfs/bin/logd
+3     0     0     UB    #3    F          00:00:00.49 00:00:00.01 1.62 MB 292 KB  /scheme/initfs/bin/randd
+4     0     0     UB    #1    F          00:00:00.00 00:00:00.02 1.68 MB 16.0 KB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.55 MB 12.0 KB /scheme/initfs/bin/zerod
+6     0     0     UB    #2    F          00:00:00.00 00:00:00.00 1.55 MB 400 KB  /scheme/initfs/bin/zerod
+7     0     0     UB    #1    F          00:00:00.00 00:00:00.00 2.77 MB 4.00 KB /scheme/initfs/bin/ramfs
+8     0     0     UB    #0    F          00:00:01.55 00:00:00.06 5.64 MB 4.00 KB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #3    F          00:00:00.85 00:00:00.85 5.64 MB 4.00 KB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #2    F          00:00:00.00 00:00:00.00 5.64 MB 4.00 KB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #3    F          00:00:00.01 00:00:00.02 1.67 MB 4.00 KB /scheme/initfs/bin/inputd
+10    0     0     UB    #1    F          00:00:00.39 00:00:00.02 4.17 MB 8.00 KB /scheme/initfs/bin/lived
+11    0     0     UB    #2    F          00:00:02.75 00:00:01.77 1.77 MB 12.0 KB /scheme/initfs/bin/bcm2835-hdmia
+12    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.55 MB 4.00 KB /scheme/initfs/bin/bcm2835-gpiod
+13    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.55 MB 4.00 KB /scheme/initfs/bin/bcm2835-i2cd
+14    0     0     UB    #1    F          00:00:00.24 00:00:00.06 1.74 MB 4.00 KB /scheme/initfs/bin/vesad
+15    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.55 MB 4.00 KB /scheme/initfs/bin/bcm2835-spid
+16    0     0     UB    #3    F          00:00:00.75 00:00:01.02 11.6 MB 6.84 MB /scheme/initfs/bin/fbbootlogd
+18    0     0     UB    #1    F          00:00:08.72 00:00:00.88 3.85 MB 12.0 KB /scheme/initfs/bin/dwc2d
+18    0     0     US    #1    F          00:00:00.09 00:00:00.33 3.85 MB 12.0 KB /scheme/initfs/bin/dwc2d
+19    0     0     UB    #3    F          00:00:46.94 00:00:04.65 1.61 MB 8.00 KB /scheme/initfs/bin/bcm2835-sdhos
+20    0     0     UB    #0    F          00:00:01.46 00:00:01.97 22.4 MB 4.00 KB /scheme/initfs/bin/rpi-fbd
+22    0     0     UR    #3    F          00:00:47.61 00:00:04.11 35.2 MB 120 KB  /scheme/initfs/bin/redoxfs
+23    0     0     UB    #1    F          00:00:00.60 00:00:00.18 1.55 MB 44.0 KB /usr/bin/ptyd
+26    0     0     UB    #3    F          00:00:00.00 00:00:00.03 5.05 MB 4.00 KB /usr/bin/sudo
+27    0     0     UB    #1    F          00:00:11.05 00:00:17.35 5.61 MB 84.0 KB /usr/bin/netstack
+27    0     0     US    #2    F          00:00:00.04 00:00:00.05 5.61 MB 84.0 KB /usr/bin/netstack
+28    0     0     UB    #1    F          00:00:00.07 00:00:00.06 6.71 MB 6.85 MB /usr/bin/fbcond
+29    0     0     UB    #0    F          00:00:00.55 00:00:00.05 1.86 MB 0 B     /usr/bin/getty
+31    0     0     US    #1    F          00:00:00.08 00:00:00.14 1.80 MB 0 B     /usr/bin/dhcpd
+32    0     0     UB    #1    F          00:00:00.00 00:00:00.00 19.4 MB 0 B     /usr/bin/devshd
+32    0     0     UB    #1    F          00:00:00.00 00:00:00.00 19.4 MB 0 B     /usr/bin/devshd
+32    0     0     UB    #1    F          00:00:00.00 00:00:00.00 19.4 MB 0 B     /usr/bin/devshd
+32    0     0     UB    #1    F          00:00:00.01 00:00:00.04 19.4 MB 0 B     /usr/bin/devshd
+32    0     0     UB    #1    F          00:00:00.00 00:00:00.00 19.4 MB 0 B     /usr/bin/devshd
+32    0     0     UB    #1    F          00:00:00.00 00:00:00.00 19.4 MB 0 B     /usr/bin/devshd
+32    0     0     UB    #1    F          00:00:00.00 00:00:00.01 19.4 MB 0 B     /usr/bin/devshd
+32    0     0     UB    #1    F          00:00:00.00 00:00:00.01 19.4 MB 0 B     /usr/bin/devshd
+34    0     0     UB    #0    F          00:00:00.47 00:00:00.46 3.62 MB 20.0 KB /usr/bin/audiod
+34    0     0     UB    #2    F          00:00:01.88 00:00:03.63 3.62 MB 20.0 KB /usr/bin/audiod
+36    0     0     UB    #3    F          00:00:07.64 00:00:23.70 98.5 MB 176 KB  /usr/bin/redoxfs
+37    0     0     UB    #2    F          00:00:00.00 00:00:00.08 1.86 MB 0 B     /usr/bin/getty
+38    0     0     US    #3    F          00:00:00.01 00:00:00.06 5.18 MB 0 B     /usr/bin/timesync
+40    0     0     UB    #2    F          00:00:00.01 00:00:00.02 5.73 MB 0 B     /usr/bin/login
+41    0     0     UB    #0    F          00:00:00.01 00:00:00.05 5.73 MB 0 B     /usr/bin/login
+293   0     0     UB    #1    F          00:00:00.00 00:00:00.00 7.37 MB 0 B     /usr/bin/desktop
+295   0     0     UB    #0    F          00:00:02.86 00:00:00.10 26.5 MB 6.84 MB /usr/bin/orbital
+299   0     0     UB    #3    F          00:00:00.25 00:00:00.39 16.8 MB 0 B     /usr/bin/orblogin
+310   0     0     UB    #0    F          00:00:00.00 00:00:00.00 7.50 MB 0 B     /usr/bin/ion
+311   0     0     US    #0    F          00:00:03.35 00:00:07.24 13.7 MB 2.19 MB /usr/bin/sopwith
+311   0     0     UB    #0    F          00:00:00.00 00:00:00.00 13.7 MB 2.19 MB /usr/bin/sopwith
+311   0     0     UB    #0    F          00:00:02.05 00:00:02.07 13.7 MB 2.19 MB /usr/bin/sopwith
+313   0     0     UB    #1    F          00:00:00.29 00:00:00.17 5.66 MB 0 B     /usr/bin/login
+314   0     0     UB    #1    F          00:00:00.02 00:00:00.07 7.50 MB 0 B     /usr/bin/ion
+316   0     0     UR+   #3    F          00:00:00.01 00:00:00.04 4.99 MB 0 B     /usr/bin/ps
+### cat /tmp/sop.log  (0.4 s)
+SDL orbital device created successfully
+WARNING: You are using the SDL orbital video driver!
+SDL orbital keymap initialized
+Video display initialized successfully
+Setting window resizable
+Initializing orbital window at 432,192 with size 960x600 with flags 9
+WARNING: You are using the SDL redox audio driver!
+### cat /scheme/audiohw/stats  (0.4 s)
+mode hdmi-dma
+port vc4
+hdmi 0x3f902000
+dma_channel 0
+dreq 17
+mai_ctl 0x00003229
+mai_smp 0x0187761a
+mai_thr 0x08080608
+mai_fmt 0x00020800
+channel_map 0x00000008
+crp_cfg 0x0100160c
+cts 0x000243fe
+ram_packet_config 0x00010015
+ram_packet_status 0x00000015
+infoframe_active yes
+hotplug_now no
+hotplug no
+hdmi_mode yes
+forced_hdmi_mode no
+scheduler 0x000cb02b
+pixel_hz 148500000 pllh
+hsm_hz 163682864 cprman
+pllh ctrl=0x0002104d frac=0x00058000 ana1=0x0000000c pix=0x00000001
+cm_hsm ctl=0x000002d6 div=0x000030e0
+infoframe_sent yes
+sample_rate 44100
+slots 8x512
+uptime_s 328.6
+played_slots 28299
+measured_rate_hz 44099
+rate_window_hz 44099 over 313.5 s
+rate_last_measured_hz 44114
+rate_settled yes
+long_gaps 0
+chunks 28065
+loud_chunks 2835
+peak 4208
+tones 0
+sound_slots 28061
+underruns 1
+queued 6
+dma_faults 0
+mai_underflow_polls 0
+mai_overflow_polls 0
+reprogrammed 0

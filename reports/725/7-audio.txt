@@ -1,0 +1,102 @@
+### cat /scheme/audiohw/stats  (0.4 s)
+mode hdmi-dma
+port vc4
+hdmi 0x3f902000
+dma_channel 0
+dreq 17
+mai_ctl 0x00003229
+mai_smp 0x0187761a
+mai_thr 0x08080608
+mai_fmt 0x00020800
+channel_map 0x00000008
+crp_cfg 0x0100160c
+cts 0x000243fe
+ram_packet_config 0x00010015
+ram_packet_status 0x00000015
+infoframe_active yes
+hotplug_now no
+hotplug no
+hdmi_mode yes
+forced_hdmi_mode no
+scheduler 0x000cb02b
+pixel_hz 148500000 pllh
+hsm_hz 163682864 cprman
+pllh ctrl=0x0002104d frac=0x00058000 ana1=0x0000000c pix=0x00000001
+cm_hsm ctl=0x000002d6 div=0x000030e0
+infoframe_sent yes
+sample_rate 44100
+slots 8x512
+uptime_s 198.9
+played_slots 17132
+measured_rate_hz 44098
+rate_window_hz 44102 over 54.4 s
+rate_last_measured_hz 44030
+rate_settled yes
+long_gaps 3
+chunks 16898
+loud_chunks 144
+peak 4208
+tones 0
+sound_slots 16894
+underruns 1
+queued 6
+dma_faults 0
+mai_underflow_polls 0
+mai_overflow_polls 0
+reprogrammed 0
+### time tone -s 3 > /scheme/audio  (3.2 s)
+real    2.958305836s
+### echo rc=$?  (0.2 s)
+rc=0
+### cat /scheme/audiohw/stats  (0.4 s)
+mode hdmi-dma
+port vc4
+hdmi 0x3f902000
+dma_channel 0
+dreq 17
+mai_ctl 0x00003229
+mai_smp 0x0187761a
+mai_thr 0x08080608
+mai_fmt 0x00020800
+channel_map 0x00000008
+crp_cfg 0x0100160c
+cts 0x000243fe
+ram_packet_config 0x00010015
+ram_packet_status 0x00000015
+infoframe_active yes
+hotplug_now no
+hotplug no
+hdmi_mode yes
+forced_hdmi_mode no
+scheduler 0x000cb02b
+pixel_hz 148500000 pllh
+hsm_hz 163682864 cprman
+pllh ctrl=0x0002104d frac=0x00058000 ana1=0x0000000c pix=0x00000001
+cm_hsm ctl=0x000002d6 div=0x000030e0
+infoframe_sent yes
+sample_rate 44100
+slots 8x512
+uptime_s 202.7
+played_slots 17461
+measured_rate_hz 44098
+rate_window_hz 44100 over 58.2 s
+rate_last_measured_hz 44030
+rate_settled yes
+long_gaps 3
+chunks 17227
+loud_chunks 403
+peak 4208
+tones 0
+sound_slots 17223
+underruns 1
+queued 6
+dma_faults 0
+mai_underflow_polls 0
+mai_overflow_polls 0
+reprogrammed 0
+### volume 70  (0.3 s)
+70
+### volume  (0.3 s)
+70
+### cat /scheme/data/audio-volume  (0.4 s)
+70

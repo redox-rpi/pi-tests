@@ -1,0 +1,8 @@
+### dd if=/scheme/rand of=/scheme/data/c474.bin bs=4096 count=256  (0.5 s)
+256+0 records in
+256+0 records out
+1048576 bytes (1.0 MB, 1.0 MiB) copied, 0.149618 s, 7.0 MB/s
+### sha256sum /scheme/data/c474.bin  (0.4 s)
+8abb98bea36c89edd9aa6d0290b2ec3a31004fae3c8449e5a31b5a306332045b  /scheme/data/c474.bin
+### sync  (6.0 s)
+ion: command not found: sync
