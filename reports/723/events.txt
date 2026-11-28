@@ -1,0 +1,72 @@
+start 13:06:38
+power on 13:06:51.222
+L1 rbc-load: ok chain 66508 bytes, start 0x80000200, SDRAM running 13:07:04.662
+timeout waiting for: redox login:
+L1: banner redox-rpi bootcode nbu-74400cc-L (release, boots from the SD card, boot screen o | login 0 | err 0 | panic 0 13:10:10.306
+usb: FIFO RAM 4080 words, EPInfo at 0; rx 532 (was 4096), np tx 256@532 (was 01001000), p tx 512@788 (was 02002000)
+usb: DWC2 2.80A, 8 channels, device on the root port, high speed
+usb: device 1: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)
+usb: hub 1: 4 ports, power good after 100 ms
+usb: hub 1 port 1: connected after 0 ms
+usb: hub 1 port 1: high-speed device
+usb: device 2: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)
+usb: hub 2: 3 ports, power good after 100 ms
+usb: hub 2 port 1: connected after 260 ms
+usb: hub 2 port 1: high-speed device
+usb: device 3: 0424:7800, USB 2.10, class FF, max packet 64, 1 configuration(s)
+usb: 0424:7800 found, scan stopped
+usb: 2 high-speed device(s) behind the root hub
+eth: LAN7800 rev 2, endpoints in 1 out 2 (max packet 512), MAC <mac>
+eth: FIFOs and receive filter set
+eth: PHY 0007:C132, autonegotiation kept from power-on (0), flags A
+eth: 11 ms: BMSR 79C9
+eth: 2910 ms: BMSR 79ED
+eth: link up after 2911 ms, 1000 full duplex (LPA CDE1, 1000 3C00)
+net: DHCP in 2 ms: IP <lan-ip>, mask 255.255.255.0, router <lan-ip>, DHCP server <lan-ip>, next server <lan-ip>
+boot64: network up in 4282 ms, TFTP server <lan-ip>
+tftp: rof-n6/config.txt: 359 bytes (tsize 359) in 1 ms, 0.21 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/kernel8.img: 1957888 bytes (tsize 1957888) in 138 ms, 14.15 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 122 ms, 0 fragment drops
+tftp: rof-n6/bcm2710-rpi-3-b-plus.dtb: 35252 bytes (tsize 35252) in 3 ms, 9.44 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 3 ms, 0 fragment drops
+tftp: rof-n6/overlays/disable-bt.dtbo: 1073 bytes (tsize 1073) in 1 ms, 0.87 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/overlays/mmc.dtbo: 1221 bytes (tsize 1221) in 2 ms, 0.57 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/cmdline.txt: 22 bytes (tsize 22) in 1 ms, 0.01 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/initramfs: 51363840 bytes (tsize 51363840) in 3646 ms, 14.08 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 3172 ms, 0 fragment drops
+boot64: initramfs 51363840 bytes at ARM 02100000 in 3661 ms (14030 KB/s)
+L1 timeline:    14.29  redox-rpi bootcode nbu-74400cc-L (release, boots from the SD card, boot screen on HDMI)| 13:10:10.315
+power on 13:10:23.691
+L2 rbc-load: ok chain 66508 bytes, start 0x80000200, SDRAM running 13:10:37.128
+found after 18 s
+L2: banner redox-rpi bootcode nbu-74400cc-L (release, boots from the SD card, boot screen o | login 1 | err 0 | panic 0 13:11:00.221
+usb: FIFO RAM 4080 words, EPInfo at 0; rx 532 (was 4096), np tx 256@532 (was 01001000), p tx 512@788 (was 02002000)
+usb: DWC2 2.80A, 8 channels, device on the root port, high speed
+usb: device 1: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)
+usb: hub 1: 4 ports, power good after 100 ms
+usb: hub 1 port 1: connected after 0 ms
+usb: hub 1 port 1: high-speed device
+usb: device 2: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)
+usb: hub 2: 3 ports, power good after 100 ms
+usb: hub 2 port 1: connected after 260 ms
+usb: hub 2 port 1: high-speed device
+usb: device 3: 0424:7800, USB 2.10, class FF, max packet 64, 1 configuration(s)
+usb: 0424:7800 found, scan stopped
+usb: 2 high-speed device(s) behind the root hub
+eth: LAN7800 rev 2, endpoints in 1 out 2 (max packet 512), MAC <mac>
+eth: FIFOs and receive filter set
+eth: PHY 0007:C132, autonegotiation kept from power-on (0), flags A
+eth: 11 ms: BMSR 79C9
+eth: 2910 ms: BMSR 79ED
+eth: link up after 2911 ms, 1000 full duplex (LPA CDE1, 1000 3C00)
+net: DHCP in 2 ms: IP <lan-ip>, mask 255.255.255.0, router <lan-ip>, DHCP server <lan-ip>, next server <lan-ip>
+boot64: network up in 4282 ms, TFTP server <lan-ip>
+tftp: rof-n6/config.txt: 359 bytes (tsize 359) in 1 ms, 0.23 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/kernel8.img: 1957888 bytes (tsize 1957888) in 138 ms, 14.16 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 122 ms, 0 fragment drops
+tftp: rof-n6/bcm2710-rpi-3-b-plus.dtb: 35252 bytes (tsize 35252) in 3 ms, 9.01 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 3 ms, 0 fragment drops
+tftp: rof-n6/overlays/disable-bt.dtbo: 1073 bytes (tsize 1073) in 1 ms, 0.70 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/overlays/mmc.dtbo: 1221 bytes (tsize 1221) in 1 ms, 0.68 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/cmdline.txt: 22 bytes (tsize 22) in 1 ms, 0.01 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 1 ms, 0 fragment drops
+tftp: rof-n6/initramfs: 51363840 bytes (tsize 51363840) in 3649 ms, 14.07 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of order, idle 3174 ms, 0 fragment drops
+boot64: initramfs 51363840 bytes at ARM 02100000 in 3663 ms (14022 KB/s)
+L2 timeline:    14.29  redox-rpi bootcode nbu-74400cc-L (release, boots from the SD card, boot screen on HDMI)|   31.26  redox login:| 13:11:00.229
+power on 13:11:12.395
+found after 34 s
+stable up 13:11:50.838
