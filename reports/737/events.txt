@@ -1,0 +1,14 @@
+start 17:40:24
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.8.0-dev-9-gcf1da5ff+x9cc2" 17:40:24
+found after 24 s
+up 17:41:04
+banner: redox-rpi v0.8.0-dev-9-gcf1da5ff+x9cc2 (netboot, 2026-11-28T16:37:59Z) 17:41:24
+1 pitest rc=0: PASS version: v0.8.0-dev-9-gcf1da5ff+x9cc2 PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 53 processes (piped) PASS ps-tty: 53 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed  17:42:06
+serial 2 done 17:42:15
+serial 3 done 17:42:21
+serial 4 done 17:42:43
+serial: panic=0 relibc=0 exc=0 17:42:43
+found after 24 s
+stable up build_id = "v0.7.0-dev-83-g2fb1c217+x27b9" 17:43:22

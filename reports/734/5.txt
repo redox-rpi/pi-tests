@@ -1,0 +1,11 @@
+### echo "sleep 2 &" | su user; sleep 8  (typing 5.3 s, total 16.4 s)
+root:~# echo AFTER-PIPEroot:~# echo AFTER-PIPEroot:~# echo AFTER-PIPEroot:~# echo AFTER-PIPEroot:~# echo AFTER-PIPEroot:~# echo "root:~# echo "sroot:~# echo "slroot:~# echo "sleroot:~# echo "sleeroot:~# echo "sleeproot:~# echo "sleep root:~# echo "sleep 2root:~# echo "sleep 2 root:~# echo "sleep 2 &root:~# echo "sleep 2 &"root:~# echo "sleep 2 &" root:~# echo "sleep 2 &" |root:~# echo "sleep 2 &" | root:~# echo "sleep 2 &" | sroot:~# echo "sleep 2 &" | suroot:~# echo "sleep 2 &" | su root:~# echo "sleep 2 &" | su uroot:~# echo "sleep 2 &" | su usroot:~# echo "sleep 2 &" | su useroot:~# echo "sleep 2 &" | su userroot:~# echo "sleep 2 &" | su user;root:~# echo "sleep 2 &" | su user; root:~# echo "sleep 2 &" | su user; sroot:~# echo "sleep 2 &" | su user; slroot:~# echo "sleep 2 &" | su user; sleroot:~# echo "sleep 2 &" | su user; sleeroot:~# echo "sleep 2 &" | su user; sleeproot:~# echo "sleep 2 &" | su user; sleep root:~# echo "sleep 2 &" | su user; sleep 8root:~# echo "sleep 2 &" | su user; sleep 8
+
+ion: bg [0] 390
+ion: ([0] 390) exited with 0
+⏎                                                                                root:~# root:~# 
+### echo AFTER-SU  (typing 2.0 s, total 2.3 s)
+root:~# echo "sleep 2 &" | su user; sleep 8root:~# echo "sleep 2 &" | su user; sleep 8root:~# echo "sleep 2 &" | su user; sleep 8root:~# echo "sleep 2 &" | su user; sleep 8root:~# echo "sleep 2 &" | su user; sleep 8root:~# echo AFTER-PIPEroot:~# echo AFTER-PIPEroot:~# echo AFTER-PIPEroot:~# echo AFTER-PIPEroot:~# echo AFTER-PIPEroot:~# echo AFTER-PIPEnetstack-watch: alive at 120 s, idle for 0 s, 2787 events (1081 network), 1631 frames in
+root:~# echo AFTER-Sroot:~# echo AFTER-SUroot:~# echo AFTER-SU
+AFTER-SU
+⏎                                                                                root:~# root:~# 

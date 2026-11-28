@@ -1,0 +1,101 @@
+### oomtest -t 4  (typing 1.8 s, total 3.0 s)
+root:~# oomtestroot:~# oomtestroot:~# oomtestroot:~# oomtestroot:~# oomtestroot:~# oomtestroot:~# oomtestroot:~# oomtest root:~# oomtest -root:~# oomtest -troot:~# oomtest -t root:~# oomtest -t 4root:~# oomtest -t 4
+oomtest: mode touch, 4 idle threads, pid 378
+oomtest: 16 MiB
+oomtest: 32 MiB
+oomtest: 48 MiB
+oomtest: 64 MiB
+oomtest: 80 MiB
+oomtest: 96 MiB
+oomtest: 112 MiB
+oomtest: 128 MiB
+oomtest: 144 MiB
+oomtest: 160 MiB
+oomtest: 176 MiB
+oomtest: 192 MiB
+oomtest: 208 MiB
+oomtest: 224 MiB
+oomtest: 240 MiB
+oomtest: 256 MiB
+oomtest: 272 MiB
+oomtest: 288 MiB
+oomtest: 304 MiB
+oomtest: 320 MiB
+oomtest: 336 MiB
+oomtest: 352 MiB
+oomtest: 368 MiB
+oomtest: 384 MiB
+oomtest: 400 MiB
+oomtest: 416 MiB
+oomtest: 432 MiB
+oomtest: 448 MiB
+oomtest: 464 MiB
+oomtest: 480 MiB
+oomtest: 496 MiB
+oomtest: 512 MiB
+oomtest: 528 MiB
+oomtest: 544 MiB
+oomtest: 560 MiB
+oomtest: 576 MiB
+kernel::memory:ERROR -- OUT OF MEMORY: killing PID 378 NAME /usr/bin/oomtest on CPU ##3
+[src/procmgr.rs:204 WARN] out of memory: ended PID 378 (/usr/bin/oomtest)
+ion: pipeline execution error: Killed: out of memory (process 378)
+⏎                                                                                root:~# root:~# 
+### echo AFTER-T4  (typing 2.0 s, total 2.3 s)
+root:~# echo AFTER-OOMroot:~# echo AFTER-OOMroot:~# echo AFTER-OOMroot:~# echo AFTER-OOMroot:~# echo AFTER-OOMroot:~# echo AFTER-OOMroot:~# echo AFTER-OOMroot:~# echo AFTER-OOMroot:~# echo AFTER-OOMroot:~# echo AFTER-OOMroot:~# echo AFTER-OOMroot:~# echo AFTER-Troot:~# echo AFTER-T4root:~# echo AFTER-T4
+AFTER-T4
+⏎                                                                                root:~# root:~# 
+### oomtest pipe  (typing 1.8 s, total 7.5 s)
+root:~# oomtest -t 4root:~# oomtest -t 4root:~# oomtest -t 4root:~# oomtest -t 4root:~# oomtest -t 4root:~# oomtest -t 4root:~# oomtest -t 4root:~# oomtest -t 4root:~# oomtest proot:~# oomtest piroot:~# oomtest piproot:~# oomtest piperoot:~# oomtest pipe
+oomtest: mode pipe, 0 idle threads, pid 381
+oomtest: 16 MiB
+oomtest: 32 MiB
+oomtest: 48 MiB
+oomtest: 64 MiB
+oomtest: 80 MiB
+oomtest: 96 MiB
+oomtest: 112 MiB
+oomtest: 128 MiB
+oomtest: 144 MiB
+oomtest: 160 MiB
+oomtest: 176 MiB
+oomtest: 192 MiB
+oomtest: 208 MiB
+oomtest: 224 MiB
+oomtest: 240 MiB
+oomtest: 256 MiB
+oomtest: 272 MiB
+oomtest: 288 MiB
+oomtest: 304 MiB
+oomtest: 320 MiB
+oomtest: 336 MiB
+oomtest: 352 MiB
+oomtest: 368 MiB
+oomtest: 384 MiB
+oomtest: 400 MiB
+oomtest: 416 MiB
+oomtest: 432 MiB
+oomtest: 448 MiB
+oomtest: 464 MiB
+oomtest: 480 MiB
+oomtest: 496 MiB
+oomtest: 512 MiB
+oomtest: 528 MiB
+oomtest: 544 MiB
+oomtest: 560 MiB
+oomtest: 576 MiB
+kernel::memory:ERROR -- OUT OF MEMORY: killing PID 381 NAME /usr/bin/oomtest on CPU ##3
+[src/procmgr.rs:204 WARN] out of memory: ended PID 381 (/usr/bin/oomtest)
+ion: pipeline execution error: Killed: out of memory (process 381)
+⏎                                                                                root:~# root:~# 
+### echo AFTER-PIPE  (typing 2.3 s, total 2.6 s)
+root:~# echo AFTER-T4root:~# echo AFTER-T4root:~# echo AFTER-T4root:~# echo AFTER-T4root:~# echo AFTER-T4root:~# echo AFTER-T4root:~# echo AFTER-T4root:~# echo AFTER-T4root:~# echo AFTER-T4root:~# echo AFTER-T4root:~# echo AFTER-T4root:~# echo AFTER-Proot:~# echo AFTER-PIroot:~# echo AFTER-PIProot:~# echo AFTER-PIPEroot:~# echo AFTER-PIPE
+AFTER-PIPE
+⏎                                                                                root:~# root:~# 
+### cat /scheme/proc/oom; echo RC $?  (typing 4.8 s, total 5.1 s)
+root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?root:~# cat /scheme/proc/oom; echo RC $?
+1 371 0 /usr/bin/oomtest
+2 378 0 /usr/bin/oomtest
+3 381 0 /usr/bin/oomtest
+RC 0
+⏎                                                                                root:~# root:~# 

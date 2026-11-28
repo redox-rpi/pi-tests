@@ -1,0 +1,17 @@
+start 17:43:25
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.8.0-dev-6-gbd8e67c2+x9cc2" 17:43:25
+found after 24 s
+up 17:44:05
+banner: redox-rpi v0.8.0-dev-6-gbd8e67c2+x9cc2 (netboot, 2026-11-28T17:04:26Z) 17:44:25
+1 pitest rc=0: PASS version: v0.8.0-dev-6-gbd8e67c2+x9cc2 PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 53 processes (piped) PASS ps-tty: 53 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed  17:45:06
+serial 2 done 17:45:14
+serial 3 done 17:45:20
+serial 4 done 17:45:40
+serial 5 done 17:45:59
+oom serial: kernel::memory:ERROR -- OUT OF MEMORY: killing PID 371 NAME /usr/bin/oomtest on CPU ##2|[src/procmgr.rs:204 WARN] out of memory: ended PID 371 (/usr/bin/oomtest)|kernel::memory:ERROR -- OUT OF MEMORY: killing PID 378 NAME /usr/bin/oomtest on CPU ##3|[src/procmgr.rs:204 WARN] out of memory: ended PID 378 (/usr/bin/oomtest)|kernel::memory:ERROR -- OUT OF MEMORY: killing PID 381 NAME /usr/bin/oomtest on CPU ##3|[src/procmgr.rs:204 WARN] out of memory: ended PID 381 (/usr/bin/oomtest)| 17:45:59
+6 regression oom rc=0: 0 pass, 0 fail, 0 skip in 1 s  17:46:01
+serial: panic=0 relibc=0 exc=0 17:46:01
+found after 24 s
+stable up build_id = "v0.7.0-dev-83-g2fb1c217+x27b9" 17:46:39

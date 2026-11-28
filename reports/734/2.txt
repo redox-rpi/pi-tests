@@ -1,0 +1,48 @@
+### serial login done
+### oomtest  (typing 1.1 s, total 2.3 s)
+root:~# oroot:~# ooroot:~# oomroot:~# oomtroot:~# oomteroot:~# oomtesroot:~# oomtestroot:~# oomtest
+oomtest: mode touch, 0 idle threads, pid 371
+oomtest: 16 MiB
+oomtest: 32 MiB
+oomtest: 48 MiB
+oomtest: 64 MiB
+oomtest: 80 MiB
+oomtest: 96 MiB
+oomtest: 112 MiB
+oomtest: 128 MiB
+oomtest: 144 MiB
+oomtest: 160 MiB
+oomtest: 176 MiB
+oomtest: 192 MiB
+oomtest: 208 MiB
+oomtest: 224 MiB
+oomtest: 240 MiB
+oomtest: 256 MiB
+oomtest: 272 MiB
+oomtest: 288 MiB
+oomtest: 304 MiB
+oomtest: 320 MiB
+oomtest: 336 MiB
+oomtest: 352 MiB
+oomtest: 368 MiB
+oomtest: 384 MiB
+oomtest: 400 MiB
+oomtest: 416 MiB
+oomtest: 432 MiB
+oomtest: 448 MiB
+oomtest: 464 MiB
+oomtest: 480 MiB
+oomtest: 496 MiB
+oomtest: 512 MiB
+oomtest: 528 MiB
+oomtest: 544 MiB
+kernel::memory:ERROR -- OUT OF MEMORY: killing PID 371 NAME /usr/bin/oomtest on CPU ##2
+[src/procmgr.rs:204 WARN] out of memory: ended PID 371 (/usr/bin/oomtest)
+oomtest: 560 MiB
+oomtest: 576 MiB
+ion: pipeline execution error: Killed: out of memory (process 371)
+⏎                                                                                root:~# root:~# 
+### echo AFTER-OOM  (typing 2.1 s, total 2.4 s)
+root:~# echo PITEST-BEGIN; for i in 1..=25; ls / > /dev/null || echo FAILED ls $?; pwd > /dev/null || echo FAILED pwd $?; end; echo PITEST-ENDroot:~# echo PITEST-BEGIN; for i in 1..=25; ls / > /dev/null || echo FAILED ls $?; pwd > /dev/null || echo FAILED pwd $?; end; echo PITEST-ENDroot:~# echo PITEST-BEGIN; for i in 1..=25; ls / > /dev/null || echo FAILED ls $?; pwd > /dev/null || echo FAILED pwd $?; end; echo PITEST-ENDroot:~# echo PITEST-BEGIN; for i in 1..=25; ls / > /dev/null || echo FAILED ls $?; pwd > /dev/null || echo FAILED pwd $?; end; echo PITEST-ENDroot:~# echo PITEST-BEGIN; for i in 1..=25; ls / > /dev/null || echo FAILED ls $?; pwd > /dev/null || echo FAILED pwd $?; end; echo PITEST-ENDroot:~# echo Aroot:~# echo AFroot:~# echo AFTroot:~# echo AFTEroot:~# echo AFTERroot:~# echo AFTER-root:~# echo AFTER-Oroot:~# echo AFTER-OOroot:~# echo AFTER-OOMroot:~# echo AFTER-OOM
+AFTER-OOM
+⏎                                                                                root:~# root:~# 
