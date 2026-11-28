@@ -171,6 +171,7 @@ waited for.
 
 | Date | Test | Build ID | Result |
 |---|---|---|---|
+| 2026-11-28 | 733 | v0.7.0-dev-120-g637c7514+x6a9f (v0.7.0 card, Zero 2 W) | **pass**: v0.7.0 card with root on the card: RELEASE=v0.7.0, free 476404 total / ~341 MB free, startup chime heard, file survives reboot, panic 0. [Report](reports/733.md) |
 | 2026-11-28 | 728 | v0.7.0-dev-120-g637c7514+x6a9f (rc1 card-root card, ab816e63) | **pass**: root RedoxFS on the card, no live disk; free 476404 KiB total / 333480 free (rc1 direct: 249516 / ~113000); file in /home/root survives a reboot; panic 0; two redoxfs at ~34 MB each. [Report](reports/728.md) |
 | 2026-11-28 | 719 | rof n6-244d3ec-A/B/C (netboot-n6-20261128a) | **A, B pass; C fail (test server bug)**: Redox to login over our firmware's TFTP, A 66.2 s (CRCs all match), B 35.8 s; C: test server thread crashed (TimeoutError in sendto) after 29 MB, firmware reported the error and stayed alive. [Report](reports/719.md) |
 | 2026-11-28 | 718 | rof nb119-6109bc9 (netboot-n5-20261128b) | **pass**: TFTP windowsize via test server: window 1/4/8/16/32 = 2.38/3.32/3.57/3.73/3.59 MB/s, all CRC right, window 32 has 785 out of order; server stopped. [Report](reports/718.md) |
