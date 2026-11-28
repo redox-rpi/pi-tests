@@ -1,0 +1,80 @@
+start 13:15:57
+power on 13:16:11.115
+M1 banner: redox-rpi bootcode r127-4873470 (M1, monitor, test build) 13:16:25.377
+M1-1: arm: PLLB locked in 65 us 13:16:25.925
+arm 1
+arm: PLLB locked in 65 us
+ok arm aarch64, ARM_ID 364D5241, C0 0000F253, PM_PROC 0000107F, entry ARM 0 = bus C0000000
+power on 13:16:46.135
+M2 banner: redox-rpi bootcode r127-4873470 (M1, monitor, test build) 13:17:00.573
+M2-1: ok armsw 13:17:01.116
+armsw 258 4B0 3E8
+arm: PLLB locked in 66 us
+armsw: 2000 switches 600/1200 MHz: 1 PLLB relocks (43-43 us), 1999 divider only (held up to 20 us), 0 not locked; now 600000 kHz
+ok armsw
+M2-2: ok armsw 13:17:03.672
+armsw 2BC 3E8 3E8
+armsw: 2000 switches 700/1000 MHz: 2000 PLLB relocks (43-47 us), 0 divider only (held up to 0 us), 0 not locked; now 699999 kHz
+ok armsw
+power on 13:17:23.840
+K1 rbc-load: ok chain 67188 bytes, start 0x80000200, SDRAM running 13:17:37.204
+found after 18 s
+K1: banner redox-rpi bootcode nbt-aae7ee8-K (release, boots from the SD card, boot screen o | login 1 | err 0 | panic 0 13:18:00.297
+eth: link up after 2911 ms, 1000 full duplex (LPA CDE1, 1000 3C00)
+boot64: network up in 4282 ms, TFTP server <lan-ip>
+arm: PLLB locked in 65 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+K1 timeline:    14.20  redox-rpi bootcode nbt-aae7ee8-K (release, boots from the SD card, boot screen on HDMI)|   31.36  redox login:| 13:18:00.305
+power on 13:18:13.448
+K2 rbc-load: ok chain 67188 bytes, start 0x80000200, SDRAM running 13:18:26.812
+found after 18 s
+K2: banner redox-rpi bootcode nbt-aae7ee8-K (release, boots from the SD card, boot screen o | login 1 | err 0 | panic 0 13:18:49.902
+eth: link up after 2911 ms, 1000 full duplex (LPA CDE1, 1000 3C00)
+boot64: network up in 4282 ms, TFTP server <lan-ip>
+arm: PLLB locked in 65 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+K2 timeline:    14.20  redox-rpi bootcode nbt-aae7ee8-K (release, boots from the SD card, boot screen on HDMI)|   31.22  redox login:| 13:18:49.911
+power on 13:19:03.225
+K3 rbc-load: ok chain 67188 bytes, start 0x80000200, SDRAM running 13:19:16.390
+found after 18 s
+K3: banner redox-rpi bootcode nbt-aae7ee8-K (release, boots from the SD card, boot screen o | login 1 | err 0 | panic 0 13:19:39.482
+eth: link up after 2966 ms, 1000 full duplex (LPA CDE1, 1000 3C00)
+boot64: network up in 4337 ms, TFTP server <lan-ip>
+arm: PLLB locked in 65 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+K3 timeline:    14.23  redox-rpi bootcode nbt-aae7ee8-K (release, boots from the SD card, boot screen on HDMI)|   31.24  redox login:| 13:19:39.491
+power on 13:19:52.678
+K4 rbc-load: ok chain 67188 bytes, start 0x80000200, SDRAM running 13:20:06.160
+found after 18 s
+K4: banner redox-rpi bootcode nbt-aae7ee8-K (release, boots from the SD card, boot screen o | login 1 | err 0 | panic 0 13:20:29.904
+eth: link up after 2933 ms, 1000 full duplex (LPA CDE1, 1000 3C00)
+boot64: network up in 4304 ms, TFTP server <lan-ip>
+arm: PLLB locked in 64 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+K4 timeline:    14.23  redox-rpi bootcode nbt-aae7ee8-K (release, boots from the SD card, boot screen on HDMI)|   31.31  redox login:| 13:20:29.993
+power on 13:20:42.233
+K5 rbc-load: ok chain 67188 bytes, start 0x80000200, SDRAM running 13:20:55.604
+found after 18 s
+K5: banner redox-rpi bootcode nbt-aae7ee8-K (release, boots from the SD card, boot screen o | login 1 | err 0 | panic 0 13:21:18.697
+eth: link up after 2911 ms, 1000 full duplex (LPA CDE1, 1000 3C00)
+boot64: network up in 4282 ms, TFTP server <lan-ip>
+arm: PLLB locked in 66 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+K5 timeline:    14.24  redox-rpi bootcode nbt-aae7ee8-K (release, boots from the SD card, boot screen on HDMI)|   31.35  redox login:| 13:21:18.706
+power on 13:21:30.827
+found after 34 s
+stable up 13:22:09.265
