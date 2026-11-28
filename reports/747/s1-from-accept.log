@@ -1,0 +1,13 @@
+Accepted publickey for root from <lan-ip> port 41734 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+ptyd: pty 9 hangup, SIGHUP to groups [57]
+[src/procmgr.rs:292 WARN] State Id(28) was placeholder!
+ptyd: pty 66 hangup, SIGHUP to groups [61, 63, 64]
+ptyd: pty 313 hangup, SIGHUP to groups [68, 70]
+netstack-watch: alive at 60 s, idle for 0 s, 1338 events (562 network), 689 frames in
+netstack-watch: alive at 120 s, idle for 0 s, 2525 events (1109 network), 1209 frames in
+ptyd: pty 365 hangup, SIGHUP to groups [75, 79]
+close(s->ptymaster/6): Bad file number
+Received disconnect from <lan-ip> port 41734:11: disconnected by user
+Disconnected from user root <lan-ip> port 41734

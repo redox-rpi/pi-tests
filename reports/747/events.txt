@@ -1,0 +1,26 @@
+start 21:43:52
+P-harddrive.img.gz: OK
+P-key: OK
+P-key.pub: OK
+P-manifest.toml: OK
+P-session.exp: OK
+staged build_id = "v0.8.0-dev-17-gae146872+x230e" 21:43:52
+found after 24 s
+up 21:44:31
+sshd: Server listening on 0.0.0.0 port 22.  21:44:31
+banner: redox-rpi v0.8.0-dev-17-gae146872+x230e (netboot, 2026-11-28T21:25:56Z) 21:44:31
+key: ### mkdir -p /home/root/.ssh; echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL7IAY3ErfZsQ06OvUgdqBbmHt97uVVYOuTHvDEfETww t828' > /home/root/.ssh/authorized_keys; cat /home/root/.ssh/authorized_keys | wc -l  (0.6 s) 1  21:44:33
+ps before: sshd lines 1 21:44:34
+s3: ion: command not found: tty RESULT: Ctrl-C stopped sleep, prompt back after 1 s  21:46:44
+s4: accept lines 1 TODO=0 devtty=0 cfset=0 21:46:47
+s5 run 1: RESULT: Ctrl-C stopped sleep, prompt back after 1 s 21:48:56
+s5 run 2: RESULT: Ctrl-C stopped sleep, prompt back after 1 s 21:51:05
+s5 run 3: RESULT: Ctrl-C stopped sleep, prompt back after 1 s 21:53:14
+s5 run 4: RESULT: Ctrl-C stopped sleep, prompt back after 1 s 21:55:23
+s5 run 5: RESULT: Ctrl-C stopped sleep, prompt back after 1 s 21:57:32
+s5: pass 5 of 5; sshd-session in ps: 0; sshd lines 1; UNHANDLED=0 TODO=0 21:57:38
+s6:  22:00:08
+pitest rc=0: PASS version: v0.8.0-dev-17-gae146872+x230e PASS manifest: build ID and libc.so hash match P-manifest.toml PASS ps: 54 processes (piped) PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 446 lines of this boot: no panic, out of memory or program crash  22:00:50
+serial: panic=0 relibc=0 exc=0 TODO=0 22:00:50
+found after 24 s
+stable up build_id = "v0.7.0-dev-83-g2fb1c217+x27b9" 22:01:29
