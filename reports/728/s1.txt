@@ -1,0 +1,96 @@
+### serial login done
+### free  (typing 0.6 s, total 0.9 s)
+root:~# froot:~# frroot:~# freroot:~# freeroot:~# free
+             total      used      free
+Mem:        476404    142924    333480
+⏎                                                                                root:~# root:~# 
+### ls /  (typing 0.6 s, total 0.9 s)
+root:~# lroot:~# lsroot:~# ls root:~# ls /root:~# ls /
+bin  dev  etc  filesystem.toml	home  include  lib  share  ssl	tmp  usr  var
+⏎                                                                                root:~# root:~# 
+### mount  (typing 0.8 s, total 1.1 s)
+root:~# mroot:~# moroot:~# mouroot:~# mounroot:~# mountroot:~# mount
+ion: command not found: mount
+⏎                                                                                root:~# root:~# 
+### ls /scheme  (typing 1.5 s, total 1.8 s)
+root:~# ls /root:~# ls /root:~# ls /root:~# ls /root:~# ls /sroot:~# ls /scroot:~# ls /schroot:~# ls /scheroot:~# ls /schemroot:~# ls /schemeroot:~# ls /scheme
+2026-11-28T09-12-00.381Z [@inputd:275 ERROR] invalid path ''
+removing handle: id: 8, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10, 48, 112, 50, 10]))
+audio	     display.vesa  initfs	logging	     pty	   sys
+audiohw	     event	   input	memory	     rand	   tcp
+chan	     fbcon.2	   ip		netcfg	     rpi-firmware  time
+data	     file	   irq		network.usb  serio	   udp
+debug	     gpio	   kernel.acpi	null	     shm	   uds_dgram
+disk.mmc     i2c	   kernel.dtb	pipe	     spi	   uds_stream
+display.rpi  icmp	   log		proc	     sudo	   zero
+⏎                                                                                root:~# root:~# 
+### df  (typing 0.3 s, total 0.6 s)
+root:~# droot:~# dfroot:~# df
+[src/procmgr.rs:297 WARN] Cancellation for unknown id Id(21)
+Path            Size      Used      Free Use%
+/             227328    182188     45140  80%
+⏎                                                                                root:~# root:~# 
+### echo cardroot > /root/cardroot.txt  (typing 5.1 s, total 5.4 s)
+root:~# eroot:~# ecroot:~# echroot:~# echoroot:~# echo root:~# echo croot:~# echo caroot:~# echo carroot:~# echo cardroot:~# echo cardrroot:~# echo cardroroot:~# echo cardrooroot:~# echo cardrootroot:~# echo cardroot root:~# echo cardroot >root:~# echo cardroot > root:~# echo cardroot > /root:~# echo cardroot > /rroot:~# echo cardroot > /roroot:~# echo cardroot > /rooroot:~# echo cardroot > /rootroot:~# echo cardroot > /root/root:~# echo cardroot > /root/croot:~# echo cardroot > /root/caroot:~# echo cardroot > /root/carroot:~# echo cardroot > /root/cardroot:~# echo cardroot > /root/cardrroot:~# echo cardroot > /root/cardroroot:~# echo cardroot > /root/cardrooroot:~# echo cardroot > /root/cardrootroot:~# echo cardroot > /root/cardroot.root:~# echo cardroot > /root/cardroot.troot:~# echo cardroot > /root/cardroot.txroot:~# echo cardroot > /root/cardroot.txtroot:~# echo cardroot > /root/cardroot.txt
+ion: pipeline execution error: failed to redirect stdout to file '/root/cardroot.txt': No such file or directory (os error 2)
+⏎                                                                                root:~# root:~# 
+### sync  (typing 0.6 s, total 0.9 s)
+root:~# sroot:~# syroot:~# synroot:~# syncroot:~# sync
+ion: command not found: sync
+⏎                                                                                root:~# root:~# 
+### cat /root/cardroot.txt  (typing 3.3 s, total 3.6 s)
+root:~# croot:~# caroot:~# catroot:~# cat root:~# cat /root:~# cat /rroot:~# cat /roroot:~# cat /rooroot:~# cat /rootroot:~# cat /root/root:~# cat /root/croot:~# cat /root/caroot:~# cat /root/carroot:~# cat /root/cardroot:~# cat /root/cardrroot:~# cat /root/cardroroot:~# cat /root/cardrooroot:~# cat /root/cardrootroot:~# cat /root/cardroot.root:~# cat /root/cardroot.troot:~# cat /root/cardroot.txroot:~# cat /root/cardroot.txtroot:~# cat /root/cardroot.txt
+cat: /root/cardroot.txt: No such file or directory
+⏎                                                                                root:~# root:~# 
+### ps  (typing 0.3 s, total 0.9 s)
+root:~# proot:~# psroot:~# ps
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  NAME
+0     0     0     RR    #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR+   #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     UB    #3    F          00:00:00.04 00:00:00.00 28.4 MB 8.00 KB initfs
+0     0     0     UB    #2    F          00:00:00.13 00:00:00.00 1.37 MB 316 KB  procmgr
+0     0     0     UB    #0    F          00:00:00.20 00:00:00.00 1.37 MB 20.0 KB initnsmgr
+1     0     0     UB    #1    F          00:00:00.27 00:00:00.44 1.86 MB 0 B     /scheme/initfs/bin/init
+2     0     0     UB    #2    F          00:00:00.00 00:00:00.00 3.64 MB 16.0 KB /scheme/initfs/bin/logd
+2     0     0     UB    #2    F          00:00:00.32 00:00:00.00 3.64 MB 16.0 KB /scheme/initfs/bin/logd
+3     0     0     UB    #0    F          00:00:00.00 00:00:00.01 1.62 MB 96.0 KB /scheme/initfs/bin/randd
+4     0     0     UB    #2    F          00:00:00.00 00:00:00.02 1.68 MB 16.0 KB /scheme/initfs/bin/ipcd
+5     0     0     UB    #2    F          00:00:00.00 00:00:00.00 1.55 MB 4.00 KB /scheme/initfs/bin/zerod
+6     0     0     UB    #2    F          00:00:00.00 00:00:00.00 1.55 MB 52.0 KB /scheme/initfs/bin/zerod
+7     0     0     UB    #2    F          00:00:00.00 00:00:00.00 2.77 MB 4.00 KB /scheme/initfs/bin/ramfs
+8     0     0     UB    #1    F          00:00:00.17 00:00:00.02 5.64 MB 4.00 KB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #1    F          00:00:00.09 00:00:00.09 5.64 MB 4.00 KB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #3    F          00:00:00.00 00:00:00.00 5.64 MB 4.00 KB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #2    F          00:00:00.01 00:00:00.02 1.67 MB 4.00 KB /scheme/initfs/bin/inputd
+11    0     0     UB    #3    F          00:00:00.29 00:00:00.21 1.77 MB 12.0 KB /scheme/initfs/bin/bcm2835-hdmia
+12    0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.55 MB 4.00 KB /scheme/initfs/bin/bcm2835-gpiod
+13    0     0     UB    #2    F          00:00:00.00 00:00:00.01 1.55 MB 4.00 KB /scheme/initfs/bin/bcm2835-i2cd
+14    0     0     UB    #2    F          00:00:00.24 00:00:00.06 1.74 MB 4.00 KB /scheme/initfs/bin/vesad
+15    0     0     UB    #0    F          00:00:00.00 00:00:00.01 1.55 MB 4.00 KB /scheme/initfs/bin/bcm2835-spid
+16    0     0     UB    #1    F          00:00:00.90 00:00:01.17 11.9 MB 7.91 MB /scheme/initfs/bin/fbbootlogd
+18    0     0     UB    #3    F          00:00:02.99 00:00:01.72 5.77 MB 8.00 KB /scheme/initfs/bin/dwc2d
+18    0     0     UB    #1    F          00:00:00.00 00:00:00.00 5.77 MB 8.00 KB /scheme/initfs/bin/dwc2d
+18    0     0     US    #1    F          00:00:00.00 00:00:00.03 5.77 MB 8.00 KB /scheme/initfs/bin/dwc2d
+19    0     0     UB    #2    F          00:00:03.14 00:00:00.23 1.61 MB 8.00 KB /scheme/initfs/bin/bcm2835-sdhos
+20    0     0     UB    #1    F          00:00:00.17 00:00:00.27 17.6 MB 4.00 KB /scheme/initfs/bin/rpi-fbd
+22    0     0     UB    #2    F          00:00:01.59 00:00:03.03 34.6 MB 32.0 KB /scheme/initfs/bin/redoxfs
+23    0     0     UB    #2    F          00:00:00.03 00:00:00.03 1.55 MB 16.0 KB /usr/bin/ptyd
+26    0     0     UB    #3    F          00:00:00.00 00:00:00.06 5.05 MB 4.00 KB /usr/bin/sudo
+27    0     0     US    #3    F          00:00:00.00 00:00:00.00 4.86 MB 28.0 KB /usr/bin/netstack
+27    0     0     UB    #3    F          00:00:00.02 00:00:00.09 4.86 MB 28.0 KB /usr/bin/netstack
+28    0     0     UB    #2    F          00:00:00.10 00:00:00.10 6.78 MB 7.91 MB /usr/bin/fbcond
+29    0     0     UB    #1    F          00:00:01.59 00:00:01.42 1.86 MB 0 B     /usr/bin/getty
+31    0     0     US    #3    F          00:00:00.01 00:00:00.03 1.80 MB 0 B     /usr/bin/dhcpd
+32    0     0     UB    #3    F          00:00:00.00 00:00:00.05 5.05 MB 0 B     /usr/bin/devshd
+34    0     0     UB    #2    F          00:00:00.04 00:00:00.06 3.62 MB 8.00 KB /usr/bin/audiod
+34    0     0     UB    #3    F          00:00:00.15 00:00:00.32 3.62 MB 8.00 KB /usr/bin/audiod
+36    0     0     UB    #2    F          00:00:00.11 00:00:00.32 34.3 MB 16.0 KB /usr/bin/redoxfs
+37    0     0     UB    #2    F          00:00:00.36 00:00:00.40 5.66 MB 0 B     /usr/bin/login
+38    0     0     UB    #2    F          00:00:00.00 00:00:00.09 1.86 MB 0 B     /usr/bin/getty
+39    0     0     US    #2    F          00:00:00.01 00:00:00.10 5.05 MB 0 B     /usr/bin/timesync
+41    0     0     UB    #1    F          00:00:00.01 00:00:00.02 5.73 MB 0 B     /usr/bin/login
+45    0     0     UB    #2    F          00:00:00.09 00:00:00.24 7.50 MB 0 B     /usr/bin/ion
+62    0     0     UR+   #0    F          00:00:00.01 00:00:00.05 4.99 MB 0 B     /usr/bin/ps
+⏎                                                                                root:~# root:~# 
