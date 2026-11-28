@@ -1,0 +1,11 @@
+start 744 22:23:37
+staged build_id = "v0.6.0-dev-308-gfa7b6ab3+x9cc2" 22:23:37
+found after 24 s
+up 22:24:29
+banner: redox-rpi v0.6.0-dev-308-gfa7b6ab3+x9cc2 (netboot, 2026-11-28T20:46:33Z) 22:24:59
+pitest rc=0: PASS version: v0.6.0-dev-308-gfa7b6ab3+x9cc2 PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 53 processes (piped) PASS ps-tty: 53 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 380 lines of this boot: no panic, out of memory or program crash  22:25:41
+branch error lines: 10 22:25:42
+744 serial: panic=0 exc=0 22:25:42
+found after 20 s
+stable up build_id = "v0.7.0-dev-83-g2fb1c217+x27b9" 22:26:21
+stable error lines: 12 22:26:51

@@ -1,0 +1,6 @@
+### chown -Rv user:user /tmp/ct; echo EXIT $?  (0.3 s)
+ownership of '/tmp/ct' set to 1000:1000
+ownership of '/tmp/ct/sub' set to 1000:1000
+ownership of '/tmp/ct/sub/g' set to 1000:1000
+ownership of '/tmp/ct/f' set to 1000:1000
+EXIT 0

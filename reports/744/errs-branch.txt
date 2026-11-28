@@ -1,0 +1,10 @@
+[src/procmgr.rs:292 WARN] State Id(12) was placeholder!
+Loading Boot0000 'mmc 2' failed
+Boot failed (err=-14)
+WARN - Failed to get EFI EDID from handle Handle(1039309600): Status(0x8000000000000003) "unsupported"
+WARN - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+kernel::acpi:ERROR -- NO RSDP FOUND
+kernel::arch::aarch64::device::psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2835-gpio"
+kernel::arch::aarch64::device::rtc:WARN -- No PL031 RTC found
+kernel::scheme::acpi:WARN -- expected RXSDT_ENUM to be initialized before AcpiScheme, is ACPI available?
