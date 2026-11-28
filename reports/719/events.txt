@@ -1,0 +1,58 @@
+start 12:37:46
+power on 12:37:59.272
+A rbc-load: ok chain 65648 bytes, start 0x80000200, SDRAM running 12:38:12.350
+found after 66 s
+A: banner redox-rpi bootcode n6-244d3ec-A (release, boots from the SD card, boot screen on HDMI) | net: DHCP in 2 ms: IP <lan-ip>, mask 255.255.255.0, r | login 1 | err 0 | panic 0 12:39:23.601
+ok crc32 1822B60B
+boot64: network up in 5132 ms, TFTP server <lan-ip>
+tftp: rof-n6/config.txt: 359 bytes (tsize 359) in 1 ms, 0.18 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order, crc32 EF477346
+boot64: files from the TFTP server's directory rof-n6/
+tftp: rof-n6/kernel8.img: 1957888 bytes (tsize 1957888) in 796 ms, 2.45 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order, crc32 F3DACE3E
+boot64: kernel8.img 1957888 bytes at ARM 00080000 in 1364 ms, crc32 F3DACE3E
+tftp: rof-n6/bcm2710-rpi-3-b-plus.dtb: 35252 bytes (tsize 35252) in 16 ms, 2.14 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order, crc32 1901C9DD
+tftp: rof-n6/overlays/disable-bt.dtbo: 1073 bytes (tsize 1073) in 1 ms, 0.59 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order, crc32 0CF82752
+tftp: rof-n6/overlays/mmc.dtbo: 1221 bytes (tsize 1221) in 2 ms, 0.53 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order, crc32 8344B7F4
+tftp: rof-n6/cmdline.txt: 22 bytes (tsize 22) in 2 ms, 0.01 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order, crc32 8E601924
+tftp: rof-n6/initramfs: 51363840 bytes (tsize 51363840) in 20919 ms, 2.45 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order, crc32 9ECBA376
+boot64: initramfs crc32 9ECBA376
+A timeline:    80.09  Super+F1: boot messages|   80.09  ⏎|   80.09  redox login:| 12:39:23.609
+A release: NAME="redox-rpi, for the Redox OS operating system" VERSION="v0.6.0-dev-135-g0897391f"  12:39:30.861
+power on 12:39:44.132
+B rbc-load: ok chain 65532 bytes, start 0x80000200, SDRAM running 12:39:57.717
+found after 36 s
+B: banner redox-rpi bootcode n6-244d3ec-B (release, boots from the SD card, boot screen on HDMI) | net: DHCP in 2 ms: IP <lan-ip>, mask 255.255.255.0, r | login 1 | err 0 | panic 0 12:40:38.217
+ok crc32 C53F763C
+boot64: network up in 5120 ms, TFTP server <lan-ip>
+tftp: rof-n6/config.txt: 359 bytes (tsize 359) in 1 ms, 0.20 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order
+boot64: files from the TFTP server's directory rof-n6/
+tftp: rof-n6/kernel8.img: 1957888 bytes (tsize 1957888) in 796 ms, 2.45 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order
+tftp: rof-n6/bcm2710-rpi-3-b-plus.dtb: 35252 bytes (tsize 35252) in 15 ms, 2.26 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order
+tftp: rof-n6/overlays/disable-bt.dtbo: 1073 bytes (tsize 1073) in 1 ms, 0.61 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order
+tftp: rof-n6/overlays/mmc.dtbo: 1221 bytes (tsize 1221) in 2 ms, 0.47 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order
+tftp: rof-n6/cmdline.txt: 22 bytes (tsize 22) in 1 ms, 0.01 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order
+tftp: rof-n6/initramfs: 51363840 bytes (tsize 51363840) in 20916 ms, 2.45 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order
+B timeline:    49.74  Super+F1: boot messages|   49.74  ⏎|   49.74  redox login:| 12:40:38.226
+B release: NAME="redox-rpi, for the Redox OS operating system" VERSION="v0.6.0-dev-135-g0897391f"  12:40:45.475
+power on 12:40:57.614
+found after 34 s
+stable up 12:41:36.452
+C: test server pid 2336632 on 6969 14:21:02
+power on 14:21:15.273
+C rbc-load: ok chain 65532 bytes, start 0x80000200, SDRAM running 14:21:28.298
+timeout waiting for: redox login:
+C: banner redox-rpi bootcode n6-244d3ec-C (release, boots from the SD card, boot screen on HDMI) | net: DHCP in 2 ms: IP <lan-ip>, mask 255.255.255.0, r | login 0 | err 3 | panic 0 14:24:34.233
+ok crc32 8A94C495
+boot64: network up in 3971 ms, TFTP server <lan-ip>
+tftp: rof-n6/config.txt: 359 bytes (tsize 359) in 0 ms, 0.41 MB/s, blksize 1468, window 16, 0 timeouts, 0 out of order
+boot64: files from the TFTP server's directory rof-n6/
+tftp: rof-n6/kernel8.img: 1957888 bytes (tsize 1957888) in 521 ms, 3.75 MB/s, blksize 1468, window 16, 0 timeouts, 0 out of order
+tftp: rof-n6/bcm2710-rpi-3-b-plus.dtb: 35252 bytes (tsize 35252) in 9 ms, 3.59 MB/s, blksize 1468, window 16, 0 timeouts, 0 out of order
+tftp: rof-n6/overlays/disable-bt.dtbo: 1073 bytes (tsize 1073) in 0 ms, 1.32 MB/s, blksize 1468, window 16, 0 timeouts, 0 out of order
+tftp: rof-n6/overlays/mmc.dtbo: 1221 bytes (tsize 1221) in 1 ms, 1.16 MB/s, blksize 1468, window 16, 0 timeouts, 0 out of order
+tftp: rof-n6/cmdline.txt: 22 bytes (tsize 22) in 0 ms, 0.03 MB/s, blksize 1468, window 16, 0 timeouts, 0 out of order
+C timeline:   160.04  alive 40 s|  170.01  alive 50 s|  180.02  alive 60 s| 14:24:34.242
+C release:  14:25:23.197
+power on 14:25:35.311
+found after 34 s
+stable up 14:26:21.662
+C: test server stopped 14:26:21

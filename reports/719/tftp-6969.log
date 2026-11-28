@@ -1,0 +1,22 @@
+14:21:01 serving /srv/tftp on port 6969
+14:21:32 ('<lan-ip>', 63995) rof-n6/config.txt 359 bytes in 0.000 s, 0.85 MB/s blksize 1468 window 16 resent 0
+14:21:32 ('<lan-ip>', 61560) not found: rof-n6/armstub8-redox.bin
+14:21:32 ('<lan-ip>', 63873) not found: rof-n6/armstub8.bin
+14:21:32 ('<lan-ip>', 53141) rof-n6/kernel8.img 1957888 bytes in 0.520 s, 3.76 MB/s blksize 1468 window 16 resent 0
+14:21:32 ('<lan-ip>', 53698) not found: rof-n6/redox-3bp.dtb
+14:21:32 ('<lan-ip>', 56053) rof-n6/bcm2710-rpi-3-b-plus.dtb 35252 bytes in 0.010 s, 3.67 MB/s blksize 1468 window 16 resent 0
+14:21:32 ('<lan-ip>', 65455) rof-n6/overlays/disable-bt.dtbo 1073 bytes in 0.001 s, 1.80 MB/s blksize 1468 window 16 resent 0
+14:21:32 ('<lan-ip>', 62919) rof-n6/overlays/mmc.dtbo 1221 bytes in 0.001 s, 1.66 MB/s blksize 1468 window 16 resent 0
+14:21:32 ('<lan-ip>', 57425) rof-n6/cmdline.txt 22 bytes in 0.000 s, 0.06 MB/s blksize 1468 window 16 resent 0
+Exception in thread Thread-10 (serve):
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.14/threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/<user>/rbc-build/payloads/netboot-n6-20261128a/tftp-server.py", line 81, in serve
+    s.sendto(struct.pack("!HH", DATA, b & 0xFFFF) + chunk, peer)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
