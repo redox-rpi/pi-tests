@@ -1,0 +1,13 @@
+start 16:15:53
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.7.0-dev-120-g637c7514+x6a9f" 16:15:53
+found after 26 s
+up 16:16:35
+1 banner: redox-rpi v0.7.0 (v0.7.0-dev-120-g637c7514+x6a9f) (netboot, 2026-11-28T14:26:01Z) 16:16:55
+1 release: VERSION="v0.7.0-dev-120-g637c7514" BUILD_ID="v0.7.0-dev-120-g637c7514+x6a9f" RELEASE="v0.7.0"  | date: Sat Nov 28 17:16:57 CET 2026 ### env TZ=UTC date  (0.5 s) Sat Nov 28 16:16:57 UTC 2026  | host 16:16:57 16:16:57
+2 pitest rc=0: PASS version: v0.7.0 (v0.7.0-dev-120-g637c7514+x6a9f) PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 58 processes (piped) PASS ps-tty: 58 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed  16:17:40
+3 sound: 1 | bcm2835-hdmiaudiod: HDMI vc4 at 0x3f902000, hotplug no, HDMI mode, pixel clock 148.500 MHz (pllh), sample clock from 163.683 MHz (cprman), N 5644 CTS 148478, in 16:17:40
+serial: panic=0 relibc=0 exc=0 16:17:40
+found after 24 s
+stable up build_id = "v0.7.0-dev-83-g2fb1c217+x27b9" 16:18:18
