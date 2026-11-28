@@ -1,0 +1,68 @@
+### free  (typing 0.6 s, total 0.9 s)
+root:~# freeroot:~# freeroot:~# freeroot:~# freeroot:~# free
+             total      used      free
+Mem:        476404    206300    270104
+⏎                                                                                root:~# root:~# 
+### ps  (typing 0.3 s, total 1.2 s)
+root:~# proot:~# psroot:~# ps
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR    #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     UB    #0    F          00:00:00.04 00:00:00.00 28.4 MB 4.00 KB initfs
+0     0     0     UB    #1    F          00:00:00.48 00:00:00.00 1.37 MB 404 KB  procmgr
+0     0     0     UB    #1    F          00:00:00.25 00:00:00.00 1.37 MB 8.00 KB initnsmgr
+1     0     0     UB    #0    F          00:00:00.28 00:00:00.45 1.86 MB 0 B     /scheme/initfs/bin/init
+2     0     0     UB    #2    F          00:00:00.00 00:00:00.00 3.64 MB 12.0 KB /scheme/initfs/bin/logd
+2     0     0     UB    #0    F          00:00:00.33 00:00:00.00 3.64 MB 12.0 KB /scheme/initfs/bin/logd
+3     0     0     UB    #1    F          00:00:00.00 00:00:00.01 1.62 MB 136 KB  /scheme/initfs/bin/randd
+4     0     0     UB    #3    F          00:00:00.00 00:00:00.02 1.68 MB 0 B     /scheme/initfs/bin/ipcd
+5     0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.55 MB 0 B     /scheme/initfs/bin/zerod
+6     0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.55 MB 80.0 KB /scheme/initfs/bin/zerod
+7     0     0     UB    #0    F          00:00:00.00 00:00:00.00 2.77 MB 0 B     /scheme/initfs/bin/ramfs
+8     0     0     UB    #0    F          00:00:00.72 00:00:00.04 5.64 MB 0 B     /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #3    F          00:00:00.52 00:00:00.52 5.64 MB 0 B     /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #3    F          00:00:00.00 00:00:00.00 5.64 MB 0 B     /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #0    F          00:00:00.05 00:00:00.00 1.67 MB 0 B     /scheme/initfs/bin/inputd
+11    0     0     UB    #0    F          00:00:01.58 00:00:00.99 1.77 MB 8.00 KB /scheme/initfs/bin/bcm2835-hdmia
+12    0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.55 MB 0 B     /scheme/initfs/bin/bcm2835-gpiod
+13    0     0     UB    #2    F          00:00:00.00 00:00:00.01 1.55 MB 0 B     /scheme/initfs/bin/bcm2835-i2cd
+14    0     0     UB    #1    F          00:00:00.27 00:00:00.10 1.74 MB 0 B     /scheme/initfs/bin/vesad
+15    0     0     UB    #0    F          00:00:00.00 00:00:00.01 1.55 MB 0 B     /scheme/initfs/bin/bcm2835-spid
+16    0     0     UB    #1    F          00:00:00.87 00:00:01.10 11.9 MB 7.91 MB /scheme/initfs/bin/fbbootlogd
+18    0     0     UB    #2    F          00:00:00.02 00:00:00.04 7.79 MB 4.00 KB /scheme/initfs/bin/dwc2d
+18    0     0     UB    #3    F          00:00:15.32 00:00:15.41 7.79 MB 4.00 KB /scheme/initfs/bin/dwc2d
+18    0     0     UB    #0    F          00:00:00.01 00:00:00.02 7.79 MB 4.00 KB /scheme/initfs/bin/dwc2d
+18    0     0     US    #3    F          00:00:00.05 00:00:00.23 7.79 MB 4.00 KB /scheme/initfs/bin/dwc2d
+19    0     0     UB    #1    F          00:00:06.57 00:00:00.48 1.61 MB 4.00 KB /scheme/initfs/bin/bcm2835-sdhos
+20    0     0     UB    #0    F          00:00:02.68 00:00:01.11 25.6 MB 0 B     /scheme/initfs/bin/rpi-fbd
+22    0     0     UB    #1    F          00:00:03.31 00:00:05.88 34.6 MB 16.0 KB /scheme/initfs/bin/redoxfs
+23    0     0     UB    #1    F          00:00:00.09 00:00:00.08 1.55 MB 12.0 KB /usr/bin/ptyd
+26    0     0     UB    #0    F          00:00:00.00 00:00:00.06 5.05 MB 0 B     /usr/bin/sudo
+27    0     0     UB    #3    F          00:00:00.10 00:00:00.30 4.61 MB 0 B     /usr/bin/netstack
+27    0     0     US    #3    F          00:00:00.02 00:00:00.02 4.61 MB 0 B     /usr/bin/netstack
+28    0     0     UB    #2    F          00:00:00.55 00:00:00.24 6.78 MB 7.91 MB /usr/bin/fbcond
+29    0     0     UB    #2    F          00:00:01.34 00:00:01.32 1.86 MB 0 B     /usr/bin/getty
+31    0     0     US    #2    F          00:00:00.04 00:00:00.09 1.80 MB 0 B     /usr/bin/dhcpd
+33    0     0     UB    #2    F          00:00:00.45 00:00:00.38 3.62 MB 16.0 KB /usr/bin/audiod
+33    0     0     UB    #0    F          00:00:01.12 00:00:02.08 3.62 MB 16.0 KB /usr/bin/audiod
+35    0     0     UB    #2    F          00:00:00.02 00:00:00.55 1.86 MB 0 B     /usr/bin/getty
+37    0     0     UB    #1    F          00:00:00.11 00:00:00.71 34.3 MB 32.0 KB /scheme/initfs/bin/redoxfs
+39    0     0     UB    #1    F          00:00:00.36 00:00:00.39 5.66 MB 0 B     /usr/bin/login
+40    0     0     UB    #2    F          00:00:00.39 00:00:00.44 5.66 MB 0 B     /usr/bin/login
+41    0     0     US    #3    F          00:00:00.05 00:00:00.15 5.05 MB 0 B     /usr/bin/timesync
+45    0     0     UB    #1    F          00:00:00.07 00:00:00.15 7.50 MB 0 B     /usr/bin/ion
+55    0     0     UB    #1    F          00:00:00.03 00:00:00.10 7.50 MB 0 B     /usr/bin/ion
+60    0     0     UB    #1    F          00:00:00.00 00:00:00.00 7.37 MB 0 B     /usr/bin/desktop
+62    0     0     UB    #0    F          00:00:03.59 00:00:00.76 13.0 MB 7.91 MB /usr/bin/orbital
+66    0     0     UB    #1    F          00:00:00.35 00:00:00.51 6.31 MB 0 B     /usr/bin/orblogin
+70    1000  1000  US    #2    F          00:00:00.05 00:00:00.12 9.38 MB 0 B     /usr/bin/desktop-session
+70    1000  1000  US    #2    F          00:00:00.05 00:00:00.07 9.38 MB 0 B     /usr/bin/desktop-session
+71    1000  1000  UB    #2    F          00:00:00.00 00:00:00.00 7.37 MB 0 B     /usr/bin/desktop-session
+72    1000  1000  UB    #3    F          00:00:00.12 00:00:00.42 9.41 MB 540 KB  /usr/bin/launcher
+81    1000  1000  US    #0    F          00:00:06.92 00:00:11.75 13.7 MB 2.19 MB /usr/bin/sopwith
+81    1000  1000  UB    #1    F          00:00:00.00 00:00:00.00 13.7 MB 2.19 MB /usr/bin/sopwith
+81    1000  1000  UB    #2    F          00:00:07.54 00:00:07.63 13.7 MB 2.19 MB /usr/bin/sopwith
+84    0     0     UR+   #1    F          00:00:00.01 00:00:00.05 4.99 MB 0 B     /usr/bin/ps
+⏎                                                                                root:~# root:~# 
