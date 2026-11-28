@@ -1,0 +1,42 @@
+start 14:14:19
+power on 14:14:32.969
+N1 rbc-load: ok chain 66300 bytes, start 0x80000200, SDRAM running 14:14:45.978
+found after 37 s
+N1: banner redox-rpi bootcode nb116-1a893b3 (release, boots from the SD card, boot screen o | login 1 | err 0 | panic 0 14:15:27.228
+rng: started, warm-up 262144 words
+usb: FIFO RAM 4080 words, EPInfo at 0; rx 532 (was 4096), np tx 256@532 (was 01001000), p tx 512@788 (was 02002000)
+usb: DWC2 2.80A, 8 channels, device on the root port, high speed
+usb: device 1: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)
+usb: hub 1: 4 ports, power good after 100 ms
+usb: hub 1 port 1: connected after 0 ms
+usb: hub 1 port 1: high-speed device
+usb: device 2: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)
+usb: hub 2: 3 ports, power good after 100 ms
+usb: hub 2 port 1: connected after 260 ms
+usb: hub 2 port 1: high-speed device
+usb: device 3: 0424:7800, USB 2.10, class FF, max packet 64, 1 configuration(s)
+usb: hub 2 port 2: empty (status 00000100)
+usb: hub 2 port 3: empty (status 00000100)
+usb: hub 1 port 2: empty (status 00000100)
+usb: hub 1 port 3: empty (status 00000100)
+usb: hub 1 port 4: empty (status 00000100)
+usb: 2 high-speed device(s) behind the root hub
+eth: LAN7800 rev 2, endpoints in 1 out 2 (max packet 512), MAC <mac>
+eth: FIFOs and receive filter set
+eth: PHY 0007:C132, autonegotiation restarted (0), flags 0
+eth: 11 ms: BMSR 79C9
+eth: 1749 ms: BMSR 79ED
+eth: link up after 1749 ms, 100 full duplex (LPA CDE1, 1000 4000)
+net: DHCP in 2 ms: IP <lan-ip>, mask 255.255.255.0, router <lan-ip>, DHCP server <lan-ip>, next server <lan-ip>
+boot64: network up in 3960 ms, TFTP server <lan-ip>
+tftp: rof-n6/initramfs: 51363840 bytes (tsize 51363840) in 21931 ms, 2.34 MB/s, blksize 1468, window 1, 0 timeouts, 0 out of order
+boot64: initramfs 51363840 bytes at ARM 02100000 in 21942 ms (2340 KB/s)
+arm: PLLB locked in 64 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, divider only, held 20 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000001, now 1200000 kHz
+N1 timeline:    14.04  redox-rpi bootcode nb116-1a893b3 (release, boots from the SD card, boot screen on HDMI)|   49.58  redox login:| 14:15:27.246
+power on 14:15:39.388
+found after 34 s
+stable up 14:16:17.919
