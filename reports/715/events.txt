@@ -1,0 +1,32 @@
+start 12:04:21
+stable staged 12:04:21
+power on 12:04:34
+R1 rbc-load rc=0 12:04:48
+R1 banner: redox-rpi bootcode nb122-2b59d57 (M1, monitor, test build) 12:04:50
+R1 sdram: [sdram] already up (SD_CS 0x21CE43), kept as it is SDRAM ready after 14126 us  12:04:50
+R1 crc1: ok crc32 C0CC7B44 12:04:50
+R1 usbon: ok usbon 12:04:52
+R1 eth: EXCEPTION 12 (bad L2 alias): sr 0x2000000A pc 0x80006ECC sp 0xfffffff8 12:04:58
+R1 crc2: hang 12:05:33
+R1 lines: power: USB on, PM_IMAGE 0003107F PM_USB 00000001|power: ETH_CLK GPIO 42 on, CM_GP1CTL 00000295 DIV 00014D55, PLLC PER 499999 kHz, core 249999 kHz|expander: FXL6408 id A2, LAN_RUN on, dir 0C out 08 hiz F3|power: LAN reset on GPIO 30 pulsed, GPLEV0 4000C1FF (GPIO 31 0)|ok usbon|usb: DWC2 2.80A, 8 channels, device on the root port, high speed|usb: device 1: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)|usb: hub 1: 4 ports, power good after 100 ms|usb: hub 1 port 1: connected after 0 ms|usb: hub 1 port 1: high-speed device|usb: device 2: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)|usb: hub 2: 3 ports, power good after 100 ms|usb: hub 2 port 1: connected after 260 ms|usb: hub 2 port 1: high-speed device|usb: device 3: 0424:7800, USB 2.10, class FF, max packet 64, 1 configuration(s)|usb: hub 2 port 2: empty (status 00000100)|usb: hub 2 port 3: connected after 1003 ms|usb: hub 2 port 3: high-speed device|usb: device 4: 05E3:0610, USB 2.00, class 09, max packet 64, 1 configuration(s)|usb: hub 4: 4 ports, power good after 100 ms|usb: hub 4 port 1: connected after 0 ms|usb: hub 4 port 1: low-speed device, skipped|usb: hub 4 port 2: empty (status 00000100)|usb: hub 4 port 3: empty (status 00000100)|usb: hub 4 port 4: empty (status 00000100)|usb: hub 1 port 2: empty (status 00000100)|usb: hub 1 port 3: empty (status 00000100)|usb: hub 1 port 4: empty (status 00000100)|usb: 3 high-speed device(s) behind the root hub|eth: LAN7800 rev 2, endpoints in 1 out 2 (max packet 512), MAC <mac>|eth: FIFOs and receive filter set|eth: PHY 0007:C132, autonegotiation restarted (0), flags 0|eth: 11 ms: BMSR 79C9| 12:05:34
+power on 12:05:48
+R2 rbc-load rc=0 12:06:02
+R2 banner: redox-rpi bootcode nb122-2b59d57 (M1, monitor, test build) 12:06:04
+R2 sdram: [sdram] already up (SD_CS 0x21CE43), kept as it is SDRAM ready after 14126 us  12:06:04
+R2 crc1: ok crc32 C0CC7B44 12:06:04
+R2 usbon: ok usbon 12:06:06
+R2 eth: EXCEPTION 12 (bad L2 alias): sr 0x2000000A pc 0x80006ECC sp 0xfffffff8 12:06:10
+R2 crc2: hang 12:06:46
+R2 lines: power: USB on, PM_IMAGE 0003107F PM_USB 00000001|power: ETH_CLK GPIO 42 on, CM_GP1CTL 00000295 DIV 00014D55, PLLC PER 499999 kHz, core 249999 kHz|expander: FXL6408 id A2, LAN_RUN on, dir 0C out 08 hiz F3|power: LAN reset on GPIO 30 pulsed, GPLEV0 4000C1FF (GPIO 31 0)|ok usbon|usb: DWC2 2.80A, 8 channels, device on the root port, high speed|usb: device 1: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)|usb: hub 1: 4 ports, power good after 100 ms|usb: hub 1 port 1: connected after 0 ms|usb: hub 1 port 1: high-speed device|usb: device 2: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)|usb: hub 2: 3 ports, power good after 100 ms|usb: hub 2 port 1: connected after 260 ms|usb: hub 2 port 1: high-speed device|usb: device 3: 0424:7800, USB 2.10, class FF, max packet 64, 1 configuration(s)|usb: hub 2 port 2: empty (status 00000100)|usb: hub 2 port 3: connected after 1003 ms|usb: hub 2 port 3: high-speed device|usb: device 4: 05E3:0610, USB 2.00, class 09, max packet 64, 1 configuration(s)|usb: hub 4: 4 ports, power good after 100 ms|usb: hub 4 port 1: connected after 0 ms|usb: hub 4 port 1: low-speed device, skipped|usb: hub 4 port 2: empty (status 00000100)|usb: hub 4 port 3: empty (status 00000100)|usb: hub 4 port 4: empty (status 00000100)|usb: hub 1 port 2: empty (status 00000100)|usb: hub 1 port 3: empty (status 00000100)|usb: hub 1 port 4: empty (status 00000100)|usb: 3 high-speed device(s) behind the root hub|eth: LAN7800 rev 2, endpoints in 1 out 2 (max packet 512), MAC <mac>|eth: FIFOs and receive filter set|eth: PHY 0007:C132, autonegotiation restarted (0), flags 4|eth: 1 ms: BMSR 79C9| 12:06:47
+power on 12:07:00
+R3 rbc-load rc=0 12:07:14
+R3 banner: redox-rpi bootcode nb122-2b59d57 (M1, monitor, test build) 12:07:16
+R3 sdram: [sdram] already up (SD_CS 0x21CE43), kept as it is SDRAM ready after 14126 us  12:07:16
+R3 crc1: ok crc32 C0CC7B44 12:07:17
+R3 usbon: ok usbon 12:07:18
+R3 eth: EXCEPTION 12 (bad L2 alias): sr 0x2000000A pc 0x80006F96 sp 0xfffffff8 12:07:24
+R3 crc2: hang 12:08:00
+R3 lines: power: USB on, PM_IMAGE 0003107F PM_USB 00000001|power: ETH_CLK GPIO 42 on, CM_GP1CTL 00000295 DIV 00014D55, PLLC PER 499999 kHz, core 249999 kHz|expander: FXL6408 id A2, LAN_RUN on, dir 0C out 08 hiz F3|power: LAN reset on GPIO 30 pulsed, GPLEV0 4000C1FF (GPIO 31 0)|ok usbon|usb: DWC2 2.80A, 8 channels, device on the root port, high speed|usb: device 1: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)|usb: hub 1: 4 ports, power good after 100 ms|usb: hub 1 port 1: connected after 0 ms|usb: hub 1 port 1: high-speed device|usb: device 2: 0424:2514, USB 2.00, class 09, max packet 64, 1 configuration(s)|usb: hub 2: 3 ports, power good after 100 ms|usb: hub 2 port 1: connected after 260 ms|usb: hub 2 port 1: high-speed device|usb: device 3: 0424:7800, USB 2.10, class FF, max packet 64, 1 configuration(s)|usb: hub 2 port 2: empty (status 00000100)|usb: hub 2 port 3: connected after 1003 ms|usb: hub 2 port 3: high-speed device|usb: device 4: 05E3:0610, USB 2.00, class 09, max packet 64, 1 configuration(s)|usb: hub 4: 4 ports, power good after 100 ms|usb: hub 4 port 1: connected after 0 ms|usb: hub 4 port 1: low-speed device, skipped|usb: hub 4 port 2: empty (status 00000100)|usb: hub 4 port 3: empty (status 00000100)|usb: hub 4 port 4: empty (status 00000100)|usb: hub 1 port 2: empty (status 00000100)|usb: hub 1 port 3: empty (status 00000100)|usb: hub 1 port 4: empty (status 00000100)|usb: 3 high-speed device(s) behind the root hub|eth: LAN7800 rev 2, endpoints in 1 out 2 (max packet 512), MAC <mac>|eth: FIFOs and receive filter set|eth: PHY 0007:C132, autonegotiation restarted (0), flags 1|eth: 11 ms: BMSR 79C9| 12:08:01
+power on 12:08:13
+found after 34 s
+stable up 12:08:51
