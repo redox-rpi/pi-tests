@@ -1,0 +1,22 @@
+  'redox login:' after 19 s 14:29:55
+banner: redox-rpi v0.7.0-25-gf288fba4+x9cc2 (direct, 2026-11-29T13:34:50Z) 14:30:15
+s1: dwc2d: hub at address 1: 4 ports, power switching ganged dwc2d: keyboard at address 2 dwc2d: devices ready after 1563 ms  14:30:15
+s2 trigger restart 14:30:15
+  'controller stuck \(restart' after 0 s 14:30:25
+  'USB works again' after 58 s 14:31:23
+s3 trigger stall 14:31:23
+  'controller stuck \(' after 4 s 14:31:32
+  'USB works again' after 61 s 14:32:33
+s4 trigger stall keep 150 14:32:33
+  'stall over' after 152 s 14:35:11
+  'USB works again' after 170 s 14:38:01
+s5 keyboard address 2 14:38:01
+  'device at address 2 keeps timing out' after 2 s 14:38:08
+  'keyboard at address' after 1 s 14:38:09
+s5 new controller stuck lines: 0 14:38:19
+s6: usb timeouts 47 halt-failures 0 restarts 10 device-resets 1 suppressed 16  14:38:23
+s2: stuck=1 still=0 core=0 kbd=1 again=1 14:38:23
+s3: stuck=1 still=0 core=0 kbd=1 again=1 14:38:23
+s4: stuck=8 still=3 core=4 kbd=1 again=1 14:38:23
+s5: stuck=0 still=0 core=0 kbd=1 again=0 14:38:23
+serial: panic=0 relibc=0 exc=0 14:38:23

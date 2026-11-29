@@ -1,0 +1,24 @@
+]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# echo restart > /tmp/dwc2d-cycle]0;root: /home/rootroot:~# echo restart > /tmp/dwc2d-cycle]0;root: /home/rootroot:~# echo restart > /tmp/dwc2d-cycle]0;root: /home/rootroot:~# echo restart > /tmp/dwc2d-cycle]0;root: /home/rootroot:~# echo restart > /tmp/dwc2d-cycle]0;root: /home/rootroot:~# echo s]0;root: /home/rootroot:~# echo st]0;root: /home/rootroot:~# echo sta]0;root: /home/rootroot:~# echo stal]0;root: /home/rootroot:~# echo stall]0;root: /home/rootroot:~# echo stall ]0;root: /home/rootroot:~# echo stall >]0;root: /home/rootroot:~# echo stall > ]0;root: /home/rootroot:~# echo stall > /]0;root: /home/rootroot:~# echo stall > /t]0;root: /home/rootroot:~# echo stall > /tm]0;root: /home/rootroot:~# echo stall > /tmp]0;root: /home/rootroot:~# echo stall > /tmp/]0;root: /home/rootroot:~# echo stall > /tmp/d]0;root: /home/rootroot:~# echo stall > /tmp/dw]0;root: /home/rootroot:~# echo stall > /tmp/dwc]0;root: /home/rootroot:~# echo stall > /tmp/dwc2]0;root: /home/rootroot:~# echo stall > /tmp/dwc2d]0;root: /home/rootroot:~# echo stall > /tmp/dwc2d-]0;root: /home/rootroot:~# echo stall > /tmp/dwc2d-c]0;root: /home/rootroot:~# echo stall > /tmp/dwc2d-cy]0;root: /home/rootroot:~# echo stall > /tmp/dwc2d-cyc]0;root: /home/rootroot:~# echo stall > /tmp/dwc2d-cycl]0;root: /home/rootroot:~# echo stall > /tmp/dwc2d-cycle]0;root: /home/rootroot:~# echo stall > /tmp/dwc2d-cycle
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# dwc2d: test: stall
+dwc2d: request [a3, 00, 00, 00, 01, 00, 04, 00] to address 1 (max packet 64, High speed) failed: Timeout("channel halt")
+dwc2d: hub 1 port 1: Timeout("channel halt")
+dwc2d: keyboard: 10 polls failed in a row (last: Timeout("channel halt")), polling every 500ms
+dwc2d: controller stuck (transfers to several devices time out), restart 1 (channels and root port): timeouts 14 halt-failures 0 restarts 1 device-resets 0 suppressed 2; GINTSTS 0x55008829 HPRT0 0x100f HFNUM 0x18ea0c88 GRSTCTL 0x80000000 GNPTXSTS 0x80400 HPTXSTS 0x1d080400 HAINT 0x0; ch0 HCCHAR 0x500040 HCINT 0x0 HCTSIZ 0x0; ch3 HCCHAR 0x209e8808 HCINT 0x0 HCTSIZ 0x80008
+dwc2d: keyboard removed
+dwc2d: device on root port, High speed
+dwc2d: address 1: 05e3:0610, USB 2.00, class 0x09, High speed
+dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d: hub at address 1: 4 ports, power switching ganged
+dwc2d: hub 1 port 1: device connected
+dwc2d:   address 2: 04d9:0006, USB 2.00, class 0x00, Low speed
+dwc2d:     interface 0 alt 0: class 0x03 subclass 0x01 protocol 0x01
+dwc2d:       endpoint 0x81: interrupt max packet 8
+dwc2d:     interface 1 alt 0: class 0x03 subclass 0x00 protocol 0x00
+dwc2d:       endpoint 0x82: interrupt max packet 5
+dwc2d: keyboard at address 2
+netstack-watch: alive at 120 s, idle for 0 s, 696 events (1 network), 0 frames in
+dwc2d: USB works again after 1 restart(s); timeouts 14 halt-failures 0 restarts 2 device-resets 0 suppressed 2
