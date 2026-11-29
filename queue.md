@@ -95,7 +95,7 @@ waited for.
 
 ## Queue
 
-**Next number: 754**
+**Next number: 755**
 
 | # | Test | Owner | Image | Needs | Status |
 |---|---|---|---|---|---|
@@ -177,6 +177,7 @@ waited for.
 
 | Date | Test | Build ID | Result |
 |---|---|---|---|
+| 2026-11-29 | 754 | v0.8.0-dev-19-g1f57c03d+x9cc2 | **logsink works without a network** (lab Zero, no adapter): boots to login, writes /var/log/boot.log, no syslog line, no waiting, panic 0. Finding: 'startup-sound: played' though nothing is heard (3B+ build, PWM only; no HDMI audio driver on this card). [Report](reports/754.md) |
 | 2026-11-29 | 750 | v0.8.0-dev-19-g1f57c03d+x9cc2 | **pass** (Zero 2 W with Ethernet HAT over devsh, no serial; Pi 3B+): /var/log/boot.log on the card; after a power cut boot.log.1 has marker-750 once and a new boot.log starts; RFC 5424 syslog from PSCI INIT incl. DHCP/timesync (375 and 365 lines); boot as fast without the listener; 3B+ pi-test all PASS, panic 0. Old boot.log.N kept 48 h / 16 MiB / 64 files by design (Quality). [Report](reports/750.md) |
 | 2026-11-29 | 750b | v0.8.0-dev-19-g1f57c03d+x9cc2-dirty.2f11316c0903 | **pass**: RAM root seen ('no log file: the root filesystem is in RAM'), /var/log empty; 186 RFC 5424 lines from PSCI INIT incl. DHCP and timesync; marker in 0.01 s; reboot without listener 36 s vs 35 s; pi-test all PASS, panic 0. [Report](reports/750b.md) |
 | 2026-11-29 | 752 | v0.7.0-25-gf288fba4+x9cc2 | **pass**: forced restart, stall and 150 s kept stall all recover without a power cycle; after restart 8 (core reset) both onboard hubs and the LAN7800 come back (no #576); devsh gone 6 s / 12 s / 261 s; usb timeouts 19 halt-failures 0 restarts 10; step 5 skipped (no keyboard); panic 0. [Report](reports/752.md) |
