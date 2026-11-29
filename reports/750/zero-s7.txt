@@ -1,0 +1,14 @@
+### ls -l /var/log
+total 48
+-rw-r--r-- 1 root root 19998 Nov 29 15:05 boot.log
+-rw-r--r-- 1 root root 20092 Nov 29 15:05 boot.log.1
+-rw-r--r-- 1 root root 20304 Nov 29 15:04 boot.log.2
+-rw-r--r-- 1 root root 20122 Nov 29 15:01 boot.log.3
+### grep -a logsink /var/log/boot.log
+1970-01-01T00:00:06.723Z [     6.723] logsink: boot log, logsink started 6.723 s after boot. The lines up to here come from the kernel log buffer: their time is when logsink read them.
+1970-01-01T00:00:06.974Z [     6.974] logsink: writing the system log to /var/log/boot.log
+2026-11-29T14:05:49.210Z [    11.356] logsink: sending the log to the syslog server <lan-ip>:5514 (LOG_SERVER)
+### grep -aicE 'panic|UNHANDLED' /var/log/boot.log /var/log/boot.log.1 /var/log/boot.log.2
+/var/log/boot.log:0
+/var/log/boot.log.1:0
+/var/log/boot.log.2:0

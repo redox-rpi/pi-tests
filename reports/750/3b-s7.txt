@@ -1,0 +1,5 @@
+### ls /var/log | wc -l; grep -a logsink /var/log/boot.log  (0.6 s)
+7
+1970-01-01T00:00:06.928Z [     6.928] logsink: boot log, logsink started 6.928 s after boot. The lines up to here come from the kernel log buffer: their time is when logsink read them.
+1970-01-01T00:00:07.112Z [     7.112] logsink: writing the system log to /var/log/boot.log
+2026-11-29T14:10:56.900Z [    11.468] logsink: sending the log to the syslog server <lan-ip>:5514 (LOG_SERVER)

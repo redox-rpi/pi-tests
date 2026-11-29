@@ -1,0 +1,13 @@
+3B+ power on (card) 14:08:37
+found after 14 s
+3B+ power-on to login 14 s 14:08:51
+devsh up 14:08:54
+3B+ pitest rc=0: PASS version: v0.8.0-dev-19-g1f57c03d+x9cc2 PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 53 processes (piped) PASS ps-tty: 53 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 326 lines of this boot: no panic, out of memory or program crash  14:09:47
+3B+ marker written 14:09:50
+3B+ power cut 14:09:55
+found after 12 s
+3B+ power-on to login after cut 12 s 14:10:17
+listener 450467 stopped, syslog-3b lines 365 14:10:40
+found after 2 s
+3B+ s7 reboot to login without listener 13 s 14:10:53
+3B+ serial: panic=0 relibc=0 exc=0 14:11:08

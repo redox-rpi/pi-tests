@@ -1,0 +1,17 @@
+### ls -l /var/log
+total 36
+-rw-r--r-- 1 root root 19998 Nov 29 15:05 boot.log
+-rw-r--r-- 1 root root 20304 Nov 29 15:04 boot.log.1
+-rw-r--r-- 1 root root 20122 Nov 29 15:01 boot.log.2
+### grep -c marker-750 /var/log/boot.log.1
+1
+### tail -3 /var/log/boot.log.1
+2026-11-29T14:03:26.249Z [    47.815] test: marker-750
+2026-11-29T14:03:45.385Z [    66.952] netstack-watch: alive at 60 s, idle for 0 s, 2053 events (786 network), 829 frames in
+2026-11-29T14:04:44.664Z [   126.231] netstack-watch: alive at 120 s, idle for 0 s, 2881 events (1493 network), 1533 frames in
+### head -1 /var/log/boot.log
+1970-01-01T00:00:06.621Z [     6.621] logsink: boot log, logsink started 6.621 s after boot. The lines up to here come from the kernel log buffer: their time is when logsink read them.
+### grep -c marker-750 /var/log/boot.log
+0
+### date -u
+Sun Nov 29 14:05:23 UTC 2026

@@ -1,0 +1,190 @@
+### cat /var/log/boot.log.2
+1970-01-01T00:00:07.015Z [     7.015] logsink: boot log, logsink started 7.015 s after boot. The lines up to here come from the kernel log buffer: their time is when logsink read them.
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device:INFO -- PSCI INIT
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #0: MPIDR=0x0 boot=true enable-method=spin-table
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #1: MPIDR=0x1 boot=false enable-method=spin-table
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #2: MPIDR=0x2 boot=false enable-method=spin-table
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #3: MPIDR=0x3 boot=false enable-method=spin-table
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x1d598000, idmap=0x1d599000
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #1: MPIDR=0x1 stack_phys=0x1d5a0000..0x1d5b0000 percpu_phys=0x1d59d000 args_phys=0x1d59e000
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #2: MPIDR=0x2 stack_phys=0x1d5b0000..0x1d5c0000 percpu_phys=0x1d59f000 args_phys=0x1d5c0000
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #3: MPIDR=0x3 stack_phys=0x1d5d0000..0x1d5e0000 percpu_phys=0x1d5c1000 args_phys=0x1d5c2000
+1970-01-01T00:00:07.115Z [     7.115] kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+1970-01-01T00:00:07.115Z [     7.115] kernel::dtb:DEBUG -- root parent = 0x00000001
+1970-01-01T00:00:07.115Z [     7.115] kernel::dtb:DEBUG -- gpio@7e200000, compatible = brcm,bcm2835-gpio, #interrupt-cells = 0x00000002, phandle = 0x00000007
+1970-01-01T00:00:07.115Z [     7.115] kernel::dtb:DEBUG -- interrupt-parent = 0x00000001
+1970-01-01T00:00:07.115Z [     7.115] kernel::dtb:DEBUG -- interrupts begin:
+1970-01-01T00:00:07.115Z [     7.115] kernel::dtb:DEBUG -- 0x00000002,
+1970-01-01T00:00:07.115Z [     7.115] kernel::dtb:DEBUG -- 0x00000011,
+1970-01-01T00:00:07.115Z [     7.115] kernel::dtb:DEBUG -- 0x00000002,
+1970-01-01T00:00:07.115Z [     7.115] kernel::dtb:DEBUG -- 0x00000012,
+1970-01-01T00:00:07.115Z [     7.115] kernel::dtb:DEBUG -- interrupts end
+1970-01-01T00:00:07.115Z [     7.115] kernel::dtb:DEBUG -- interrupt-controller@7e00b200, compatible = brcm,bcm2836-armctrl-ic, #interrupt-cells = 0x00000002, phandle = 0x00000001
+1970-01-01T00:00:07.115Z [     7.116] kernel::dtb:DEBUG -- interrupt-parent = 0x00000018
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb:DEBUG -- interrupts begin:
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb:DEBUG -- 0x00000008,
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb:DEBUG -- 0x00000004,
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb:DEBUG -- interrupts end
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb:DEBUG -- interrupt-controller@40000000, compatible = brcm,bcm2836-l1-intc, #interrupt-cells = 0x00000002, phandle = 0x00000018
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb:DEBUG -- interrupts end
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- gpio@7e200000, compatible = brcm,bcm2835-gpio, #interrupt-cells = 0x00000002, phandle = 0x00000007
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2835-gpio"
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- interrupt-parent = 0x00000001
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- interrupts begin:
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- L2(2, 17),
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- L2(2, 18),
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- interrupts end
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- interrupt-controller@7e00b200, compatible = brcm,bcm2836-armctrl-ic, #interrupt-cells = 0x00000002, phandle = 0x00000001
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- interrupt-parent = 0x00000018
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- interrupts begin:
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- L2(8, 4),
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- interrupts end
+1970-01-01T00:00:07.116Z [     7.116] kernel::dtb::irqchip:DEBUG -- interrupt-controller@40000000, compatible = brcm,bcm2836-l1-intc, #interrupt-cells = 0x00000002, phandle = 0x00000018
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- IRQ BCM2836 INIT
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- routing all irq to core 0
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- IRQ BCM2836 END
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::irqchip::irq_bcm2835:DEBUG -- IRQ BCM2835 INIT
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::irqchip::irq_bcm2835:DEBUG -- IRQ BCM2835 END
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device:INFO -- GIT INIT
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::generic_timer:DEBUG -- generic_timer use_virtual_timer = true
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::generic_timer:DEBUG -- architected timer irq = L2(3, 4)
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- bcm2836 enable 3
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device:INFO -- SERIAL INIT
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device:INFO -- RTC INIT
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::rtc:WARN -- No PL031 RTC found
+1970-01-01T00:00:07.116Z [     7.116] kernel::startup:INFO -- SECONDARY CPU INIT
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+1970-01-01T00:00:07.116Z [     7.116] kernel::startup:DEBUG -- AP #1
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+1970-01-01T00:00:07.116Z [     7.116] kernel::startup:DEBUG -- AP #2
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+1970-01-01T00:00:07.116Z [     7.116] kernel::startup:DEBUG -- AP #3
+1970-01-01T00:00:07.116Z [     7.116] kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::acpi:WARN -- expected RXSDT_ENUM to be initialized before AcpiScheme, is ACPI available?
+1970-01-01T00:00:07.116Z [     7.116] kernel::startup:DEBUG -- BSP: 4 CPUs
+1970-01-01T00:00:07.116Z [     7.116] kernel::startup:DEBUG -- Env: Ok("DTB_ADDR=0000000000237000\nDTB_SIZE=0000000000008820\nFRAMEBUFFER_ADDR=000000001f203000\nFRAMEBUFFER_VIRT=ffff80001f203000\nFRAMEBUFFER_WIDTH=0000000000000780\nFRAMEBUFFER_HEIGHT=0000000000000438\nFRAMEBUFFER_STRIDE=0000000000000780\nREDOXFS_UUID=01296f90-efb2-496e-b80e-9690502ef26a\nREDOXFS_BLOCK=0000000000000000\nLOG_SERVER=<lan-ip>:5514\n")
+1970-01-01T00:00:07.116Z [     7.116] kernel::syscall::process:DEBUG -- Bootstrap entry point: 3000
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] init: switchroot to /scheme/initfs /scheme/initfs/etc
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] randd: seeded from the hardware RNG at 0x3f104000 (2 ms)
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] rpi-firmwared: mailbox at 0x3f00b880, revision 0x00902120, model Raspberry Pi Zero 2 W
+1970-01-01T00:00:07.116Z [     7.116] rpi-firmwared: ARM clock 600 -> 1000 MHz
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] bcm2835-gpiod: 54 pins at 0x3f200000
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] bcm2835-spid: bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] bcm2835-i2cd: bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] vesad: 1920x1080 stride 1920 at 0x1F203000
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] bcm2835-pwmaudiod: PWM at 0x3f20c000, clock 250 MHz (PLLD/2), range 2834 (44107 Hz), DMA channel 2 at 0x3f007000, 8 x 512 frames
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] Finished graphical debug
+1970-01-01T00:00:07.116Z [     7.116] fbbootlogd: mapped display
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: controller at 0x3f980000, core id 0x4f54280a
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: at start HPRT0 0x400 PCGCCTL 0x0
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: host mode, 8 channels
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: device on root port, High speed
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: address 1: 1a40:0101, USB 2.00, class 0x09, High speed
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x00
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:     endpoint 0x81: interrupt max packet 1
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: hub at address 1: 4 ports, power switching ganged
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: hub 1 port 1: device connected
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:   address 2: 05e3:0610, USB 2.00, class 0x09, High speed
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:       endpoint 0x81: interrupt max packet 1
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:       endpoint 0x81: interrupt max packet 1
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:   hub at address 2: 4 ports, power switching ganged
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:   hub 2 port 1: device connected
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:     address 3: 04d9:0006, USB 2.00, class 0x00, Low speed
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:       interface 0 alt 0: class 0x03 subclass 0x01 protocol 0x01
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:         endpoint 0x81: interrupt max packet 8
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:       interface 1 alt 0: class 0x03 subclass 0x00 protocol 0x00
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:         endpoint 0x82: interrupt max packet 5
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: hub 1 port 4: device connected
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:   address 4: 0bda:8152, USB 2.00, class 0x00, High speed
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:     interface 0 alt 0: class 0xff subclass 0xff protocol 0x00
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:       endpoint 0x81: bulk max packet 512
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:       endpoint 0x02: bulk max packet 512
+1970-01-01T00:00:07.116Z [     7.116] dwc2d:       endpoint 0x83: interrupt max packet 2
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: 4 device(s) enumerated
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: keyboard at address 3
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: RTL815x at address 4
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: RTL8152 chip version 4c10
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: RTL8152 no link yet
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: devices ready after 845 ms
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: network on the adapter at address 4
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: network address <mac>
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
+1970-01-01T00:00:07.116Z [     7.116] dwc2d: interrupt /scheme/irq/phandle-1/1,9
+1970-01-01T00:00:07.116Z [     7.116] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.116Z [     7.116] bcm2835-sdhostd: controller at 0x3f202000
+1970-01-01T00:00:07.116Z [     7.117] bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200864 GPFSEL5 0x00000924
+1970-01-01T00:00:07.117Z [     7.117] bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+1970-01-01T00:00:07.117Z [     7.117] bcm2835-sdhostd: SDHC/SDXC card, 30475 MiB, 4-bit bus, high speed, up to 50 MHz
+1970-01-01T00:00:07.117Z [     7.117] bcm2835-sdhostd: serving /scheme/disk.mmc
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] 1970-01-01T00-00-03.917Z [@hwd:18 INFO] using devicetree backend
+1970-01-01T00:00:07.117Z [     7.117] [ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0: No such file or directory
+1970-01-01T00:00:07.117Z [     7.117] removing handle: id: 3, Some(Disk(0))
+1970-01-01T00:00:07.117Z [     7.117] [ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0p0: No such file or directory
+1970-01-01T00:00:07.117Z [     7.117] removing handle: id: 4, Some(Partition(0, 0))
+1970-01-01T00:00:07.117Z [     7.117] removing handle: id: 5, Some(Partition(0, 1))
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] removing handle: id: 2, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10, 48, 112, 50, 10]))
+1970-01-01T00:00:07.117Z [     7.117] init: switchroot to /usr /etc
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] 1970-01-01T01-00-06.062+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] devshd: listening on port 2323
+1970-01-01T00:00:07.117Z [     7.117] audiod: uring communication is not supported by the audio driver. falling back to standard IO
+1970-01-01T00:00:07.117Z [     7.117] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+1970-01-01T00:00:07.117Z [     7.117] logsink: writing the system log to /var/log/boot.log
+2026-11-29T14:00:40.560Z [     8.217] kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+2026-11-29T14:00:40.560Z [     8.217] timesync: clock set to 2026-11-29 14:00:40 UTC from the saved time
+2026-11-29T14:00:41.719Z [     9.377] dwc2d: link up on the RTL815x at address 4
+2026-11-29T14:00:41.719Z [     9.377] DHCP: eth0 got <lan-ip>/24
+2026-11-29T14:00:41.719Z [     9.377] DHCP: default route via <lan-ip> (eth0)
+2026-11-29T14:02:48.860Z [    10.427] timesync: clock set to 2026-11-29 14:02:48 UTC from pool.ntp.org
+2026-11-29T14:02:49.988Z [    11.555] logsink: sending the log to the syslog server <lan-ip>:5514 (LOG_SERVER)
+2026-11-29T14:02:49.988Z [    11.555] startup-sound: played
+2026-11-29T14:03:26.249Z [    47.815] test: marker-750
+2026-11-29T14:03:45.385Z [    66.952] netstack-watch: alive at 60 s, idle for 0 s, 2053 events (786 network), 829 frames in
+2026-11-29T14:04:44.664Z [   126.231] netstack-watch: alive at 120 s, idle for 0 s, 2881 events (1493 network), 1533 frames in
