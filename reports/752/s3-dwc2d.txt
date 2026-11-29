@@ -1,0 +1,30 @@
+dwc2d: test: stall
+dwc2d: request [a3, 00, 00, 00, 01, 00, 04, 00] to address 1 (max packet 64, High speed) failed: Timeout("channel halt")
+dwc2d: hub 1 port 1: Timeout("channel halt")
+dwc2d: controller stuck (nothing answered for 3 s), restart 1 (channels and root port): timeouts 7 halt-failures 0 restarts 1 device-resets 0 suppressed 4; GINTSTS 0x5700882d HPRT0 0x100d HFNUM 0x17fe1b59 GRSTCTL 0x80000000 GNPTXSTS 0x8080400 HPTXSTS 0x80400 HAINT 0x2; ch0 HCCHAR 0xd00040 HCINT 0x0 HCTSIZ 0x0; ch1 HCCHAR 0xd88a00 HCINT 0x23 HCTSIZ 0x80f83fb3; ch2 HCCHAR 0xd81200 HCINT 0x0 HCTSIZ 0x40000051
+dwc2d: device on root port, High speed
+dwc2d: address 1: 0424:2514, USB 2.00, class 0x09, High speed
+dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d: hub at address 1: 4 ports, power switching per port
+dwc2d: hub 1 port 1: device connected
+dwc2d:   address 2: 0424:2514, USB 2.00, class 0x09, High speed
+dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:   hub at address 2: 3 ports, power switching per port
+dwc2d:   hub 2 port 1: device connected
+dwc2d:     address 3: 0424:7800, USB 2.10, class 0xff, High speed
+dwc2d:       interface 0 alt 0: class 0xff subclass 0x00 protocol 0xff
+dwc2d:         endpoint 0x81: bulk max packet 512
+dwc2d:         endpoint 0x02: bulk max packet 512
+dwc2d:         endpoint 0x83: interrupt max packet 16
+dwc2d: LAN7800 at address 3
+dwc2d: LAN78xx chip 7800 rev 0002
+dwc2d: network on the adapter at address 3
+dwc2d: LAN7800 multicast filter: 1 groups
+dwc2d: link up on the LAN7800 at address 3, flow control on
+dwc2d: USB works again after 1 restart(s); timeouts 7 halt-failures 0 restarts 2 device-resets 0 suppressed 4

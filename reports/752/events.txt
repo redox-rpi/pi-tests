@@ -1,0 +1,46 @@
+start 13:38:33
+P-harddrive.img.gz: OK
+P-manifest.toml: OK
+staged build_id = "v0.7.0-25-gf288fba4+x9cc2" 13:38:33
+found after 22 s
+up 13:39:11
+banner: redox-rpi v0.7.0-25-gf288fba4+x9cc2 (netboot, 2026-11-29T13:36:17Z) 13:39:41
+boot dwc2d lines: 33 13:39:41
+pitest rc=0: PASS version: v0.7.0-25-gf288fba4+x9cc2 PASS manifest: build ID and libc.so hash match P-manifest.toml PASS ps: 53 processes (piped) PASS ps-tty: 53 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 112 lines of this boot: no panic, out of memory or program crash  13:40:23
+trigger 'restart' 13:40:24
+s2: devsh gone at +6 s 13:40:30
+s2: devsh back after 6 s 13:40:36
+s2: devsh gone at +33 s 13:40:57
+s2: devsh back after 11 s 13:41:08
+s2: devsh gone at +66 s 13:41:30
+s2: devsh back after 3 s 13:41:33
+s2: 'USB works again' seen, devsh up, +69 s 13:41:33
+trigger 'stall' 13:41:34
+s3: devsh gone at +6 s 13:41:40
+s3: devsh back after 12 s 13:41:52
+s3: devsh gone at +26 s 13:42:00
+s3: devsh back after 3 s 13:42:03
+s3: devsh gone at +37 s 13:42:11
+s3: devsh back after 4 s 13:42:15
+s3: devsh gone at +52 s 13:42:26
+s3: devsh back after 3 s 13:42:29
+s3: 'USB works again' seen, devsh up, +68 s 13:42:42
+trigger '"stall keep 150"' 13:42:49
+s4: devsh gone at +6 s 13:42:55
+s4: devsh back after 261 s 13:47:16
+s4: devsh gone at +288 s 13:47:37
+s4: devsh back after 4 s 13:47:41
+s4: devsh gone at +300 s 13:47:49
+s4: devsh back after 3 s 13:47:52
+s4: devsh gone at +311 s 13:48:00
+s4: devsh back after 3 s 13:48:03
+s4: 'USB works again' seen, devsh up, +321 s 13:48:10
+s5: skipped, no keyboard on the lab 3B+ (0 keyboard lines at boot) 13:48:10
+s6: ### cat /tmp/dwc2d-wakeups  (0.4 s) seconds 537 irq 188345 350.6/s busy 1349 ms scheme 16237 30.2/s busy 528 ms time 0 0.0/s busy 0 ms hotplug 514 1.0/s busy 19192 ms hotplug cycle-request busy 10 ms hotplug scan busy 16494 ms hotplug links busy 1052 ms hotplug select-tick busy 40 ms usb timeouts 19 halt-failures 0 restarts 10 device-resets 0 suppressed 21  13:48:12
+s2: stuck=1 still=0 coreReset=0 worksAgain=1 lan78=4 hub=2 13:48:12
+s3: stuck=1 still=0 coreReset=0 worksAgain=1 lan78=4 hub=2 13:48:12
+s4: stuck=8 still=3 coreReset=4 worksAgain=1 lan78=4 hub=2 13:48:12
+serial: panic=0 relibc=0 exc=0 13:48:12
+devsh answers at the end 13:48:13
+found after 24 s
+stable up build_id = "v0.8.0-dev-16-g100035a5+x3e25" 13:48:51

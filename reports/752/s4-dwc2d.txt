@@ -1,0 +1,43 @@
+dwc2d: test: stall keep 150
+dwc2d: request [a3, 00, 00, 00, 01, 00, 04, 00] to address 1 (max packet 64, High speed) failed: Timeout("channel halt")
+dwc2d: hub 1 port 1: Timeout("channel halt")
+dwc2d: controller stuck (nothing answered for 3 s), restart 1 (channels and root port): timeouts 12 halt-failures 0 restarts 2 device-resets 0 suppressed 9; GINTSTS 0x5700882d HPRT0 0x100d HFNUM 0x4c83b31 GRSTCTL 0x80000000 GNPTXSTS 0x8080400 HPTXSTS 0x80400 HAINT 0x2; ch0 HCCHAR 0x900040 HCINT 0x0 HCTSIZ 0x0; ch1 HCCHAR 0xd88a00 HCINT 0x23 HCTSIZ 0xc0f83f8e; ch2 HCCHAR 0xd81200 HCINT 0x0 HCTSIZ 0x40000148
+dwc2d: device on root port, High speed
+dwc2d: request [80, 06, 00, 01, 00, 00, 08, 00] to address 0 (max packet 64, High speed) failed: Timeout("channel halt")
+dwc2d: root port: Timeout("channel halt")
+dwc2d: controller stuck (no devices after the last restart), restart 2 (core reset): timeouts 13 halt-failures 0 restarts 3 device-resets 0 suppressed 9; GINTSTS 0x5500882d HPRT0 0x100d HFNUM 0x27d206d GRSTCTL 0x80000000 GNPTXSTS 0x9080400 HPTXSTS 0x80400 HAINT 0x0; ch0 HCCHAR 0x900008 HCINT 0x0 HCTSIZ 0x20000008; ch1 HCCHAR 0xd00008 HCINT 0x0 HCTSIZ 0x20000008; ch2 HCCHAR 0xd00008 HCINT 0x0 HCTSIZ 0x20000008
+dwc2d: controller stuck (no devices after the last restart), restart 3 (channels and root port): timeouts 14 halt-failures 0 restarts 4 device-resets 0 suppressed 11; GINTSTS 0x55000029 HPRT0 0x100f HFNUM 0x19d31efe GRSTCTL 0x80000000 GNPTXSTS 0x80400 HPTXSTS 0x80400 HAINT 0x0
+dwc2d: controller stuck (no devices after the last restart), restart 4 (core reset): timeouts 15 halt-failures 0 restarts 5 device-resets 0 suppressed 13; GINTSTS 0x55000029 HPRT0 0x100f HFNUM 0x4a01cf1 GRSTCTL 0x80000000 GNPTXSTS 0x80400 HPTXSTS 0x80400 HAINT 0x0
+dwc2d: controller stuck (no devices after the last restart), restart 5 (channels and root port): timeouts 16 halt-failures 0 restarts 6 device-resets 0 suppressed 15; GINTSTS 0x55000029 HPRT0 0x100f HFNUM 0x82b17f6 GRSTCTL 0x80000000 GNPTXSTS 0x80400 HPTXSTS 0x80400 HAINT 0x0
+dwc2d: controller stuck (no devices after the last restart), restart 6 (core reset): timeouts 17 halt-failures 0 restarts 7 device-resets 0 suppressed 17; GINTSTS 0x55000029 HPRT0 0x100f HFNUM 0x220e22 GRSTCTL 0x80000000 GNPTXSTS 0x80400 HPTXSTS 0x80400 HAINT 0x0
+dwc2d: controller still stuck (no devices after the last restart), next restart in 3 s; timeouts 18 halt-failures 0 restarts 8 device-resets 0 suppressed 19
+dwc2d: controller stuck (no devices after the last restart), restart 7 (channels and root port): timeouts 18 halt-failures 0 restarts 8 device-resets 0 suppressed 19; GINTSTS 0x55000029 HPRT0 0x100f HFNUM 0x16dc3d88 GRSTCTL 0x80000000 GNPTXSTS 0x80400 HPTXSTS 0x80400 HAINT 0x0
+dwc2d: test: stall over
+dwc2d: controller still stuck (no devices after the last restart), next restart in 67 s; timeouts 19 halt-failures 0 restarts 9 device-resets 0 suppressed 21
+dwc2d: controller still stuck (no devices after the last restart), next restart in 7 s; timeouts 19 halt-failures 0 restarts 9 device-resets 0 suppressed 21
+dwc2d: controller stuck (no devices after the last restart), restart 8 (core reset): timeouts 19 halt-failures 0 restarts 9 device-resets 0 suppressed 21; GINTSTS 0x55000029 HPRT0 0x100f HFNUM 0x1b3911e6 GRSTCTL 0x80000000 GNPTXSTS 0x80400 HPTXSTS 0x80400 HAINT 0x0
+dwc2d: address 1: 0424:2514, USB 2.00, class 0x09, High speed
+dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d: hub at address 1: 4 ports, power switching per port
+dwc2d: hub 1 port 1: device connected
+dwc2d:   address 2: 0424:2514, USB 2.00, class 0x09, High speed
+dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:   hub at address 2: 3 ports, power switching per port
+dwc2d:   hub 2 port 1: device connected
+dwc2d:     address 3: 0424:7800, USB 2.10, class 0xff, High speed
+dwc2d:       interface 0 alt 0: class 0xff subclass 0x00 protocol 0xff
+dwc2d:         endpoint 0x81: bulk max packet 512
+dwc2d:         endpoint 0x02: bulk max packet 512
+dwc2d:         endpoint 0x83: interrupt max packet 16
+dwc2d: LAN7800 at address 3
+dwc2d: LAN78xx chip 7800 rev 0002
+dwc2d: network on the adapter at address 3
+dwc2d: LAN7800 multicast filter: 1 groups
+dwc2d: link up on the LAN7800 at address 3, flow control on
+dwc2d: USB works again after 8 restart(s); timeouts 19 halt-failures 0 restarts 10 device-resets 0 suppressed 21
