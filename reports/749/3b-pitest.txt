@@ -1,0 +1,7 @@
+PASS version: v0.8.0-dev-17-g8630ad12+x9cc2
+PASS manifest: build ID and libc.so hash match manifest.toml
+PASS ps: 58 processes (piped)
+PASS ps-tty: 58 lines straight to the terminal, rc=0
+PASS sdcard: write, read back, delete on /scheme/data
+PASS starts: 0 of 300 failed
+PASS serial: 378 lines of this boot: no panic, out of memory or program crash
