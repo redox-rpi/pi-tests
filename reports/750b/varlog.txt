@@ -1,0 +1,5 @@
+### ls -la /var/log; echo N $(ls /var/log | wc -l)  (0.6 s)
+total 12
+drwxr-xr-x 1 root root    0 Nov 29 13:02 .
+drwxr-xr-x 1 root root 4096 Nov 29 13:02 ..
+N 0

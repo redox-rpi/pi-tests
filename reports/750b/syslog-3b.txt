@@ -1,0 +1,187 @@
+<14>1 2026-11-29T13:58:26.320Z redox - - - - kernel::arch::aarch64::device:INFO -- PSCI INIT
+<12>1 2026-11-29T13:58:26.321Z redox - - - - kernel::arch::aarch64::device::psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+<14>1 2026-11-29T13:58:26.321Z redox - - - - kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+<14>1 2026-11-29T13:58:26.322Z redox - - - - kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+<14>1 2026-11-29T13:58:26.322Z redox - - - - kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+<14>1 2026-11-29T13:58:26.322Z redox - - - - kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #0: MPIDR=0x0 boot=true enable-method=spin-table
+<14>1 2026-11-29T13:58:26.323Z redox - - - - kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #1: MPIDR=0x1 boot=false enable-method=spin-table
+<14>1 2026-11-29T13:58:26.323Z redox - - - - kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #2: MPIDR=0x2 boot=false enable-method=spin-table
+<14>1 2026-11-29T13:58:26.323Z redox - - - - kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #3: MPIDR=0x3 boot=false enable-method=spin-table
+<14>1 2026-11-29T13:58:26.324Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+<14>1 2026-11-29T13:58:26.324Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3df42000, idmap=0x3df43000
+<14>1 2026-11-29T13:58:26.324Z redox - - - - kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #1: MPIDR=0x1 stack_phys=0x3df50000..0x3df60000 percpu_phys=0x3df47000 args_phys=0x3df48000
+<14>1 2026-11-29T13:58:26.325Z redox - - - - kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #2: MPIDR=0x2 stack_phys=0x3df60000..0x3df70000 percpu_phys=0x3df49000 args_phys=0x3df4a000
+<14>1 2026-11-29T13:58:26.325Z redox - - - - kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #3: MPIDR=0x3 stack_phys=0x3df70000..0x3df80000 percpu_phys=0x3df4b000 args_phys=0x3df4c000
+<14>1 2026-11-29T13:58:26.325Z redox - - - - kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+<14>1 2026-11-29T13:58:26.326Z redox - - - - kernel::dtb:DEBUG -- root parent = 0x00000001
+<14>1 2026-11-29T13:58:26.326Z redox - - - - kernel::dtb:DEBUG -- gpio@7e200000, compatible = brcm,bcm2835-gpio, #interrupt-cells = 0x00000002, phandle = 0x00000007
+<14>1 2026-11-29T13:58:26.326Z redox - - - - kernel::dtb:DEBUG -- interrupt-parent = 0x00000001
+<14>1 2026-11-29T13:58:26.327Z redox - - - - kernel::dtb:DEBUG -- interrupts begin:
+<14>1 2026-11-29T13:58:26.327Z redox - - - - kernel::dtb:DEBUG -- 0x00000002, 
+<14>1 2026-11-29T13:58:26.327Z redox - - - - kernel::dtb:DEBUG -- 0x00000011, 
+<14>1 2026-11-29T13:58:26.328Z redox - - - - kernel::dtb:DEBUG -- 0x00000002, 
+<14>1 2026-11-29T13:58:26.328Z redox - - - - kernel::dtb:DEBUG -- 0x00000012, 
+<14>1 2026-11-29T13:58:26.328Z redox - - - - kernel::dtb:DEBUG -- interrupts end
+<14>1 2026-11-29T13:58:26.329Z redox - - - - kernel::dtb:DEBUG -- interrupt-controller@7e00b200, compatible = brcm,bcm2836-armctrl-ic, #interrupt-cells = 0x00000002, phandle = 0x00000001
+<14>1 2026-11-29T13:58:26.329Z redox - - - - kernel::dtb:DEBUG -- interrupt-parent = 0x00000019
+<14>1 2026-11-29T13:58:26.329Z redox - - - - kernel::dtb:DEBUG -- interrupts begin:
+<14>1 2026-11-29T13:58:26.329Z redox - - - - kernel::dtb:DEBUG -- 0x00000008, 
+<14>1 2026-11-29T13:58:26.330Z redox - - - - kernel::dtb:DEBUG -- 0x00000004, 
+<14>1 2026-11-29T13:58:26.330Z redox - - - - kernel::dtb:DEBUG -- interrupts end
+<14>1 2026-11-29T13:58:26.330Z redox - - - - kernel::dtb:DEBUG -- interrupt-controller@40000000, compatible = brcm,bcm2836-l1-intc, #interrupt-cells = 0x00000002, phandle = 0x00000019
+<14>1 2026-11-29T13:58:26.331Z redox - - - - kernel::dtb:DEBUG -- interrupts end
+<14>1 2026-11-29T13:58:26.331Z redox - - - - kernel::dtb::irqchip:DEBUG -- gpio@7e200000, compatible = brcm,bcm2835-gpio, #interrupt-cells = 0x00000002, phandle = 0x00000007
+<12>1 2026-11-29T13:58:26.331Z redox - - - - kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2835-gpio"
+<14>1 2026-11-29T13:58:26.332Z redox - - - - kernel::dtb::irqchip:DEBUG -- interrupt-parent = 0x00000001
+<14>1 2026-11-29T13:58:26.332Z redox - - - - kernel::dtb::irqchip:DEBUG -- interrupts begin:
+<14>1 2026-11-29T13:58:26.333Z redox - - - - kernel::dtb::irqchip:DEBUG -- L2(2, 17), 
+<14>1 2026-11-29T13:58:26.333Z redox - - - - kernel::dtb::irqchip:DEBUG -- L2(2, 18), 
+<14>1 2026-11-29T13:58:26.333Z redox - - - - kernel::dtb::irqchip:DEBUG -- interrupts end
+<14>1 2026-11-29T13:58:26.334Z redox - - - - kernel::dtb::irqchip:DEBUG -- interrupt-controller@7e00b200, compatible = brcm,bcm2836-armctrl-ic, #interrupt-cells = 0x00000002, phandle = 0x00000001
+<14>1 2026-11-29T13:58:26.334Z redox - - - - kernel::dtb::irqchip:DEBUG -- interrupt-parent = 0x00000019
+<14>1 2026-11-29T13:58:26.334Z redox - - - - kernel::dtb::irqchip:DEBUG -- interrupts begin:
+<14>1 2026-11-29T13:58:26.334Z redox - - - - kernel::dtb::irqchip:DEBUG -- L2(8, 4), 
+<14>1 2026-11-29T13:58:26.335Z redox - - - - kernel::dtb::irqchip:DEBUG -- interrupts end
+<14>1 2026-11-29T13:58:26.335Z redox - - - - kernel::dtb::irqchip:DEBUG -- interrupt-controller@40000000, compatible = brcm,bcm2836-l1-intc, #interrupt-cells = 0x00000002, phandle = 0x00000019
+<14>1 2026-11-29T13:58:26.335Z redox - - - - kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- IRQ BCM2836 INIT
+<14>1 2026-11-29T13:58:26.336Z redox - - - - kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- routing all irq to core 0
+<14>1 2026-11-29T13:58:26.336Z redox - - - - kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- IRQ BCM2836 END
+<14>1 2026-11-29T13:58:26.336Z redox - - - - kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+<14>1 2026-11-29T13:58:26.337Z redox - - - - kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+<14>1 2026-11-29T13:58:26.337Z redox - - - - kernel::arch::aarch64::device::irqchip::irq_bcm2835:DEBUG -- IRQ BCM2835 INIT
+<14>1 2026-11-29T13:58:26.337Z redox - - - - kernel::arch::aarch64::device::irqchip::irq_bcm2835:DEBUG -- IRQ BCM2835 END
+<14>1 2026-11-29T13:58:26.338Z redox - - - - kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+<14>1 2026-11-29T13:58:26.338Z redox - - - - kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+<14>1 2026-11-29T13:58:26.338Z redox - - - - kernel::arch::aarch64::device:INFO -- GIT INIT
+<14>1 2026-11-29T13:58:26.339Z redox - - - - kernel::arch::aarch64::device::generic_timer:DEBUG -- generic_timer use_virtual_timer = true
+<14>1 2026-11-29T13:58:26.339Z redox - - - - kernel::arch::aarch64::device::generic_timer:DEBUG -- architected timer irq = L2(3, 4)
+<14>1 2026-11-29T13:58:26.339Z redox - - - - kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+<14>1 2026-11-29T13:58:26.339Z redox - - - - kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- bcm2836 enable 3
+<14>1 2026-11-29T13:58:26.340Z redox - - - - kernel::arch::aarch64::device:INFO -- SERIAL INIT
+<14>1 2026-11-29T13:58:26.340Z redox - - - - kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+<14>1 2026-11-29T13:58:26.340Z redox - - - - kernel::arch::aarch64::device:INFO -- RTC INIT
+<12>1 2026-11-29T13:58:26.341Z redox - - - - kernel::arch::aarch64::device::rtc:WARN -- No PL031 RTC found
+<14>1 2026-11-29T13:58:26.341Z redox - - - - kernel::startup:INFO -- SECONDARY CPU INIT
+<14>1 2026-11-29T13:58:26.341Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+<14>1 2026-11-29T13:58:26.341Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+<14>1 2026-11-29T13:58:26.342Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+<14>1 2026-11-29T13:58:26.342Z redox - - - - kernel::startup:DEBUG -- AP #1
+<14>1 2026-11-29T13:58:26.342Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+<14>1 2026-11-29T13:58:26.343Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+<14>1 2026-11-29T13:58:26.343Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+<14>1 2026-11-29T13:58:26.343Z redox - - - - kernel::startup:DEBUG -- AP #2
+<14>1 2026-11-29T13:58:26.343Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+<14>1 2026-11-29T13:58:26.344Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+<14>1 2026-11-29T13:58:26.344Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+<14>1 2026-11-29T13:58:26.344Z redox - - - - kernel::startup:DEBUG -- AP #3
+<14>1 2026-11-29T13:58:26.345Z redox - - - - kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+<12>1 2026-11-29T13:58:26.345Z redox - - - - kernel::scheme::acpi:WARN -- expected RXSDT_ENUM to be initialized before AcpiScheme, is ACPI available?
+<14>1 2026-11-29T13:58:26.345Z redox - - - - kernel::startup:DEBUG -- BSP: 4 CPUs
+<14>1 2026-11-29T13:58:26.345Z redox - - - - kernel::startup:DEBUG -- Env: Ok("DTB_ADDR=000000003ce64000\nDTB_SIZE=0000000000009000\nDISK_LIVE_ADDR=000000002ee00000\nDISK_LIVE_SIZE=000000000de00000\nREDOXFS_BLOCK=0000000000000000\nREDOXFS_UUID=d0106035-afe3-4a0b-b166-9b727cbf8237\nFRAMEBUFFER_ADDR=000000003e914000\nFRAMEBUFFER_VIRT=ffff80003e914000\nFRAMEBUFFER_WIDTH=0000000000000720\nFRAMEBUFFER_HEIGHT=00000000000003d8\nFRAMEBUFFER_STRIDE=0000000000000720\n")
+<14>1 2026-11-29T13:58:26.346Z redox - - - - kernel::syscall::process:DEBUG -- Bootstrap entry point: 3000
+<14>1 2026-11-29T13:58:26.346Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.346Z redox init - - - switchroot to /scheme/initfs /scheme/initfs/etc
+<14>1 2026-11-29T13:58:26.347Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.347Z redox randd - - - seeded from the hardware RNG at 0x3f104000 (8 ms)
+<14>1 2026-11-29T13:58:26.347Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.347Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.348Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.348Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.348Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.349Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.349Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.349Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.349Z redox rpi-firmwared - - - mailbox at 0x3f00b880, revision 0x00a020d3, model Raspberry Pi 3 Model B+
+<14>1 2026-11-29T13:58:26.350Z redox rpi-firmwared - - - ARM clock 600 -> 1400 MHz
+<14>1 2026-11-29T13:58:26.350Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.350Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.350Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.351Z redox bcm2835-gpiod - - - 54 pins at 0x3f200000
+<14>1 2026-11-29T13:58:26.351Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.351Z redox bcm2835-spid - - - bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
+<14>1 2026-11-29T13:58:26.352Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.352Z redox bcm2835-i2cd - - - bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
+<14>1 2026-11-29T13:58:26.352Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.352Z redox vesad - - - 1824x984 stride 1824 at 0x3E914000
+<14>1 2026-11-29T13:58:26.353Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.353Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.353Z redox bcm2835-pwmaudiod - - - PWM at 0x3f20c000, clock 250 MHz (PLLD/2), range 2834 (44107 Hz), DMA channel 2 at 0x3f007000, 8 x 512 frames
+<14>1 2026-11-29T13:58:26.354Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.354Z redox - - - - Finished graphical debug
+<14>1 2026-11-29T13:58:26.354Z redox fbbootlogd - - - mapped display
+<14>1 2026-11-29T13:58:26.354Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.355Z redox dwc2d - - - controller at 0x3f980000, core id 0x4f54280a
+<14>1 2026-11-29T13:58:26.355Z redox dwc2d - - - at start HPRT0 0x100d PCGCCTL 0x0
+<14>1 2026-11-29T13:58:26.355Z redox dwc2d - - - root port working at start, no core reset
+<14>1 2026-11-29T13:58:26.356Z redox dwc2d - - - host mode, 8 channels
+<14>1 2026-11-29T13:58:26.356Z redox dwc2d - - - device on root port, High speed
+<14>1 2026-11-29T13:58:26.356Z redox dwc2d - - - address 1: 0424:2514, USB 2.00, class 0x09, High speed
+<14>1 2026-11-29T13:58:26.356Z redox dwc2d - - -   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+<14>1 2026-11-29T13:58:26.357Z redox dwc2d - - -     endpoint 0x81: interrupt max packet 1
+<14>1 2026-11-29T13:58:26.357Z redox dwc2d - - -   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+<14>1 2026-11-29T13:58:26.357Z redox dwc2d - - -     endpoint 0x81: interrupt max packet 1
+<14>1 2026-11-29T13:58:26.358Z redox dwc2d - - - hub at address 1: 4 ports, power switching per port
+<14>1 2026-11-29T13:58:26.358Z redox dwc2d - - - hub 1 port 1: device connected
+<14>1 2026-11-29T13:58:26.358Z redox dwc2d - - -   address 2: 0424:2514, USB 2.00, class 0x09, High speed
+<14>1 2026-11-29T13:58:26.358Z redox dwc2d - - -     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+<14>1 2026-11-29T13:58:26.359Z redox dwc2d - - -       endpoint 0x81: interrupt max packet 1
+<14>1 2026-11-29T13:58:26.359Z redox dwc2d - - -     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+<14>1 2026-11-29T13:58:26.360Z redox dwc2d - - -       endpoint 0x81: interrupt max packet 1
+<14>1 2026-11-29T13:58:26.360Z redox dwc2d - - -   hub at address 2: 3 ports, power switching per port
+<14>1 2026-11-29T13:58:26.360Z redox dwc2d - - - 2 device(s) enumerated
+<14>1 2026-11-29T13:58:26.361Z redox dwc2d - - -   hub 2 port 1: device connected
+<14>1 2026-11-29T13:58:26.361Z redox dwc2d - - -     address 3: 0424:7800, USB 2.10, class 0xff, High speed
+<14>1 2026-11-29T13:58:26.361Z redox dwc2d - - -       interface 0 alt 0: class 0xff subclass 0x00 protocol 0xff
+<14>1 2026-11-29T13:58:26.362Z redox dwc2d - - -         endpoint 0x81: bulk max packet 512
+<14>1 2026-11-29T13:58:26.362Z redox dwc2d - - -         endpoint 0x02: bulk max packet 512
+<14>1 2026-11-29T13:58:26.362Z redox dwc2d - - -         endpoint 0x83: interrupt max packet 16
+<14>1 2026-11-29T13:58:26.362Z redox dwc2d - - - LAN7800 at address 3
+<14>1 2026-11-29T13:58:26.363Z redox dwc2d - - - LAN78xx chip 7800 rev 0002
+<14>1 2026-11-29T13:58:26.363Z redox dwc2d - - - devices ready after 1361 ms
+<14>1 2026-11-29T13:58:26.363Z redox dwc2d - - - network on the adapter at address 3
+<14>1 2026-11-29T13:58:26.364Z redox dwc2d - - - network address <mac>
+<14>1 2026-11-29T13:58:26.364Z redox - - - - kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
+<14>1 2026-11-29T13:58:26.364Z redox dwc2d - - - interrupt /scheme/irq/phandle-1/1,9
+<14>1 2026-11-29T13:58:26.364Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.365Z redox bcm2835-sdhostd - - - controller at 0x3f202000
+<14>1 2026-11-29T13:58:26.365Z redox bcm2835-sdhostd - - - GPFSEL2 0x08000000 GPFSEL4 0x24200924 GPFSEL5 0x00000924
+<14>1 2026-11-29T13:58:26.365Z redox bcm2835-sdhostd - - - core clock 250 MHz, up to 400 MHz
+<14>1 2026-11-29T13:58:26.365Z redox bcm2835-sdhostd - - - SDHC/SDXC card, 15193 MiB, 4-bit bus, high speed, up to 50 MHz
+<14>1 2026-11-29T13:58:26.366Z redox bcm2835-sdhostd - - - serving /scheme/disk.mmc
+<14>1 2026-11-29T13:58:26.366Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.366Z redox - - - - [3m[38;5;15m1970-01-01T00-00-23.472[m[39m[3m[38;5;7mZ[m[39m [[38;5;7m@hwd[39m:18 [1m[38;5;12mINFO[m[39m] [1m[38;5;15musing devicetree backend[m[39m
+<11>1 2026-11-29T13:58:26.367Z redox - - - - [ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0: No such file or directory
+<14>1 2026-11-29T13:58:26.367Z redox - - - - removing handle: id: 3, Some(Disk(0))
+<11>1 2026-11-29T13:58:26.367Z redox - - - - [ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0p0: No such file or directory
+<14>1 2026-11-29T13:58:26.367Z redox - - - - removing handle: id: 4, Some(Partition(0, 0))
+<14>1 2026-11-29T13:58:26.368Z redox - - - - removing handle: id: 5, Some(Partition(0, 1))
+<14>1 2026-11-29T13:58:26.368Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.368Z redox - - - - removing handle: id: 2, Some(List([48, 10]))
+<14>1 2026-11-29T13:58:26.369Z redox - - - - removing handle: id: 2, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+<14>1 2026-11-29T13:58:26.369Z redox init - - - switchroot to /usr /etc
+<14>1 2026-11-29T13:58:26.369Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.369Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.370Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.370Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.370Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.371Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.371Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.371Z redox dwc2d - - - LAN7800 multicast filter: 1 groups
+<14>1 2026-11-29T13:58:26.371Z redox - - - - [3m[38;5;15m1970-01-01T01-00-24.291[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@fbcond::text[39m:40 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mfbcond: Performing handoff[m[39m
+<14>1 2026-11-29T13:58:26.372Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.372Z redox logsink - - - no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+<14>1 2026-11-29T13:58:26.372Z redox devshd - - - listening on port 2323
+<14>1 2026-11-29T13:58:26.373Z redox audiod - - - uring communication is not supported by the audio driver. falling back to standard IO
+<14>1 2026-11-29T13:58:26.373Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.373Z redox - - - - kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+<14>1 2026-11-29T13:58:26.373Z redox timesync - - - clock set to 2026-11-29 13:48:50 UTC from the saved time
+<14>1 2026-11-29T13:58:26.374Z redox volume - - - 70 from /scheme/data/audio-volume
+<14>1 2026-11-29T13:58:26.374Z redox startup-sound - - - played
+<14>1 2026-11-29T13:58:26.374Z redox dwc2d - - - link up on the LAN7800 at address 3, flow control on
+<14>1 2026-11-29T13:58:26.375Z redox DHCP - - - eth0 got <lan-ip>/24
+<14>1 2026-11-29T13:58:26.375Z redox DHCP - - - default route via <lan-ip> (eth0)
+<14>1 2026-11-29T13:58:26.375Z redox timesync - - - clock set to 2026-11-29 13:58:25 UTC from pool.ntp.org
+<14>1 2026-11-29T13:58:27.381Z redox logsink - - - sending the log to the syslog server <lan-ip>:5514 (LOG_SERVER)
+<12>1 2026-11-29T13:58:30.401Z redox - - - - [src/procmgr.rs:292 WARN] State Id(13) was placeholder!
+<14>1 2026-11-29T13:59:21.700Z redox netstack-watch - - - alive at 60 s, idle for 0 s, 2575 events (552 network), 959 frames in
+<14>1 2026-11-29T13:59:32.722Z redox test - - - marker-750b

@@ -1,0 +1,22 @@
+start 13:57:47
+harddrive.img.gz: OK
+manifest.toml: OK
+udp-listen.py: OK
+listener pid 448203 13:57:48
+staged build_id = "v0.8.0-dev-19-g1f57c03d+x9cc2-dirty.2f11316c0903" 13:57:48
+found after 24 s
+up; reboot to login 35 s 13:58:26
+banner: redox-rpi v0.8.0-dev-19-g1f57c03d+x9cc2-dirty.2f11316c0903 (netboot, 2026-11-29T12:02:06Z) 13:58:47
+logsink lines: logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR) logsink: sending the log to the syslog server <lan-ip>:5514 (LOG_SERVER)  13:58:47
+pitest rc=0: PASS version: v0.8.0-dev-19-g1f57c03d+x9cc2-dirty.2f11316c0903 PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 54 processes (piped) PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 385 lines of this boot: no panic, out of memory or program crash  13:59:29
+s2 /var/log: ### ls -la /var/log; echo N $(ls /var/log | wc -l)  (0.6 s) total 12 drwxr-xr-x 1 root root    0 Nov 29 13:02 . drwxr-xr-x 1 root root 4096 Nov 29 13:02 .. N 0  13:59:30
+s3 syslog lines before marker: 186; first: <14>1 2026-11-29T13:58:26.320Z redox - - - - kernel::arch::aarch64::device:INFO -- PSCI INIT 13:59:30
+s3 PSCI: 2 dhcp: 2 timesync: 2 rfc5424: 186 13:59:30
+s3 marker in syslog after .008 s: <14>1 2026-11-29T13:59:32.722Z redox test - - - marker-750b 13:59:36
+listener stopped; 187 lines 13:59:36
+found after 25 s
+s4: reboot to login without listener 36 s (with listener 35 s) 14:00:16
+s4 logsink lines: logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR) logsink: sending the log to the syslog server <lan-ip>:5514 (LOG_SERVER)  14:00:36
+serial: panic=0 relibc=0 exc=0 14:00:36
+found after 24 s
+stable up build_id = "v0.8.0-dev-16-g100035a5+x3e25" 14:01:14

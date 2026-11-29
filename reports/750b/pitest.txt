@@ -1,0 +1,7 @@
+PASS version: v0.8.0-dev-19-g1f57c03d+x9cc2-dirty.2f11316c0903
+PASS manifest: build ID and libc.so hash match manifest.toml
+PASS ps: 54 processes (piped)
+PASS ps-tty: 54 lines straight to the terminal, rc=0
+PASS sdcard: write, read back, delete on /scheme/data
+PASS starts: 0 of 300 failed
+PASS serial: 385 lines of this boot: no panic, out of memory or program crash
