@@ -1,0 +1,30 @@
+start 20:27:48
+staged build_id = "v0.8.0-dev-29-ge09ad833+x9cc2" 20:27:48
+b1 reboot sent 20:27:59
+found after 24 s
+boot 1 up 20:28:28
+b1 banner: redox-rpi v0.8.0-dev-29-ge09ad833+x9cc2 (netboot, 2026-11-29T20:20:50Z) 20:29:13
+b1 live: live: 222/222 MiB | retry lines: 0  | ExitBootServices:  20:29:13
+b1 dhcp: DHCP client bound to address <lan-ip> (3 ms) DHCP: eth0 got <lan-ip>/24 DHCP: default route via <lan-ip> (eth0)  20:29:13
+b1 panic=0 unhandled=0 20:29:13
+b1 pitest rc=0: PASS version: v0.8.0-dev-29-ge09ad833+x9cc2 PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 54 processes (piped) PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 383 lines of this boot: no panic, out of memory or program crash  20:30:00
+b2 reboot sent 20:30:16
+found after 20 s
+boot 2 up 20:30:41
+b2 banner: redox-rpi v0.8.0-dev-29-ge09ad833+x9cc2 (netboot, 2026-11-29T20:20:50Z) 20:31:26
+b2 live: live: 222/222 MiB | retry lines: 0  | ExitBootServices:  20:31:26
+b2 dhcp: DHCP client bound to address <lan-ip> (4 ms) DHCP: eth0 got <lan-ip>/24 DHCP: default route via <lan-ip> (eth0)  20:31:26
+b2 panic=0 unhandled=0 20:31:26
+b2 pitest rc=0: PASS version: v0.8.0-dev-29-ge09ad833+x9cc2 PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 54 processes (piped) PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 384 lines of this boot: no panic, out of memory or program crash  20:32:08
+b3 reboot sent 20:32:21
+found after 24 s
+boot 3 up 20:32:49
+b3 banner: redox-rpi v0.8.0-dev-29-ge09ad833+x9cc2 (netboot, 2026-11-29T20:20:50Z) 20:33:34
+b3 live: live: 222/222 MiB | retry lines: 0  | ExitBootServices:  20:33:34
+b3 dhcp: DHCP client bound to address <lan-ip> (4 ms) DHCP: eth0 got <lan-ip>/24 DHCP: default route via <lan-ip> (eth0)  20:33:34
+b3 panic=0 unhandled=0 20:33:34
+b3 pitest rc=0: PASS version: v0.8.0-dev-29-ge09ad833+x9cc2 PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 54 processes (piped) PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 384 lines of this boot: no panic, out of memory or program crash  20:34:17
+stable reboot sent 20:34:29
+found after 25 s
+stable up build_id = "v0.8.0-dev-16-g100035a5+x3e25" 20:34:58
+stable live: live: 222/222 MiB banner: redox-rpi v0.8.0-dev-16-g100035a5+x3e25 (netboot, 2026-11-29T03:32:16Z) 20:35:18
