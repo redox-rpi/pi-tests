@@ -1,0 +1,18 @@
+0 s  growfs: partition 3=0
+0 s  U-Boot|Raspberry Pi Bootloader|redox-rpi v=0
+0 s  growfs: RedoxFS=0
+0 s  redoxfs-resize=0
+0 s  redox login:=0
+0 s  panic|UNHANDLED=0
+9 s  growfs: partition 3=1
+15 s  growfs: RedoxFS=1
+21 s  U-Boot|Raspberry Pi Bootloader|redox-rpi v=1
+21 s  redoxfs-resize=1
+21 s  redox login:=1
+growfs: partition 3 from 64 MiB to 30174 MiB (the whole card), then restart
+growfs: RedoxFS on /scheme/disk.mmc/0p2 from 64 MiB to 30174 MiB
+redoxfs-resize: resized filesystem on /scheme/disk.mmc/0p2
+redox-rpi v0.8.0-dev-11-g34362033+x12cb (direct, 2026-11-29T14:52:09Z)
+⏎                                                                                [1mredox login:[0m [?1000l[?1l[J[1mredox login:[0m 
+
+[exited with code 0]
