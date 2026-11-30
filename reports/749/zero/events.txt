@@ -1,0 +1,17 @@
+after b1 login seen after 0 s (b1: from watcher start) 17:40:30
+after b1 banner: redox-rpi v0.8.0-dev-17-g8630ad12+x9cc2 (direct, 2026-11-29T11:31:54Z) 17:41:30
+after b1 Mem:        495272    124172    371100 | initfs: 0 0 0 UB #0 F 00:00:00.02 00:00:00.00 10.0 MB 4.00 KB initfs;1 0 0 UB #1 F 00:00:00.13 00:00:00.33 1.86 MB 0 B /scheme/initfs/bin/init;2 0 0 UB #2 F 00:00:00.00 00:00:00.00 3.64 MB 12.0 KB /scheme/initfs/bin/logd; 17:41:44
+after b1 root: init: switchroot to /scheme/initfs /scheme/initfs/etc;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0: No such file or directory;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0p0: No such file or directory; 17:41:44
+after b1 released:  17:41:44
+after b1 panic=0 relibc=0 unhandled=0 17:41:44
+after b2 reboot sent 17:41:55
+after b2 login seen after 6 s (b1: from watcher start) 17:42:01
+after b2 banner: redox-rpi v0.8.0-dev-17-g8630ad12+x9cc2 (direct, 2026-11-29T11:31:54Z) 17:43:01
+after b2 Mem:        495272    124048    371224 | initfs: 0 0 0 UB #0 F 00:00:00.02 00:00:00.00 10.0 MB 4.00 KB initfs;1 0 0 UB #3 F 00:00:00.13 00:00:00.30 1.86 MB 0 B /scheme/initfs/bin/init;2 0 0 UB #0 F 00:00:00.00 00:00:00.00 3.64 MB 12.0 KB /scheme/initfs/bin/logd; 17:43:14
+after b2 root: init: switchroot to /scheme/initfs /scheme/initfs/etc;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0: No such file or directory;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0p0: No such file or directory; 17:43:14
+after b2 released:  17:43:14
+after b2 panic=0 relibc=0 unhandled=0 17:43:14
+after b1 switchroot-usr line 262; first: dwc2d 264 gpiod 276 i2cd 280 spid 282; not-found: 0; kbd: 0 17:43:14
+after b1 ls: /usr/bin/dwc2d	/usr/lib/init.d/40_dwc2d.service  17:43:14
+after b2 switchroot-usr line 269; first: dwc2d 271 gpiod 283 i2cd 287 spid 289; not-found: 0; kbd: 0 17:43:14
+after b2 ls: /usr/bin/dwc2d	/usr/lib/init.d/40_dwc2d.service  17:43:14

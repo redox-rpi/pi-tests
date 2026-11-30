@@ -1,0 +1,61 @@
+### serial login done
+### ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2d.service  (typing 7.5 s, total 7.8 s)
+root:~# lroot:~# lsroot:~# ls root:~# ls /root:~# ls /uroot:~# ls /usroot:~# ls /usrroot:~# ls /usr/root:~# ls /usr/broot:~# ls /usr/biroot:~# ls /usr/binroot:~# ls /usr/bin/root:~# ls /usr/bin/droot:~# ls /usr/bin/dwroot:~# ls /usr/bin/dwcroot:~# ls /usr/bin/dwc2root:~# ls /usr/bin/dwc2droot:~# ls /usr/bin/dwc2d root:~# ls /usr/bin/dwc2d /root:~# ls /usr/bin/dwc2d /uroot:~# ls /usr/bin/dwc2d /usroot:~# ls /usr/bin/dwc2d /usrroot:~# ls /usr/bin/dwc2d /usr/root:~# ls /usr/bin/dwc2d /usr/lroot:~# ls /usr/bin/dwc2d /usr/liroot:~# ls /usr/bin/dwc2d /usr/libroot:~# ls /usr/bin/dwc2d /usr/lib/root:~# ls /usr/bin/dwc2d /usr/lib/iroot:~# ls /usr/bin/dwc2d /usr/lib/inroot:~# ls /usr/bin/dwc2d /usr/lib/iniroot:~# ls /usr/bin/dwc2d /usr/lib/initroot:~# ls /usr/bin/dwc2d /usr/lib/init.root:~# ls /usr/bin/dwc2d /usr/lib/init.droot:~# ls /usr/bin/dwc2d /usr/lib/init.d/root:~# ls /usr/bin/dwc2d /usr/lib/init.d/4root:~# ls /usr/bin/dwc2d /usr/lib/init.d/40root:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_root:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_droot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwroot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwcroot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2root:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2droot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2d.root:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2d.sroot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2d.seroot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2d.serroot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2d.servroot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2d.serviroot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2d.servicroot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2d.serviceroot:~# ls /usr/bin/dwc2d /usr/lib/init.d/40_dwc2d.service
+/usr/bin/dwc2d	/usr/lib/init.d/40_dwc2d.service
+⏎                                                                                root:~# root:~# 
+### free  (typing 0.6 s, total 0.9 s)
+root:~# froot:~# frroot:~# freroot:~# freeroot:~# free
+             total      used      free
+Mem:        495272    124048    371224
+⏎                                                                                root:~# root:~# 
+### ps  (typing 0.3 s, total 0.9 s)
+root:~# proot:~# psroot:~# ps
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR+   #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR    #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     [kmain]
+0     0     0     UB    #0    F          00:00:00.02 00:00:00.00 10.0 MB 4.00 KB initfs
+0     0     0     UB    #3    F          00:00:00.16 00:00:00.00 1.37 MB 304 KB  procmgr
+0     0     0     UB    #2    F          00:00:00.19 00:00:00.00 1.37 MB 8.00 KB initnsmgr
+1     0     0     UB    #3    F          00:00:00.13 00:00:00.30 1.86 MB 0 B     /scheme/initfs/bin/init
+2     0     0     UB    #0    F          00:00:00.00 00:00:00.00 3.64 MB 12.0 KB /scheme/initfs/bin/logd
+2     0     0     UB    #1    F          00:00:00.21 00:00:00.00 3.64 MB 12.0 KB /scheme/initfs/bin/logd
+3     0     0     UB    #2    F          00:00:00.00 00:00:00.01 1.62 MB 84.0 KB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.02 1.68 MB 0 B     /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.55 MB 0 B     /scheme/initfs/bin/zerod
+6     0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.55 MB 16.0 KB /scheme/initfs/bin/zerod
+7     0     0     UB    #1    F          00:00:00.00 00:00:00.00 2.77 MB 0 B     /scheme/initfs/bin/ramfs
+8     0     0     UB    #3    F          00:00:00.00 00:00:00.01 5.64 MB 0 B     /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #0    F          00:00:00.19 00:00:00.19 5.64 MB 0 B     /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #0    F          00:00:00.00 00:00:00.00 5.64 MB 0 B     /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.67 MB 0 B     /scheme/initfs/bin/inputd
+11    0     0     UB    #3    F          00:00:00.31 00:00:00.14 17.5 MB 0 B     /scheme/initfs/bin/vesad
+12    0     0     UB    #0    F          00:00:00.69 00:00:00.86 11.9 MB 7.91 MB /scheme/initfs/bin/fbbootlogd
+13    0     0     UB    #3    F          00:00:03.27 00:00:00.22 1.61 MB 4.00 KB /scheme/initfs/bin/bcm2835-sdhos
+15    0     0     UB    #3    F          00:00:01.42 00:00:03.04 34.6 MB 16.0 KB /scheme/initfs/bin/redoxfs
+16    0     0     UB    #3    F          00:00:00.03 00:00:00.04 1.55 MB 12.0 KB /usr/bin/ptyd
+19    0     0     UB    #1    F          00:00:00.00 00:00:00.06 5.05 MB 0 B     /usr/bin/sudo
+20    0     0     UB    #1    F          00:00:07.65 00:00:00.28 3.75 MB 4.00 KB /usr/bin/dwc2d
+20    0     0     US    #0    F          00:00:00.01 00:00:00.09 3.75 MB 4.00 KB /usr/bin/dwc2d
+21    0     0     UB    #2    F          00:00:00.00 00:00:00.03 1.55 MB 0 B     /usr/bin/bcm2835-gpiod
+22    0     0     UB    #2    F          00:00:00.10 00:00:00.12 6.78 MB 7.91 MB /usr/bin/fbcond
+23    0     0     UB    #1    F          00:00:00.91 00:00:00.94 1.86 MB 0 B     /usr/bin/getty
+24    0     0     UB    #1    F          00:00:00.00 00:00:00.02 1.55 MB 0 B     /usr/bin/bcm2835-i2cd
+25    0     0     UB    #1    F          00:00:00.00 00:00:00.03 1.55 MB 0 B     /usr/bin/bcm2835-spid
+26    0     0     US    #3    F          00:00:00.00 00:00:00.01 6.86 MB 8.00 KB /usr/bin/netstack
+26    0     0     UB    #1    F          00:00:00.05 00:00:00.11 6.86 MB 8.00 KB /usr/bin/netstack
+26    0     0     US    #2    F          00:00:00.00 00:00:00.00 6.86 MB 8.00 KB /usr/bin/netstack
+28    0     0     UB    #3    F          00:00:00.51 00:00:00.57 5.66 MB 0 B     /usr/bin/login
+29    0     0     UB    #1    F          00:00:00.46 00:00:00.27 1.65 MB 8.00 KB /usr/bin/bcm2835-pwmaudiod
+31    0     0     UB    #1    F          00:00:00.11 00:00:00.32 34.3 MB 20.0 KB /usr/bin/redoxfs
+32    0     0     UB    #2    F          00:00:00.00 00:00:00.06 1.86 MB 0 B     /usr/bin/getty
+33    0     0     US    #1    F          00:00:00.02 00:00:00.10 5.05 MB 0 B     /usr/bin/timesync
+34    0     0     UB    #2    F          00:00:00.01 00:00:00.07 5.73 MB 0 B     /usr/bin/login
+35    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.80 MB 0 B     /usr/bin/dhcpd
+36    0     0     UB    #0    F          00:00:00.01 00:00:00.05 5.05 MB 0 B     /usr/bin/devshd
+37    0     0     UB    #1    F          00:00:00.06 00:00:00.09 3.62 MB 4.00 KB /usr/bin/audiod
+37    0     0     UB    #1    F          00:00:00.34 00:00:00.65 3.62 MB 4.00 KB /usr/bin/audiod
+43    0     0     UB    #3    F          00:00:00.05 00:00:00.14 7.50 MB 0 B     /usr/bin/ion
+49    0     0     UR+   #2    F          00:00:00.01 00:00:00.04 4.99 MB 0 B     /usr/bin/ps
+⏎                                                                                root:~# root:~# 
