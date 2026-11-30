@@ -1,0 +1,17 @@
+start 17:05:08
+staged build_id = "v0.8.0-dev-29-ge09ad833+x9cc2" efi cb2d38f287f734d6 17:05:08
+b1 reboot sent 17:05:19
+timeout waiting for: redox login:
+no devsh, serial reset 1 17:12:24
+no devsh, serial reset 2 17:19:52
+power cycle 17:27:32
+b1 banner:  17:32:26
+b1 live: live: 222/222 MiB | retry lines: 0  | ExitBootServices:  17:32:26
+b1 dhcp: DHCP client bound to address <lan-ip> (8 ms) DHCP client bound to address <lan-ip> (4 ms)  17:32:26
+b1 panic=0 unhandled=0 17:32:26
+b1 pitest rc=1:  17:32:29
+b2 reboot sent 17:32:35
+stable restored by hand, efi 675e607502da97e7 17:34:31
+power cycle 17:35:02
+found after 34 s
+stable up build_id = "v0.8.0-dev-28-g4bf2487e+x3e25" 17:35:40
