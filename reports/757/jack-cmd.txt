@@ -1,0 +1,26 @@
+### grep output /scheme/audiohw/stats  (0.3 s)
+output jack
+### cat /scheme/audiohw/stats  (0.4 s)
+output jack
+mode pwm-dma
+pwm 0x3f20c000
+dma_channel 2
+clock_hz 250000000
+range 2834
+sample_rate 44107
+slots 8x512
+uptime_s 37.2
+played_slots 3209
+measured_rate_hz 44118
+chunks 3212
+loud_chunks 144
+peak 4208
+sound_slots 3209
+underruns 0
+queued 7
+dma_faults 0
+pwm_errors 0 bits=0x000
+pwm_gap_polls 2613
+### ps | grep -E "audio"  (0.3 s)
+32    0     0     UB    #1    F          00:00:00.03 00:00:00.04 521 KB  180 KB  3.57 MB /usr/bin/audiod
+32    0     0     UB    #0    F          00:00:00.12 00:00:00.24 521 KB  180 KB  3.57 MB /usr/bin/audiod

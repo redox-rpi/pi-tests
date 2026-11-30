@@ -1,0 +1,9 @@
+### ls /scheme | tr "\n" " "; echo  (0.5 s)
+chan data debug disk.live disk.mmc display.vesa event fbcon.2 file gpio i2c icmp initfs input ip irq kernel.acpi kernel.dtb log logging memory netcfg network.usb_lan78xx null pipe proc pty rand rpi-firmware serio shm spi sudo sys tcp time udp uds_dgram uds_stream zero
+### ps | grep -c audiod  (0.3 s)
+0
+### ls /usr/bin/tone; echo RC-TONE $?  (0.3 s)
+ls: cannot access '/usr/bin/tone': No such file or directory
+RC-TONE 2
+### date -u  (0.3 s)
+Mon Nov 30 18:51:22 UTC 2026

@@ -1,0 +1,12 @@
+PASS version: v0.8.0-dev-22-g8e817475+x20d8
+PASS manifest: build ID and libc.so hash match netboot-v0.8.0-dev-22-g8e817475+x20d8.toml
+PASS ps: 52 processes (piped)
+PASS ps-tty: 52 lines straight to the terminal, rc=0
+PASS sdcard: write, read back, delete on /scheme/data
+PASS audio: mode pwm-dma, measured 44112 Hz, dma_faults 0, pwm_errors 0; tone -s 3 took 2.96 s, rc=0; audiod running
+PASS time: set by NTP at 18:54:05 UTC; Pi clock +0 s against this host
+PASS tcp: 10 MiB from the build host in 3.1 s, 3.3 MiB/s, SHA-256 matches
+PASS starts: 0 of 300 failed
+PASS serial: 381 lines of this boot: no panic, out of memory or program crash
+PASS cpu: ARM clock up to 1400 MHz, throttled 0x00000000
+PASS reboot: devsh back 36 s after reboot
