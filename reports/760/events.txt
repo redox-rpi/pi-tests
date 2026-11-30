@@ -1,0 +1,72 @@
+start 18:57:00
+power on 18:57:13.897
+gm32 rbc-load: ok chain 67660 bytes, start 0x80000200, SDRAM running 18:57:27.340
+gm32 found after 38 s 18:58:05.480
+gm32 banner: redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector) 18:58:52.712
+gm32 split: [sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;[sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;boot64: gpu_mem=32, VideoCore 32 MB, ARM 992 MB, framebuffer up to 15360 KB;boot64: devicetree 35504 bytes at ARM 02000000, memory 0-3E000000; 18:58:52.719
+gm32 free: Mem:        756424    136564    619860 | ps: /scheme/initfs/bin/vesad /scheme/initfs/bin/rpi-fbd /usr/bin/fbcond  18:58:52.729
+gm32 rpi-fbd: rpi-fbd: no EDID (no monitor, or the firmware does not read it);rpi-fbd: no double buffering (1920x1080: firmware gave Mode { base: 3e100000, size: 7e9000, width: 780, height: 438, stride: 780, buffers: 2 });rpi-fbd: 1920x1080 stride 1920 at 0x3e100000, single buffer;rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on);]0;root: /home/rootroot:~# ps | grep -E 'r]0;root: /home/rootroot:~# ps | grep -E 'rp]0;root: /home/rootroot:~# ps | grep -E 'rpi]0;root: /home/rootroot:~# ps | grep  18:58:52.736
+gm32 login=4 panic=0 unhandled=0 errlines=6 18:58:52.751
+power on 18:59:05.877
+gm16 rbc-load: ok chain 67660 bytes, start 0x80000200, SDRAM running 18:59:19.432
+gm16 found after 40 s 18:59:59.596
+gm16 banner: redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector) 19:01:38.764
+gm16 split: [sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;[sdram] memory split: ARM 0-3E600000, VideoCore 3E600000-40000000;boot64: gpu_mem=16, VideoCore 26 MB, ARM 998 MB, framebuffer up to 9216 KB;boot64: devicetree 35504 bytes at ARM 02000000, memory 0-3E600000; 19:01:38.771
+gm16 free: Mem:        762556    136516    626040 | ps:  19:01:38.782
+gm16 rpi-fbd: rpi-fbd: no EDID (no monitor, or the firmware does not read it);rpi-fbd: boot framebuffer 1920x1080 stride 1920 at 0x3e700000;rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on);⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# p]0;root: /home/rootroot:~# ps]0;root: /home/rootroot:~# ps ]0;root: /home/rootroot:~# ps |]0;root: /home/rootroot:~# ps | ]0;root: /home/r 19:01:38.789
+gm16 login=7 panic=0 unhandled=0 errlines=7 19:01:38.805
+power on 19:01:51.919
+gm8 rbc-load: ok chain 67656 bytes, start 0x80000200, SDRAM running 19:02:05.565
+gm8 found after 40 s 19:02:45.790
+gm8 banner: redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector) 19:03:33.449
+gm8 split: [sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;[sdram] memory split: ARM 0-3E600000, VideoCore 3E600000-40000000;boot64: gpu_mem=8, VideoCore 26 MB, ARM 998 MB, framebuffer up to 9216 KB;boot64: devicetree 35504 bytes at ARM 02000000, memory 0-3E600000; 19:03:33.596
+gm8 free: Mem:        762556    136408    626148 | ps: /scheme/initfs/bin/vesad /scheme/initfs/bin/rpi-fbd /usr/bin/fbcond  19:03:33.828
+gm8 rpi-fbd: rpi-fbd: no EDID (no monitor, or the firmware does not read it);rpi-fbd: boot framebuffer 1920x1080 stride 1920 at 0x3e700000;rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on);]0;root: /home/rootroot:~# ps | grep -E 'r]0;root: /home/rootroot:~# ps | grep -E 'rp]0;root: /home/rootroot:~# ps | grep -E 'rpi]0;root: /home/rootroot:~# ps | grep -E 'rpi-]0;root: /home/rootroot:~# ps | grep -E 'rpi-f]0;root: /home/rootroot:~# ps | grep -E 'rpi-fb]0;root: /home/rootroot:~# ps | gre 19:03:33.992
+gm8 login=3 panic=0 unhandled=0 errlines=6 19:03:33.135
+power on 19:03:45.327
+stable found after 34 s 19:04:19.432
+stable up 19:04:23.808
+start 19:11:28
+power on 19:11:41.664
+gm16_a rbc-load: ok chain 67660 bytes, start 0x80000200, SDRAM running 19:11:55.242
+gm16_a found after 40 s 19:12:35.443
+gm16_a banner: redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector) 19:13:32.914
+gm16_a split: [sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;[sdram] memory split: ARM 0-3E600000, VideoCore 3E600000-40000000;boot64: gpu_mem=16, VideoCore 26 MB, ARM 998 MB, framebuffer up to 9216 KB;boot64: devicetree 35504 bytes at ARM 02000000, memory 0-3E600000; 19:13:32.932
+gm16_a free: Mem:        762556    136384    626172 | ps: /scheme/initfs/bin/vesad /scheme/initfs/bin/rpi-fbd /usr/bin/fbcond  19:13:32.956
+gm16_a rpi-fbd: rpi-fbd: no EDID (no monitor, or the firmware does not read it);rpi-fbd: boot framebuffer 1920x1080 stride 1920 at 0x3e700000;rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on);]0;root: /home/rootroot:~# p]0;root: /home/rootroot:~# ps]0;root: /home/rootroot:~# ps ]0;root: /home/rootroot:~# ps |]0;root: /home/rootroot:~# ps | ]0;root: /home/rootroot:~# ps | g]0;root: /home/rootroot:~# ps | gr]0;root: /home/rootroot:~# ps | gre]0;root: /home/rootroot:~# ps | grep]0;root:  19:13:32.976
+gm16_a login=3 panic=0 unhandled=0 errlines=6 19:13:33.762
+power on 19:13:46.202
+gm32_a rbc-load: ok chain 67660 bytes, start 0x80000200, SDRAM running 19:13:59.540
+gm32_a found after 40 s 19:14:39.722
+gm32_a banner: redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector) 19:15:37.161
+gm32_a split: [sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;[sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;boot64: gpu_mem=32, VideoCore 32 MB, ARM 992 MB, framebuffer up to 15360 KB;boot64: devicetree 35504 bytes at ARM 02000000, memory 0-3E000000; 19:15:37.167
+gm32_a free: Mem:        756424    136220    620204 | ps: /scheme/initfs/bin/vesad /scheme/initfs/bin/rpi-fbd /usr/bin/fbcond  19:15:37.175
+gm32_a rpi-fbd: rpi-fbd: no EDID (no monitor, or the firmware does not read it);rpi-fbd: no double buffering (1920x1080: firmware gave Mode { base: 3e100000, size: 7e9000, width: 780, height: 438, stride: 780, buffers: 2 });rpi-fbd: 1920x1080 stride 1920 at 0x3e100000, single buffer;rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on);]0;root: /home/rootroot:~# p]0;root: /home/rootroot:~# ps]0;root: /home/rootroot:~# ps ]0;root: /home/rootroot:~# ps |]0;root: /home/rootroot:~# ps | ]0;root: /hom 19:15:37.181
+gm32_a login=3 panic=0 unhandled=0 errlines=6 19:15:37.194
+power on 19:15:50.313
+gm16_b rbc-load: ok chain 67660 bytes, start 0x80000200, SDRAM running 19:16:03.827
+gm16_b found after 41 s 19:16:44.287
+gm16_b banner: redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector) 19:17:31.570
+gm16_b split: [sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;[sdram] memory split: ARM 0-3E600000, VideoCore 3E600000-40000000;boot64: gpu_mem=16, VideoCore 26 MB, ARM 998 MB, framebuffer up to 9216 KB;boot64: devicetree 35504 bytes at ARM 02000000, memory 0-3E600000; 19:17:31.587
+gm16_b free: Mem:        762556    136388    626168 | ps: /scheme/initfs/bin/vesad /scheme/initfs/bin/rpi-fbd /usr/bin/fbcond  19:17:31.612
+gm16_b rpi-fbd: rpi-fbd: no EDID (no monitor, or the firmware does not read it);rpi-fbd: boot framebuffer 1920x1080 stride 1920 at 0x3e700000;rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on);]0;root: /home/rootroot:~# ps | grep -E 'r]0;root: /home/rootroot:~# ps | grep -E 'rp]0;root: /home/rootroot:~# ps | grep -E 'rpi]0;root: /home/rootroot:~# ps | grep -E 'rpi-]0;root: /home/rootroot:~# ps | grep -E 'rpi-f]0;root: /home/rootroot:~# ps | grep -E 'rpi-fb]0;root: /home/rootroot:~# ps | gre 19:17:31.626
+gm16_b login=3 panic=0 unhandled=0 errlines=6 19:17:31.692
+power on 19:17:44.808
+gm32_b rbc-load: ok chain 67660 bytes, start 0x80000200, SDRAM running 19:17:58.241
+gm32_b found after 38 s 19:18:36.365
+gm32_b banner: redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector) 19:19:33.521
+gm32_b split: [sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;[sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;boot64: gpu_mem=32, VideoCore 32 MB, ARM 992 MB, framebuffer up to 15360 KB;boot64: devicetree 35504 bytes at ARM 02000000, memory 0-3E000000; 19:19:33.528
+gm32_b free: Mem:        756424    136320    620104 | ps: /scheme/initfs/bin/vesad /scheme/initfs/bin/rpi-fbd /usr/bin/fbcond  19:19:33.542
+gm32_b rpi-fbd: rpi-fbd: no EDID (no monitor, or the firmware does not read it);rpi-fbd: no double buffering (1920x1080: firmware gave Mode { base: 3e100000, size: 7e9000, width: 780, height: 438, stride: 780, buffers: 2 });rpi-fbd: 1920x1080 stride 1920 at 0x3e100000, single buffer;rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on);]0;root: /home/rootroot:~# ps | grep -E 'r]0;root: /home/rootroot:~# ps | grep -E 'rp]0;root: /home/rootroot:~# ps | grep -E 'rpi]0;root: /home/rootroot:~# ps | grep  19:19:33.548
+gm32_b login=4 panic=0 unhandled=1 errlines=8 19:19:33.559
+power on 19:19:46.733
+gm16_c rbc-load: ok chain 67660 bytes, start 0x80000200, SDRAM running 19:20:00.338
+gm16_c found after 38 s 19:20:38.473
+gm16_c banner: redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector) 19:21:25.710
+gm16_c split: [sdram] memory split: ARM 0-3E000000, VideoCore 3E000000-40000000;[sdram] memory split: ARM 0-3E600000, VideoCore 3E600000-40000000;boot64: gpu_mem=16, VideoCore 26 MB, ARM 998 MB, framebuffer up to 9216 KB;boot64: devicetree 35504 bytes at ARM 02000000, memory 0-3E600000; 19:21:25.717
+gm16_c free: Mem:        762556    136420    626136 | ps: /scheme/initfs/bin/vesad /scheme/initfs/bin/rpi-fbd /usr/bin/fbcond  19:21:25.729
+gm16_c rpi-fbd: rpi-fbd: no EDID (no monitor, or the firmware does not read it);rpi-fbd: boot framebuffer 1920x1080 stride 1920 at 0x3e700000;rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on);]0;root: /home/rootroot:~# ps | grep -E 'r]0;root: /home/rootroot:~# ps | grep -E 'rp]0;root: /home/rootroot:~# ps | grep -E 'rpi]0;root: /home/rootroot:~# ps | grep -E 'rpi-]0;root: /home/rootroot:~# ps | grep -E 'rpi-f]0;root: /home/rootroot:~# ps | grep -E 'rpi-fb]0;root: /home/rootroot:~# ps | gre 19:21:25.736
+gm16_c login=3 panic=0 unhandled=0 errlines=6 19:21:25.751
+power on 19:21:37.917
+stable found after 35 s 19:22:12.371
+stable up 19:22:16.410
