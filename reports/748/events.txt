@@ -1,0 +1,28 @@
+before b1 login seen after 45 s (b1: from watcher start) 17:15:18
+before b1 banner: redox-rpi v0.8.0-dev-13-g5ff27c90+x9cc2 (direct, 2026-11-28T20:30:43Z) 17:16:18
+before b1 Mem:        478232    140196    338036 | initfs: 0 0 0 UB #2 F 00:00:00.03 00:00:00.00 26.6 MB 4.00 KB initfs;1 0 0 UB #3 F 00:00:00.23 00:00:00.40 1.86 MB 0 B /scheme/initfs/bin/init;2 0 0 UB #3 F 00:00:00.22 00:00:00.00 3.64 MB 12.0 KB /scheme/initfs/bin/logd; 17:16:23
+before b1 root: init: switchroot to /scheme/initfs /scheme/initfs/etc;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0: No such file or directory;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0p0: No such file or directory; 17:16:23
+before b1 released:  17:16:23
+before b1 panic=0 relibc=0 unhandled=0 17:16:23
+before b2 reboot sent 17:16:34
+before b2 login seen after 8 s (b1: from watcher start) 17:16:42
+before b2 banner: redox-rpi v0.8.0-dev-13-g5ff27c90+x9cc2 (direct, 2026-11-28T20:30:43Z) 17:17:42
+before b2 Mem:        478232    140228    338004 | initfs: 0 0 0 UB #1 F 00:00:00.03 00:00:00.00 26.6 MB 4.00 KB initfs;1 0 0 UB #1 F 00:00:00.23 00:00:00.40 1.86 MB 0 B /scheme/initfs/bin/init;2 0 0 UB #0 F 00:00:00.22 00:00:00.00 3.64 MB 12.0 KB /scheme/initfs/bin/logd; 17:17:47
+before b2 root: init: switchroot to /scheme/initfs /scheme/initfs/etc;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0: No such file or directory;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0p0: No such file or directory; 17:17:47
+before b2 released:  17:17:47
+before b2 panic=0 relibc=0 unhandled=0 17:17:47
+after b1 login seen after 35 s (b1: from watcher start) 17:34:16
+after b1 banner: redox-rpi v0.8.0-dev-14-g07b5021e+x9cc2 (direct, 2026-11-28T20:32:37Z) 17:35:16
+after b1 Mem:        478228    114128    364100 | initfs: 0 0 0 UB #1 F 00:00:00.05 00:00:00.00 1.37 MB 4.00 KB initfs;1 0 0 UB #1 F 00:00:00.23 00:00:00.42 1.86 MB 0 B /scheme/initfs/bin/init;2 0 0 UB #0 F 00:00:00.00 00:00:00.00 3.64 MB 12.0 KB /scheme/initfs/bin/logd; 17:35:21
+after b1 root: init: switchroot to /scheme/initfs /scheme/initfs/etc;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0: No such file or directory;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0p0: No such file or directory; 17:35:21
+after b1 released: init: initfs released; 17:35:21
+after b1 panic=0 relibc=0 unhandled=0 17:35:21
+after b2 reboot sent 17:35:32
+after b2 login seen after 8 s (b1: from watcher start) 17:35:40
+after b2 banner: redox-rpi v0.8.0-dev-14-g07b5021e+x9cc2 (direct, 2026-11-28T20:32:37Z) 17:36:40
+after b2 Mem:        478228    114228    364000 | initfs: 0 0 0 UB #0 F 00:00:00.05 00:00:00.00 1.37 MB 4.00 KB initfs;1 0 0 UB #0 F 00:00:00.23 00:00:00.42 1.86 MB 0 B /scheme/initfs/bin/init;2 0 0 UB #0 F 00:00:00.00 00:00:00.00 3.64 MB 12.0 KB /scheme/initfs/bin/logd; 17:36:46
+after b2 root: init: switchroot to /scheme/initfs /scheme/initfs/etc;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0: No such file or directory;[ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0p0: No such file or directory; 17:36:46
+after b2 released: init: initfs released; 17:36:46
+after b2 panic=0 relibc=0 unhandled=0 17:36:46
+after step3: ls: cannot access '/scheme/initfs/bin': No such file or directory RC-INITFS 2 209 RC-USR 0  17:36:58
+after relogin: 1 (1 login) 17:37:13
