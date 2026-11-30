@@ -1,0 +1,38 @@
+drop connection #2 from [<lan-ip>]:37774 on [<lan-ip>]:22 Maxstartups
+drop connection #2 from [<lan-ip>]:37778 on [<lan-ip>]:22 Maxstartups
+Accepted publickey for root from <lan-ip> port 37750 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+Accepted publickey for root from <lan-ip> port 37748 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+Received disconnect from <lan-ip> port 37750:11: disconnected by user
+Disconnected from user root <lan-ip> port 37750
+Received disconnect from <lan-ip> port 37748:11: disconnected by user
+Disconnected from user root <lan-ip> port 37748
+Accepted publickey for root from <lan-ip> port 35928 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+Received disconnect from <lan-ip> port 35928:11: disconnected by user
+Disconnected from user root <lan-ip> port 35928
+drop connection #3 from [<lan-ip>]:35970 on [<lan-ip>]:22 Maxstartups
+drop connection #3 from [<lan-ip>]:35974 on [<lan-ip>]:22 Maxstartups
+drop connection #3 from [<lan-ip>]:35980 on [<lan-ip>]:22 Maxstartups
+Accepted publickey for root from <lan-ip> port 35936 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+Accepted publickey for root from <lan-ip> port 35966 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+Received disconnect from <lan-ip> port 35936:11: disconnected by user
+Disconnected from user root <lan-ip> port 35936
+Received disconnect from <lan-ip> port 35966:11: disconnected by user
+Accepted publickey for root from <lan-ip> port 35950 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+Disconnected from user root <lan-ip> port 35966
+Received disconnect from <lan-ip> port 35950:11: disconnected by user
+Disconnected from user root <lan-ip> port 35950
+Accepted publickey for root from <lan-ip> port 56402 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+Received disconnect from <lan-ip> port 56402:11: disconnected by user
+Disconnected from user root <lan-ip> port 56402
+kernel::memory:ERROR -- OUT OF MEMORY: killing PID 122 NAME /usr/libexec/sshd-auth on CPU ##2
+[src/procmgr.rs:204 WARN] out of memory: ended PID 122 (/usr/libexec/sshd-auth)
+mm_reap: child terminated by signal 9
+Accepted publickey for root from <lan-ip> port 56406 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+Accepted publickey for root from <lan-ip> port 56408 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+Received disconnect from <lan-ip> port 56406:11: disconnected by user
+Disconnected from user root <lan-ip> port 56406
+Received disconnect from <lan-ip> port 56408:11: disconnected by user
+Disconnected from user root <lan-ip> port 56408
+Accepted publickey for root from <lan-ip> port 46656 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+Received disconnect from <lan-ip> port 46656:11: disconnected by user
+Disconnected from user root <lan-ip> port 46656

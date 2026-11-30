@@ -1,0 +1,26 @@
+== round N=4 21:22:59
+  conn 1: rc=255 
+  conn 3: rc=255 
+  ok 2/4 in 2 s
+  probe: alive
+== round N=10 21:23:07
+  conn 1: rc=255 
+  conn 3: rc=255 
+  conn 5: rc=255 
+  conn 6: rc=255 
+  conn 7: rc=255 
+  conn 8: rc=255 ssh: connect to host <lan-ip> port 22: Connection refused 
+  conn 10: rc=255 
+  ok 3/10 in 1 s
+  probe: alive
+== round N=10 21:23:14
+  conn 2: rc=255 
+  conn 3: rc=255 
+  conn 4: rc=255 
+  conn 5: rc=255 
+  conn 6: rc=255 
+  conn 8: rc=255 ssh: connect to host <lan-ip> port 22: Connection refused 
+  conn 9: rc=255 
+  conn 10: rc=255 ssh: connect to host <lan-ip> port 22: Connection refused 
+  ok 2/10 in 2 s
+  probe: alive

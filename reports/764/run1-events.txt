@@ -1,0 +1,55 @@
+staged build_id = "v0.8.0-dev-41-g98e7f4e0+x230e" 21:13:27
+found after 24 s
+up 21:14:06
+found after 0 s
+banner: redox-rpi v0.8.0-dev-41-g98e7f4e0+x230e (netboot, 2026-11-30T20:33:50Z) 21:14:16
+setup free: Mem:        769940    142360    627580 21:14:19
+key login: key-ok  21:14:20
+A2 killed -tt client 21:14:35
+A2 left:       1 /usr/bin/ion       1 /usr/bin/sshd  21:15:37
+A3 killed loop client 21:15:57
+A3 60s left:       1 /usr/bin/ion       1 /usr/bin/sshd  21:16:58
+A3 180s left:       1 /usr/bin/ion       1 /usr/bin/sshd  21:18:59
+A sshd serial lines: 0 21:18:59
+B hold: Mem:        769940    144224    625716  21:19:10
+== round N=4 21:19:10
+  conn 3: rc=255 
+  conn 4: rc=255 
+  ok 2/4 in 1 s
+  probe: alive
+== round N=10 21:19:17
+  conn 1: rc=255 
+  conn 2: rc=255 
+  conn 3: rc=255 
+  conn 4: rc=255 ssh: connect to host <lan-ip> port 22: Connection refused 
+  conn 5: rc=255 ssh: connect to host <lan-ip> port 22: Connection refused 
+  conn 6: rc=255 
+  conn 7: rc=255 
+  ok 3/10 in 1 s
+  probe: alive
+== round N=10 21:19:24
+  conn 1: rc=255 
+  conn 3: rc=255 
+  conn 4: rc=255 
+  conn 5: rc=255 
+  conn 6: rc=255 ssh: connect to host <lan-ip> port 22: Connection refused 
+  conn 7: rc=255 
+  conn 10: rc=255 
+  ok 3/10 in 2 s
+  probe: alive
+B serial: Maxstartups lines 5, OOM 0, panic 0 21:19:37
+after B: Mem:        769940    145892    624048 alive  21:19:38
+C sshd2: 4 21:19:43
+== round N=4 21:19:43
+  ok 4/4 in 2 s
+  probe: alive
+== round N=10 21:19:51
+  conn 9: rc=255 ssh: connect to host <lan-ip> port 2222: Connection refused 
+  conn 10: rc=255 ssh: connect to host <lan-ip> port 2222: Connection refused 
+  ok 8/10 in 3 s
+  probe: alive
+C OOM lines: 0 21:20:30
+after C devsh: 1 21:20:36
+power cycle 21:20:48
+found after 34 s
+stable up build_id = "v0.8.0-dev-28-g4bf2487e+x3e25" 21:21:27

@@ -1,0 +1,8 @@
+### oomtest hold 490 > /tmp/hold.log &  (0.2 s)
+ion: bg [0] 81
+### sleep 10; cat /tmp/hold.log  (10.7 s)
+oomtest: mode hold, 0 idle threads, pid 82
+oomtest: holding 492 MiB
+### free  (0.3 s)
+total      used      free
+Mem:        769940    649492    120448

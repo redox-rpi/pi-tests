@@ -1,0 +1,65 @@
+staged build_id = "v0.8.0-dev-41-g98e7f4e0+x230e" 21:21:54
+found after 24 s
+up 21:22:34
+found after 0 s
+banner: redox-rpi v0.8.0-dev-41-g98e7f4e0+x230e (netboot, 2026-11-30T20:33:50Z) 21:22:44
+setup free: Mem:        769940    142468    627472 21:22:46
+key login: key-ok  21:22:47
+B hold: oomtest: holding 492 MiB Mem:        769940    649492    120448  21:22:59
+== round N=4 21:22:59
+  conn 1: rc=255 
+  conn 3: rc=255 
+  ok 2/4 in 2 s
+  probe: alive
+== round N=10 21:23:07
+  conn 1: rc=255 
+  conn 3: rc=255 
+  conn 5: rc=255 
+  conn 6: rc=255 
+  conn 7: rc=255 
+  conn 8: rc=255 ssh: connect to host <lan-ip> port 22: Connection refused 
+  conn 10: rc=255 
+  ok 3/10 in 1 s
+  probe: alive
+== round N=10 21:23:14
+  conn 2: rc=255 
+  conn 3: rc=255 
+  conn 4: rc=255 
+  conn 5: rc=255 
+  conn 6: rc=255 
+  conn 8: rc=255 ssh: connect to host <lan-ip> port 22: Connection refused 
+  conn 9: rc=255 
+  conn 10: rc=255 ssh: connect to host <lan-ip> port 22: Connection refused 
+  ok 2/10 in 2 s
+  probe: alive
+B serial: Maxstartups lines 5, OOM 1, panic 0 21:23:27
+after B: Mem:        769940    656564    113376 alive  21:23:28
+C sshd2: 4 21:23:38
+== round N=4 21:23:38
+  conn 1: rc=255 
+  conn 2: rc=255 
+  conn 3: rc=255 
+  conn 4: rc=255 Connection timed out during banner exchange 
+  ok 0/4 in 30 s
+  probe: NO ANSWER
+== round N=10 21:24:13
+  conn 1: rc=255 ssh: connect to host <lan-ip> port 2222: Connection refused 
+  conn 2: rc=255 
+  conn 3: rc=255 
+  conn 4: rc=255 
+  conn 5: rc=255 
+  conn 6: rc=255 
+  conn 7: rc=255 
+  conn 8: rc=255 
+  conn 9: rc=255 
+  conn 10: rc=255 ssh: connect to host <lan-ip> port 2222: Connection refused 
+  ok 0/10 in 1 s
+  probe: NO ANSWER
+C OOM lines: 3 21:24:49
+kernel::memory:ERROR -- OUT OF MEMORY: killing PID 152 NAME /usr/libexec/sshd-session on CPU ##1
+kernel::memory:ERROR -- OUT OF MEMORY: killing PID 151 NAME /usr/libexec/sshd-auth on CPU ##0
+kernel::memory:ERROR -- OUT OF MEMORY: killing PID 16 NAME /scheme/initfs/bin/redoxfs on CPU ##3
+after C devsh: 0 21:24:49
+power cycle 21:25:01
+found after 34 s
+stable up build_id = "v0.8.0-dev-28-g4bf2487e+x3e25" 21:25:40

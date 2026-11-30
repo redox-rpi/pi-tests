@@ -1,0 +1,8 @@
+== round N=4 21:19:43
+  ok 4/4 in 2 s
+  probe: alive
+== round N=10 21:19:51
+  conn 9: rc=255 ssh: connect to host <lan-ip> port 2222: Connection refused 
+  conn 10: rc=255 ssh: connect to host <lan-ip> port 2222: Connection refused 
+  ok 8/10 in 3 s
+  probe: alive

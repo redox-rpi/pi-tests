@@ -1,0 +1,83 @@
+ort 42458
+Accepted publickey for root from <lan-ip> port 50958 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+ptyd: pty 66 hangup, SIGHUP to groups [62, 64, 67, 70, 72]
+Connection closed by <lan-ip> port 50958
+ptyd: pty 483 hangup, SIGHUP to groups [81, 82]
+close(s->ptymaster/6): Bad file number
+netstack-watch: alive at 60 s, idle for 0 s, 2274 events (635 network), 819 frames in
+Accepted publickey for root from <lan-ip> port 50898 ssh2: ED25519 SHA256:AomtlQKPQAENLLodi8ln+9Ce6UFCESzt6x+5Ck7l5Jo
+ptyd: pty 488 hangup, SIGHUP to groups [84, 86]
+Connection closed by <lan-ip> port 50898
+kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=111100)
+FAR_EL1: 0x5d6ca8
+ELR_EL1: 00000000003CDE30
+SPSR_EL1: 0000000080000000
+ESR_EL1: 00000000F2000001
+SP_EL0: 00007FFFFFFFD9C0
+X0:    0000000000000000
+X1:    0000000000443357
+X2:    0000000000443358
+X3:    000000000038ED58
+X4:    0000000000000000
+X5:    0000000000000003
+X6:    0000000000000000
+X7:    0000000000000000
+X8:    0000000000000001
+X9:    0000000000000000
+X10:   FFFFFFFFFFFFFFFF
+X11:   00000000005AB000
+X12:   000000000044424A
+X13:   0000000000000018
+X14:   0000000000003131
+X15:   000000000098967F
+X16:   0000000000250B70
+X17:   00000000003CDDB4
+X18:   0000000000000001
+X19:   0000000000000001
+X20:   0000000000000000
+X21:   00000000005D0270
+X22:   00000000002511E0
+X23:   00007FFFFFFFDBE8
+X24:   00007FFFFFFFDBC8
+X25:   0000000000000000
+X26:   0000000000000001
+X27:   00000000005CA1E8
+X28:   0000000000000001
+X29:   00007FFFFFFFD9C0
+X30:   00000000000215A8
+  FP 00007fffffffd9c0: PC 0000000000020ed4
+  FP 00007fffffffd9d0: PC 0000000000021878
+  FP 00007fffffffd9e0: PC 000000000001b908
+  FP 00007fffffffd9f0: PC 0000000000020ee0
+  FP 00007fffffffda00: PC 00000000001c3ad0
+  FP 00007fffffffda60: PC 00000000001c7edc
+  FP 00007fffffffdab0: PC 00000000001c7e98
+  FP 00007fffffffdaf0: PC 0000000000018400
+  FP 00007fffffffdb30: PC 00000000001d155c
+  FP 00007fffffffdb80: PC 00000000000e5868
+  FP 00007fffffffdd40: PC 00000000000bc668
+  FP 00007fffffffe3f0: PC 00000000000b2158
+  FP 00007fffffffe8b0: PC 00000000000b1c6c
+  FP 00007fffffffed70: PC 0000000000062878
+  FP 00007ffffffff1d0: PC 0000000000090cb4
+  FP 00007ffffffffcd0: PC 0000000000095b70
+  FP 00007ffffffffd40: PC 00000000003b134c
+  <Invalid next frame pointer 0x0000000000000000; stack walk ended>
+  FP ffff80000b2afd10: PC ffffff0000097dd8
+    FFFFFF00000953E4+29F4
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff80000b2afdc0: PC ffffff000001c554
+    FFFFFF000001C2AC+02A8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff80000b2afe80: PC ffffff0000015338
+    FFFFFF00000152D4+0064
+    synchronous_exception_at_el0
+  FP ffff80000b2afee0: PC 00000000f2000001
+  00007fffffffd9c0: GUARD PAGE
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #2, PID 91, NAME /usr/bin/ion, CONTEXT 0xfffffe800017c730
+netstack-watch: alive at 120 s, idle for 0 s, 3280 events (1113 network), 1287 frames in
+netstack-watch: alive at 180 s, idle for 0 s, 3952 events (1599 network), 1762 frames in
+ptyd: pty 540 hangup, SIGHUP to groups [97, 99]
+netstack-watch: alive at 240 s, idle for 0 s, 4517 events (2037 network), 2151 frames in

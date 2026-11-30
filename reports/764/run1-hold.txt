@@ -1,0 +1,9 @@
+### oomtest hold 650 > /tmp/hold.log &  (0.3 s)
+ion: bg [0] 109
+### sleep 8; cat /tmp/hold.log  (8.7 s)
+pipeline execution error: Killed: out of memory (process 110)
+ion: ([0] 109) exited with 126
+oomtest: mode hold, 0 idle threads, pid 110
+### free  (0.3 s)
+total      used      free
+Mem:        769940    144224    625716

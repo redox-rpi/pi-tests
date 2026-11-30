@@ -1,0 +1,19 @@
+kernel::memory:ERROR -- OUT OF MEMORY: killing PID 152 NAME /usr/libexec/sshd-session on CPU ##1
+kernel::memory:ERROR -- OUT OF MEMORY: killing PID 151 NAME /usr/libexec/sshd-auth on CPU ##0
+kernel::memory:ERROR -- OUT OF MEMORY: killing PID 16 NAME /scheme/initfs/bin/redoxfs on CPU ##3
+[src/procmgr.rs:204 WARN] out of memory: ended PID 16 (/scheme/initfs/bin/redoxfs)
+removing handle: id: 3, Some(Disk(0))
+[src/procmgr.rs:204 WARN] out of memory: ended PID 152 (/usr/libexec/sshd-session)
+[src/procmgr.rs:204 WARN] out of memory: ended PID 151 (/usr/libexec/sshd-auth)
+ptyd: pty 788 hangup, SIGHUP to groups [138, 144, 145]
+get_connected_peer(id: 164): Peer socket (id: 165) has vanished. Original error: Bad file number
+get_connected_peer(id: 167): Peer socket (id: 168) has vanished. Original error: Bad file number
+get_connected_peer(id: 170): Peer socket (id: 171) has vanished. Original error: Bad file number
+get_connected_peer(id: 173): Peer socket (id: 174) has vanished. Original error: Bad file number
+get_connected_peer(id: 176): Peer socket (id: 177) has vanished. Original error: Bad file number
+get_connected_peer(id: 179): Peer socket (id: 180) has vanished. Original error: Bad file number
+get_connected_peer(id: 182): Peer socket (id: 183) has vanished. Original error: Bad file number
+get_connected_peer(id: 185): Peer socket (id: 186) has vanished. Original error: Bad file number
+get_connected_peer(id: 188): Peer socket (id: 189) has vanished. Original error: Bad file number
+get_connected_peer(id: 191): Peer socket (id: 192) has vanished. Original error: Bad file number
+netstack-watch: alive at 120 s, idle for 0 s, 5480 events (1515 network), 1892 frames in
