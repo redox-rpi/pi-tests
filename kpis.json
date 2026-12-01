@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T03:30+00:00",
+ "generated": "2026-12-01T03:30+00:00",
  "days": 30,
  "rev": "HEAD",
  "tests_repo": "redox-rpi/pi-tests",
@@ -16,23 +16,23 @@
  ],
  "open_by_repo_type": {
   "redox-rpi": {
+   "none": 70,
    "Bug": 30,
    "Feature": 92,
-   "none": 65,
    "Task": 47,
    "Epic": 5
   },
   "rpi-open-firmware": {
+   "none": 10,
    "Bug": 5,
    "Feature": 37,
-   "none": 7,
    "Epic": 9,
    "Task": 2
   },
   "tinycc": {
+   "none": 2,
    "Task": 2,
    "Bug": 2,
-   "none": 1,
    "Feature": 5
   },
   "vc4d": {
@@ -42,6 +42,14 @@
   }
  },
  "no_type": [
+  "#860",
+  "#815",
+  "#861",
+  "#859",
+  "#857",
+  "#853",
+  "#851",
+  "#849",
   "#841",
   "#839",
   "#835",
@@ -52,16 +60,13 @@
   "#821",
   "#799",
   "#820",
-  "#818",
   "#798",
-  "#815",
   "#811",
   "#809",
   "#808",
   "#807",
   "#791",
   "#805",
-  "#802",
   "#795",
   "#797",
   "#796",
@@ -107,13 +112,17 @@
   "#435",
   "#433",
   "#410",
+  "rpi-open-firmware#137",
+  "rpi-open-firmware#135",
+  "rpi-open-firmware#57",
+  "rpi-open-firmware#134",
   "rpi-open-firmware#56",
   "rpi-open-firmware#58",
   "rpi-open-firmware#68",
   "rpi-open-firmware#44",
   "rpi-open-firmware#86",
-  "rpi-open-firmware#57",
   "rpi-open-firmware#59",
+  "tinycc#29",
   "tinycc#26",
   "vc4d#31"
  ],
@@ -199,11 +208,13 @@
   768,
   778,
   789,
-  818,
   834,
   835,
   839,
-  841
+  841,
+  857,
+  859,
+  860
  ],
  "stale_in_progress": [
   3,
@@ -240,9 +251,9 @@
   207,
   217
  ],
- "prs_merged": 317,
+ "prs_merged": 315,
  "lead_time_h": {
-  "median": 15.1,
+  "median": 16.5,
   "p90": 120.7
  },
  "prs_without_issue": [
@@ -315,14 +326,12 @@
   737,
   703,
   738,
-  833
+  833,
+  801,
+  800,
+  793
  ],
  "stale_ci_merges": [
-  59,
-  87,
-  122,
-  68,
-  61,
   62,
   66,
   69,
@@ -444,7 +453,11 @@
   833,
   832,
   843,
-  829
+  829,
+  801,
+  800,
+  793,
+  837
  ],
  "main_red_hours": 32.5,
  "main_red_streaks": [
@@ -475,9 +488,9 @@
  },
  "direct_patch_commits": [],
  "pi_rows": {
-  "pass": 354,
+  "pass": 321,
   "fail": 71,
-  "other": 115
+  "other": 101
  },
  "sightings": {
   "28": [
@@ -501,8 +514,7 @@
    "#214",
    "#213",
    "#212",
-   "#211",
-   "#119"
+   "#211"
   ],
   "217": [
    "#348",
@@ -536,7 +548,7 @@
    "#207"
   ]
  },
- "flaky_rows": 33,
+ "flaky_rows": 32,
  "dirty_rows": [
   "#750",
   "#294",
@@ -554,7 +566,7 @@
   "firmware": 16,
   "gpio": 0,
   "graphics": 51,
-  "network": 60,
+  "network": 59,
   "process": 0,
   "quality": 9,
   "relibc": 21,
@@ -604,8 +616,8 @@
  },
  "req_rev": "HEAD",
  "patches_with_issue": {
-  "named": 63,
-  "total": 144
+  "named": 67,
+  "total": 149
  },
  "boot_time": {
   "3B+": [
@@ -620,6 +632,12 @@
     "seconds": 11.3,
     "card": "SD at 50 MHz (PR #45)",
     "test": "473"
+   },
+   {
+    "date": "2026-11-22",
+    "seconds": 13.0,
+    "card": "release card v0.1.0-rc3 (minimal Redox, quiet boot)",
+    "test": "577"
    }
   ],
   "Zero 2 W": [
@@ -655,7 +673,7 @@
     "panic": 1,
     "unreachable": 5,
     "unwrap": 57,
-    "expect": 74
+    "expect": 75
    }
   },
   "kernel": {
@@ -682,9 +700,9 @@
    "logs_read": {
     "3b+": 16,
     "pi400": 16,
-    "zero2w": 7
+    "zero2w": 8
    },
-   "since": "2026-10-31"
+   "since": "2026-11-01"
   },
   "over_limits": []
  },
@@ -745,19 +763,19 @@
    "issue_refs": 56
   },
   "scripts": {
-   "code": 10064,
+   "code": 10081,
    "by_language": {
     "python": {
      "files": 28,
-     "code": 5962,
-     "comment": 209,
+     "code": 5963,
+     "comment": 212,
      "functions": 288,
      "long_functions": 15
     },
     "shell": {
      "files": 36,
-     "code": 4102,
-     "comment": 1456,
+     "code": 4118,
+     "comment": 1466,
      "functions": 0,
      "long_functions": 0
     }
@@ -794,21 +812,21 @@
    "tests": 1,
    "unsafe": 0,
    "req_refs": 13,
-   "issue_refs": 174
+   "issue_refs": 178
   }
  },
  "kpis": [
   {
    "key": "open_by_repo_type",
    "name": "Open issues by repo and type",
-   "value": "redox-rpi: Bug 30, Epic 5, Feature 92, Task 47, none 65; rpi-open-firmware: Bug 5, Epic 9, Feature 37, Task 2, none 7; tinycc: Bug 2, Feature 5, Task 2, none 1; vc4d: Bug 1, Feature 1, none 1",
+   "value": "redox-rpi: Bug 30, Epic 5, Feature 92, Task 47, none 70; rpi-open-firmware: Bug 5, Epic 9, Feature 37, Task 2, none 10; tinycc: Bug 2, Feature 5, Task 2, none 2; vc4d: Bug 1, Feature 1, none 1",
    "ok": true,
    "details": "types in use: Bug, Epic, Feature, Task, none; repos read: .github, apps, drivers, pi-tests, redox-rpi, rpi-open-firmware, tinycc, vc4-toolchain, vc4d"
   },
   {
    "key": "no_type",
    "name": "Open issues without a type",
-   "value": "74",
+   "value": "83",
    "ok": false,
    "details": "Task/Bug/Feature not set yet"
   },
@@ -822,9 +840,9 @@
   {
    "key": "no_topic",
    "name": "Unlabelled open issues",
-   "value": "35",
+   "value": "37",
    "ok": false,
-   "details": "[#433](https://github.com/redox-rpi/redox-rpi/issues/433), [#435](https://github.com/redox-rpi/redox-rpi/issues/435), [#439](https://github.com/redox-rpi/redox-rpi/issues/439), [#450](https://github.com/redox-rpi/redox-rpi/issues/450), [#566](https://github.com/redox-rpi/redox-rpi/issues/566), [#577](https://github.com/redox-rpi/redox-rpi/issues/577), [#579](https://github.com/redox-rpi/redox-rpi/issues/579), [#601](https://github.com/redox-rpi/redox-rpi/issues/601), [#610](https://github.com/redox-rpi/redox-rpi/issues/610), [#615](https://github.com/redox-rpi/redox-rpi/issues/615), [#619](https://github.com/redox-rpi/redox-rpi/issues/619), [#624](https://github.com/redox-rpi/redox-rpi/issues/624) and 23 more"
+   "details": "[#433](https://github.com/redox-rpi/redox-rpi/issues/433), [#435](https://github.com/redox-rpi/redox-rpi/issues/435), [#439](https://github.com/redox-rpi/redox-rpi/issues/439), [#450](https://github.com/redox-rpi/redox-rpi/issues/450), [#566](https://github.com/redox-rpi/redox-rpi/issues/566), [#577](https://github.com/redox-rpi/redox-rpi/issues/577), [#579](https://github.com/redox-rpi/redox-rpi/issues/579), [#601](https://github.com/redox-rpi/redox-rpi/issues/601), [#610](https://github.com/redox-rpi/redox-rpi/issues/610), [#615](https://github.com/redox-rpi/redox-rpi/issues/615), [#619](https://github.com/redox-rpi/redox-rpi/issues/619), [#624](https://github.com/redox-rpi/redox-rpi/issues/624) and 25 more"
   },
   {
    "key": "stale_in_progress",
@@ -850,7 +868,7 @@
   {
    "key": "pr_lead_time",
    "name": "PR lead time (median / p90)",
-   "value": "15.1 h / 120.7 h over 317 PRs",
+   "value": "16.5 h / 120.7 h over 315 PRs",
    "ok": true,
    "details": ""
   },
@@ -864,16 +882,16 @@
   {
    "key": "code_prs_without_pi_test",
    "name": "Code PRs without a Pi test named (P2)",
-   "value": "41",
+   "value": "44",
    "ok": false,
-   "details": "[#124](https://github.com/redox-rpi/redox-rpi/pull/124), [#192](https://github.com/redox-rpi/redox-rpi/pull/192), [#166](https://github.com/redox-rpi/redox-rpi/pull/166), [#195](https://github.com/redox-rpi/redox-rpi/pull/195), [#161](https://github.com/redox-rpi/redox-rpi/pull/161), [#417](https://github.com/redox-rpi/redox-rpi/pull/417), [#402](https://github.com/redox-rpi/redox-rpi/pull/402), [#437](https://github.com/redox-rpi/redox-rpi/pull/437), [#164](https://github.com/redox-rpi/redox-rpi/pull/164), [#457](https://github.com/redox-rpi/redox-rpi/pull/457), [#559](https://github.com/redox-rpi/redox-rpi/pull/559), [#590](https://github.com/redox-rpi/redox-rpi/pull/590) and 29 more"
+   "details": "[#124](https://github.com/redox-rpi/redox-rpi/pull/124), [#192](https://github.com/redox-rpi/redox-rpi/pull/192), [#166](https://github.com/redox-rpi/redox-rpi/pull/166), [#195](https://github.com/redox-rpi/redox-rpi/pull/195), [#161](https://github.com/redox-rpi/redox-rpi/pull/161), [#417](https://github.com/redox-rpi/redox-rpi/pull/417), [#402](https://github.com/redox-rpi/redox-rpi/pull/402), [#437](https://github.com/redox-rpi/redox-rpi/pull/437), [#164](https://github.com/redox-rpi/redox-rpi/pull/164), [#457](https://github.com/redox-rpi/redox-rpi/pull/457), [#559](https://github.com/redox-rpi/redox-rpi/pull/559), [#590](https://github.com/redox-rpi/redox-rpi/pull/590) and 32 more"
   },
   {
    "key": "stale_ci_merges",
    "name": "Stale-CI merges (P3)",
-   "value": "127",
+   "value": "126",
    "ok": false,
-   "details": "last commit older than an earlier merge in the same patch directory: [#59](https://github.com/redox-rpi/redox-rpi/pull/59), [#87](https://github.com/redox-rpi/redox-rpi/pull/87), [#122](https://github.com/redox-rpi/redox-rpi/pull/122), [#68](https://github.com/redox-rpi/redox-rpi/pull/68), [#61](https://github.com/redox-rpi/redox-rpi/pull/61), [#62](https://github.com/redox-rpi/redox-rpi/pull/62), [#66](https://github.com/redox-rpi/redox-rpi/pull/66), [#69](https://github.com/redox-rpi/redox-rpi/pull/69) and 119 more"
+   "details": "last commit older than an earlier merge in the same patch directory: [#62](https://github.com/redox-rpi/redox-rpi/pull/62), [#66](https://github.com/redox-rpi/redox-rpi/pull/66), [#69](https://github.com/redox-rpi/redox-rpi/pull/69), [#165](https://github.com/redox-rpi/redox-rpi/pull/165), [#125](https://github.com/redox-rpi/redox-rpi/pull/125), [#124](https://github.com/redox-rpi/redox-rpi/pull/124), [#98](https://github.com/redox-rpi/redox-rpi/pull/98), [#147](https://github.com/redox-rpi/redox-rpi/pull/147) and 118 more"
   },
   {
    "key": "direct_patch_commits",
@@ -899,21 +917,21 @@
   {
    "key": "pi_pass_rate",
    "name": "Pi pass rate",
-   "value": "66 % (354 pass, 71 fail, 115 other)",
+   "value": "65 % (321 pass, 71 fail, 101 other)",
    "ok": true,
    "details": "\"other\": partly, finding, diagnosis"
   },
   {
    "key": "flaky_rate",
    "name": "Flaky rate",
-   "value": "6 % (33 of 540 rows)",
+   "value": "6 % (32 of 493 rows)",
    "ok": true,
    "details": "rows that name a tracked bug"
   },
   {
    "key": "patches_with_issue",
    "name": "Patches with an issue (P8)",
-   "value": "44 % (63 of 144)",
+   "value": "45 % (67 of 149)",
    "ok": true,
    "details": ""
   },
@@ -934,7 +952,7 @@
   {
    "key": "pi_rows_per_topic",
    "name": "Pi rows per topic",
-   "value": "network 60, graphics 51, usb 47, boot 38, stability 36, ci 23, audio 21, relibc 21, boards 17, firmware 16, quality 9, sdcard 7, tcc 6, zero2w 4, smarthome 3, verification 3, assistant 2, time 2",
+   "value": "network 59, graphics 51, usb 47, boot 38, stability 36, ci 23, audio 21, relibc 21, boards 17, firmware 16, quality 9, sdcard 7, tcc 6, zero2w 4, smarthome 3, verification 3, assistant 2, time 2",
    "ok": true,
    "details": "rows naming an issue of the topic (heuristic); no rows: gpio, process"
   },
@@ -955,28 +973,28 @@
   {
    "key": "boot_time",
    "name": "Boot time, power-on to `redox login:` (firmware, per board)",
-   "value": "3B+: 11.3 s, Zero 2 W: 21.4 s",
-   "ok": true,
-   "details": "3B+: Test 473 (2026-11-17, SD at 50 MHz (PR #45)), before 13.2 s, best 11.3 s; Zero 2 W: Test 505 (2026-11-18, card, SD at 50 MHz (initramfs 22.6 MB/s)), before 31.8 s, best 21.4 s; goal: down ([rof #44](https://github.com/redox-rpi/rpi-open-firmware/issues/44), [how measured](https://github.com/redox-rpi/rpi-open-firmware/blob/redox-rpi/docs/boot-time.md))"
+   "value": "3B+: 13 s, Zero 2 W: 21.4 s",
+   "ok": false,
+   "details": "3B+: Test 577 (2026-11-22, release card v0.1.0-rc3 (minimal Redox, quiet boot)), before 11.3 s, best 11.3 s; Zero 2 W: Test 505 (2026-11-18, card, SD at 50 MHz (initramfs 22.6 MB/s)), before 31.8 s, best 21.4 s; **rising:** 3B+; goal: down ([rof #44](https://github.com/redox-rpi/rpi-open-firmware/issues/44), [how measured](https://github.com/redox-rpi/rpi-open-firmware/blob/redox-rpi/docs/boot-time.md))"
   },
   {
    "key": "panic_static",
    "name": "Panic paths in the kernel (aarch64 and generic)",
    "value": "unimplemented! 1, expect(\"TODO 4, panic! 30, unreachable! 16, unwrap 122, expect 112",
    "ok": true,
-   "details": "lines our kernel patches add: expect 3; lines our base patches add: panic! 1, unreachable! 5, unwrap 57, expect 74; check: todo!, unimplemented! or TODO expects rise, or a panic path in our kernel patches"
+   "details": "lines our kernel patches add: expect 3; lines our base patches add: panic! 1, unreachable! 5, unwrap 57, expect 75; check: todo!, unimplemented! or TODO expects rise, or a panic path in our kernel patches"
   },
   {
    "key": "panic_runtime",
    "name": "Kernel panics in the serial logs",
    "value": "2",
    "ok": false,
-   "details": "zero2w 2026-11-24: 2 (v0.6.0-dev-135-g0897391f+x6a9f); since 2026-10-31, logs read: 3b+ 16, pi400 16, zero2w 7; check: any panic, each needs an issue"
+   "details": "zero2w 2026-11-24: 2 (v0.6.0-dev-135-g0897391f+x6a9f); since 2026-11-01, logs read: 3b+ 16, pi400 16, zero2w 8; check: any panic, each needs an issue"
   },
   {
    "key": "code_lines",
    "name": "Code lines (no blank or comment lines)",
-   "value": "scripts: 10064; tools: 13583",
+   "value": "scripts: 10081; tools: 13583",
    "ok": true,
    "details": "growth shows here; [rules](https://github.com/redox-rpi/redox-rpi/blob/main/docs/process/coding-standards.md#code-rules)"
   },
