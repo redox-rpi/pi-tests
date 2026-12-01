@@ -1,0 +1,72 @@
+staged build_id = "v0.8.0-dev-44-ga436424c+x230e" 12:09:51
+found after 24 s
+up 12:10:32
+found after 0 s
+banner: redox-rpi v0.8.0-dev-44-ga436424c+x230e (netboot, 2026-11-30T21:27:30Z) 12:10:42
+1 free: Mem:        769940    142324    627616 12:10:49
+1 config: /etc/ssh/sshd_config:#ClientAliveInterval 0 /etc/ssh/sshd_config:#ClientAliveCountMax 3 /etc/ssh/sshd_config:#MaxStartups 10:30:100  12:10:49
+key login: key-ok  12:10:50
+== round N=2 12:10:50
+  ok 2/2 in 2 s
+  probe: alive
+== round N=4 12:10:58
+  conn 4: rc=255 
+  ok 3/4 in 1 s
+  probe: alive
+== round N=10 12:11:05
+  conn 1: rc=255 
+  conn 2: rc=255 
+  conn 3: rc=255 
+  conn 5: rc=255 
+  conn 6: rc=255 ssh: connect to host <lan-ip> port 22: Connection refused 
+  conn 8: rc=255 
+  conn 9: rc=255 
+  ok 3/10 in 1 s
+  probe: alive
+2 serial: OOM 0 panic 0; free Mem:        769940    160160    609780 12:11:13
+3 idle 1: Mem:        769940    180216    589724 12:11:21
+3 idle 2: Mem:        769940    200244    569696 12:11:28
+3 idle 3: Mem:        769940    220276    549664 12:11:35
+3 idle 4: Mem:        769940    240296    529644 12:11:42
+3 idle 5: Mem:        769940    260456    509484 12:11:49
+3 idle 6: Mem:        769940    280624    489316 12:11:56
+3 idle 7: Mem:        769940    300796    469144 12:12:03
+3 idle 8: Mem:        769940    320936    449004 12:12:10
+3 idle 9: Mem:        769940    341100    428840 12:12:17
+3 idle 10: Mem:        769940    361256    408684 12:12:25
+3 idle 11: Mem:        769940    381416    388524 12:12:32
+3 idle 12: Mem:        769940    401568    368372 12:12:39
+3 idle 13: Mem:        769940    421728    348212 12:12:46
+3 idle 14: Mem:        769940    441892    328048 12:12:53
+3 idle 15: Mem:        769940    462064    307876 12:13:00
+3 opened 15 idle sessions 12:13:00
+== round N=2 12:13:02
+  ok 2/2 in 1 s
+  probe: alive
+== round N=4 12:13:09
+  conn 1: rc=255 
+  ok 3/4 in 2 s
+  probe: alive
+3 serial: OOM 0 panic 0 12:13:22
+3 after closing idle sessions, 1 min: Mem:        769940    162908    607032 12:14:23
+4 before: 3 sshd-session 12:14:39
+4 client stopped (pid 1794450) 12:14:39
+4 after 5 min: 0 sshd-session 12:19:41
+4 client killed 12:19:41
+5 start free: Mem:        769940    159392    610548, procs 59 12:19:42
+5 t=600s exit-login rc=0 ping samples 20 12:29:43
+5 t=1201s exit-login rc=0 ping samples 40 12:39:45
+5 t=1803s exit-login rc=0 ping samples 60 12:49:46
+5 t=2404s exit-login rc=0 ping samples 80 12:59:47
+5 t=3006s exit-login rc=0 ping samples 99 13:09:49
+5 t=3607s exit-login rc=0 ping samples 119 13:19:50
+5 t=4208s exit-login rc=0 ping samples 139 13:29:51
+5 t=4810s exit-login rc=0 ping samples 159 13:39:53
+5 t=5411s exit-login rc=0 ping samples 178 13:49:54
+5 t=6012s exit-login rc=0 ping samples 198 13:59:55
+5 t=6614s exit-login rc=0 ping samples 218 14:09:57
+5 t=7215s exit-login rc=0 ping samples 238 14:19:58
+6 end free: Mem:        769940    176868    593072, procs 56 14:20:05
+5 serial: OOM 0 panic 0 samples 238 14:20:05
+found after 22 s
+stable up build_id = "v0.8.0-dev-39-g504c3d31+x3e25" 14:20:44
