@@ -1,0 +1,351 @@
+   12.79  arm: clock 1000 MHz set (ndiv 52 frac 15555 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 00021034 FRAC 00015555 ARM 00000001, now 999999 kHz
+   14.90  arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+   18.67  arm: clock 1000 MHz set (ndiv 52 frac 15555 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 00021034 FRAC 00015555 ARM 00000001, now 999999 kHz
+   20.78  arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+   32.87  arm: clock 1000 MHz set (ndiv 52 frac 15555 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 00021034 FRAC 00015555 ARM 00000001, now 999999 kHz
+   34.98  arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+   62.87  arm: clock 1000 MHz set (ndiv 52 frac 15555 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 00021034 FRAC 00015555 ARM 00000001, now 999999 kHz
+  121.78  
+  121.78  redox-rpi bootcode v0.1.0-rc3-d391b09 (release, boots from the SD card, boot screen on HDMI)
+  121.78  VPU cpuid 0x4000140
+  121.83  from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 2747326 us
+  121.83  [sdram] SD_CS 0x794200 at start
+  121.83  [sdram] controller up, SD_CS 0x218E42
+  121.83  [sdram] cpuid 0x4000140, DQ slew 2
+  121.83  [sdram] Elpida 512 MB LPDDR2 (MR5 0x3, MR8 0x18)
+  121.83  [sdram] DDR PLL locked, 398400 kHz
+  121.83  [sdram] addressing: bank 2 row 2 col 2, SB 0xDA
+  121.83  [sdram] self test passed, 512 MB, 16 regions, 14044 us
+  121.83  [sdram] memory split: ARM 0-1E000000, VideoCore 1E000000-20000000
+  121.88  SDRAM ready after 44285 us
+  121.88  sd: N/A  , 30475 MB, SDHC, 4-bit bus, 50000 kHz
+  121.88  boot64: Zero 2 W, ARM clock at most 1000 MHz
+  121.88  fat: partition type 0C at sector 2048, FAT32, 2 sectors per cluster
+  121.88  boot64: config.txt: kernel kernel8.img, initramfs initramfs, armstub built-in, device_tree default, 2 overlays
+  121.88  boot64: boot screen title from config.txt
+  121.88  boot64: built-in armstub8, 3076 bytes at ARM 00000000
+  122.53  boot64: kernel8.img 1957888 bytes at ARM 00080000, crc32 F3DACE3E
+  122.53  boot64: board revision 902120
+  122.53  boot64: redox-zero2w.dtb has its overlays already, config.txt's dtoverlay lines not applied
+  122.53  boot64: redox-zero2w.dtb 34883 bytes at ARM 02000000
+  122.53  boot64: bootargs from cmdline.txt, 21 bytes
+  122.58  boot64: initramfs 0%, 1 of 48 MB
+  123.04  boot64: initramfs 20%, 10 of 48 MB
+  123.54  boot64: initramfs 40%, 20 of 48 MB
+  124.04  boot64: initramfs 60%, 30 of 48 MB
+  124.55  boot64: initramfs 80%, 40 of 48 MB
+  124.95  boot64: initramfs 100%, 48 of 48 MB
+  125.00  boot64: initramfs 51363840 bytes at ARM 02100000 in 2422 ms (21207 KB/s)
+  125.00  boot64: the armstub answers PSCI, /psci added (method smc)
+  125.00  boot64: devicetree 33968 bytes at ARM 02000000, memory 0-1E000000
+  125.00  ok boot64, the serial line is the ARM's now
+  125.20  power: USB on, PM_IMAGE 0003107F PM_USB 00000001
+  125.20  mbox: serving, revision 00902120 serial 23AEBCAD, ARM 469599000 Hz, core 249999000 Hz, EMMC 199999000 Hz, UART 3000000 Hz, PM_USB 00000001 PM_IMAGE 0003107F
+  125.25  ok arm aarch64, ARM_ID 364D5241, C0 0000F253, PM_PROC 0000107F, entry ARM 0 = bus C0000000
+  125.25  rpi-boot-stub: devicetree at 0x2000000
+  125.25  rpi-boot-stub: devicetree 33968 bytes, copied from 0x2000000 to 0x238000 (33968 bytes for the kernel)
+  125.25  rpi-boot-stub: initramfs 0x2100000..0x51fc000, 50160 KiB
+  125.25  rpi-boot-stub: USB power on (was Some(1))
+  125.35  bootscreen: handed over to the ARM's framebuffer 3476 ms after it came up; HDMI start 1298 us, drawing 52218 us, copy 83168 us, clear by VPU, DMA left samples (800)
+  125.35  rpi-boot-stub: framebuffer 1280x720 stride 1280 at 0x1e400000
+  125.35  rpi-boot-stub: from the command line: quiet, QUIET=1
+  125.35  rpi-boot-stub: from the command line: RPI_FB=1280x720
+  125.41  rpi-boot-stub: area 0x25e000..0x2000000 free
+  125.41  rpi-boot-stub: area 0x2009000..0x2100000 free
+  125.41  rpi-boot-stub: area 0x51fc000..0x1e000000 free
+  125.41  rpi-boot-stub: area 0x31fc000..0x51fc000 reserved
+  125.41  rpi-boot-stub: live disk 0x31fc000, 32 MiB
+  125.41  rpi-boot-stub: starting the kernel at 0xffffff00000ae698
+  125.41  kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+  125.46  kernel::arch::aarch64::start:INFO -- Redox OS starting...
+  125.46  kernel::startup:DEBUG -- Kernel: 87000:1F8A20
+  125.46  kernel::startup:DEBUG -- Env: 207000:20718C
+  125.46  kernel::startup:DEBUG -- HWDESC: 238000:2404B0
+  125.46  kernel::startup:DEBUG -- Areas: 217060:2170C0
+  125.46  kernel::startup:DEBUG -- Bootstrap: 2100000:31FC000
+  125.46  kernel::startup::memory:DEBUG -- Registering Free memory 25E000 size 1DA2000
+  125.46  kernel::startup::memory:DEBUG -- Registering Free memory 2009000 size F7000
+  125.46  kernel::startup::memory:DEBUG -- Registering Free memory 51FC000 size 18E04000
+  125.51  kernel::startup::memory:DEBUG -- Registering Reserved memory 31FC000 size 2000000
+  125.51  kernel::startup::memory:DEBUG -- Registering Reserved memory 0 size 1000
+  125.51  kernel::dtb:DEBUG -- dynamic reserved-memory node linux,cma; ignoring it until allocation is supported
+  125.51  kernel::dtb:DEBUG -- dev mem 0x7e000000 0x3f000000 0x01000000
+  125.51  kernel::dtb:DEBUG -- dev mem 0x40000000 0x40000000 0x00001000
+  125.51  kernel::dtb:DEBUG -- soc device timer@7e003000 0x7e003000 -> 0x3f003000 len 0x00001000
+  125.51  kernel::startup::memory:DEBUG -- Registering Device memory 3F003000 size 1000
+  125.56  kernel::dtb:DEBUG -- soc device txp@7e004000 0x7e004000 -> 0x3f004000 len 0x00000020
+  125.56  kernel::startup::memory:DEBUG -- Registering Device memory 3F004000 size 20
+  125.56  kernel::dtb:DEBUG -- soc device cprman@7e101000 0x7e101000 -> 0x3f101000 len 0x00002000
+  125.56  kernel::startup::memory:DEBUG -- Registering Device memory 3F101000 size 2000
+  125.56  kernel::dtb:DEBUG -- soc device mailbox@7e00b880 0x7e00b880 -> 0x3f00b880 len 0x00000040
+  125.56  kernel::startup::memory:DEBUG -- Registering Device memory 3F00B880 size 40
+  125.56  kernel::dtb:DEBUG -- soc device gpio@7e200000 0x7e200000 -> 0x3f200000 len 0x000000b4
+  125.56  kernel::startup::memory:DEBUG -- Registering Device memory 3F200000 size B4
+  125.61  kernel::dtb:DEBUG -- soc device serial@7e201000 0x7e201000 -> 0x3f201000 len 0x00000200
+  125.61  kernel::startup::memory:DEBUG -- Registering Device memory 3F201000 size 200
+  125.61  kernel::dtb:DEBUG -- soc device mmc@7e202000 0x7e202000 -> 0x3f202000 len 0x00000100
+  125.61  kernel::startup::memory:DEBUG -- Registering Device memory 3F202000 size 100
+  125.61  kernel::dtb:DEBUG -- soc device i2s@7e203000 0x7e203000 -> 0x3f203000 len 0x00000024
+  125.61  kernel::startup::memory:DEBUG -- Registering Device memory 3F203000 size 24
+  125.61  kernel::dtb:DEBUG -- soc device spi@7e204000 0x7e204000 -> 0x3f204000 len 0x00000200
+  125.66  kernel::startup::memory:DEBUG -- Registering Device memory 3F204000 size 200
+  125.66  kernel::dtb:DEBUG -- soc device i2c@7e205000 0x7e205000 -> 0x3f205000 len 0x00000200
+  125.66  kernel::startup::memory:DEBUG -- Registering Device memory 3F205000 size 200
+  125.66  kernel::dtb:DEBUG -- soc device dpi@7e208000 0x7e208000 -> 0x3f208000 len 0x0000008c
+  125.66  kernel::startup::memory:DEBUG -- Registering Device memory 3F208000 size 8C
+  125.66  kernel::dtb:DEBUG -- soc device dsi@7e209000 0x7e209000 -> 0x3f209000 len 0x00000078
+  125.66  kernel::startup::memory:DEBUG -- Registering Device memory 3F209000 size 78
+  125.71  kernel::dtb:DEBUG -- soc device aux@7e215000 0x7e215000 -> 0x3f215000 len 0x00000008
+  125.71  kernel::startup::memory:DEBUG -- Registering Device memory 3F215000 size 8
+  125.71  kernel::dtb:DEBUG -- soc device serial@7e215040 0x7e215040 -> 0x3f215040 len 0x00000040
+  125.71  kernel::startup::memory:DEBUG -- Registering Device memory 3F215040 size 40
+  125.71  kernel::dtb:DEBUG -- soc device spi@7e215080 0x7e215080 -> 0x3f215080 len 0x00000040
+  125.71  kernel::startup::memory:DEBUG -- Registering Device memory 3F215080 size 40
+  125.71  kernel::dtb:DEBUG -- soc device spi@7e2150c0 0x7e2150c0 -> 0x3f2150c0 len 0x00000040
+  125.76  kernel::startup::memory:DEBUG -- Registering Device memory 3F2150C0 size 40
+  125.76  kernel::dtb:DEBUG -- soc device pwm@7e20c000 0x7e20c000 -> 0x3f20c000 len 0x00000028
+  125.76  kernel::startup::memory:DEBUG -- Registering Device memory 3F20C000 size 28
+  125.76  kernel::dtb:DEBUG -- soc device mmc@7e300000 0x7e300000 -> 0x3f300000 len 0x00000100
+  125.76  kernel::startup::memory:DEBUG -- Registering Device memory 3F300000 size 100
+  125.76  kernel::dtb:DEBUG -- soc device hvs@7e400000 0x7e400000 -> 0x3f400000 len 0x00006000
+  125.76  kernel::startup::memory:DEBUG -- Registering Device memory 3F400000 size 6000
+  125.81  kernel::dtb:DEBUG -- soc device dsi@7e700000 0x7e700000 -> 0x3f700000 len 0x0000008c
+  125.81  kernel::startup::memory:DEBUG -- Registering Device memory 3F700000 size 8C
+  125.81  kernel::dtb:DEBUG -- soc device csi@7e800000 0x7e800000 -> 0x3f800000 len 0x00000800
+  125.81  kernel::startup::memory:DEBUG -- Registering Device memory 3F800000 size 800
+  125.81  kernel::dtb:DEBUG -- soc device csi@7e800000 0x7e802000 -> 0x3f802000 len 0x00000004
+  125.81  kernel::startup::memory:DEBUG -- Registering Device memory 3F802000 size 4
+  125.81  kernel::dtb:DEBUG -- soc device csi@7e801000 0x7e801000 -> 0x3f801000 len 0x00000800
+  125.81  kernel::startup::memory:DEBUG -- Registering Device memory 3F801000 size 800
+  125.86  kernel::dtb:DEBUG -- soc device csi@7e801000 0x7e802004 -> 0x3f802004 len 0x00000004
+  125.86  kernel::startup::memory:DEBUG -- Registering Device memory 3F802004 size 4
+  125.86  kernel::dtb:DEBUG -- soc device i2c@7e804000 0x7e804000 -> 0x3f804000 len 0x00001000
+  125.86  kernel::startup::memory:DEBUG -- Registering Device memory 3F804000 size 1000
+  125.86  kernel::dtb:DEBUG -- soc device usb@7e980000 0x7e980000 -> 0x3f980000 len 0x00010000
+  125.86  kernel::startup::memory:DEBUG -- Registering Device memory 3F980000 size 10000
+  125.91  kernel::dtb:DEBUG -- soc device usb@7e980000 0x7e006000 -> 0x3f006000 len 0x00001000
+  125.91  kernel::startup::memory:DEBUG -- Registering Device memory 3F006000 size 1000
+  125.91  kernel::dtb:DEBUG -- soc device dma-controller@7e007000 0x7e007000 -> 0x3f007000 len 0x00000f00
+  125.91  kernel::startup::memory:DEBUG -- Registering Device memory 3F007000 size F00
+  125.91  kernel::dtb:DEBUG -- soc device interrupt-controller@7e00b200 0x7e00b200 -> 0x3f00b200 len 0x00000200
+  125.91  kernel::startup::memory:DEBUG -- Registering Device memory 3F00B200 size 200
+  125.91  kernel::dtb:DEBUG -- soc device watchdog@7e100000 0x7e100000 -> 0x3f100000 len 0x00000114
+  125.91  kernel::startup::memory:DEBUG -- Registering Device memory 3F100000 size 114
+  125.96  kernel::dtb:DEBUG -- soc device watchdog@7e100000 0x7e00a000 -> 0x3f00a000 len 0x00000024
+  125.96  kernel::startup::memory:DEBUG -- Registering Device memory 3F00A000 size 24
+  125.96  kernel::dtb:DEBUG -- soc device rng@7e104000 0x7e104000 -> 0x3f104000 len 0x00000010
+  125.96  kernel::startup::memory:DEBUG -- Registering Device memory 3F104000 size 10
+  125.96  kernel::dtb:DEBUG -- soc device pixelvalve@7e206000 0x7e206000 -> 0x3f206000 len 0x00000100
+  125.96  kernel::startup::memory:DEBUG -- Registering Device memory 3F206000 size 100
+  126.01  kernel::dtb:DEBUG -- soc device pixelvalve@7e207000 0x7e207000 -> 0x3f207000 len 0x00000100
+  126.01  kernel::startup::memory:DEBUG -- Registering Device memory 3F207000 size 100
+  126.01  kernel::dtb:DEBUG -- soc device thermal@7e212000 0x7e212000 -> 0x3f212000 len 0x00000008
+  126.01  kernel::startup::memory:DEBUG -- Registering Device memory 3F212000 size 8
+  126.01  kernel::dtb:DEBUG -- soc device i2c@7e805000 0x7e805000 -> 0x3f805000 len 0x00001000
+  126.01  kernel::startup::memory:DEBUG -- Registering Device memory 3F805000 size 1000
+  126.01  kernel::dtb:DEBUG -- soc device vec@7e806000 0x7e806000 -> 0x3f806000 len 0x00001000
+  126.06  kernel::startup::memory:DEBUG -- Registering Device memory 3F806000 size 1000
+  126.06  kernel::dtb:DEBUG -- soc device pixelvalve@7e807000 0x7e807000 -> 0x3f807000 len 0x00000100
+  126.06  kernel::startup::memory:DEBUG -- Registering Device memory 3F807000 size 100
+  126.06  kernel::dtb:DEBUG -- soc device hdmi@7e902000 0x7e902000 -> 0x3f902000 len 0x00000600
+  126.06  kernel::startup::memory:DEBUG -- Registering Device memory 3F902000 size 600
+  126.06  kernel::dtb:DEBUG -- soc device hdmi@7e902000 0x7e808000 -> 0x3f808000 len 0x00000100
+  126.06  kernel::startup::memory:DEBUG -- Registering Device memory 3F808000 size 100
+  126.11  kernel::dtb:DEBUG -- soc device v3d@7ec00000 0x7ec00000 -> 0x3fc00000 len 0x00001000
+  126.11  kernel::startup::memory:DEBUG -- Registering Device memory 3FC00000 size 1000
+  126.11  kernel::dtb:DEBUG -- soc device interrupt-controller@40000000 0x40000000 -> 0x40000000 len 0x00000100
+  126.11  kernel::startup::memory:DEBUG -- Registering Device memory 40000000 size 100
+  126.11  kernel::dtb:DEBUG -- soc device mmcnr@7e300000 0x7e300000 -> 0x3f300000 len 0x00000100
+  126.11  kernel::startup::memory:DEBUG -- Registering Device memory 3F300000 size 100
+  126.11  kernel::dtb:DEBUG -- soc device firmwarekms@7e600000 0x7e600000 -> 0x3f600000 len 0x00000100
+  126.16  kernel::startup::memory:DEBUG -- Registering Device memory 3F600000 size 100
+  126.16  kernel::dtb:DEBUG -- soc device smi@7e600000 0x7e600000 -> 0x3f600000 len 0x00000100
+  126.16  kernel::startup::memory:DEBUG -- Registering Device memory 3F600000 size 100
+  126.16  kernel::dtb:DEBUG -- soc device axiperf 0x7e009800 -> 0x3f009800 len 0x00000100
+  126.16  kernel::startup::memory:DEBUG -- Registering Device memory 3F009800 size 100
+  126.16  kernel::dtb:DEBUG -- soc device axiperf 0x7ee08000 -> 0x3fe08000 len 0x00000100
+  126.16  kernel::startup::memory:DEBUG -- Registering Device memory 3FE08000 size 100
+  126.21  kernel::dtb:DEBUG -- soc device mailbox@7e00b840 0x7e00b840 -> 0x3f00b840 len 0x0000003c
+  126.21  kernel::startup::memory:DEBUG -- Registering Device memory 3F00B840 size 3C
+  126.21  kernel::dtb:DEBUG -- soc device gpiomem 0x7e200000 -> 0x3f200000 len 0x00001000
+  126.21  kernel::startup::memory:DEBUG -- Registering Device memory 3F200000 size 1000
+  126.21  kernel::dtb:DEBUG -- diagnostic UART 0x3f201000 size 0x00000200
+  126.21  kernel::startup::memory:DEBUG -- Registering Device memory 3F201000 size 200
+  126.21  kernel::startup::memory:DEBUG -- Registering Kernel memory 87000 size 171A20
+  126.21  kernel::startup::memory:DEBUG -- Registering IdentityMap memory 207000 size 18C
+  126.26  kernel::startup::memory:DEBUG -- Registering IdentityMap memory 238000 size 84B0
+  126.26  kernel::startup::memory:DEBUG -- Registering IdentityMap memory 2100000 size 10FC000
+  126.26  kernel::startup::memory:DEBUG -- Registering IdentityMap memory 218000 size 20000
+  126.26  kernel::startup::memory:DEBUG -- 25E000:2000000
+  126.26  kernel::startup::memory:DEBUG -- 2009000:2100000
+  126.26  kernel::startup::memory:DEBUG -- 51FC000:1E000000
+  126.26  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x25e000], size: 1DA2000 }
+  126.31  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x2009000], size: F7000 }
+  126.31  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x51fc000], size: 18E04000 }
+  126.31  kernel::startup::memory:INFO -- Memory: 429 MB
+  126.31  kernel::startup::memory:INFO -- Highest huge page level: 0
+  126.31  kernel::startup::memory:DEBUG -- Contiguously mapping 0x25e000 => 0xffff80000025e000, 7586 pages, level 0
+  126.31  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x25e000 remaining 7586
+  126.31  kernel::startup::memory:DEBUG -- Contiguously mapping 0x2009000 => 0xffff800002009000, 247 pages, level 0
+  126.36  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x2009000 remaining 247
+  126.36  kernel::startup::memory:DEBUG -- Contiguously mapping 0x51fc000 => 0xffff8000051fc000, 101892 pages, level 0
+  126.36  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x51fc000 remaining 101892
+  126.41  kernel::startup::memory:DEBUG -- MAPPING STACK, BASE 218000 SIZE 20000
+  126.41  kernel::startup::memory:DEBUG -- Contiguously mapping 0x218000 => 0xffff800000218000, 32 pages, level 0
+  126.41  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x218000 remaining 32
+  126.41  kernel::startup::memory:DEBUG -- Table: 25E000
+  126.41  kernel::startup::memory:DEBUG -- 256: 25F403
+  126.41  kernel::startup::memory:DEBUG -- 510: 339403
+  126.41  kernel::startup::memory:INFO -- Permanently used: 964 KB
+  126.41  kernel::acpi:ERROR -- NO RSDP FOUND
+  126.41  kernel::memory:DEBUG -- Initial freelist consistent
+  126.46  kernel::arch::aarch64::device:INFO -- PSCI INIT
+  126.46  kernel::arch::aarch64::device::psci:INFO -- PSCI 1.0 using smc conduit from device tree
+  126.46  kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+  126.46  kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+  126.46  kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+  126.46  kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #0: MPIDR=0x0 boot=true enable-method=spin-table
+  126.52  kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #1: MPIDR=0x1 boot=false enable-method=spin-table
+  126.52  kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #2: MPIDR=0x2 boot=false enable-method=spin-table
+  126.52  kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #3: MPIDR=0x3 boot=false enable-method=spin-table
+  126.52  kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+  126.57  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x530a000, idmap=0x530b000
+  126.57  kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #1: MPIDR=0x1 stack_phys=0x5310000..0x5320000 percpu_phys=0x530f000 args_phys=0x5320000
+  126.57  kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #2: MPIDR=0x2 stack_phys=0x5330000..0x5340000 percpu_phys=0x5321000 args_phys=0x5322000
+  126.57  kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #3: MPIDR=0x3 stack_phys=0x5340000..0x5350000 percpu_phys=0x5323000 args_phys=0x5324000
+  126.62  kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+  126.62  kernel::dtb:DEBUG -- root parent = 0x00000001
+  126.62  kernel::dtb:DEBUG -- gpio@7e200000, compatible = brcm,bcm2835-gpio, #interrupt-cells = 0x00000002, phandle = 0x00000007
+  126.62  kernel::dtb:DEBUG -- interrupt-parent = 0x00000001
+  126.62  kernel::dtb:DEBUG -- interrupts begin:
+  126.62  kernel::dtb:DEBUG -- 0x00000002,
+  126.62  kernel::dtb:DEBUG -- 0x00000011,
+  126.62  kernel::dtb:DEBUG -- 0x00000002,
+  126.62  kernel::dtb:DEBUG -- 0x00000012,
+  126.62  kernel::dtb:DEBUG -- interrupts end
+  126.67  kernel::dtb:DEBUG -- interrupt-controller@7e00b200, compatible = brcm,bcm2836-armctrl-ic, #interrupt-cells = 0x00000002, phandle = 0x00000001
+  126.67  kernel::dtb:DEBUG -- interrupt-parent = 0x00000018
+  126.67  kernel::dtb:DEBUG -- interrupts begin:
+  126.67  kernel::dtb:DEBUG -- 0x00000008,
+  126.67  kernel::dtb:DEBUG -- 0x00000004,
+  126.67  kernel::dtb:DEBUG -- interrupts end
+  126.67  kernel::dtb:DEBUG -- interrupt-controller@40000000, compatible = brcm,bcm2836-l1-intc, #interrupt-cells = 0x00000002, phandle = 0x00000018
+  126.67  kernel::dtb:DEBUG -- interrupts end
+  126.67  kernel::dtb::irqchip:DEBUG -- gpio@7e200000, compatible = brcm,bcm2835-gpio, #interrupt-cells = 0x00000002, phandle = 0x00000007
+  126.72  kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2835-gpio"
+  126.72  kernel::dtb::irqchip:DEBUG -- interrupt-parent = 0x00000001
+  126.72  kernel::dtb::irqchip:DEBUG -- interrupts begin:
+  126.72  kernel::dtb::irqchip:DEBUG -- L2(2, 17),
+  126.72  kernel::dtb::irqchip:DEBUG -- L2(2, 18),
+  126.72  kernel::dtb::irqchip:DEBUG -- interrupts end
+  126.72  kernel::dtb::irqchip:DEBUG -- interrupt-controller@7e00b200, compatible = brcm,bcm2836-armctrl-ic, #interrupt-cells = 0x00000002, phandle = 0x00000001
+  126.72  kernel::dtb::irqchip:DEBUG -- interrupt-parent = 0x00000018
+  126.77  kernel::dtb::irqchip:DEBUG -- interrupts begin:
+  126.77  kernel::dtb::irqchip:DEBUG -- L2(8, 4),
+  126.77  kernel::dtb::irqchip:DEBUG -- interrupts end
+  126.77  kernel::dtb::irqchip:DEBUG -- interrupt-controller@40000000, compatible = brcm,bcm2836-l1-intc, #interrupt-cells = 0x00000002, phandle = 0x00000018
+  126.77  kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- IRQ BCM2836 INIT
+  126.77  kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- routing all irq to core 0
+  126.77  kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- IRQ BCM2836 END
+  126.82  kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+  126.82  kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+  126.82  kernel::arch::aarch64::device::irqchip::irq_bcm2835:DEBUG -- IRQ BCM2835 INIT
+  126.82  kernel::arch::aarch64::device::irqchip::irq_bcm2835:DEBUG -- IRQ BCM2835 END
+  126.82  kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+  126.82  kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+  126.82  kernel::arch::aarch64::device:INFO -- GIT INIT
+  126.87  kernel::arch::aarch64::device::generic_timer:DEBUG -- generic_timer use_virtual_timer = true
+  126.87  kernel::arch::aarch64::device::generic_timer:DEBUG -- architected timer irq = L2(3, 4)
+  126.87  kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+  126.87  kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- bcm2836 enable 3
+  126.87  kernel::arch::aarch64::device:INFO -- SERIAL INIT
+  126.87  kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+  126.87  kernel::arch::aarch64::device:INFO -- RTC INIT
+  126.87  kernel::arch::aarch64::device::rtc:WARN -- No PL031 RTC found
+  126.92  kernel::startup:INFO -- SECONDARY CPU INIT
+  126.92  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+  126.92  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+  126.92  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+  126.92  kernel::startup:DEBUG -- AP #1
+  126.92  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+  126.97  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+  126.97  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+  126.97  kernel::startup:DEBUG -- AP #2
+  126.97  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+  127.02  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+  127.02  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+  127.02  kernel::startup:DEBUG -- AP #3
+  127.02  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+  127.02  kernel::scheme::acpi:WARN -- expected RXSDT_ENUM to be initialized before AcpiScheme, is ACPI available?
+  127.02  kernel::startup:DEBUG -- BSP: 4 CPUs
+  127.07  kernel::startup:DEBUG -- Env: Ok("DTB_ADDR=0000000000238000\nDTB_SIZE=00000000000084b0\nDISK_LIVE_ADDR=00000000031fc000\nDISK_LIVE_SIZE=0000000002000000\nREDOXFS_BLOCK=0000000000000000\nREDOXFS_UUID=630d00e7-b0dd-4a11-aa37-60d1bc378609\nFRAMEBUFFER_ADDR=000000001e400000\nFRAMEBUFFER_VIRT=ffff80001e400000\nFRAMEBUFFER_WIDTH=0000000000000500\nFRAMEBUFFER_HEIGHT=00000000000002d0\nFRAMEBUFFER_STRIDE=0000000000000500\nQUIET=1\nRPI_FB=1280x720\n")
+  127.27  kernel::syscall::process:DEBUG -- Bootstrap entry point: 3000
+  127.27  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.32  init: switchroot to /scheme/initfs /scheme/initfs/etc
+  127.32  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.37  randd: Seeding failed, no entropy source.  Random numbers on this platform are NOT SECURE
+  127.37  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.37  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.37  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.42  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.42  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.42  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.42  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.47  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.47  rpi-firmwared: mailbox at 0x3f00b880, revision 0x00902120, model Raspberry Pi Zero 2 W
+  127.47  arm: clock 1000 MHz set (ndiv 52 frac 15555 div 1), CM_LOCK 00001616 -> 00001614, CTRL 00021034 FRAC 00015555 ARM 00000001, now 999999 kHz
+  127.47  rpi-firmwared: ARM clock 469 -> 999 MHz
+  127.52  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.52  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.52  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.52  bcm2835-gpiod: 54 pins at 0x3f200000
+  127.52  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.57  bcm2835-spid: bus 0 at 0x3f204000, 999 kHz (core 249 MHz)
+  127.57  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.57  bcm2835-i2cd: bus 1 at 0x3f804000, 99 kHz (core 249 MHz)
+  127.57  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.57  vesad: 1280x720 stride 1280 at 0x1E400000
+  127.57  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.57  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.62  bcm2835-pwmaudiod: PWM clock does not start (CM_PWMCTL 0x00000016) (QEMU?), playing to the clock
+  127.62  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.67  fbbootlogd: mapped display
+  127.67  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  127.72  dwc2d: controller at 0x3f980000, core id 0x4f54280a
+  127.78  dwc2d: host mode, 8 channels
+  129.79  dwc2d: nothing on the root port
+  130.79  dwc2d: devices ready after 3086 ms
+  130.79  dwc2d: network address <mac>
+  130.79  kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
+  130.79  dwc2d: interrupt /scheme/irq/phandle-1/1,9
+  130.84  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  130.84  bcm2835-sdhostd: controller at 0x3f202000
+  130.89  bcm2835-sdhostd: GPFSEL2 0x00000000 GPFSEL4 0x24000000 GPFSEL5 0x00000924
+  130.89  bcm2835-sdhostd: core clock 249 MHz, up to 249 MHz
+  130.99  bcm2835-sdhostd: SDHC/SDXC card, 30475 MiB, 4-bit bus, high speed, up to 49 MHz
+  130.99  bcm2835-sdhostd: serving /scheme/disk.mmc
+  130.99  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  131.04  1970-01-01T00-00-05.776Z [@hwd:18 INFO] using devicetree backend
+  131.14  bootscreen: Redox step 1, bar 55 %, "drivers", 87286 us
+  131.14  [ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0: No such file or directory
+  131.14  removing handle: id: 3, Some(Disk(0))
+  131.14  [ERROR redoxfs] failed to open filesystem /scheme/disk.mmc/0p0: No such file or directory
+  131.14  removing handle: id: 4, Some(Partition(0, 0))
+  131.19  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  131.19  removing handle: id: 2, Some(List([48, 10]))
+  131.19  removing handle: id: 2, Some(List([48, 10, 48, 112, 48, 10]))
+  131.25  bootscreen: Redox step 2, bar 70 %, "file system", 15349 us
+  131.25  init: switchroot to /usr /etc
+  131.25  init: unit 10_net.target not found
+  131.30  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  131.75  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  131.75  bootscreen: Redox step 3, bar 85 %, "services", 14057 us
+  131.90  bootscreen: Redox step 4, bar 94 %, "network", 14258 us
+  132.05  bootscreen: Redox step 5, last, bar 100 %, "login", 13997 us
+  132.05  bootscreen: Redox's last step, 5 steps, drawing 144947 us
+  132.20  Finished graphical debug
+  132.25  1970-01-01T00-00-06.977Z [@fbcond::text:40 INFO] fbcond: Performing handoff
+  132.35  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+  132.35  Super+F1: boot messages
+  132.35  ⏎
+  132.35  redox login:

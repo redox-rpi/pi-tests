@@ -1,0 +1,13 @@
+rof010 b1 (power-on, growfs): fw 108.99 | stub-kernel 112.62 | kernel 112.67 | switchroot 118.46 | login 119.56 [t0 = first line seen] 16:50:27
+rof010 WARNING: build tag v0.6.0-rc3 not seen 16:50:27
+rof010 b2 (reboot): fw 0.15 | stub-kernel 3.78 | kernel 3.78 | switchroot 9.57 | login 10.68 16:51:03
+rof010 b3 (reboot): fw 0.15 | stub-kernel 3.73 | kernel 3.78 | switchroot 9.48 | login 10.64 16:51:38
+rof010 b4 (reboot): fw 0.15 | stub-kernel 3.78 | kernel 3.78 | switchroot 9.52 | login 10.68 16:52:13
+rof010 waiting for the keyboard 16:52:24
+rof010 b1 panic=0 banner:  redox-rpi bootcode v0.1.0-rc3-d391b09 (release, boots from the SD card, boot screen on HDMI); 16:52:33
+rof010 b2 panic=0 banner:  redox-rpi bootcode v0.1.0-rc3-d391b09 (release, boots from the SD card, boot screen on HDMI); 16:52:33
+rof010 b3 panic=0 banner:  redox-rpi bootcode v0.1.0-rc3-d391b09 (release, boots from the SD card, boot screen on HDMI); 16:52:33
+rof010 b4 panic=0 banner:  redox-rpi bootcode v0.1.0-rc3-d391b09 (release, boots from the SD card, boot screen on HDMI); 16:52:33
+rof010 keyboard seen: dwc2d:     interface 1 alt 0: class 0x03 subclass 0x00 protocol 0x00;dwc2d:       endpoint 0x82: interrupt max packet 5;dwc2d: keyboard at address 2; 16:52:38
+rof010 b5 (reboot, keyboard): fw 0.15 | stub-kernel 3.78 | kernel 3.83 | switchroot 8.06 | login 9.12 |  10.83 dwc2d: hub at address 1: 4 ports, power switching ganged; 11.08 dwc2d: keyboard at address 2; 12.14 dwc2d: devices ready after 1550 ms; 16:53:02
+rof010 b6 (reboot, keyboard): fw 0.15 | stub-kernel 3.78 | kernel 3.83 | switchroot 8.01 | login 9.07 |  10.83 dwc2d: hub at address 1: 4 ports, power switching ganged; 11.03 dwc2d: keyboard at address 2; 12.09 dwc2d: devices ready after 1550 ms; 16:53:36

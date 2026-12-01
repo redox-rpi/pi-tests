@@ -1,0 +1,18 @@
+staged build_id = "v0.7.0-18-g2a79edc9+x9cc2" 16:47:12
+found after 22 s
+up 16:47:50
+banner: redox-rpi v0.7.0-18-g2a79edc9+x9cc2 (netboot, 2026-12-01T16:44:44Z) 16:48:00
+b0: hubs(0424:2514) 2 LAN7800 2 link 1 ready 'devices ready after 1347 ms' recovery 2 kbd 0 panic 0 16:48:00
+pitest rc=0: PASS version: v0.7.0-18-g2a79edc9+x9cc2 PASS manifest: build ID and libc.so hash match P-manifest.toml PASS ps: 53 processes (piped) PASS ps-tty: 53 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 111 lines of this boot: no panic, out of memory or program crash  16:48:42
+b1: login after 44 s, devsh yes 16:49:26
+b1: hubs(0424:2514) 2 LAN7800 2 link 1 ready 'devices ready after 1369 ms' recovery 2 kbd 0 panic 0 16:49:26
+b2: login after 42 s, devsh yes 16:50:08
+b2: hubs(0424:2514) 2 LAN7800 2 link 1 ready 'devices ready after 1369 ms' recovery 2 kbd 0 panic 0 16:50:08
+b3: login after 43 s, devsh yes 16:50:51
+b3: hubs(0424:2514) 2 LAN7800 2 link 1 ready 'devices ready after 1346 ms' recovery 2 kbd 0 panic 0 16:50:51
+b4: login after 42 s, devsh yes 16:51:33
+b4: hubs(0424:2514) 2 LAN7800 2 link 1 ready 'devices ready after 1347 ms' recovery 2 kbd 0 panic 0 16:51:33
+b5: login after 55 s, devsh yes 16:52:28
+b5: hubs(0424:2514) 2 LAN7800 2 link 1 ready 'devices ready after 1368 ms' recovery 2 kbd 0 panic 0 16:52:28
+found after 24 s
+stable up build_id = "v0.8.0-dev-39-g504c3d31+x3e25" 16:53:21
