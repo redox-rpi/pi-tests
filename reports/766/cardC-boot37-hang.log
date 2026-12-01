@@ -1,0 +1,102 @@
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+arm: clock 1000 MHz set (ndiv 52 frac 15555 div 1, PLLB relocked in 43 us), CM_LOCK 00001616 -> 00001616, CTRL 00021034 FRAC 00015555 ARM 00000001, now 999999 kHz
+Welcome to Redox OS!
+ 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# r]0;root: /home/rootroot:~# re]0;root: /home/rootroot:~# reb]0;root: /home/rootroot:~# rebo]0;root: /home/rootroot:~# reboo]0;root: /home/rootroot:~# reboot]0;root: /home/rootroot:~# reboot
+bcm2835-pwmaudiod: stopped, outputs at 0 V
+kreset
+
+
+redox-rpi bootcode 20261201-656580d-e898accc (release, boots from the SD card, boot screen on HDMI)
+VPU cpuid 0x4000140
+from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 178240 us
+[sdram] SD_CS 0x794200 at start
+[sdram] controller up, SD_CS 0x218E42
+[sdram] cpuid 0x4000140, DQ slew 2
+[sdram] Elpida 512 MB LPDDR2 (MR5 0x3, MR8 0x18)
+[sdram] DDR PLL locked, 398400 kHz
+[sdram] addressing: bank 2 row 2 col 2, SB 0xDA
+[sdram] self test passed, 512 MB, 16 regions, 14044 us
+[sdram] memory split: ARM 0-1E000000, VideoCore 1E000000-20000000
+SDRAM ready after 44285 us
+sd: N/A  , 30475 MB, SDHC, 4-bit bus, 50000 kHz
+rng: started, warm-up 262144 words
+boot64: Zero 2 W, ARM clock at most 1000 MHz (diag build: ARM held 500 us after each PLLB change)
+fat: partition type 0C at sector 2048, FAT32, 1 sectors per cluster
+boot64: config.txt: kernel kernel8.img, initramfs initramfs, armstub built-in, device_tree default, 2 overlays
+boot64: boot screen title from config.txt
+boot64: built-in armstub8, 3076 bytes at ARM 00000000
+boot64: kernel8.img 1990656 bytes at ARM 00080000 in 99 ms
+boot64: board revision 902120
+boot64: redox-zero2w.dtb 34883 bytes at ARM 02000000, has its overlays already, config.txt's dtoverlay lines not applied
+boot64: bootargs from cmdline.txt, 102 bytes
+boot64: initramfs 20%, 2 of 9 MB
+boot64: initramfs 40%, 4 of 9 MB
+boot64: initramfs 60%, 6 of 9 MB
+boot64: initramfs 80%, 8 of 9 MB
+boot64: initramfs 100%, 9 of 9 MB
+boot64: initramfs 10297812 bytes at ARM 02100000 in 536 ms (19212 KB/s)
+boot64: the armstub answers PSCI, /psci added (method smc)
+boot64: devicetree 34048 bytes at ARM 02000000, memory 0-1E000000
+ok boot64, the serial line is the ARM's now
+arm: PLLB locked in 65 us
+power: USB on, PM_IMAGE 0003107F PM_USB 00000001
+mbox: serving, revision 00902120 serial 23AEBCAD, ARM 469599000 Hz, core 249999000 Hz, EMMC 199999000 Hz, UART 3000000 Hz, PM_USB 00000001 PM_IMAGE 0003107F
+ok arm aarch64, ARM_ID 364D5241, C0 0000F253, PM_PROC 0000107F, entry ARM 0 = bus C0000000
+rpi-boot-stub: devicetree at 0x2000000
+rpi-boot-stub: devicetree 34048 bytes, copied from 0x2000000 to 0x240000 (34048 bytes for the kernel)
+rpi-boot-stub: initramfs 0x2100000..0x2ad21d4, 10056 KiB
+rpi-boot-stub: USB power on (was Some(1))
+bootscreen: handed over to the ARM's framebuffer 1084 ms after it came up; HDMI start 1299 us, drawing 38238 us, copy 83326 us, clear by VPU, DMA left samples (800)
+rpi-boot-stub: framebuffer 1280x720 stride 1280 at 0x1e400000
+rpi-boot-stub: from the command line: quiet, QUIET=1
+rpi-boot-stub: from the command line: RPI_FB=1280x720
+rpi-boot-stub: from the command line: REDOXFS_UUID=e236026e-f33f-4459-a10c-14195bac3215
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: area 0x266000..0x2000000 free
+rpi-boot-stub: area 0x2009000..0x2100000 free
+rpi-boot-stub: area 0x2ad3000..0x1e000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: starting the kernel at 0xffffff0000051728
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 468 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 1024 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI 1.0 using smc conduit from device tree
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x2be1000, idmap=0x2be2000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0x3f104000 (4 ms)
+rpi-firmwared: mailbox at 0x3f00b880, revision 0x00902120, model Raspberry Pi Zero 2 W
+arm: clock 1000 MHz set (ndiv 52 frac 15555 div 1, PLLB relocked in 50 us), CM_LOCK 00001616 -> 00001616, CTRL 00021034 FRAC 00015555 ARM 00000001, now 999999 kHz
