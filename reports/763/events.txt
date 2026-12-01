@@ -1,0 +1,10 @@
+rof b1 (power-on, growfs): fw 0.20 | stub-kernel 1.41 | pllb 1.00 | kernel 1.46 | growfs 0.00 | switchroot 7.00 | login 16.93 [t0 = first line seen] 15:56:19
+rof b2 (reboot): fw 0.20 | stub-kernel 1.41 | pllb 1.00 | kernel 1.46 | switchroot 2.87 | login 12.95 15:56:57
+rof b3 (reboot): fw 0.16 | stub-kernel 1.37 | pllb 0.96 | kernel 1.42 | switchroot 2.78 | login 12.80 15:57:35
+rof b4 (reboot): login 0.00 16:02:55
+rof b1 panic=0 banner:  redox-rpi bootcode 20261130-33ff59d-e898accc (release, boots from the SD card, boot screen on HDMI); redox-rpi bootcode 20261130-33ff59d-e898accc (release, boots from the SD card, boot screen on HDMI); 16:03:15
+rof b2 panic=0 banner:  redox-rpi bootcode 20261130-33ff59d-e898accc (release, boots from the SD card, boot screen on HDMI); 16:03:15
+rof b3 panic=0 banner:  redox-rpi bootcode 20261130-33ff59d-e898accc (release, boots from the SD card, boot screen on HDMI); 16:03:15
+rof b4 panic=1 banner:  16:03:15
+ b4 redo (reboot): fw 0.20 | stub-kernel 1.41 | pllb 1.00 | kernel 1.46 16:10:42
+ b4 redo panic=0 16:10:42
