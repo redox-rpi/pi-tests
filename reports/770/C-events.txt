@@ -1,0 +1,26 @@
+start 21:13:38
+saved previous payload (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 21:13:38
+staged ~/pitest-tools/t770c/stage (build_id = "v0.8.0-dev-48-gf13c0c8a+x031a") 21:13:38
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-48-gf13c0c8a+x031a (netboot, 2026-12-01T20:30:11Z) 21:14:20
+times: [from kreset] kernel 28.22 | dwc2d 28.87 | switchroot 28.62 | login 29.57 21:14:40
+banner: redox-rpi v0.8.0-dev-48-gf13c0c8a+x031a (netboot, 2026-12-01T20:30:11Z) 21:14:40
+dwc2d lines: dwc2d: BCM2711, the DWC2 port is the power input; not starting| 21:14:40
+xhcid/usbhidd lines:  21:14:40
+panic 0 UNHANDLED 0 21:14:40
+serial 1-addr done 21:14:50
+address: none 21:14:50
+staged ~/pitest-tools/t770c/prev (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 21:14:50
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 21:15:29
+restore: login 21:15:29
+staged ~/pitest-tools/t770c/stage (build_id = "v0.8.0-dev-48-gf13c0c8a+x031a") 21:16:34
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-48-gf13c0c8a+x031a (netboot, 2026-12-01T20:30:11Z) 21:17:09
+serial 2-ps done 21:17:37
+staged ~/pitest-tools/t770c/prev (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 21:17:37
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 21:18:19
+restore 2: login 21:18:19
+staged ~/pitest-tools/t770c/stage (build_id = "v0.8.0-dev-48-gf13c0c8a+x031a") 21:18:29
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-48-gf13c0c8a+x031a (netboot, 2026-12-01T20:30:11Z) 21:19:07
+serial 3-ps done 21:19:33
+staged ~/pitest-tools/t770c/prev (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 21:19:33
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 21:20:12
+restore 3: login 21:20:12

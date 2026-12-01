@@ -1,0 +1,21 @@
+staged build_id = "v0.8.0-dev-48-gf13c0c8a+x9cc2" 21:12:48
+found after 20 s
+up 21:13:36
+banner: redox-rpi v0.8.0-dev-48-gf13c0c8a+x9cc2 (netboot, 2026-12-01T20:16:44Z) 21:13:46
+b0 times: [from kreset] controller 28.59 | hostmode 28.64 | switchroot 28.13 | login 29.40 21:13:46
+b0: hubs(0424:2514) 2 LAN7800 2 dhcp 1 ready 'devices ready after 1519 ms' recovery 0 kbd 0 panic 0 21:13:46
+pitest rc=0: PASS version: v0.8.0-dev-48-gf13c0c8a+x9cc2 PASS manifest: build ID and libc.so hash match P-manifest.toml PASS ps: 54 processes (piped) PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 115 lines of this boot: no panic, out of memory or program crash  21:14:28
+b1: login after 59 s, devsh yes; times: [from kreset] controller 28.71 | hostmode 28.76 | switchroot 28.31 | login 29.57 21:15:27
+b1: hubs(0424:2514) 2 LAN7800 2 dhcp 1 ready 'devices ready after 1565 ms' recovery 0 kbd 0 panic 0 21:15:27
+b2: login after 58 s, devsh yes; times: [from kreset] controller 28.67 | hostmode 28.72 | switchroot 28.22 | login 29.53 21:16:25
+b2: hubs(0424:2514) 2 LAN7800 2 dhcp 1 ready 'devices ready after 1459 ms' recovery 0 kbd 0 panic 0 21:16:25
+b3: login after 59 s, devsh yes; times: [from kreset] controller 28.60 | hostmode 28.65 | switchroot 28.20 | login 29.45 21:17:24
+b3: hubs(0424:2514) 2 LAN7800 2 dhcp 1 ready 'devices ready after 1557 ms' recovery 0 kbd 0 panic 0 21:17:24
+b4: login after 63 s, devsh yes; times: [from kreset] controller 28.68 | hostmode 28.68 | switchroot 28.23 | login 29.53 21:18:27
+b4: hubs(0424:2514) 2 LAN7800 2 dhcp 1 ready 'devices ready after 1481 ms' recovery 0 kbd 0 panic 0 21:18:27
+b5: login after 63 s, devsh yes; times: [from kreset] controller 28.62 | hostmode 28.67 | switchroot 28.17 | login 29.42 21:19:30
+b5: hubs(0424:2514) 2 LAN7800 2 dhcp 1 ready 'devices ready after 1507 ms' recovery 0 kbd 0 panic 0 21:19:30
+cycle keyboard: removed 0 found 0 panic 0 21:19:56
+cycle network: LAN7800 2 dhcp 1 devsh yes panic 0 21:20:39
+found after 24 s
+stable up build_id = "v0.8.0-dev-39-g504c3d31+x3e25" 21:21:20

@@ -1,0 +1,13 @@
+1970-01-01T00-00-19.721Z [@pcid::cfg_access::brcmstb:109 INFO] pcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (1024 MB)
+1970-01-01T00-00-19.747Z [@pcid::cfg_access::brcmstb:160 INFO] pcid: PCIe bridge reset 0x3 (bridge in reset)
+1970-01-01T00-00-19.796Z [@pcid::cfg_access::brcmstb:171 INFO] pcid: PCIe bridge out of reset, revision 0x304
+1970-01-01T00-00-19.815Z [@pcid::cfg_access::brcmstb:186 INFO] pcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead
+1970-01-01T00-00-19.946Z [@pcid::cfg_access::brcmstb:232 INFO] pcid: PCIe link up (status 0xb0)
+1970-01-01T00-00-20.060Z [@pcid::cfg_access::brcmstb:393 INFO] pcid: firmware loaded the VL805 firmware
+1970-01-01T00-00-20.098Z [@pcid::cfg_access::brcmstb:323 INFO] pcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)
+1970-01-01T00-00-20.117Z [@pcid::cfg_access::brcmstb:262 INFO] pcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)
+1970-01-01T00-00-20.138Z [@pcid::cfg_access::brcmstb:267 INFO] pcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)
+1970-01-01T00-00-20.160Z [@pcid:253 INFO] PCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV
+1970-01-01T00-00-20.176Z [@pcid:350 INFO] PCI 0000:00:00.0 14E4:2711 06.04.00.20 PciPciBridge
+1970-01-01T00-00-20.194Z [@pcid:350 INFO] PCI 0000:01:00.0 1106:3483 0C.03.30.01 UsbController Xhci
+1970-01-01T01-00-20.296+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"

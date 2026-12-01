@@ -1,0 +1,69 @@
+netstack-watch: alive at 60 s, idle for 0 s, 1547 events (477 network), 544 frames in
+dwc2d: cycle: hub 2 port 1 power off
+dwc2d: cycle: hub 2 port 1 disconnected after 100 ms
+dwc2d: hub 2 port 1: device at address 3 removed
+dwc2d: cycle: hub 2 port 1 power on
+DHCP: eth0 link down, <lan-ip>/24 and its routes removed
+dwc2d:   hub 2 port 1: device connected
+dwc2d:     address 3: 0424:7800, USB 2.10, class 0xff, High speed
+dwc2d:       interface 0 alt 0: class 0xff subclass 0x00 protocol 0xff
+dwc2d:         endpoint 0x81: bulk max packet 512
+dwc2d:         endpoint 0x02: bulk max packet 512
+dwc2d:         endpoint 0x83: interrupt max packet 16
+dwc2d: LAN7800 at address 3
+dwc2d: LAN78xx chip 7800 rev 0002
+dwc2d: network on the adapter at address 3
+dwc2d: LAN7800 multicast filter: 1 groups
+2026-12-01T22-20-00.394+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-00.414+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.417+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.437+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.456+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.475+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.494+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.513+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.532+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.551+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.570+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.589+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.608+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-01.627+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.633+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.652+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.671+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.691+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.710+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.729+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.748+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.767+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.786+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.805+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.824+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-02.843+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-03.853+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-03.872+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-03.891+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-03.910+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-03.929+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-03.948+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-03.967+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-03.987+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-04.006+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-04.025+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-04.044+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-04.063+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.072+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.091+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.111+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.130+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.149+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.168+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.187+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.206+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.225+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.244+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.264+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+2026-12-01T22-20-05.283+01:00 [smolnetd@netstack::router:100 WARN] No route found for destination: <lan-ip>
+dwc2d: link up on the LAN7800 at address 3, flow control on
+DHCP: eth0 got <lan-ip>/24
+DHCP: default route via <lan-ip> (eth0)
