@@ -1,0 +1,19 @@
+alive 30 s
+alive 40 s
+
+
+redox-rpi bootcode 20261201-143c1b2-pmicread (M1, monitor, test build)
+VPU cpuid 0x4000140
+from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 1259220 us
+[sdram] SD_CS 0x794200 at start
+[sdram] controller up, SD_CS 0x218E42
+[sdram] cpuid 0x4000140, DQ slew 2
+[sdram] Elpida 512 MB LPDDR2 (MR5 0x3, MR8 0x18)
+[sdram] DDR PLL locked, 398400 kHz
+[sdram] addressing: bank 2 row 2 col 2, SB 0xDA
+[sdram] self test passed, 512 MB, 16 regions, 14044 us
+[sdram] memory split: ARM 0-1E000000, VideoCore 1E000000-20000000
+SDRAM ready after 44285 us
+rbc> monitor: press Enter within 5 s
+ok monitor
+rbc> 
