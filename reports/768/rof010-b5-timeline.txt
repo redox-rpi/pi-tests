@@ -57,7 +57,7 @@
     7.86  boot64: devicetree 33968 bytes at ARM 02000000, memory 0-1E000000
     7.86  ok boot64, the serial line is the ARM's now
     8.06  power: USB on, PM_IMAGE 0003107F PM_USB 00000001
-    8.06  mbox: serving, revision 00902120 serial 23AEBCAD, ARM 469599000 Hz, core 249999000 Hz, EMMC 199999000 Hz, UART 3000000 Hz, PM_USB 00000001 PM_IMAGE 0003107F
+    8.06  mbox: serving, revision 00902120 serial <board-serial>, ARM 469599000 Hz, core 249999000 Hz, EMMC 199999000 Hz, UART 3000000 Hz, PM_USB 00000001 PM_IMAGE 0003107F
     8.11  ok arm aarch64, ARM_ID 364D5241, C0 0000F253, PM_PROC 0000107F, entry ARM 0 = bus C0000000
     8.11  rpi-boot-stub: devicetree at 0x2000000
     8.11  rpi-boot-stub: devicetree 33968 bytes, copied from 0x2000000 to 0x238000 (33968 bytes for the kernel)
