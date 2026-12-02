@@ -1,0 +1,8 @@
+770A waiting for the card banner (v0.8.0-dev-48-gf13c0c8a) 07:51:38
+b0 cold: [from kernel start] kernel 0.00 | controller 1.62 | hostmode 1.67 | switchroot 1.06 | nothing 1.97 | kbd - | ready 1.97 | login 2.37 (after 368 ms) banner: redox-rpi v0.8.0-dev-48-gf13c0c8a+x9cc2 (direct, 2026-12-01T20:28:09Z) 07:53:31
+b1: [from kreset] kernel 10.23 | controller 11.84 | hostmode 11.89 | switchroot 11.29 | nothing 12.20 | kbd - | ready 12.20 | login 12.60 (after 373 ms) panic 0 07:54:44
+b2: [from kreset] kernel 10.22 | controller 11.83 | hostmode 11.88 | switchroot 11.33 | nothing 12.19 | kbd - | ready 12.19 | login 12.69 (after 375 ms) panic 0 07:55:57
+plug the keyboard in now 07:55:57
+keyboard plug:  49.49 dwc2d: hub at address 1: 4 ports, power switching ganged| 49.65 dwc2d: hub 1 port 1: device connected| 49.70 dwc2d: keyboard at address 2| 07:56:47
+k1: [from kreset] kernel 10.27 | controller 11.99 | hostmode 12.04 | switchroot 11.43 | nothing - | kbd 12.84 | ready 13.95 | login 12.79 (after 1940 ms) panic 0 08:01:09
+k2: [from kreset] kernel 10.27 | controller 11.98 | hostmode 12.03 | switchroot 11.43 | nothing - | kbd 12.89 | ready 13.95 | login 12.84 (after 1967 ms) panic 0 08:02:28

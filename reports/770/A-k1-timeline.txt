@@ -1,0 +1,132 @@
+    0.55  redox login:
+    0.55  ⏎
+    0.55  redox login:
+    0.85  redox login:
+    1.01  redox login: r
+    1.11  redox login: ro
+    1.26  redox login: roo
+    1.46  redox login: root
+    1.46  redox login: root
+    2.97  password:
+    3.47  Welcome to Redox OS!
+    3.57  ion: creating history file at "/home/root/.local/share/ion/history"
+    3.62  ⏎
+    3.62  root:~#
+    3.83  root:~#
+    3.98  root:~# r
+    4.13  root:~# re
+    4.28  root:~# reb
+    4.43  root:~# rebo
+    4.58  root:~# reboo
+    4.73  root:~# reboot
+    4.73  root:~# reboot
+    4.83  bcm2835-pwmaudiod: stopped, outputs at 0 V
+    4.83  kreset
+   14.50  rpi-boot-stub: devicetree at 0x17028700
+   14.50  rpi-boot-stub: devicetree 34910 bytes, copied from 0x17028700 to 0x236000 (34912 bytes for the kernel)
+   14.50  rpi-boot-stub: initramfs 0x17031000..0x1eff0000, 130812 KiB
+   15.05  rpi-boot-stub: USB power on (was Some(0))
+   15.05  rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x1f203000
+   15.05  rpi-boot-stub: area 0x25c000..0x17028000 free
+   15.05  rpi-boot-stub: area 0x1eff0000..0x1f000000 free
+   15.10  rpi-boot-stub: area 0x179f0000..0x1eff0000 reserved
+   15.10  rpi-boot-stub: live disk 0x179f0000, 118 MiB
+   15.10  rpi-boot-stub: starting the kernel at 0xffffff000008d6f8
+   15.10  kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+   15.10  kernel::arch::aarch64::start:INFO -- Redox OS starting...
+   15.10  kernel::startup::memory:INFO -- Memory: 366 MB
+   15.10  kernel::startup::memory:INFO -- Highest huge page level: 0
+   15.15  kernel::startup::memory:INFO -- Permanently used: 832 KB
+   15.15  kernel::arch::aarch64::device:INFO -- PSCI INIT
+   15.15  kernel::arch::aarch64::device::psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+   15.15  kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+   15.15  kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+   15.21  kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+   15.21  kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+   15.21  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x9cd000, idmap=0x9ce000
+   15.21  kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+   15.21  kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+   15.26  kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+   15.26  kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+   15.26  kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+   15.26  kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+   15.26  kernel::arch::aarch64::device:INFO -- GIT INIT
+   15.26  kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+   15.26  kernel::arch::aarch64::device:INFO -- SERIAL INIT
+   15.26  kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+   15.31  kernel::arch::aarch64::device:INFO -- RTC INIT
+   15.31  kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+   15.31  kernel::startup:INFO -- SECONDARY CPU INIT
+   15.31  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+   15.31  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+   15.31  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+   15.36  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+   15.36  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+   15.36  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+   15.36  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+   15.41  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+   15.41  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+   15.41  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+   15.46  init: switchroot to /scheme/initfs /scheme/initfs/etc
+   15.51  randd: seeded from the hardware RNG at 0x3f104000 (2 ms)
+   15.56  rpi-firmwared: mailbox at 0x3f00b880, revision 0x00902120, model Raspberry Pi Zero 2 W
+   15.56  rpi-firmwared: ARM clock 600 -> 1000 MHz
+   15.56  vesad: 1920x1080 stride 1920 at 0x1F203000
+   15.61  Finished graphical debug
+   15.66  fbbootlogd: mapped display
+   15.66  bcm2835-sdhostd: controller at 0x3f202000
+   15.66  bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200849 GPFSEL5 0x00000924
+   15.71  bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+   15.81  bcm2835-sdhostd: SDHC/SDXC card, 30475 MiB, 4-bit bus, high speed, up to 50 MHz
+   15.81  bcm2835-sdhostd: serving /scheme/disk.mmc
+   15.96  removing handle: id: 2, Some(Disk(0))
+   15.96  removing handle: id: 4, Some(Disk(0))
+   15.96  removing handle: id: 5, Some(Partition(0, 0))
+   16.26  removing handle: id: 6, Some(Partition(0, 1))
+   16.26  removing handle: id: 3, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+   16.26  removing handle: id: 2, Some(List([48, 10]))
+   16.26  init: switchroot to /usr /etc
+   16.82  dwc2d: controller at 0x3f980000, core id 0x4f54280a
+   16.82  dwc2d: at start HPRT0 0x400 PCGCCTL 0x0
+   16.87  dwc2d: host mode, 8 channels
+   16.92  bcm2835-gpiod: 54 pins at 0x3f200000
+   16.97  1970-01-01T01-00-02.469+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+   17.07  bcm2835-i2cd: bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
+   17.07  bcm2835-spid: bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
+   17.12  dwc2d: device on root port, High speed
+   17.12  dwc2d: address 1: 05e3:0610, USB 2.00, class 0x09, High speed
+   17.12  dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+   17.17  1970-01-01T01-00-02.647+01:00 [smolnetd@netstack:30 WARN] no network adapter yet
+   17.17  dwc2d:     endpoint 0x81: interrupt max packet 1
+   17.17  dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+   17.17  dwc2d:     endpoint 0x81: interrupt max packet 1
+   17.17  dwc2d: hub at address 1: 4 ports, power switching ganged
+   17.17  logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+   17.32  bcm2835-pwmaudiod: PWM at 0x3f20c000, clock 250 MHz (PLLD/2), range 2834 (44107 Hz), DMA channel 2 at 0x3f007000, 8 x 512 frames
+   17.32  dwc2d: hub 1 port 1: device connected
+   17.62  ########## Redox OS ##########
+   17.62  # Login with the following:  #
+   17.62  # `user`                     #
+   17.62  # `root`:`password`          #
+   17.62  ##############################
+   17.62  redox-rpi v0.8.0-dev-48-gf13c0c8a+x9cc2 (direct, 2026-12-01T20:28:09Z)
+   17.62  experiments: netstack-watch oom-test
+   17.62  dwc2d:   address 2: 04d9:0006, USB 2.00, class 0x00, Low speed
+   17.62  ⏎
+   17.62  redox login:
+   17.67  redox login: dwc2d:     interface 0 alt 0: class 0x03 subclass 0x01 protocol 0x01
+   17.67  dwc2d:       endpoint 0x81: interrupt max packet 8
+   17.67  dwc2d:     interface 1 alt 0: class 0x03 subclass 0x00 protocol 0x00
+   17.67  dwc2d:       endpoint 0x82: interrupt max packet 5
+   17.67  dwc2d: 2 device(s) enumerated
+   17.67  dwc2d: keyboard at address 2
+   17.83  timesync: clock set to 2026-12-01 20:29:09 UTC from the saved time
+   17.88  devshd: listening on port 2323
+   17.88  audiod: uring communication is not supported by the audio driver. falling back to standard IO
+   17.98  fbbootlogd: another VT is active, display released
+   17.98  bootstrap: initfs released, 9740 KiB back to the kernel
+   17.98  init: initfs released
+   18.78  dwc2d: devices ready after 1940 ms
+   18.78  dwc2d: network address <mac>
+   18.78  dwc2d: interrupt /scheme/irq/phandle-1/1,9
+   20.04  startup-sound: played
