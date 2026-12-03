@@ -1,0 +1,68 @@
+start 22:17:19
+power on 22:17:32.853
+M1 banner: redox-rpi bootcode vco143mon-51d9ff2 (M1, monitor, test build) 22:17:49.515
+M1-1: ok armsw 22:17:50.571
+armsw 258 4B0 1F4
+arm: PLLB locked in 65 us
+armsw: 1000 switches 600/1200 MHz: 1000 PLLB relocks (40-70 us), 0 divider only (held up to 0 us), 0 not locked; now 600000 kHz
+ok armsw
+M1-2: ok armsw 22:17:52.612
+armsw 258 3E8 C8
+armsw: 400 switches 600/1000 MHz: 400 PLLB relocks (48-59 us), 0 divider only (held up to 0 us), 0 not locked; now 600000 kHz
+ok armsw
+power on 22:18:12.732
+B1 rbc-load: ok chain 67612 bytes, start 0x80000200, SDRAM running 22:18:26.385
+found after 18 s
+B1: banner redox-rpi bootcode vco143-51d9ff2 (release, boots from the SD card, boot screen  | banner->login 17.14 s | login 1 | x2div2 2 | panic 0 22:18:49.477
+arm: PLLB locked in 65 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 65 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 40 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 71 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 48 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+power on 22:19:02.619
+B2 rbc-load: ok chain 67612 bytes, start 0x80000200, SDRAM running 22:19:16.265
+found after 18 s
+B2: banner redox-rpi bootcode vco143-51d9ff2 (release, boots from the SD card, boot screen  | banner->login 17.03 s | login 1 | x2div2 2 | panic 0 22:19:39.370
+arm: PLLB locked in 65 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 72 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 50 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 61 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 40 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+power on 22:19:52.504
+B3 rbc-load: ok chain 67612 bytes, start 0x80000200, SDRAM running 22:20:05.758
+found after 18 s
+B3: banner redox-rpi bootcode vco143-51d9ff2 (release, boots from the SD card, boot screen  | banner->login 16.94 s | login 1 | x2div2 2 | panic 0 22:20:28.870
+arm: PLLB locked in 65 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 62 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 49 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 61 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+power on 22:20:41.997
+B4 rbc-load: ok chain 67612 bytes, start 0x80000200, SDRAM running 22:20:55.439
+found after 18 s
+B4: banner redox-rpi bootcode vco143-51d9ff2 (release, boots from the SD card, boot screen  | banner->login 16.94 s | login 1 | x2div2 2 | panic 0 22:21:18.556
+arm: PLLB locked in 65 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 66 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 48 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 65 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+power on 22:21:31.724
+B5 rbc-load: ok chain 67612 bytes, start 0x80000200, SDRAM running 22:21:45.168
+found after 18 s
+B5: banner redox-rpi bootcode vco143-51d9ff2 (release, boots from the SD card, boot screen  | banner->login 16.93 s | login 1 | x2div2 2 | panic 0 22:22:08.286
+arm: PLLB locked in 65 us
+arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 68 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+rpi-firmwared: ARM clock 469 -> 1200 MHz
+arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 48 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 66 us), CM_LOCK 00001616 -> 00001616, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+soak c30: changes 60, readback ps {None: 30}, pf {None: 30}, no-answer 0, refused 0, faults 0 22:28:15
+soak c60: changes 120, readback ps {None: 60}, pf {None: 60}, no-answer 0, refused 0, faults 0 22:34:03
+serial soak start 22:37:48
+serial soak end: lines 360, done 1 23:11:36
+readback: ps     180 600000000  | pf      90 1200000000  | pfL      90 1200000000  23:11:36
+faults: panic 0 sync-exc 0 UNHANDLED 0 | relock lines 359 | not locked 0 23:11:36
+governor: mode ondemand 23:11:49
+found after 34 s
+stable up 23:12:48
