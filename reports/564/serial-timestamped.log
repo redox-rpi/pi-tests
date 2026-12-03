@@ -437,7 +437,7 @@
 11:39:16.683 dwc2d: host mode, 8 channels
 11:39:18.687 dwc2d: nothing on the root port
 11:39:19.684 dwc2d: devices ready after 3060 ms
-11:39:19.695 dwc2d: network address b8:27:eb:08:e0:aa
+11:39:19.695 dwc2d: network address <Pi MAC>
 11:39:19.705 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 11:39:19.705 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 11:39:19.715 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -1052,7 +1052,7 @@
 11:53:02.356 dwc2d: link up on the LAN7800 at address 3
 11:53:02.366 dwc2d: devices ready after 4254 ms
 11:53:02.366 dwc2d: network on the adapter at address 3
-11:53:02.366 dwc2d: network address b8:27:eb:08:e0:aa
+11:53:02.366 dwc2d: network address <Pi MAC>
 11:53:02.376 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 11:53:02.387 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 11:53:02.387 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -1560,7 +1560,7 @@
 11:54:03.451 dwc2d: link up on the LAN7800 at address 3
 11:54:03.451 dwc2d: devices ready after 4257 ms
 11:54:03.451 dwc2d: network on the adapter at address 3
-11:54:03.461 dwc2d: network address b8:27:eb:08:e0:aa
+11:54:03.461 dwc2d: network address <Pi MAC>
 11:54:03.461 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 11:54:03.471 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 11:54:03.482 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -2046,7 +2046,7 @@
 11:54:50.747 dwc2d: host mode, 8 channels
 11:54:52.752 dwc2d: nothing on the root port
 11:54:53.751 dwc2d: devices ready after 3060 ms
-11:54:53.761 dwc2d: network address b8:27:eb:08:e0:aa
+11:54:53.761 dwc2d: network address <Pi MAC>
 11:54:53.761 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 11:54:53.761 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 11:54:53.771 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -2583,7 +2583,7 @@
 11:57:15.291 dwc2d: link up on the LAN7800 at address 3
 11:57:15.301 dwc2d: devices ready after 4205 ms
 11:57:15.301 dwc2d: network on the adapter at address 3
-11:57:15.301 dwc2d: network address b8:27:eb:08:e0:aa
+11:57:15.301 dwc2d: network address <Pi MAC>
 11:57:15.312 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 11:57:15.312 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 11:57:15.322 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -3069,7 +3069,7 @@
 11:57:51.422 dwc2d: host mode, 8 channels
 11:57:53.422 dwc2d: nothing on the root port
 11:57:54.428 dwc2d: devices ready after 3060 ms
-11:57:54.428 dwc2d: network address b8:27:eb:08:e0:aa
+11:57:54.428 dwc2d: network address <Pi MAC>
 11:57:54.438 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 11:57:54.439 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 11:57:54.449 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -3606,7 +3606,7 @@
 12:00:13.628 dwc2d: link up on the LAN7800 at address 3
 12:00:13.638 dwc2d: devices ready after 4254 ms
 12:00:13.638 dwc2d: network on the adapter at address 3
-12:00:13.639 dwc2d: network address b8:27:eb:08:e0:aa
+12:00:13.639 dwc2d: network address <Pi MAC>
 12:00:13.649 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:00:13.649 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:00:13.659 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -4115,7 +4115,7 @@
 12:00:51.035 dwc2d: link up on the LAN7800 at address 3
 12:00:51.045 dwc2d: devices ready after 4257 ms
 12:00:51.045 dwc2d: network on the adapter at address 3
-12:00:51.045 dwc2d: network address b8:27:eb:08:e0:aa
+12:00:51.045 dwc2d: network address <Pi MAC>
 12:00:51.056 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:00:51.056 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:00:51.066 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -4625,7 +4625,7 @@
 12:01:32.638 dwc2d: link up on the LAN7800 at address 3
 12:01:32.649 dwc2d: devices ready after 4254 ms
 12:01:32.649 dwc2d: network on the adapter at address 3
-12:01:32.649 dwc2d: network address b8:27:eb:08:e0:aa
+12:01:32.649 dwc2d: network address <Pi MAC>
 12:01:32.659 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:01:32.659 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:01:32.670 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -5111,7 +5111,7 @@
 12:02:10.060 dwc2d: host mode, 8 channels
 12:02:12.064 dwc2d: nothing on the root port
 12:02:13.074 dwc2d: devices ready after 3060 ms
-12:02:13.074 dwc2d: network address b8:27:eb:08:e0:aa
+12:02:13.074 dwc2d: network address <Pi MAC>
 12:02:13.084 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:02:13.084 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:02:13.094 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -5623,7 +5623,7 @@
 12:04:34.176 dwc2d: host mode, 8 channels
 12:04:36.172 dwc2d: nothing on the root port
 12:04:37.181 dwc2d: devices ready after 3060 ms
-12:04:37.181 dwc2d: network address b8:27:eb:08:e0:aa
+12:04:37.181 dwc2d: network address <Pi MAC>
 12:04:37.191 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:04:37.191 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:04:37.201 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -6168,7 +6168,7 @@
 12:09:11.495 dwc2d: link up on the LAN7800 at address 3
 12:09:11.495 dwc2d: devices ready after 4410 ms
 12:09:11.495 dwc2d: network on the adapter at address 3
-12:09:11.505 dwc2d: network address b8:27:eb:08:e0:aa
+12:09:11.505 dwc2d: network address <Pi MAC>
 12:09:11.505 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:09:11.516 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:09:11.516 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -6679,7 +6679,7 @@
 12:09:49.667 dwc2d: link up on the LAN7800 at address 3
 12:09:49.678 dwc2d: devices ready after 4306 ms
 12:09:49.678 dwc2d: network on the adapter at address 3
-12:09:49.678 dwc2d: network address b8:27:eb:08:e0:aa
+12:09:49.678 dwc2d: network address <Pi MAC>
 12:09:49.688 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:09:49.688 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:09:49.698 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -7188,7 +7188,7 @@
 12:10:31.299 dwc2d: link up on the LAN7800 at address 3
 12:10:31.299 dwc2d: devices ready after 4254 ms
 12:10:31.299 dwc2d: network on the adapter at address 3
-12:10:31.309 dwc2d: network address b8:27:eb:08:e0:aa
+12:10:31.309 dwc2d: network address <Pi MAC>
 12:10:31.309 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:10:31.320 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:10:31.320 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -7696,7 +7696,7 @@
 12:11:12.795 dwc2d: link up on the LAN7800 at address 3
 12:11:12.805 dwc2d: devices ready after 4205 ms
 12:11:12.805 dwc2d: network on the adapter at address 3
-12:11:12.805 dwc2d: network address b8:27:eb:08:e0:aa
+12:11:12.805 dwc2d: network address <Pi MAC>
 12:11:12.815 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:11:12.815 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:11:12.826 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -8206,7 +8206,7 @@
 12:11:54.408 dwc2d: link up on the LAN7800 at address 3
 12:11:54.417 dwc2d: devices ready after 4205 ms
 12:11:54.417 dwc2d: network on the adapter at address 3
-12:11:54.428 dwc2d: network address b8:27:eb:08:e0:aa
+12:11:54.428 dwc2d: network address <Pi MAC>
 12:11:54.428 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:11:54.438 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:11:54.448 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -8716,7 +8716,7 @@
 12:12:35.955 dwc2d: link up on the LAN7800 at address 3
 12:12:35.965 dwc2d: devices ready after 4205 ms
 12:12:35.966 dwc2d: network on the adapter at address 3
-12:12:35.966 dwc2d: network address b8:27:eb:08:e0:aa
+12:12:35.966 dwc2d: network address <Pi MAC>
 12:12:35.976 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:12:35.976 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:12:35.986 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -9202,7 +9202,7 @@
 12:13:13.479 dwc2d: host mode, 8 channels
 12:13:15.488 dwc2d: nothing on the root port
 12:13:16.488 dwc2d: devices ready after 3060 ms
-12:13:16.488 dwc2d: network address b8:27:eb:08:e0:aa
+12:13:16.488 dwc2d: network address <Pi MAC>
 12:13:16.498 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:13:16.498 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:13:16.508 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -9738,7 +9738,7 @@
 12:15:40.271 dwc2d: link up on the LAN7800 at address 3
 12:15:40.272 dwc2d: devices ready after 4205 ms
 12:15:40.272 dwc2d: network on the adapter at address 3
-12:15:40.282 dwc2d: network address b8:27:eb:08:e0:aa
+12:15:40.282 dwc2d: network address <Pi MAC>
 12:15:40.282 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:15:40.292 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:15:40.302 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -10223,7 +10223,7 @@
 12:16:13.523 dwc2d: host mode, 8 channels
 12:16:15.525 dwc2d: nothing on the root port
 12:16:16.525 dwc2d: devices ready after 3060 ms
-12:16:16.529 dwc2d: network address b8:27:eb:08:e0:aa
+12:16:16.529 dwc2d: network address <Pi MAC>
 12:16:16.539 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:16:16.539 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:16:16.549 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -10761,7 +10761,7 @@
 12:18:42.093 dwc2d: link up on the LAN7800 at address 3
 12:18:42.093 dwc2d: devices ready after 4306 ms
 12:18:42.093 dwc2d: network on the adapter at address 3
-12:18:42.104 dwc2d: network address b8:27:eb:08:e0:aa
+12:18:42.104 dwc2d: network address <Pi MAC>
 12:18:42.104 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:18:42.114 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:18:42.114 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -11270,7 +11270,7 @@
 12:19:19.438 dwc2d: link up on the LAN7800 at address 3
 12:19:19.448 dwc2d: devices ready after 4254 ms
 12:19:19.448 dwc2d: network on the adapter at address 3
-12:19:19.448 dwc2d: network address b8:27:eb:08:e0:aa
+12:19:19.448 dwc2d: network address <Pi MAC>
 12:19:19.459 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:19:19.459 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:19:19.469 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -11779,7 +11779,7 @@
 12:20:00.968 dwc2d: link up on the LAN7800 at address 3
 12:20:00.968 dwc2d: devices ready after 4254 ms
 12:20:00.968 dwc2d: network on the adapter at address 3
-12:20:00.978 dwc2d: network address b8:27:eb:08:e0:aa
+12:20:00.978 dwc2d: network address <Pi MAC>
 12:20:00.978 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:20:00.988 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:20:00.988 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -12289,7 +12289,7 @@
 12:20:53.617 dwc2d: link up on the LAN7800 at address 3
 12:20:53.617 dwc2d: devices ready after 4201 ms
 12:20:53.617 dwc2d: network on the adapter at address 3
-12:20:53.627 dwc2d: network address b8:27:eb:08:e0:aa
+12:20:53.627 dwc2d: network address <Pi MAC>
 12:20:53.627 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:20:53.638 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:20:53.648 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -12776,7 +12776,7 @@
 12:21:33.232 dwc2d: host mode, 8 channels
 12:21:35.235 dwc2d: nothing on the root port
 12:21:36.238 dwc2d: devices ready after 3060 ms
-12:21:36.248 dwc2d: network address b8:27:eb:08:e0:aa
+12:21:36.248 dwc2d: network address <Pi MAC>
 12:21:36.259 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:21:36.259 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:21:36.259 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -13311,7 +13311,7 @@
 12:23:59.444 dwc2d: link up on the LAN7800 at address 3
 12:23:59.444 dwc2d: devices ready after 4254 ms
 12:23:59.444 dwc2d: network on the adapter at address 3
-12:23:59.454 dwc2d: network address b8:27:eb:08:e0:aa
+12:23:59.454 dwc2d: network address <Pi MAC>
 12:23:59.454 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:23:59.465 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:23:59.465 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -13796,7 +13796,7 @@
 12:24:39.882 dwc2d: host mode, 8 channels
 12:24:41.880 dwc2d: nothing on the root port
 12:24:42.887 dwc2d: devices ready after 3060 ms
-12:24:42.887 dwc2d: network address b8:27:eb:08:e0:aa
+12:24:42.887 dwc2d: network address <Pi MAC>
 12:24:42.897 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:24:42.897 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:24:42.907 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -14334,7 +14334,7 @@
 12:27:09.362 dwc2d: link up on the LAN7800 at address 3
 12:27:09.372 dwc2d: devices ready after 4205 ms
 12:27:09.373 dwc2d: network on the adapter at address 3
-12:27:09.373 dwc2d: network address b8:27:eb:08:e0:aa
+12:27:09.373 dwc2d: network address <Pi MAC>
 12:27:09.383 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:27:09.383 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:27:09.394 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -14843,7 +14843,7 @@
 12:27:46.164 dwc2d: link up on the LAN7800 at address 3
 12:27:46.175 dwc2d: devices ready after 4253 ms
 12:27:46.175 dwc2d: network on the adapter at address 3
-12:27:46.175 dwc2d: network address b8:27:eb:08:e0:aa
+12:27:46.175 dwc2d: network address <Pi MAC>
 12:27:46.185 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:27:46.196 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:27:46.196 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -15352,7 +15352,7 @@
 12:28:25.862 dwc2d: link up on the LAN7800 at address 3
 12:28:25.873 dwc2d: devices ready after 4254 ms
 12:28:25.873 dwc2d: network on the adapter at address 3
-12:28:25.873 dwc2d: network address b8:27:eb:08:e0:aa
+12:28:25.873 dwc2d: network address <Pi MAC>
 12:28:25.883 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:28:25.894 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:28:25.894 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -15844,7 +15844,7 @@
 12:29:20.056 dwc2d: request [80, 06, 00, 01, 00, 00, 08, 00] to address 0 (max packet 8, Full speed) failed: Transfer(130)
 12:29:20.056 dwc2d: enumeration failed: Transfer(130)
 12:29:21.065 dwc2d: devices ready after 1851 ms
-12:29:21.065 dwc2d: network address b8:27:eb:08:e0:aa
+12:29:21.065 dwc2d: network address <Pi MAC>
 12:29:21.076 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:29:21.076 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:29:21.086 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -16381,7 +16381,7 @@
 12:31:46.757 dwc2d: link up on the LAN7800 at address 3
 12:31:46.758 dwc2d: devices ready after 4254 ms
 12:31:46.758 dwc2d: network on the adapter at address 3
-12:31:46.768 dwc2d: network address b8:27:eb:08:e0:aa
+12:31:46.768 dwc2d: network address <Pi MAC>
 12:31:46.768 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:31:46.778 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:31:46.778 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -16867,7 +16867,7 @@
 12:32:32.108 dwc2d: host mode, 8 channels
 12:32:34.108 dwc2d: nothing on the root port
 12:32:35.116 dwc2d: devices ready after 3060 ms
-12:32:35.116 dwc2d: network address b8:27:eb:08:e0:aa
+12:32:35.116 dwc2d: network address <Pi MAC>
 12:32:35.126 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:32:35.126 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:32:35.136 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -17382,7 +17382,7 @@
 12:34:57.801 dwc2d: host mode, 8 channels
 12:34:59.802 dwc2d: nothing on the root port
 12:35:00.801 dwc2d: devices ready after 3060 ms
-12:35:00.812 dwc2d: network address b8:27:eb:08:e0:aa
+12:35:00.812 dwc2d: network address <Pi MAC>
 12:35:00.812 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:35:00.812 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:35:00.822 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -17900,7 +17900,7 @@
 12:39:25.803 dwc2d: host mode, 8 channels
 12:39:27.799 dwc2d: nothing on the root port
 12:39:28.806 dwc2d: devices ready after 3060 ms
-12:39:28.816 dwc2d: network address b8:27:eb:08:e0:aa
+12:39:28.816 dwc2d: network address <Pi MAC>
 12:39:28.816 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:39:28.816 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:39:28.827 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -18398,7 +18398,7 @@
 12:43:55.031 dwc2d: host mode, 8 channels
 12:43:57.033 dwc2d: nothing on the root port
 12:43:58.030 dwc2d: devices ready after 3060 ms
-12:43:58.040 dwc2d: network address b8:27:eb:08:e0:aa
+12:43:58.040 dwc2d: network address <Pi MAC>
 12:43:58.050 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:43:58.050 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:43:58.050 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -18955,7 +18955,7 @@
 12:51:32.518 dwc2d: link up on the LAN7800 at address 3
 12:51:32.518 dwc2d: devices ready after 4201 ms
 12:51:32.518 dwc2d: network on the adapter at address 3
-12:51:32.528 dwc2d: network address b8:27:eb:08:e0:aa
+12:51:32.528 dwc2d: network address <Pi MAC>
 12:51:32.529 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:51:32.539 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:51:32.539 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -19463,7 +19463,7 @@
 12:52:09.405 dwc2d: link up on the LAN7800 at address 3
 12:52:09.405 dwc2d: devices ready after 4257 ms
 12:52:09.405 dwc2d: network on the adapter at address 3
-12:52:09.415 dwc2d: network address b8:27:eb:08:e0:aa
+12:52:09.415 dwc2d: network address <Pi MAC>
 12:52:09.415 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:52:09.426 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:52:09.436 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -19972,7 +19972,7 @@
 12:52:50.992 dwc2d: link up on the LAN7800 at address 3
 12:52:51.002 dwc2d: devices ready after 4254 ms
 12:52:51.002 dwc2d: network on the adapter at address 3
-12:52:51.002 dwc2d: network address b8:27:eb:08:e0:aa
+12:52:51.002 dwc2d: network address <Pi MAC>
 12:52:51.012 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:52:51.012 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:52:51.023 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -20480,7 +20480,7 @@
 12:53:35.246 dwc2d: link up on the LAN7800 at address 3
 12:53:35.246 dwc2d: devices ready after 4201 ms
 12:53:35.246 dwc2d: network on the adapter at address 3
-12:53:35.256 dwc2d: network address b8:27:eb:08:e0:aa
+12:53:35.256 dwc2d: network address <Pi MAC>
 12:53:35.256 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:53:35.267 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:53:35.277 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -20965,7 +20965,7 @@
 12:54:13.920 dwc2d: host mode, 8 channels
 12:54:15.918 dwc2d: nothing on the root port
 12:54:16.925 dwc2d: devices ready after 3060 ms
-12:54:16.925 dwc2d: network address b8:27:eb:08:e0:aa
+12:54:16.925 dwc2d: network address <Pi MAC>
 12:54:16.935 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:54:16.935 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:54:16.946 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -21478,7 +21478,7 @@
 12:56:37.082 dwc2d: host mode, 8 channels
 12:56:39.076 dwc2d: nothing on the root port
 12:56:40.084 dwc2d: devices ready after 3060 ms
-12:56:40.084 dwc2d: network address b8:27:eb:08:e0:aa
+12:56:40.084 dwc2d: network address <Pi MAC>
 12:56:40.094 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 12:56:40.094 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 12:56:40.105 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -22020,7 +22020,7 @@
 13:01:14.099 dwc2d: link up on the LAN7800 at address 3
 13:01:14.109 dwc2d: devices ready after 4202 ms
 13:01:14.109 dwc2d: network on the adapter at address 3
-13:01:14.109 dwc2d: network address b8:27:eb:08:e0:aa
+13:01:14.109 dwc2d: network address <Pi MAC>
 13:01:14.119 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:01:14.119 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:01:14.129 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -22528,7 +22528,7 @@
 13:01:50.872 dwc2d: link up on the LAN7800 at address 3
 13:01:50.883 dwc2d: devices ready after 4254 ms
 13:01:50.883 dwc2d: network on the adapter at address 3
-13:01:50.883 dwc2d: network address b8:27:eb:08:e0:aa
+13:01:50.883 dwc2d: network address <Pi MAC>
 13:01:50.893 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:01:50.904 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:01:50.904 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -23036,7 +23036,7 @@
 13:02:32.479 dwc2d: link up on the LAN7800 at address 3
 13:02:32.490 dwc2d: devices ready after 4254 ms
 13:02:32.490 dwc2d: network on the adapter at address 3
-13:02:32.500 dwc2d: network address b8:27:eb:08:e0:aa
+13:02:32.500 dwc2d: network address <Pi MAC>
 13:02:32.500 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:02:32.511 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:02:32.511 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -23520,7 +23520,7 @@
 13:03:09.851 dwc2d: host mode, 8 channels
 13:03:11.852 dwc2d: nothing on the root port
 13:03:12.857 dwc2d: devices ready after 3060 ms
-13:03:12.857 dwc2d: network address b8:27:eb:08:e0:aa
+13:03:12.857 dwc2d: network address <Pi MAC>
 13:03:12.867 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:03:12.867 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:03:12.867 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -24057,7 +24057,7 @@
 13:05:36.527 dwc2d: link up on the LAN7800 at address 3
 13:05:36.538 dwc2d: devices ready after 4410 ms
 13:05:36.538 dwc2d: network on the adapter at address 3
-13:05:36.538 dwc2d: network address b8:27:eb:08:e0:aa
+13:05:36.538 dwc2d: network address <Pi MAC>
 13:05:36.548 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:05:36.548 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:05:36.559 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -24567,7 +24567,7 @@
 13:06:14.873 dwc2d: link up on the LAN7800 at address 3
 13:06:14.883 dwc2d: devices ready after 4306 ms
 13:06:14.883 dwc2d: network on the adapter at address 3
-13:06:14.883 dwc2d: network address b8:27:eb:08:e0:aa
+13:06:14.883 dwc2d: network address <Pi MAC>
 13:06:14.894 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:06:14.894 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:06:14.904 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -25076,7 +25076,7 @@
 13:06:53.381 dwc2d: link up on the LAN7800 at address 3
 13:06:53.381 dwc2d: devices ready after 4257 ms
 13:06:53.381 dwc2d: network on the adapter at address 3
-13:06:53.392 dwc2d: network address b8:27:eb:08:e0:aa
+13:06:53.392 dwc2d: network address <Pi MAC>
 13:06:53.392 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:06:53.402 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:06:53.412 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -25562,7 +25562,7 @@
 13:07:35.236 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:07:37.742 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:07:38.747 dwc2d: devices ready after 8087 ms
-13:07:38.747 dwc2d: network address b8:27:eb:08:e0:aa
+13:07:38.747 dwc2d: network address <Pi MAC>
 13:07:38.757 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:07:38.757 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:07:38.767 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -26095,7 +26095,7 @@
 13:09:56.894 dwc2d: link up on the LAN7800 at address 3
 13:09:56.894 dwc2d: devices ready after 4201 ms
 13:09:56.894 dwc2d: network on the adapter at address 3
-13:09:56.904 dwc2d: network address b8:27:eb:08:e0:aa
+13:09:56.904 dwc2d: network address <Pi MAC>
 13:09:56.915 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:09:56.915 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:09:56.925 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -26605,7 +26605,7 @@
 13:10:33.850 dwc2d: link up on the LAN7800 at address 3
 13:10:33.861 dwc2d: devices ready after 4309 ms
 13:10:33.861 dwc2d: network on the adapter at address 3
-13:10:33.861 dwc2d: network address b8:27:eb:08:e0:aa
+13:10:33.861 dwc2d: network address <Pi MAC>
 13:10:33.871 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:10:33.871 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:10:33.882 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -27093,7 +27093,7 @@
 13:11:16.613 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:11:19.125 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:11:20.128 dwc2d: devices ready after 8087 ms
-13:11:20.128 dwc2d: network address b8:27:eb:08:e0:aa
+13:11:20.128 dwc2d: network address <Pi MAC>
 13:11:20.139 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:11:20.139 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:11:20.149 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -27628,7 +27628,7 @@
 13:13:34.279 dwc2d: link up on the LAN7800 at address 3
 13:13:34.279 dwc2d: devices ready after 4205 ms
 13:13:34.279 dwc2d: network on the adapter at address 3
-13:13:34.290 dwc2d: network address b8:27:eb:08:e0:aa
+13:13:34.290 dwc2d: network address <Pi MAC>
 13:13:34.290 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:13:34.300 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:13:34.310 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -28114,7 +28114,7 @@
 13:14:12.110 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:14:14.621 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:14:15.624 dwc2d: devices ready after 8087 ms
-13:14:15.635 dwc2d: network address b8:27:eb:08:e0:aa
+13:14:15.635 dwc2d: network address <Pi MAC>
 13:14:15.635 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:14:15.635 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:14:15.645 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -28626,7 +28626,7 @@
 13:16:34.082 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:16:36.584 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:16:37.591 dwc2d: devices ready after 8087 ms
-13:16:37.591 dwc2d: network address b8:27:eb:08:e0:aa
+13:16:37.591 dwc2d: network address <Pi MAC>
 13:16:37.602 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:16:37.602 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:16:37.612 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -29170,7 +29170,7 @@
 13:20:57.529 dwc2d: link up on the LAN7800 at address 3
 13:20:57.529 dwc2d: devices ready after 4254 ms
 13:20:57.529 dwc2d: network on the adapter at address 3
-13:20:57.540 dwc2d: network address b8:27:eb:08:e0:aa
+13:20:57.540 dwc2d: network address <Pi MAC>
 13:20:57.550 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:20:57.550 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:20:57.560 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -29657,7 +29657,7 @@
 13:21:34.774 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:21:37.284 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:21:38.290 dwc2d: devices ready after 8087 ms
-13:21:38.290 dwc2d: network address b8:27:eb:08:e0:aa
+13:21:38.290 dwc2d: network address <Pi MAC>
 13:21:38.300 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:21:38.301 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:21:38.301 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -30171,7 +30171,7 @@
 13:23:57.531 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:24:00.032 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:24:01.036 dwc2d: devices ready after 8087 ms
-13:24:01.046 dwc2d: network address b8:27:eb:08:e0:aa
+13:24:01.046 dwc2d: network address <Pi MAC>
 13:24:01.046 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:24:01.046 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:24:01.057 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -30692,7 +30692,7 @@
 13:28:33.220 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:28:35.723 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:28:36.729 dwc2d: devices ready after 8087 ms
-13:28:36.729 dwc2d: network address b8:27:eb:08:e0:aa
+13:28:36.729 dwc2d: network address <Pi MAC>
 13:28:36.739 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:28:36.740 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:28:36.750 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -31213,7 +31213,7 @@
 13:33:01.991 dwc2d: link up on the LAN7800 at address 3
 13:33:02.002 dwc2d: devices ready after 4205 ms
 13:33:02.002 dwc2d: network on the adapter at address 3
-13:33:02.002 dwc2d: network address b8:27:eb:08:e0:aa
+13:33:02.002 dwc2d: network address <Pi MAC>
 13:33:02.012 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:33:02.012 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:33:02.023 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -31700,7 +31700,7 @@
 13:34:03.792 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:34:06.302 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:34:07.298 dwc2d: devices ready after 8087 ms
-13:34:07.309 dwc2d: network address b8:27:eb:08:e0:aa
+13:34:07.309 dwc2d: network address <Pi MAC>
 13:34:07.309 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:34:07.309 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:34:07.319 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -32235,7 +32235,7 @@
 13:36:26.811 dwc2d: link up on the LAN7800 at address 3
 13:36:26.811 dwc2d: devices ready after 4257 ms
 13:36:26.811 dwc2d: network on the adapter at address 3
-13:36:26.822 dwc2d: network address b8:27:eb:08:e0:aa
+13:36:26.822 dwc2d: network address <Pi MAC>
 13:36:26.822 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:36:26.832 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:36:26.842 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -32744,7 +32744,7 @@
 13:37:03.549 dwc2d: link up on the LAN7800 at address 3
 13:37:03.559 dwc2d: devices ready after 4201 ms
 13:37:03.559 dwc2d: network on the adapter at address 3
-13:37:03.570 dwc2d: network address b8:27:eb:08:e0:aa
+13:37:03.570 dwc2d: network address <Pi MAC>
 13:37:03.570 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:37:03.581 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:37:03.581 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -33256,7 +33256,7 @@
 13:37:54.176 dwc2d: link up on the LAN7800 at address 3
 13:37:54.176 dwc2d: devices ready after 4358 ms
 13:37:54.176 dwc2d: network on the adapter at address 3
-13:37:54.187 dwc2d: network address b8:27:eb:08:e0:aa
+13:37:54.187 dwc2d: network address <Pi MAC>
 13:37:54.187 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:37:54.197 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:37:54.197 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -33744,7 +33744,7 @@
 13:38:36.912 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:38:39.424 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:38:40.431 dwc2d: devices ready after 8087 ms
-13:38:40.431 dwc2d: network address b8:27:eb:08:e0:aa
+13:38:40.431 dwc2d: network address <Pi MAC>
 13:38:40.442 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:38:40.442 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:38:40.442 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -34279,7 +34279,7 @@
 13:40:59.529 dwc2d: link up on the LAN7800 at address 3
 13:40:59.539 dwc2d: devices ready after 4253 ms
 13:40:59.539 dwc2d: network on the adapter at address 3
-13:40:59.539 dwc2d: network address b8:27:eb:08:e0:aa
+13:40:59.539 dwc2d: network address <Pi MAC>
 13:40:59.550 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:40:59.561 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:40:59.561 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -34766,7 +34766,7 @@
 13:41:37.271 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:41:39.780 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:41:40.785 dwc2d: devices ready after 8087 ms
-13:41:40.786 dwc2d: network address b8:27:eb:08:e0:aa
+13:41:40.786 dwc2d: network address <Pi MAC>
 13:41:40.796 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:41:40.796 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:41:40.806 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -35279,7 +35279,7 @@
 13:44:02.781 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:44:05.288 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:44:06.284 dwc2d: devices ready after 8087 ms
-13:44:06.294 dwc2d: network address b8:27:eb:08:e0:aa
+13:44:06.294 dwc2d: network address <Pi MAC>
 13:44:06.294 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:44:06.294 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:44:06.304 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -35821,7 +35821,7 @@
 13:48:31.030 dwc2d: link up on the LAN7800 at address 3
 13:48:31.031 dwc2d: devices ready after 4202 ms
 13:48:31.031 dwc2d: network on the adapter at address 3
-13:48:31.041 dwc2d: network address b8:27:eb:08:e0:aa
+13:48:31.041 dwc2d: network address <Pi MAC>
 13:48:31.041 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:48:31.051 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:48:31.052 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -36331,7 +36331,7 @@
 13:49:10.712 dwc2d: link up on the LAN7800 at address 3
 13:49:10.712 dwc2d: devices ready after 4205 ms
 13:49:10.712 dwc2d: network on the adapter at address 3
-13:49:10.723 dwc2d: network address b8:27:eb:08:e0:aa
+13:49:10.723 dwc2d: network address <Pi MAC>
 13:49:10.723 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:49:10.733 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:49:10.733 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -36817,7 +36817,7 @@
 13:49:53.862 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:49:56.365 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:49:57.371 dwc2d: devices ready after 8087 ms
-13:49:57.382 dwc2d: network address b8:27:eb:08:e0:aa
+13:49:57.382 dwc2d: network address <Pi MAC>
 13:49:57.382 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:49:57.382 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:49:57.392 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -37331,7 +37331,7 @@
 13:52:45.112 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:52:47.613 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:52:48.618 dwc2d: devices ready after 8087 ms
-13:52:48.628 dwc2d: network address b8:27:eb:08:e0:aa
+13:52:48.628 dwc2d: network address <Pi MAC>
 13:52:48.628 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:52:48.628 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:52:48.638 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -37876,7 +37876,7 @@
 13:57:16.247 dwc2d: link up on the LAN7800 at address 3
 13:57:16.258 dwc2d: devices ready after 4202 ms
 13:57:16.258 dwc2d: network on the adapter at address 3
-13:57:16.258 dwc2d: network address b8:27:eb:08:e0:aa
+13:57:16.258 dwc2d: network address <Pi MAC>
 13:57:16.268 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:57:16.268 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:57:16.279 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -38362,7 +38362,7 @@
 13:57:53.376 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 13:57:55.884 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 13:57:56.889 dwc2d: devices ready after 8087 ms
-13:57:56.889 dwc2d: network address b8:27:eb:08:e0:aa
+13:57:56.889 dwc2d: network address <Pi MAC>
 13:57:56.899 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 13:57:56.899 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 13:57:56.899 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -38876,7 +38876,7 @@
 14:00:15.395 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 14:00:17.906 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 14:00:18.902 dwc2d: devices ready after 8087 ms
-14:00:18.913 dwc2d: network address b8:27:eb:08:e0:aa
+14:00:18.913 dwc2d: network address <Pi MAC>
 14:00:18.913 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 14:00:18.913 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 14:00:18.923 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -39419,7 +39419,7 @@
 14:04:47.469 dwc2d: link up on the LAN7800 at address 3
 14:04:47.480 dwc2d: devices ready after 4202 ms
 14:04:47.480 dwc2d: network on the adapter at address 3
-14:04:47.480 dwc2d: network address b8:27:eb:08:e0:aa
+14:04:47.480 dwc2d: network address <Pi MAC>
 14:04:47.490 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 14:04:47.490 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 14:04:47.501 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -39906,7 +39906,7 @@
 14:05:24.660 dwc2d: root port empty: Timeout("device connect"), HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000; port power off and on (2/2)
 14:05:27.159 dwc2d: nothing on the root port, HPRT0 0x1000 GUSBCFG 0x20001400 GOTGCTL 0x1c0000
 14:05:28.164 dwc2d: devices ready after 8087 ms
-14:05:28.174 dwc2d: network address b8:27:eb:08:e0:aa
+14:05:28.174 dwc2d: network address <Pi MAC>
 14:05:28.174 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 14:05:28.174 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 14:05:28.184 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -40440,7 +40440,7 @@
 14:07:46.732 dwc2d: link up on the LAN7800 at address 3
 14:07:46.743 dwc2d: devices ready after 4205 ms
 14:07:46.743 dwc2d: network on the adapter at address 3
-14:07:46.743 dwc2d: network address b8:27:eb:08:e0:aa
+14:07:46.743 dwc2d: network address <Pi MAC>
 14:07:46.753 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 14:07:46.753 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 14:07:46.763 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
@@ -40949,7 +40949,7 @@
 14:08:29.084 dwc2d: link up on the LAN7800 at address 3
 14:08:29.084 dwc2d: devices ready after 4306 ms
 14:08:29.084 dwc2d: network on the adapter at address 3
-14:08:29.094 dwc2d: network address b8:27:eb:08:e0:aa
+14:08:29.094 dwc2d: network address <Pi MAC>
 14:08:29.094 kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
 14:08:29.105 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 14:08:29.105 kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
