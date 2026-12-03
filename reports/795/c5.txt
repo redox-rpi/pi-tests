@@ -1,0 +1,7 @@
+### oomtest fork-shared 64; echo RC $?  (typing 5.1 s, total 5.4 s)
+oomtest fork-shared 64; echo RC $?
+oomtest: mode fork-shared, 0 idle threads, pid 382
+oomtest: 64 MiB shared, forking
+oomtest: child status 0x0, last byte 0x5a (0x5a expected)
+RC 0
+

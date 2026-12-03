@@ -1,0 +1,10 @@
+start 19:29:33
+staged build_id = "v0.8.0-dev-65-gf0ae3d26+x1497" 19:29:33
+login: found after 25 s 19:30:09
+banner redox-rpi v0.8.0-dev-65-gf0ae3d26+x1497 (netboot, 2026-12-03T18:31:38Z) 19:30:29
+pitest rc=0: PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 385 lines of this boot: no panic, out of memory or program crash  19:31:11
+c1 [ps]:  19:31:15
+c2 [free]:  19:31:16
+c4 [free]:  19:32:17
+serial: panic 0 UNHANDLED 0 RELIBC 0 19:32:17
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 19:32:58

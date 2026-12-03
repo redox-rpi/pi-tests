@@ -1,0 +1,14 @@
+start 19:32:58
+staged build_id = "v0.8.0-dev-53-gf18da365+xfe0c" 19:32:58
+login: found after 28 s 19:33:37
+banner redox-rpi v0.8.0-dev-53-gf18da365+xfe0c (netboot, 2026-12-03T18:16:04Z) 19:33:59
+pitest rc=0: PASS ps-tty: 55 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 393 lines of this boot: no panic, out of memory or program crash  19:34:41
+c1 [sleep 5; grep -E '^(idle|sleeps|output)' /scheme/audiohw/stats]:  19:34:59
+c2 [tone -s 1 > /scheme/audio; grep idle /scheme/audiohw/stats]:  19:35:09
+c3 [sleep 5; grep -E '^(idle|sleeps)' /scheme/audiohw/stats]:  19:35:23
+c4 [desktop --yes]:  19:35:26
+c6 [grep idle /scheme/audiohw/stats]:  19:35:37
+c7 [sopwith &> /tmp/sop.log &]:  19:40:41
+c9 [grep -E '^(idle|loud_chunks|dma_faults)' /scheme/audiohw/stats]:  19:41:06
+serial: panic 0 UNHANDLED 0 RELIBC 0 19:41:06
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 19:41:47

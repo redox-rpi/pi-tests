@@ -1,0 +1,16 @@
+### serial login done
+### ls -U /scheme > /tmp/a; ls -U /scheme > /tmp/b; cmp /tmp/a /tmp/b && echo SAME; sort /tmp/a | cmp - /tmp/a && echo SORTED; wc -l < /tmp/a; sort -u /tmp/a | wc -l  (typing 24.2 s, total 25.4 s)
+ls -U /scheme > /tmp/a; ls -U /scheme > /tmp/b; cmp /tmp/a /tmp/b && ech
+ls -U /scheme > /tmp/a; ls -U /scheme > /tmp/b; cmp /tmp/a /tmp/b && echo SAME; sort /tmp/a | cmp - /tmp/a && echo SORTED; wc -l < /tmp/a; sort -u /tmp/
+ls -U /scheme > /tmp/a; ls -U /scheme > /tmp/b; cmp /tmp/a /tmp/b && echo SAME; sort /tmp/a | cmp - /tmp/a && echo SORTED; wc -l < /tmp/a; sort -u /tmp/a | wc -l
+removing handle: id: 4, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+removing handle: id: 4, Some(List([48, 10]))
+2026-12-03T19-22-44.015Z [@inputd:314 ERROR] invalid path ''
+removing handle: id: 5, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+removing handle: id: 5, Some(List([48, 10]))
+2026-12-03T19-22-44.173Z [@inputd:314 ERROR] invalid path ''
+SAME
+SORTED
+40
+40
+

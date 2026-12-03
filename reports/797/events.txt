@@ -1,0 +1,12 @@
+start 19:20:27
+staged build_id = "v0.8.0-dev-60-g51417bed+x9cc2" 19:20:27
+login: found after 24 s 19:21:02
+banner redox-rpi v0.8.0-dev-60-g51417bed+x9cc2 (netboot, 2026-12-03T18:08:37Z) 19:21:34
+pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 375 lines of this boot: no panic, out of memory or program crash  19:22:16
+c1 [ls -U /scheme > /tmp/a; ls -U /scheme > /tmp/b; cmp /tmp/a /tmp/b && echo SAME; sort /tmp/a | cmp - /tmp/a && echo SORTED; wc -l < /tmp/a; sort -u /tmp/a | wc -l]:  19:22:45
+reboot: found after 24 s 19:23:20
+c3 [ls -U /scheme > /tmp/a; ls -U /scheme > /tmp/b; cmp /tmp/a /tmp/b && echo SAME; sort /tmp/a | cmp - /tmp/a && echo SORTED; wc -l < /tmp/a; sort -u /tmp/a | wc -l]:  19:24:15
+reboot: found after 24 s 19:24:50
+c3 [ls -U /scheme > /tmp/a; ls -U /scheme > /tmp/b; cmp /tmp/a /tmp/b && echo SAME; sort /tmp/a | cmp - /tmp/a && echo SORTED; wc -l < /tmp/a; sort -u /tmp/a | wc -l]:  19:25:51
+serial: panic 0 UNHANDLED 0 RELIBC 0 19:25:51
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 19:26:31

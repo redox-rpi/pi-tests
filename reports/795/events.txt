@@ -1,0 +1,13 @@
+start 19:26:34
+staged build_id = "v0.8.0-dev-68-g3c5b96c7+x9cc2" 19:26:34
+login: found after 22 s 19:27:07
+banner redox-rpi v0.8.0-dev-68-g3c5b96c7+x9cc2 (netboot, 2026-12-03T18:02:09Z) 19:27:28
+pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 379 lines of this boot: no panic, out of memory or program crash  19:28:10
+c1 [oomtest fork-shared; echo RC $?]: RC 4  19:28:20
+c2 [ps | grep -c oomtest]:  19:28:24
+c3 [oomtest fork-shared; echo RC $?]: RC 4  19:28:31
+c4 [ps | grep -c oomtest]:  19:28:34
+c5 [oomtest fork-shared 64; echo RC $?]: RC 0  19:28:40
+c6 [ps | grep -c oomtest]:  19:28:44
+serial: panic 0 UNHANDLED 0 RELIBC 0 19:28:44
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 19:29:31

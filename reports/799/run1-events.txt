@@ -1,0 +1,14 @@
+start 19:12:18
+staged build_id = "v0.8.0-dev-53-gf18da365+xfe0c" 19:12:18
+login: found after 26 s 19:12:55
+banner redox-rpi v0.8.0-dev-53-gf18da365+xfe0c (netboot, 2026-12-03T18:16:04Z) 19:13:15
+pitest rc=1: PASS version: v0.8.0-dev-53-gf18da365+xfe0c  19:13:17
+c1 [sleep 5; grep -E '^(idle|sleeps|output)' /scheme/audiohw/stats]:  19:13:35
+c2 [tone -s 1 > /scheme/audio; grep idle /scheme/audiohw/stats]:  19:13:45
+c3 [sleep 5; grep -E '^(idle|sleeps)' /scheme/audiohw/stats]:  19:13:59
+c4 [desktop --yes]:  19:14:03
+c6 [grep idle /scheme/audiohw/stats]:  19:14:15
+c7 [sopwith &> /tmp/sop.log &]:  19:19:19
+c9 [grep -E '^(idle|loud_chunks|dma_faults)' /scheme/audiohw/stats]:  19:19:44
+serial: panic 0 UNHANDLED 0 RELIBC 0 19:19:44
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 19:20:24

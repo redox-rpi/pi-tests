@@ -1,0 +1,7 @@
+### serial login done
+### sleep 5; grep -E '^(idle|sleeps|output)' /scheme/audiohw/stats  (typing 9.3 s, total 14.7 s)
+sleep 5; grep -E '^(idle|sleeps|output)' /scheme/audiohw/stats
+output jack
+idle yes
+sleeps 1
+
