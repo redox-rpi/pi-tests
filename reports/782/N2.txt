@@ -1,0 +1,716 @@
+    1.50  kreset
+    1.75  redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector)
+    1.75  VPU cpuid 0x4000140
+    1.75  from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 213695 us
+    1.75  rbc> monitor: press Enter within 5 s
+    6.76  rbc> no input, normal boot
+    6.76  rbc> chain built-in bootcode.bin, 52624 bytes, crc32 53C9B136
+    6.76  ok chain 52624 bytes, start 0x80000200, SDRAM untouched
+    8.91  U-Boot 2026.10 (Dec 03 2026 - 17:17:06 +0000)
+    8.96  DRAM:  998 MiB
+    9.01  RPI 3 Model B+ (0xa020d3)
+    9.52  Core:  85 devices, 14 uclasses, devicetree: board
+    9.52  MMC:   mmc@7e300000: 2
+    9.52  Loading Environment from FAT...
+    9.62  Unable to read "uboot.env" from mmc2:1...
+    9.67  In:    serial,usbkbd
+    9.67  Out:   serial,vidconsole
+    9.67  Err:   serial,vidconsole
+    9.67  Net:   No ethernet found.
+    9.67  starting USB...
+   10.82  USB DWC2
+   12.32  Bus usb@7e980000: 4 USB Device(s) found
+   12.32  scanning usb for storage devices... 0 Storage Device(s) found
+   12.32  Hit any key to stop autoboot: 0
+   12.32  ** Booting bootflow 'mmc@7e300000.bootdev.part_1' with script
+   15.33  lan78xx_eth Waiting for PHY auto negotiation to complete...... done
+   15.33  DHCP client bound to address <lan> (4 ms)
+   15.33  Using lan78xx_eth device
+   15.33  TFTP from server <lan>; our IP address is <lan>
+   15.33  Filename 'redox/netboot.scr'.
+   15.38  Load address: 0x5400000
+   15.38  Loading: ##################################################  7.2 KiB
+   15.38  1.4 MiB/s
+   15.38  done
+   15.38  Bytes transferred = 7361 (1cc1 hex)
+   15.38  ## Executing script at 05400000
+   18.43  *** U-Boot Boot Menu ***Press UP/DOWN to move, ENTER to select, ESC to quit1. Network: redox/2. Network: stable/0. ExitHit any key to stop autoboot: 3 Hit any key to stop autoboot: 2 Hit any key to stop autoboot: 1 redox-rpi: boot net redox/
+   18.43  redox-rpi: network boot from <lan>
+   20.53  ##################################################
+   20.53  49542476 bytes transferred in 2075 ms (22.8 MiB/s)
+   20.53  Bytes transferred = 49542476 (2f3f54c hex)
+   20.53  redox-rpi: image loaded over HTTP
+   22.09  Uncompressed size: 268435456 = 0x10000000
+   22.09  Created "redox"
+   22.09  Block 0x0+0x80000 mapped to 0x10000000
+   22.09  Partition Map for blkmap device 0  --   Partition Type: EFI
+   22.09  Part	Start LBA	End LBA		Name
+   22.09  Attributes
+   22.09  Type GUID
+   22.09  Partition GUID
+   22.09  1	0x00000022	0x000007ff	"BIOS"
+   22.09  attrs:	0x0000000000000000
+   22.09  type:	21686148-6449-6e6f-744e-656564454649
+   22.09  guid:	1c100a5e-0544-4c5a-a434-c54c087450fd
+   22.09  2	0x00000800	0x000107ff	"EFI"
+   22.09  attrs:	0x0000000000000000
+   22.14  type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+   22.14  guid:	2735c134-c020-49a7-8735-73247e068adf
+   22.14  3	0x00010800	0x0007f7ff	"REDOX"
+   22.14  attrs:	0x0000000000000000
+   22.14  type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+   22.14  guid:	fac2e521-a4ee-4490-b86e-6fce023009e8
+   22.14  ##################################################
+   22.14  166400 bytes transferred in 7 ms (22.7 MiB/s)
+   22.14  Bytes transferred = 166400 (28a00 hex)
+   22.24  No EFI variables loaded
+   22.24  Missing RNG device for EFI_RNG_PROTOCOL
+   22.24  Booting /\redox\bootloader-live.efi
+   22.29  WARN - Failed to get EFI EDID from handle Handle(1039375904): Status(0x8000000000000003) "unsupported"
+   22.29  INFO - Currently in EL2
+   22.29  Redox OS Bootloader 1.0.0 on aarch64/UEFI
+   22.29  Hardware descriptor: DeviceTree(3ce67000, 9000)
+   22.29  Looking for RedoxFS:
+   22.29  WARN - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+   23.09  RedoxFS on Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 0, 0, 0, 0, 0, 0, 0, 0]/Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 72, 0, 0, 0, 0, 0, 0, 0]/Messaging 0x1A [2]/Messaging 0x1A [0]/HD(0x2,MBR,0x5F2953C5) has no kernel, skipping
+   23.09  RedoxFS 35e354f7-3287-426f-8686-02d7d22cc352: 222 MiB
+   23.09  Output 0, best resolution: 1824x984
+   23.09  Arrow keys and enter select mode
+   23.09  Press l to disable live mode
+   23.09  Press e to edit boot environment
+   23.09  Continuing with the selected mode in 5 seconds
+   28.10  1824x984   76:41
+   28.25  live: 0/222 MiB
+   28.25  live: 0/222 MiB
+   28.25  live: 1/222 MiB
+   28.25  live: 2/222 MiB
+   28.25  live: 3/222 MiB
+   28.25  live: 4/222 MiB
+   28.25  live: 5/222 MiB
+   28.25  live: 6/222 MiB
+   28.25  live: 7/222 MiB
+   28.25  live: 8/222 MiB
+   28.25  live: 9/222 MiB
+   28.25  live: 10/222 MiB
+   28.25  live: 11/222 MiB
+   28.25  live: 12/222 MiB
+   28.25  live: 13/222 MiB
+   28.25  live: 14/222 MiB
+   28.25  live: 15/222 MiB
+   28.25  live: 16/222 MiB
+   28.25  live: 17/222 MiB
+   28.30  live: 18/222 MiB
+   28.30  live: 19/222 MiB
+   28.30  live: 20/222 MiB
+   28.30  live: 21/222 MiB
+   28.30  live: 22/222 MiB
+   28.30  live: 23/222 MiB
+   28.30  live: 24/222 MiB
+   28.30  live: 25/222 MiB
+   28.30  live: 26/222 MiB
+   28.30  live: 27/222 MiB
+   28.30  live: 28/222 MiB
+   28.30  live: 29/222 MiB
+   28.30  live: 30/222 MiB
+   28.30  live: 31/222 MiB
+   28.30  live: 32/222 MiB
+   28.30  live: 33/222 MiB
+   28.30  live: 34/222 MiB
+   28.30  live: 35/222 MiB
+   28.30  live: 36/222 MiB
+   28.30  live: 37/222 MiB
+   28.30  live: 38/222 MiB
+   28.30  live: 39/222 MiB
+   28.30  live: 40/222 MiB
+   28.30  live: 41/222 MiB
+   28.30  live: 42/222 MiB
+   28.30  live: 43/222 MiB
+   28.30  live: 44/222 MiB
+   28.30  live: 45/222 MiB
+   28.30  live: 46/222 MiB
+   28.30  live: 47/222 MiB
+   28.30  live: 48/222 MiB
+   28.30  live: 49/222 MiB
+   28.30  live: 50/222 MiB
+   28.35  live: 51/222 MiB
+   28.35  live: 52/222 MiB
+   28.35  live: 53/222 MiB
+   28.35  live: 54/222 MiB
+   28.35  live: 55/222 MiB
+   28.35  live: 56/222 MiB
+   28.35  live: 57/222 MiB
+   28.35  live: 58/222 MiB
+   28.35  live: 59/222 MiB
+   28.35  live: 60/222 MiB
+   28.35  live: 61/222 MiB
+   28.35  live: 62/222 MiB
+   28.35  live: 63/222 MiB
+   28.35  live: 64/222 MiB
+   28.35  live: 65/222 MiB
+   28.35  live: 66/222 MiB
+   28.35  live: 67/222 MiB
+   28.35  live: 68/222 MiB
+   28.35  live: 69/222 MiB
+   28.35  live: 70/222 MiB
+   28.35  live: 71/222 MiB
+   28.35  live: 72/222 MiB
+   28.35  live: 73/222 MiB
+   28.35  live: 74/222 MiB
+   28.35  live: 75/222 MiB
+   28.35  live: 76/222 MiB
+   28.35  live: 77/222 MiB
+   28.35  live: 78/222 MiB
+   28.35  live: 79/222 MiB
+   28.35  live: 80/222 MiB
+   28.35  live: 81/222 MiB
+   28.35  live: 82/222 MiB
+   28.35  live: 83/222 MiB
+   28.40  live: 84/222 MiB
+   28.40  live: 85/222 MiB
+   28.40  live: 86/222 MiB
+   28.40  live: 87/222 MiB
+   28.40  live: 88/222 MiB
+   28.40  live: 89/222 MiB
+   28.40  live: 90/222 MiB
+   28.40  live: 91/222 MiB
+   28.40  live: 92/222 MiB
+   28.40  live: 93/222 MiB
+   28.40  live: 94/222 MiB
+   28.40  live: 95/222 MiB
+   28.40  live: 96/222 MiB
+   28.40  live: 97/222 MiB
+   28.40  live: 98/222 MiB
+   28.40  live: 99/222 MiB
+   28.40  live: 100/222 MiB
+   28.40  live: 101/222 MiB
+   28.40  live: 102/222 MiB
+   28.40  live: 103/222 MiB
+   28.40  live: 104/222 MiB
+   28.40  live: 105/222 MiB
+   28.40  live: 106/222 MiB
+   28.40  live: 107/222 MiB
+   28.40  live: 108/222 MiB
+   28.40  live: 109/222 MiB
+   28.40  live: 110/222 MiB
+   28.40  live: 111/222 MiB
+   28.40  live: 112/222 MiB
+   28.40  live: 113/222 MiB
+   28.40  live: 114/222 MiB
+   28.40  live: 115/222 MiB
+   28.40  live: 116/222 MiB
+   28.40  live: 117/222 MiB
+   28.40  live: 118/222 MiB
+   28.45  live: 119/222 MiB
+   28.45  live: 120/222 MiB
+   28.45  live: 121/222 MiB
+   28.45  live: 122/222 MiB
+   28.45  live: 123/222 MiB
+   28.45  live: 124/222 MiB
+   28.45  live: 125/222 MiB
+   28.45  live: 126/222 MiB
+   28.45  live: 127/222 MiB
+   28.45  live: 128/222 MiB
+   28.45  live: 129/222 MiB
+   28.45  live: 130/222 MiB
+   28.45  live: 131/222 MiB
+   28.45  live: 132/222 MiB
+   28.45  live: 133/222 MiB
+   28.45  live: 134/222 MiB
+   28.45  live: 135/222 MiB
+   28.45  live: 136/222 MiB
+   28.45  live: 137/222 MiB
+   28.45  live: 138/222 MiB
+   28.45  live: 139/222 MiB
+   28.45  live: 140/222 MiB
+   28.45  live: 141/222 MiB
+   28.45  live: 142/222 MiB
+   28.45  live: 143/222 MiB
+   28.45  live: 144/222 MiB
+   28.45  live: 145/222 MiB
+   28.45  live: 146/222 MiB
+   28.45  live: 147/222 MiB
+   28.45  live: 148/222 MiB
+   28.45  live: 149/222 MiB
+   28.50  live: 150/222 MiB
+   28.50  live: 151/222 MiB
+   28.50  live: 152/222 MiB
+   28.50  live: 153/222 MiB
+   28.50  live: 154/222 MiB
+   28.50  live: 155/222 MiB
+   28.50  live: 156/222 MiB
+   28.50  live: 157/222 MiB
+   28.50  live: 158/222 MiB
+   28.50  live: 159/222 MiB
+   28.50  live: 160/222 MiB
+   28.50  live: 161/222 MiB
+   28.50  live: 162/222 MiB
+   28.50  live: 163/222 MiB
+   28.50  live: 164/222 MiB
+   28.50  live: 165/222 MiB
+   28.50  live: 166/222 MiB
+   28.50  live: 167/222 MiB
+   28.50  live: 168/222 MiB
+   28.50  live: 169/222 MiB
+   28.50  live: 170/222 MiB
+   28.50  live: 171/222 MiB
+   28.50  live: 172/222 MiB
+   28.50  live: 173/222 MiB
+   28.50  live: 174/222 MiB
+   28.50  live: 175/222 MiB
+   28.50  live: 176/222 MiB
+   28.50  live: 177/222 MiB
+   28.50  live: 178/222 MiB
+   28.50  live: 179/222 MiB
+   28.50  live: 180/222 MiB
+   28.55  live: 181/222 MiB
+   28.55  live: 182/222 MiB
+   28.55  live: 183/222 MiB
+   28.55  live: 184/222 MiB
+   28.55  live: 185/222 MiB
+   28.55  live: 186/222 MiB
+   28.55  live: 187/222 MiB
+   28.55  live: 188/222 MiB
+   28.55  live: 189/222 MiB
+   28.55  live: 190/222 MiB
+   28.55  live: 191/222 MiB
+   28.55  live: 192/222 MiB
+   28.55  live: 193/222 MiB
+   28.55  live: 194/222 MiB
+   28.55  live: 195/222 MiB
+   28.55  live: 196/222 MiB
+   28.55  live: 197/222 MiB
+   28.55  live: 198/222 MiB
+   28.55  live: 199/222 MiB
+   28.55  live: 200/222 MiB
+   28.55  live: 201/222 MiB
+   28.55  live: 202/222 MiB
+   28.55  live: 203/222 MiB
+   28.55  live: 204/222 MiB
+   28.55  live: 205/222 MiB
+   28.55  live: 206/222 MiB
+   28.55  live: 207/222 MiB
+   28.55  live: 208/222 MiB
+   28.55  live: 209/222 MiB
+   28.55  live: 210/222 MiB
+   28.55  live: 211/222 MiB
+   28.55  live: 212/222 MiB
+   28.55  live: 213/222 MiB
+   28.55  live: 214/222 MiB
+   28.55  live: 215/222 MiB
+   28.60  live: 216/222 MiB
+   28.60  live: 217/222 MiB
+   28.60  live: 218/222 MiB
+   28.60  live: 219/222 MiB
+   28.60  live: 220/222 MiB
+   28.60  live: 221/222 MiB
+   28.60  live: 222/222 MiB
+   28.60  Switching to live disk
+   28.60  usr/lib/boot/kernel: 0/1 MiB
+   28.60  usr/lib/boot/kernel: 0/1 MiB
+   28.60  usr/lib/boot/kernel: 1/1 MiB
+   28.60  usr/lib/boot/kernel: 1/1 MiB
+   28.60  usr/lib/boot/initfs: 0/9 MiB
+   28.60  usr/lib/boot/initfs: 0/9 MiB
+   28.60  usr/lib/boot/initfs: 1/9 MiB
+   28.60  usr/lib/boot/initfs: 2/9 MiB
+   28.60  usr/lib/boot/initfs: 3/9 MiB
+   28.65  usr/lib/boot/initfs: 4/9 MiB
+   28.65  usr/lib/boot/initfs: 5/9 MiB
+   28.65  usr/lib/boot/initfs: 6/9 MiB
+   28.65  usr/lib/boot/initfs: 7/9 MiB
+   28.65  usr/lib/boot/initfs: 8/9 MiB
+   28.65  usr/lib/boot/initfs: 9/9 MiB
+   28.65  usr/lib/boot/initfs: 9/9 MiB
+   28.70  kernel_entry(0x3ce76000, 0xffff80003cd5e000, 0xffffff00000748a0, 0x3df00df0)
+   28.70  KernelArgs {
+   28.70  kernel_base: 0x2ec8e000,
+   28.70  kernel_size: 0x171410,
+   28.70  stack_base: 0x3cd3e000,
+   28.70  stack_size: 0x20000,
+   28.70  env_base: 0x3cd2e000,
+   28.70  env_size: 0x174,
+   28.70  acpi_rsdp_base: 0x3ce67000,
+   28.70  acpi_rsdp_size: 0x9000,
+   28.70  areas_base: 0x3cea9030,
+   28.70  areas_size: 0x6000,
+   28.70  bootstrap_base: 0x2d910000,
+   28.70  bootstrap_size: 0x9bf000,
+   28.70  }
+   28.70  kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+   28.75  kernel::arch::aarch64::start:INFO -- Redox OS starting...
+   28.75  kernel::startup:DEBUG -- Kernel: 2EC8E000:2EDFF410
+   28.75  kernel::startup:DEBUG -- Env: 3CD2E000:3CD2E174
+   28.75  kernel::startup:DEBUG -- HWDESC: 3CE67000:3CE70000
+   28.75  kernel::startup:DEBUG -- Areas: 3CEA9030:3CEAF030
+   28.75  kernel::startup:DEBUG -- Bootstrap: 2D910000:2E2CF000
+   28.75  kernel::startup::memory:DEBUG -- Registering Reserved memory 2EE00000 size DE00000
+   28.75  kernel::startup::memory:DEBUG -- Registering Reclaim memory 3CE76000 size 1000
+   28.75  kernel::startup::memory:DEBUG -- Registering Reclaim memory 3CD21000 size D000
+   28.80  kernel::startup::memory:DEBUG -- Registering Reserved memory 0 size 1000
+   28.80  kernel::startup::memory:DEBUG -- Registering Free memory 1000 size 2D90F000
+   28.80  kernel::startup::memory:DEBUG -- Registering Reserved memory 2D910000 size F2F1000
+   28.80  kernel::startup::memory:DEBUG -- Registering Free memory 3CC01000 size 120000
+   28.80  kernel::startup::memory:DEBUG -- Registering Reserved memory 3CD21000 size 3D000
+   28.80  kernel::startup::memory:DEBUG -- Registering Free memory 3CD5E000 size 29000
+   28.80  kernel::startup::memory:DEBUG -- Registering Reserved memory 3CD87000 size E9000
+   28.80  kernel::startup::memory:DEBUG -- Registering Free memory 3CE70000 size 6000
+   28.85  kernel::startup::memory:DEBUG -- Registering Reserved memory 3CE76000 size 1000
+   28.85  kernel::startup::memory:DEBUG -- Registering Free memory 3CE77000 size 3E000
+   28.85  kernel::startup::memory:DEBUG -- Registering Reserved memory 3CEB5000 size C000
+   28.85  kernel::startup::memory:DEBUG -- Registering Free memory 3CEC1000 size 5000
+   28.85  kernel::startup::memory:DEBUG -- Registering Reserved memory 3CEC6000 size 1000
+   28.85  kernel::startup::memory:DEBUG -- Registering Free memory 3CEC7000 size 3000
+   28.85  kernel::startup::memory:DEBUG -- Registering Reserved memory 3CECA000 size 21000
+   28.90  kernel::startup::memory:DEBUG -- Registering Free memory 3CEEB000 size 3000
+   28.90  kernel::startup::memory:DEBUG -- Registering Reserved memory 3CEEE000 size 1000
+   28.90  kernel::startup::memory:DEBUG -- Registering Free memory 3CEEF000 size 1026000
+   28.90  kernel::startup::memory:DEBUG -- Registering Reserved memory 3DF15000 size 1000
+   28.90  kernel::startup::memory:DEBUG -- Registering Free memory 3DF16000 size 3EA000
+   28.90  kernel::startup::memory:DEBUG -- Registering Reserved memory 3E300000 size 20000
+   28.90  kernel::startup::memory:DEBUG -- Registering Free memory 3E320000 size 2E0000
+   28.95  kernel::startup::memory:DEBUG -- Registering Reserved memory 3F100000 size 1000
+   28.95  kernel::startup::memory:DEBUG -- Registering Reserved memory 0 size 1000
+   28.95  kernel::dtb:DEBUG -- dynamic reserved-memory node linux,cma; ignoring it until allocation is supported
+   28.95  kernel::dtb:DEBUG -- dev mem 0x7e000000 0x3f000000 0x01000000
+   28.95  kernel::dtb:DEBUG -- dev mem 0x40000000 0x40000000 0x00001000
+   28.95  kernel::dtb:DEBUG -- soc device timer@7e003000 0x7e003000 -> 0x3f003000 len 0x00001000
+   28.95  kernel::startup::memory:DEBUG -- Registering Device memory 3F003000 size 1000
+   29.00  kernel::dtb:DEBUG -- soc device txp@7e004000 0x7e004000 -> 0x3f004000 len 0x00000020
+   29.00  kernel::startup::memory:DEBUG -- Registering Device memory 3F004000 size 20
+   29.00  kernel::dtb:DEBUG -- soc device cprman@7e101000 0x7e101000 -> 0x3f101000 len 0x00002000
+   29.00  kernel::startup::memory:DEBUG -- Registering Device memory 3F101000 size 2000
+   29.00  kernel::dtb:DEBUG -- soc device mailbox@7e00b880 0x7e00b880 -> 0x3f00b880 len 0x00000040
+   29.00  kernel::startup::memory:DEBUG -- Registering Device memory 3F00B880 size 40
+   29.05  kernel::dtb:DEBUG -- soc device gpio@7e200000 0x7e200000 -> 0x3f200000 len 0x000000b4
+   29.05  kernel::startup::memory:DEBUG -- Registering Device memory 3F200000 size B4
+   29.05  kernel::dtb:DEBUG -- soc device serial@7e201000 0x7e201000 -> 0x3f201000 len 0x00000200
+   29.05  kernel::startup::memory:DEBUG -- Registering Device memory 3F201000 size 200
+   29.05  kernel::dtb:DEBUG -- soc device mmc@7e202000 0x7e202000 -> 0x3f202000 len 0x00000100
+   29.05  kernel::startup::memory:DEBUG -- Registering Device memory 3F202000 size 100
+   29.05  kernel::dtb:DEBUG -- soc device i2s@7e203000 0x7e203000 -> 0x3f203000 len 0x00000024
+   29.05  kernel::startup::memory:DEBUG -- Registering Device memory 3F203000 size 24
+   29.10  kernel::dtb:DEBUG -- soc device spi@7e204000 0x7e204000 -> 0x3f204000 len 0x00000200
+   29.10  kernel::startup::memory:DEBUG -- Registering Device memory 3F204000 size 200
+   29.10  kernel::dtb:DEBUG -- soc device i2c@7e205000 0x7e205000 -> 0x3f205000 len 0x00000200
+   29.10  kernel::startup::memory:DEBUG -- Registering Device memory 3F205000 size 200
+   29.10  kernel::dtb:DEBUG -- soc device dpi@7e208000 0x7e208000 -> 0x3f208000 len 0x0000008c
+   29.10  kernel::startup::memory:DEBUG -- Registering Device memory 3F208000 size 8C
+   29.10  kernel::dtb:DEBUG -- soc device dsi@7e209000 0x7e209000 -> 0x3f209000 len 0x00000078
+   29.15  kernel::startup::memory:DEBUG -- Registering Device memory 3F209000 size 78
+   29.15  kernel::dtb:DEBUG -- soc device aux@7e215000 0x7e215000 -> 0x3f215000 len 0x00000008
+   29.15  kernel::startup::memory:DEBUG -- Registering Device memory 3F215000 size 8
+   29.15  kernel::dtb:DEBUG -- soc device serial@7e215040 0x7e215040 -> 0x3f215040 len 0x00000040
+   29.15  kernel::startup::memory:DEBUG -- Registering Device memory 3F215040 size 40
+   29.15  kernel::dtb:DEBUG -- soc device spi@7e215080 0x7e215080 -> 0x3f215080 len 0x00000040
+   29.15  kernel::startup::memory:DEBUG -- Registering Device memory 3F215080 size 40
+   29.20  kernel::dtb:DEBUG -- soc device spi@7e2150c0 0x7e2150c0 -> 0x3f2150c0 len 0x00000040
+   29.20  kernel::startup::memory:DEBUG -- Registering Device memory 3F2150C0 size 40
+   29.20  kernel::dtb:DEBUG -- soc device pwm@7e20c000 0x7e20c000 -> 0x3f20c000 len 0x00000028
+   29.20  kernel::startup::memory:DEBUG -- Registering Device memory 3F20C000 size 28
+   29.20  kernel::dtb:DEBUG -- soc device mmc@7e300000 0x7e300000 -> 0x3f300000 len 0x00000100
+   29.20  kernel::startup::memory:DEBUG -- Registering Device memory 3F300000 size 100
+   29.20  kernel::dtb:DEBUG -- soc device hvs@7e400000 0x7e400000 -> 0x3f400000 len 0x00006000
+   29.25  kernel::startup::memory:DEBUG -- Registering Device memory 3F400000 size 6000
+   29.25  kernel::dtb:DEBUG -- soc device dsi@7e700000 0x7e700000 -> 0x3f700000 len 0x0000008c
+   29.25  kernel::startup::memory:DEBUG -- Registering Device memory 3F700000 size 8C
+   29.25  kernel::dtb:DEBUG -- soc device csi@7e800000 0x7e800000 -> 0x3f800000 len 0x00000800
+   29.25  kernel::startup::memory:DEBUG -- Registering Device memory 3F800000 size 800
+   29.25  kernel::dtb:DEBUG -- soc device csi@7e800000 0x7e802000 -> 0x3f802000 len 0x00000004
+   29.30  kernel::startup::memory:DEBUG -- Registering Device memory 3F802000 size 4
+   29.30  kernel::dtb:DEBUG -- soc device csi@7e801000 0x7e801000 -> 0x3f801000 len 0x00000800
+   29.30  kernel::startup::memory:DEBUG -- Registering Device memory 3F801000 size 800
+   29.30  kernel::dtb:DEBUG -- soc device csi@7e801000 0x7e802004 -> 0x3f802004 len 0x00000004
+   29.30  kernel::startup::memory:DEBUG -- Registering Device memory 3F802004 size 4
+   29.30  kernel::dtb:DEBUG -- soc device i2c@7e804000 0x7e804000 -> 0x3f804000 len 0x00001000
+   29.30  kernel::startup::memory:DEBUG -- Registering Device memory 3F804000 size 1000
+   29.30  kernel::dtb:DEBUG -- soc device usb@7e980000 0x7e980000 -> 0x3f980000 len 0x00010000
+   29.35  kernel::startup::memory:DEBUG -- Registering Device memory 3F980000 size 10000
+   29.35  kernel::dtb:DEBUG -- soc device usb@7e980000 0x7e006000 -> 0x3f006000 len 0x00001000
+   29.35  kernel::startup::memory:DEBUG -- Registering Device memory 3F006000 size 1000
+   29.35  kernel::dtb:DEBUG -- soc device dma-controller@7e007000 0x7e007000 -> 0x3f007000 len 0x00000f00
+   29.35  kernel::startup::memory:DEBUG -- Registering Device memory 3F007000 size F00
+   29.35  kernel::dtb:DEBUG -- soc device interrupt-controller@7e00b200 0x7e00b200 -> 0x3f00b200 len 0x00000200
+   29.40  kernel::startup::memory:DEBUG -- Registering Device memory 3F00B200 size 200
+   29.40  kernel::dtb:DEBUG -- soc device watchdog@7e100000 0x7e100000 -> 0x3f100000 len 0x00000114
+   29.40  kernel::startup::memory:DEBUG -- Registering Device memory 3F100000 size 114
+   29.40  kernel::dtb:DEBUG -- soc device watchdog@7e100000 0x7e00a000 -> 0x3f00a000 len 0x00000024
+   29.40  kernel::startup::memory:DEBUG -- Registering Device memory 3F00A000 size 24
+   29.40  kernel::dtb:DEBUG -- soc device rng@7e104000 0x7e104000 -> 0x3f104000 len 0x00000010
+   29.40  kernel::startup::memory:DEBUG -- Registering Device memory 3F104000 size 10
+   29.45  kernel::dtb:DEBUG -- soc device pixelvalve@7e206000 0x7e206000 -> 0x3f206000 len 0x00000100
+   29.45  kernel::startup::memory:DEBUG -- Registering Device memory 3F206000 size 100
+   29.45  kernel::dtb:DEBUG -- soc device pixelvalve@7e207000 0x7e207000 -> 0x3f207000 len 0x00000100
+   29.45  kernel::startup::memory:DEBUG -- Registering Device memory 3F207000 size 100
+   29.45  kernel::dtb:DEBUG -- soc device thermal@7e212000 0x7e212000 -> 0x3f212000 len 0x00000008
+   29.45  kernel::startup::memory:DEBUG -- Registering Device memory 3F212000 size 8
+   29.45  kernel::dtb:DEBUG -- soc device i2c@7e805000 0x7e805000 -> 0x3f805000 len 0x00001000
+   29.50  kernel::startup::memory:DEBUG -- Registering Device memory 3F805000 size 1000
+   29.50  kernel::dtb:DEBUG -- soc device vec@7e806000 0x7e806000 -> 0x3f806000 len 0x00001000
+   29.50  kernel::startup::memory:DEBUG -- Registering Device memory 3F806000 size 1000
+   29.50  kernel::dtb:DEBUG -- soc device pixelvalve@7e807000 0x7e807000 -> 0x3f807000 len 0x00000100
+   29.50  kernel::startup::memory:DEBUG -- Registering Device memory 3F807000 size 100
+   29.50  kernel::dtb:DEBUG -- soc device hdmi@7e902000 0x7e902000 -> 0x3f902000 len 0x00000600
+   29.55  kernel::startup::memory:DEBUG -- Registering Device memory 3F902000 size 600
+   29.55  kernel::dtb:DEBUG -- soc device hdmi@7e902000 0x7e808000 -> 0x3f808000 len 0x00000100
+   29.55  kernel::startup::memory:DEBUG -- Registering Device memory 3F808000 size 100
+   29.55  kernel::dtb:DEBUG -- soc device v3d@7ec00000 0x7ec00000 -> 0x3fc00000 len 0x00001000
+   29.55  kernel::startup::memory:DEBUG -- Registering Device memory 3FC00000 size 1000
+   29.55  kernel::dtb:DEBUG -- soc device interrupt-controller@40000000 0x40000000 -> 0x40000000 len 0x00000100
+   29.55  kernel::startup::memory:DEBUG -- Registering Device memory 40000000 size 100
+   29.55  kernel::dtb:DEBUG -- soc device mmcnr@7e300000 0x7e300000 -> 0x3f300000 len 0x00000100
+   29.60  kernel::startup::memory:DEBUG -- Registering Device memory 3F300000 size 100
+   29.60  kernel::dtb:DEBUG -- soc device firmwarekms@7e600000 0x7e600000 -> 0x3f600000 len 0x00000100
+   29.60  kernel::startup::memory:DEBUG -- Registering Device memory 3F600000 size 100
+   29.60  kernel::dtb:DEBUG -- soc device smi@7e600000 0x7e600000 -> 0x3f600000 len 0x00000100
+   29.60  kernel::startup::memory:DEBUG -- Registering Device memory 3F600000 size 100
+   29.60  kernel::dtb:DEBUG -- soc device axiperf 0x7e009800 -> 0x3f009800 len 0x00000100
+   29.65  kernel::startup::memory:DEBUG -- Registering Device memory 3F009800 size 100
+   29.65  kernel::dtb:DEBUG -- soc device axiperf 0x7ee08000 -> 0x3fe08000 len 0x00000100
+   29.65  kernel::startup::memory:DEBUG -- Registering Device memory 3FE08000 size 100
+   29.65  kernel::dtb:DEBUG -- soc device mailbox@7e00b840 0x7e00b840 -> 0x3f00b840 len 0x0000003c
+   29.65  kernel::startup::memory:DEBUG -- Registering Device memory 3F00B840 size 3C
+   29.65  kernel::dtb:DEBUG -- soc device gpiomem 0x7e200000 -> 0x3f200000 len 0x00001000
+   29.65  kernel::startup::memory:DEBUG -- Registering Device memory 3F200000 size 1000
+   29.65  kernel::dtb:DEBUG -- diagnostic UART 0x3f201000 size 0x00000200
+   29.70  kernel::startup::memory:DEBUG -- Registering Device memory 3F201000 size 200
+   29.70  kernel::startup::memory:DEBUG -- Registering Kernel memory 2EC8E000 size 171410
+   29.70  kernel::startup::memory:DEBUG -- Registering IdentityMap memory 3CD2E000 size 174
+   29.70  kernel::startup::memory:DEBUG -- Registering IdentityMap memory 3CE67000 size 9000
+   29.70  kernel::startup::memory:DEBUG -- Registering IdentityMap memory 2D910000 size 9BF000
+   29.70  kernel::startup::memory:DEBUG -- Registering IdentityMap memory 3CD3E000 size 20000
+   29.70  kernel::startup::memory:DEBUG -- 1000:2D910000
+   29.75  kernel::startup::memory:DEBUG -- 3CC01000:3CD21000
+   29.75  kernel::startup::memory:DEBUG -- 3CD5E000:3CD87000
+   29.75  kernel::startup::memory:DEBUG -- 3CE70000:3CE76000
+   29.75  kernel::startup::memory:DEBUG -- 3CE77000:3CEB5000
+   29.75  kernel::startup::memory:DEBUG -- 3CEC1000:3CEC6000
+   29.75  kernel::startup::memory:DEBUG -- 3CEC7000:3CECA000
+   29.75  kernel::startup::memory:DEBUG -- 3CEEB000:3CEEE000
+   29.75  kernel::startup::memory:DEBUG -- 3CEEF000:3DF15000
+   29.75  kernel::startup::memory:DEBUG -- 3DF16000:3E300000
+   29.75  kernel::startup::memory:DEBUG -- 3E320000:3E600000
+   29.80  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x1000], size: 2D90F000 }
+   29.80  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x3cc01000], size: 120000 }
+   29.80  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x3cd5e000], size: 29000 }
+   29.80  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x3ce70000], size: 6000 }
+   29.80  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x3ce77000], size: 3E000 }
+   29.80  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x3cec1000], size: 5000 }
+   29.80  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x3cec7000], size: 3000 }
+   29.85  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x3ceeb000], size: 3000 }
+   29.85  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x3ceef000], size: 1026000 }
+   29.85  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x3df16000], size: 3EA000 }
+   29.85  kernel::startup::memory:DEBUG -- MemoryArea { base: [phys 0x3e320000], size: 2E0000 }
+   29.85  kernel::startup::memory:INFO -- Memory: 754 MB
+   29.85  kernel::startup::memory:INFO -- Highest huge page level: 0
+   29.85  kernel::startup::memory:DEBUG -- Contiguously mapping 0x1000 => 0xffff800000001000, 186639 pages, level 0
+   29.90  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x1000 remaining 186639
+   29.90  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3cc01000 => 0xffff80003cc01000, 288 pages, level 0
+   29.90  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3cc01000 remaining 288
+   29.90  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3cd5e000 => 0xffff80003cd5e000, 41 pages, level 0
+   29.95  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3cd5e000 remaining 41
+   29.95  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3ce70000 => 0xffff80003ce70000, 6 pages, level 0
+   29.95  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3ce70000 remaining 6
+   29.95  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3ce77000 => 0xffff80003ce77000, 62 pages, level 0
+   29.95  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3ce77000 remaining 62
+   30.00  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3cec1000 => 0xffff80003cec1000, 5 pages, level 0
+   30.00  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3cec1000 remaining 5
+   30.00  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3cec7000 => 0xffff80003cec7000, 3 pages, level 0
+   30.00  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3cec7000 remaining 3
+   30.00  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3ceeb000 => 0xffff80003ceeb000, 3 pages, level 0
+   30.00  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3ceeb000 remaining 3
+   30.05  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3ceef000 => 0xffff80003ceef000, 4134 pages, level 0
+   30.05  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3ceef000 remaining 4134
+   30.05  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3df16000 => 0xffff80003df16000, 1002 pages, level 0
+   30.05  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3df16000 remaining 1002
+   30.05  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3e320000 => 0xffff80003e320000, 736 pages, level 0
+   30.10  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3e320000 remaining 736
+   30.10  kernel::startup::memory:DEBUG -- MAPPING STACK, BASE 3cd3e000 SIZE 20000
+   30.10  kernel::startup::memory:DEBUG -- Contiguously mapping 0x3cd3e000 => 0xffff80003cd3e000, 32 pages, level 0
+   30.10  kernel::startup::memory:DEBUG -- head+middle lvl 0 next 0 pages_per_iter 1 base 0x3cd3e000 remaining 32
+   30.10  kernel::startup::memory:DEBUG -- Table: 1000
+   30.10  kernel::startup::memory:DEBUG -- 256: 2403
+   30.10  kernel::startup::memory:DEBUG -- 510: 17E403
+   30.10  kernel::startup::memory:INFO -- Permanently used: 1608 KB
+   30.10  kernel::acpi:ERROR -- NO RSDP FOUND
+   30.15  kernel::memory:DEBUG -- Initial freelist consistent
+   30.15  kernel::arch::aarch64::device:INFO -- PSCI INIT
+   30.15  kernel::arch::aarch64::device::psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+   30.15  kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+   30.15  kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+   30.15  kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+   30.20  kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #0: MPIDR=0x0 boot=true enable-method=spin-table
+   30.20  kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #1: MPIDR=0x1 boot=false enable-method=spin-table
+   30.20  kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #2: MPIDR=0x2 boot=false enable-method=spin-table
+   30.20  kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #3: MPIDR=0x3 boot=false enable-method=spin-table
+   30.20  kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+   30.25  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3e36d000, idmap=0x3e36e000
+   30.25  kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #1: MPIDR=0x1 stack_phys=0x3cc80000..0x3cc90000 percpu_phys=0x3e372000 args_phys=0x3e373000
+   30.25  kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #2: MPIDR=0x2 stack_phys=0x3cc90000..0x3cca0000 percpu_phys=0x3e374000 args_phys=0x3e375000
+   30.30  kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #3: MPIDR=0x3 stack_phys=0x3cca0000..0x3ccb0000 percpu_phys=0x3e376000 args_phys=0x3e377000
+   30.30  kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+   30.30  kernel::dtb:DEBUG -- root parent = 0x00000001
+   30.30  kernel::dtb:DEBUG -- gpio@7e200000, compatible = brcm,bcm2835-gpio, #interrupt-cells = 0x00000002, phandle = 0x00000007
+   30.30  kernel::dtb:DEBUG -- interrupt-parent = 0x00000001
+   30.30  kernel::dtb:DEBUG -- interrupts begin:
+   30.30  kernel::dtb:DEBUG -- 0x00000002,
+   30.30  kernel::dtb:DEBUG -- 0x00000011,
+   30.30  kernel::dtb:DEBUG -- 0x00000002,
+   30.30  kernel::dtb:DEBUG -- 0x00000012,
+   30.30  kernel::dtb:DEBUG -- interrupts end
+   30.35  kernel::dtb:DEBUG -- interrupt-controller@7e00b200, compatible = brcm,bcm2836-armctrl-ic, #interrupt-cells = 0x00000002, phandle = 0x00000001
+   30.35  kernel::dtb:DEBUG -- interrupt-parent = 0x00000019
+   30.35  kernel::dtb:DEBUG -- interrupts begin:
+   30.35  kernel::dtb:DEBUG -- 0x00000008,
+   30.35  kernel::dtb:DEBUG -- 0x00000004,
+   30.35  kernel::dtb:DEBUG -- interrupts end
+   30.35  kernel::dtb:DEBUG -- interrupt-controller@40000000, compatible = brcm,bcm2836-l1-intc, #interrupt-cells = 0x00000002, phandle = 0x00000019
+   30.35  kernel::dtb:DEBUG -- interrupts end
+   30.40  kernel::dtb::irqchip:DEBUG -- gpio@7e200000, compatible = brcm,bcm2835-gpio, #interrupt-cells = 0x00000002, phandle = 0x00000007
+   30.40  kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2835-gpio"
+   30.40  kernel::dtb::irqchip:DEBUG -- interrupt-parent = 0x00000001
+   30.40  kernel::dtb::irqchip:DEBUG -- interrupts begin:
+   30.40  kernel::dtb::irqchip:DEBUG -- L2(2, 17),
+   30.40  kernel::dtb::irqchip:DEBUG -- L2(2, 18),
+   30.40  kernel::dtb::irqchip:DEBUG -- interrupts end
+   30.45  kernel::dtb::irqchip:DEBUG -- interrupt-controller@7e00b200, compatible = brcm,bcm2836-armctrl-ic, #interrupt-cells = 0x00000002, phandle = 0x00000001
+   30.45  kernel::dtb::irqchip:DEBUG -- interrupt-parent = 0x00000019
+   30.45  kernel::dtb::irqchip:DEBUG -- interrupts begin:
+   30.45  kernel::dtb::irqchip:DEBUG -- L2(8, 4),
+   30.45  kernel::dtb::irqchip:DEBUG -- interrupts end
+   30.45  kernel::dtb::irqchip:DEBUG -- interrupt-controller@40000000, compatible = brcm,bcm2836-l1-intc, #interrupt-cells = 0x00000002, phandle = 0x00000019
+   30.45  kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- IRQ BCM2836 INIT
+   30.45  kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- routing all irq to core 0
+   30.51  kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- IRQ BCM2836 END
+   30.51  kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+   30.51  kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+   30.51  kernel::arch::aarch64::device::irqchip::irq_bcm2835:DEBUG -- IRQ BCM2835 INIT
+   30.51  kernel::arch::aarch64::device::irqchip::irq_bcm2835:DEBUG -- IRQ BCM2835 END
+   30.51  kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+   30.51  kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+   30.51  kernel::arch::aarch64::device:INFO -- GIT INIT
+   30.56  kernel::arch::aarch64::device::generic_timer:DEBUG -- generic_timer use_virtual_timer = true
+   30.56  kernel::arch::aarch64::device::generic_timer:DEBUG -- architected timer irq = L2(3, 4)
+   30.56  kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+   30.56  kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- bcm2836 enable 3
+   30.56  kernel::arch::aarch64::device:INFO -- SERIAL INIT
+   30.56  kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+   30.56  kernel::arch::aarch64::device:INFO -- RTC INIT
+   30.61  kernel::arch::aarch64::device::rtc:WARN -- No PL031 RTC found
+   30.61  kernel::startup:INFO -- SECONDARY CPU INIT
+   30.61  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+   30.61  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+   30.61  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+   30.61  kernel::startup:DEBUG -- AP #1
+   30.66  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+   30.66  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+   30.66  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+   30.66  kernel::startup:DEBUG -- AP #2
+   30.66  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+   30.71  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+   30.71  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+   30.71  kernel::startup:DEBUG -- AP #3
+   30.71  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+   30.71  kernel::scheme::acpi:WARN -- expected RXSDT_ENUM to be initialized before AcpiScheme, is ACPI available?
+   30.71  kernel::startup:DEBUG -- BSP: 4 CPUs
+   30.76  kernel::startup:DEBUG -- Env: Ok("DTB_ADDR=<serial>\nDTB_SIZE=<serial>\nDISK_LIVE_ADDR=<serial>\nDISK_LIVE_SIZE=<serial>\nREDOXFS_BLOCK=<serial>\nREDOXFS_UUID=35e354f7-3287-426f-8686-02d7d22cc352\nFRAMEBUFFER_ADDR=<serial>\nFRAMEBUFFER_VIRT=ffff80003e914000\nFRAMEBUFFER_WIDTH=<serial>\nFRAMEBUFFER_HEIGHT=<serial>\nFRAMEBUFFER_STRIDE=<serial>\n")
+   30.81  kernel::syscall::process:DEBUG -- Bootstrap entry point: 3000
+   30.81  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.81  init: switchroot to /scheme/initfs /scheme/initfs/etc
+   30.86  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.86  randd: seeded from the hardware RNG at 0x3f104000 (8 ms)
+   30.86  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.86  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.86  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.91  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.91  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.91  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.91  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.91  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.96  rpi-firmwared: mailbox at 0x3f00b880, revision 0x00a020d3, model Raspberry Pi 3 Model B+
+   30.96  rpi-firmwared: ARM clock 600 -> 1400 MHz
+   30.96  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.96  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.96  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   30.96  vesad: 1824x984 stride 1824 at 0x3E914000
+   31.01  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   31.01  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   31.01  Finished graphical debug
+   31.06  fbbootlogd: mapped display
+   31.06  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   31.06  bcm2835-sdhostd: controller at 0x3f202000
+   31.06  bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200924 GPFSEL5 0x00000924
+   31.06  bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+   31.21  bcm2835-sdhostd: SDHC/SDXC card, 15193 MiB, 4-bit bus, high speed, up to 50 MHz
+   31.21  bcm2835-sdhostd: serving /scheme/disk.mmc
+   31.26  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   31.36  removing handle: id: 2, Some(Disk(0))
+   31.41  removing handle: id: 4, Some(Disk(0))
+   31.41  removing handle: id: 5, Some(Partition(0, 0))
+   31.66  removing handle: id: 6, Some(Partition(0, 1))
+   31.71  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   31.71  removing handle: id: 2, Some(List([48, 10]))
+   31.71  removing handle: id: 3, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+   31.76  init: switchroot to /usr /etc
+   31.86  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   32.21  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   32.21  dwc2d: controller at 0x3f980000, core id 0x4f54280a
+   32.21  dwc2d: at start HPRT0 0x100d PCGCCTL 0x0
+   32.21  dwc2d: root port working at start, no core reset
+   32.26  dwc2d: host mode, 8 channels
+   32.41  dwc2d: device on root port, High speed
+   32.41  dwc2d: address 1: 0424:2514, USB 2.00, class 0x09, High speed
+   32.46  dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+   32.46  dwc2d:     endpoint 0x81: interrupt max packet 1
+   32.46  dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+   32.46  dwc2d:     endpoint 0x81: interrupt max packet 1
+   32.46  dwc2d: hub at address 1: 4 ports, power switching per port
+   32.61  dwc2d: hub 1 port 1: device connected
+   32.61  dwc2d:   address 2: 0424:2514, USB 2.00, class 0x09, High speed
+   32.61  dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+   32.61  dwc2d:       endpoint 0x81: interrupt max packet 1
+   32.66  dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+   32.66  dwc2d:       endpoint 0x81: interrupt max packet 1
+   32.66  dwc2d:   hub at address 2: 3 ports, power switching per port
+   32.76  dwc2d: 2 device(s) enumerated
+   33.16  dwc2d:   hub 2 port 1: device connected
+   33.16  dwc2d:     address 3: 0424:7800, USB 2.10, class 0xff, High speed
+   33.16  dwc2d:       interface 0 alt 0: class 0xff subclass 0x00 protocol 0xff
+   33.16  dwc2d:         endpoint 0x81: bulk max packet 512
+   33.16  dwc2d:         endpoint 0x02: bulk max packet 512
+   33.16  dwc2d:         endpoint 0x83: interrupt max packet 16
+   33.16  dwc2d: LAN7800 at address 3
+   33.31  dwc2d: LAN78xx chip 7800 rev 0002
+   33.46  dwc2d: devices ready after 1267 ms
+   33.46  dwc2d: network on the adapter at address 3
+   33.46  dwc2d: network address <mac>
+   33.46  kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
+   33.46  dwc2d: interrupt /scheme/irq/phandle-1/1,9
+   33.51  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   33.51  bcm2835-gpiod: 54 pins at 0x3f200000
+   33.51  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   33.61  1970-01-01T01-00-24.787+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+   33.66  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   33.71  bcm2835-i2cd: bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
+   33.71  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   33.76  bcm2835-spid: bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
+   33.76  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   33.76  logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+   33.81  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   33.81  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   33.81  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   33.81  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   33.81  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   33.86  dwc2d: LAN7800 multicast filter: 1 groups
+   33.91  bcm2835-pwmaudiod: PWM at 0x3f20c000, clock 250 MHz (PLLD/2), range 2834 (44107 Hz), DMA channel 2 at 0x3f007000, 8 x 512 frames
+   33.91  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   34.16  kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+   34.26  ########## Redox OS ##########
+   34.26  # Login with the following:  #
+   34.26  # `user`                     #
+   34.26  # `root`:`password`          #
+   34.26  ##############################
+   34.26  redox-rpi v0.8.0-dev-41-g04d924f2+x3e25 (netboot, 2026-12-03T03:32:22Z)
+   34.26  experiments: netstack-watch oom-test rtl8152
+   34.31  ⏎
+   34.31  redox login:
+

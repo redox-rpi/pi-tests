@@ -1,0 +1,49 @@
+# Boot 1 (serial log, after pi-test)
+root:~# lsusb
+Bus 001 Device 001: ID 0424:2514 Microchip USB2514 hub (USB 2.00, high speed)
+Bus 001 Device 002: ID 0424:2514 Microchip USB2514 hub (USB 2.00, high speed)
+root:~# lsusb -t
+root port: address 1, 0424:2514 Microchip USB2514 hub, high speed
+    port 1: address 2, 0424:2514 Microchip USB2514 hub, high speed
+root:~# lsusb -v
+Bus 001 Device 001: ID 0424:2514 Microchip USB2514 hub (USB 2.00, high speed)
+    interface 0: class 09 (hub), subclass 00, protocol 01
+Bus 001 Device 002: ID 0424:2514 Microchip USB2514 hub (USB 2.00, high speed)
+    interface 0: class 09 (hub), subclass 00, protocol 01
+root:~# hwinfo
+build        v0.8.0-dev-116-g0921f137+x9cc2
+experiments  netstack-watch oom-test
+model        Raspberry Pi 3 Model B+
+revision     0x00a020d3
+serial       <serial>
+memory       1 GiB
+ARM memory   998 MiB
+GPU memory   16 MiB
+firmware     0x6aa809d0
+CPUs         4
+ARM clock    1400 MHz (max 1400 MHz)
+governor     ondemand, load 41 %
+clocks       emmc 200 MHz, uart 48 MHz, core 250 MHz, v3d 250 MHz, h264 250 MHz, isp 250 MHz, sdram 400 MHz
+temperature  51.5 °C
+throttling   0x00000000 (none now)
+USB          2 devices (lsusb for the list)
+root:~# cat /scheme/usb.dwc2/devices
+1 0 0 0424 2514 09 0200 high 09.00.01
+2 1 1 0424 2514 09 0200 high 09.00.01
+root:~# echo keyboard > /tmp/dwc2d-cycle
+dwc2d: cycle: no port for "keyboard"
+root:~# lsusb
+Bus 001 Device 001: ID 0424:2514 Microchip USB2514 hub (USB 2.00, high speed)
+Bus 001 Device 002: ID 0424:2514 Microchip USB2514 hub (USB 2.00, high speed)
+
+# Boot 2 (warm reboot)
+root:~# lsusb
+Bus 001 Device 001: ID 0424:2514 Microchip USB2514 hub (USB 2.00, high speed)
+Bus 001 Device 002: ID 0424:2514 Microchip USB2514 hub (USB 2.00, high speed)
+root:~# bcm2835-pwmaudiod: stopped, outputs at 0 V
+
+# Boot 3 (warm reboot)
+root:~# lsusb
+[src/procmgr.rs:380 WARN] Cancellation for unknown id Id(20)
+Bus 001 Device 001: ID 0424:2514 Microchip USB2514 hub (USB 2.00, high speed)
+Bus 001 Device 002: ID 0424:2514 Microchip USB2514 hub (USB 2.00, high speed)

@@ -1,0 +1,128 @@
+### setenv autoload no
+setenv autoload no
+U-Boot>
+### mmc dev 2
+mmc dev 2
+switch to partitions #0, OK
+mmc2 is current device
+U-Boot>
+### fatls mmc 2:1
+fatls mmc 2:1
+    61376   bootcode.bin
+  3023104   start.elf
+     7381   fixup.dat
+   844380   start_cd.elf
+     3280   fixup_cd.dat
+     1594   LICENCE.broadcom
+    34731   bcm2710-rpi-3-b.dtb
+    35252   bcm2710-rpi-3-b-plus.dtb
+    33708   bcm2710-rpi-zero-2-w.dtb
+            overlays/
+      605   config.txt
+      675   .uuid
+   956952   u-boot.bin
+      278   boot.scr
+     4096   ._config.txt
+      256   armstub8-redox.bin
+            .fseventsd/
+     4096   ._.uuid
+     4096   ._bootcode.bin
+    60686   bootcode-selector.bin
+            .TemporaryItems/
+     4096   ._bootcode-selector.bin
+    52624   bootcode-broadcom.bin
+    61040   bootcode-selector-233c8c5.bin
+    61040   redox-rpi-bootselect-3bp-20261110c-bootcode.bin
+     4096   ._redox-rpi-bootselect-3bp-20261110c-bootcode.bin
+    60812   redox-rpi-bootselect-3bp-20261110b-bootcode.bin
+     4096   ._redox-rpi-bootselect-3bp-20261110b-bootcode.bin
+
+25 file(s), 3 dir(s)
+
+U-Boot>
+### fatload mmc 2:1 0x10000000 u-boot.bin
+fatload mmc 2:1 0x10000000 u-boot.bin
+956952 bytes read in 100 ms (9.1 MiB/s)
+U-Boot>
+### crc32 0x10000000 ${filesize}
+crc32 0x10000000 ${filesize}
+crc32 for 10000000 ... 100e9a17 ==> 72130076
+U-Boot>
+### fatwrite mmc 2:1 0x10000000 u-boot.bin.orig ${filesize}
+fatwrite mmc 2:1 0x10000000 u-boot.bin.orig ${filesize}
+956952 bytes written in 284 ms (3.2 MiB/s)
+U-Boot>
+### fatload mmc 2:1 0x10000000 u-boot.bin.orig
+fatload mmc 2:1 0x10000000 u-boot.bin.orig
+956952 bytes read in 114 ms (8 MiB/s)
+U-Boot>
+### crc32 0x10000000 ${filesize}
+crc32 0x10000000 ${filesize}
+crc32 for 10000000 ... 100e9a17 ==> 72130076
+U-Boot>
+### usb start
+usb start
+U-Boot>
+### dhcp
+dhcp
+lan78xx_eth Waiting for PHY auto negotiation to complete........ done
+DHCP client bound to address <lan> (3 ms)
+U-Boot>
+### wget 0x10000000 http://<lan>:8080/u782/u-boot.bin
+wget 0x10000000 http://<lan>:8080/u782/u-boot.bin
+##################################################
+958968 bytes transferred in 40 ms (22.9 MiB/s)
+Bytes transferred = 958968 (ea1f8 hex)
+U-Boot>
+### crc32 0x10000000 ${filesize}
+crc32 0x10000000 ${filesize}
+crc32 for 10000000 ... 100ea1f7 ==> 2cddb350
+U-Boot>
+### fatwrite mmc 2:1 0x10000000 u-boot.bin ${filesize}
+fatwrite mmc 2:1 0x10000000 u-boot.bin ${filesize}
+958968 bytes written in 297 ms (3.1 MiB/s)
+U-Boot>
+### fatload mmc 2:1 0x10000000 u-boot.bin
+fatload mmc 2:1 0x10000000 u-boot.bin
+958968 bytes read in 106 ms (8.6 MiB/s)
+U-Boot>
+### crc32 0x10000000 ${filesize}
+crc32 0x10000000 ${filesize}
+crc32 for 10000000 ... 100ea1f7 ==> 2cddb350
+U-Boot>
+### fatls mmc 2:1
+fatls mmc 2:1
+    61376   bootcode.bin
+  3023104   start.elf
+     7381   fixup.dat
+   844380   start_cd.elf
+     3280   fixup_cd.dat
+     1594   LICENCE.broadcom
+    34731   bcm2710-rpi-3-b.dtb
+    35252   bcm2710-rpi-3-b-plus.dtb
+    33708   bcm2710-rpi-zero-2-w.dtb
+            overlays/
+      605   config.txt
+      675   .uuid
+   958968   u-boot.bin
+      278   boot.scr
+     4096   ._config.txt
+      256   armstub8-redox.bin
+            .fseventsd/
+     4096   ._.uuid
+     4096   ._bootcode.bin
+    60686   bootcode-selector.bin
+            .TemporaryItems/
+     4096   ._bootcode-selector.bin
+    52624   bootcode-broadcom.bin
+    61040   bootcode-selector-233c8c5.bin
+    61040   redox-rpi-bootselect-3bp-20261110c-bootcode.bin
+     4096   ._redox-rpi-bootselect-3bp-20261110c-bootcode.bin
+    60812   redox-rpi-bootselect-3bp-20261110b-bootcode.bin
+     4096   ._redox-rpi-bootselect-3bp-20261110b-bootcode.bin
+   956952   u-boot.bin.orig
+
+26 file(s), 3 dir(s)
+
+U-Boot>
+

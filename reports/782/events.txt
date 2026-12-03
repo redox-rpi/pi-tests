@@ -1,0 +1,12 @@
+start 18:30:19
+new u-boot.bin crc32 2cddb350 size 958968 18:30:19
+precheck /scheme/data: 0 u-boot.bin entries 18:30:22
+R1 (old):    34.07  redox login: 18:30:56
+write: crc32 for 10000000 ... 100e9a17 ==> 72130076 956952 bytes written in 284 ms (3.2 MiB/s) crc32 for 10000000 ... 100e9a17 ==> 72130076 crc32 for 10000000 ... 100ea1f7 ==> 2cddb350 958968 bytes written in 297 ms (3.1 MiB/s) crc32 for 10000000 ... 100ea1f7 ==> 2cddb350  18:32:42
+N0 boot: autoboot line '', env '', bad mmc0 0, login 1 18:33:04
+N1 (new):    34.26  redox login: 18:33:42
+N2 (new):    34.31  redox login: 18:34:34
+N3 (new):    34.39  redox login: 18:35:25
+restore via U-Boot: crc32 for 10000000 ... 100e9a17 ==> 72130076 956952 bytes written in 183 ms (5 MiB/s) crc32 for 10000000 ... 100e9a17 ==> 72130076 ; old crc was 72130076; match 2 18:36:35
+final boot: autoboot '*** U-Boot Boot Menu ***Press UP/DOWN to move, ENTER to select, ESC to quit1. Network: redox/2. Network: stable/0. ExitHit any key to stop autoboot: 3 Hit any key to stop autoboot: 2 Hit any key to stop autoboot: 1 redox-rpi: boot net redox/'; login 1; banner redox-rpi v0.8.0-dev-41-g04d924f2+x3e25 (netboot, 2026-12-03T03:32:22Z) 18:37:05
+

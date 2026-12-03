@@ -1,0 +1,17 @@
+start 18:12:01
+staged build_id = "v0.8.0-dev-90-gbc040332+x9cc2" 18:12:01
+login: found after 20 s 18:12:32
+banner redox-rpi v0.8.0-dev-90-gbc040332+x9cc2 (netboot, 2026-12-03T17:27:39Z) 18:12:53
+pitest rc=0: PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 116 lines of this boot: no panic, out of memory or program crash  18:13:36
+c1 [ls /scheme/usb-serial; echo RC $?]: RC 0  18:13:44
+c2 [echo keyboard > /tmp/dwc2d-cycle]:  18:13:50
+c4 [ps]:  18:13:59
+reboot: found after 20 s 18:14:30
+c3 [echo up1]:  18:15:07
+reboot: found after 20 s 18:15:38
+c3 [echo up2]:  18:16:14
+reboot: found after 20 s 18:16:46
+c3 [echo up3]:  18:17:17
+serial: panic 0 UNHANDLED 0 RELIBC 0 18:17:18
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 18:17:58
+
