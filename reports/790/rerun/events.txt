@@ -1,0 +1,18 @@
+start 18:55:17
+config: 20d19 < total_mem=1024 24a24,25 > hdmi_force_hotplug=1 > hdmi_drive=2  18:55:17
+staged ~/redox-rpi-graphics/keep/g5c-netboot (build_id = "v0.8.0-dev-56-gfbdcb2cd+x9637") 18:55:17
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-56-gfbdcb2cd+x9637 (netboot, 2026-12-03T17:16:52Z) 18:56:43
+boot login; vc4d lines 158; vc4d: mode5: PASS: pixel valve 2 for 1920x1080@60 equals the firmware's vc4d: mode5: PASS: pixel valve 2 and HDMI0 timing for 1920x1080@60 equal the firmware's vc4d: mode5: write: programming pixel valve 2 and the HDMI0 timing (screen blank for a moment) vc4d: mode5: write: pv2 HORZA     wrote 0x004a0016 reads 0x004a0016 vc4d: mode5: write: pv2 HORZB     wrote 0x002c03c0 reads 0x002c03c0 vc4d: mode5: write: pv2 VERTA     wrote 0x00240005 reads 0x00240005 vc4d: mode5: write: pv2 VERTB     wrote 0x00040438 reads 0x00040438 vc4d: mode5: write: pv2 CONTROL   wrote 0x07174001 reads 0x07174001 vc4d: mode5: write: pv2 V_CONTROL wrote 0x00000003 reads 0x00000003 vc4d: mode5: write: hdmi HORZA     wr 18:57:08
+serial s3a done 18:57:14
+serial s3b done 18:57:23
+serial s3e0 done 18:57:28
+serial s3e1 done 18:57:35
+serial s3e2 done 18:57:43
+serial s3shot done 18:58:06
+serial s3ps done 18:58:08
+shot: vc4shot: channel 1 1920x1080, list at 2176, 2 planes, ctrl 0x87800438 bkgnd 0x81000000 list 2176 active 2176 stat 0xa008c2d4 (mode 2, frame 12) vc4d: shot: wrote /tmp/vc4shot.ppm (1920x1080, 2 planes) vc4shot: wrote /tmp/desk.ppm (6220817 bytes) ; orbital in ps 2 18:58:08
+reboots after login: 0; panic/UNHANDLED: 0; FAILED lines 0; watchdog reset 0 18:58:08
+config restored: same 18:58:08
+staged ~/redox-rpi-graphics/keep/pi400-fbshot-stage (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 18:58:08
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 18:59:07
+restore: login 18:59:07
