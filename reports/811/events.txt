@@ -1,0 +1,40 @@
+start 21:49:27
+power on 21:49:40.431
+A1 rbc-load: ok chain 67276 bytes, start 0x80000200, SDRAM running 21:49:54.116
+A1 timeout waiting for: redox login: 21:52:54.621
+A1 times: banner 14.42, arm-first 22.89, clock-set 25.20, firmwared-first 25.20, login  | banner->login -14.42 s | arm->login -22.89 s 21:52:59.682
+A1 lines: redox-rpi bootcode main-143c1b2 (release, boots from the SD card, boot | Sarm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 00001; 21:52:59.695
+A1 bad: ynchronous exception at EL1 with SPx;    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el1_with_spx::inner;    synchronous_exception_at_el1_with_spx; (count 3); login 0 21:52:59.706
+power on 21:53:12.817
+B1 rbc-load: ok chain 67300 bytes, start 0x80000200, SDRAM running 21:53:26.939
+B1 found after 18 s 21:53:44.730
+B1 times: banner 14.02, arm-first 22.44, clock-set 22.49, firmwared-first 24.55, login 30.71 | banner->login 16.69 s | arm->login 8.27 s 21:53:49.125
+B1 lines: redox-rpi bootcode top44-7849259 (release, boots from the SD card, boo | arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 000016;arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, divider only, held 20 us), CM_LOCK 0000; 21:53:49.136
+B1 bad:  (count 0); login 1 21:53:49.146
+power on 21:54:02.254
+A2 rbc-load: ok chain 67276 bytes, start 0x80000200, SDRAM running 21:54:15.811
+A2 timeout waiting for: redox login: 21:57:16.406
+A2 times: banner 14.42, arm-first 22.89, clock-set 25.20, firmwared-first 25.20, login  | banner->login -14.42 s | arm->login -22.89 s 21:57:21.520
+A2 lines: redox-rpi bootcode main-143c1b2 (release, boots from the SD card, boot | Syarm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 0000; 21:57:21.548
+A2 bad: nchronous exception at EL1 with SPx;    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el1_with_spx::inner;    synchronous_exception_at_el1_with_spx; (count 3); login 0 21:57:21.575
+power on 21:57:34.769
+B2 rbc-load: ok chain 67300 bytes, start 0x80000200, SDRAM running 21:57:48.629
+B2 found after 18 s 21:58:06.177
+B2 times: banner 14.18, arm-first 22.70, clock-set 22.70, firmwared-first 24.81, login 30.98 | banner->login 16.8 s | arm->login 8.28 s 21:58:11.236
+B2 lines: redox-rpi bootcode top44-7849259 (release, boots from the SD card, boo | arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 000016;arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, divider only, held 20 us), CM_LOCK 0000; 21:58:11.248
+B2 bad:  (count 0); login 1 21:58:11.259
+power on 21:58:24.375
+A3 rbc-load: ok chain 67276 bytes, start 0x80000200, SDRAM running 21:58:37.944
+A3 found after 19 s 21:58:56.208
+A3 times: banner 14.43, arm-first 22.85, clock-set 25.20, firmwared-first 25.15, login 31.41 | banner->login 16.98 s | arm->login 8.56 s 21:59:01.852
+A3 lines: redox-rpi bootcode main-143c1b2 (release, boots from the SD card, boot | arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 000016;rpi-firmwared: ARM clock 469 -> 1200 MHz; 21:59:01.982
+A3 bad:  (count 0); login 1 21:59:01.110
+power on 21:59:14.225
+B3 rbc-load: ok chain 67300 bytes, start 0x80000200, SDRAM running 21:59:27.611
+B3 found after 18 s 21:59:45.677
+B3 times: banner 14.22, arm-first 22.64, clock-set 22.69, firmwared-first 24.74, login 31.25 | banner->login 17.03 s | arm->login 8.61 s 21:59:50.747
+B3 lines: redox-rpi bootcode top44-7849259 (release, boots from the SD card, boo | arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 000016;arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, divider only, held 20 us), CM_LOCK 0000; 21:59:50.760
+B3 bad:  (count 0); login 1 21:59:50.772
+power on 22:00:02.951
+stable found after 35 s 22:00:37.678
+stable up 22:00:42.421
