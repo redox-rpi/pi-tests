@@ -9,6 +9,9 @@ Usage:
 Looks only at added lines (in --all mode, at every line) of text files and
 fails on:
   - private IPv4 addresses: 10/8, 172.16/12, 192.168/16, 169.254/16;
+  - global IPv6 addresses (2000::/3) and unique local ones (fc00::/7);
+  - IPv6 interface IDs made from a MAC address (EUI-64, ff:fe in the
+    middle), also in link-local fe80:: addresses and written on their own;
   - MAC addresses and Wi-Fi BSSIDs (six hex pairs with ':' or '-') that
     name real hardware: universally administered unicast addresses;
   - local names from a list kept outside the repository: one name per line,
@@ -18,7 +21,8 @@ fails on:
     environment variable $PRIVATE_NAMES (for CI, from a secret).
 
 Allowed: QEMU's user network 10.0.2.0/24 and the testnetd fake network
-10.0.9.0/24 (redox-rpi base patch 0044); locally administered and multicast
+10.0.9.0/24 (redox-rpi base patch 0044); the IPv6 documentation prefix
+2001:db8::/32; link-local fe80:: addresses without an EUI-64 part; locally administered and multicast
 MACs (made up by software, such as 02:..., 33:33:...); QEMU's default MAC
 52:54:00:12:34:56; and the placeholders 00:00:00:00:00:00 and
 ff:ff:ff:ff:ff:ff. Write
@@ -37,6 +41,12 @@ import sys
 
 IPV4 = re.compile(r"(?<![\d.])(\d{1,3}(?:\.\d{1,3}){3})(?![\d.])")
 MAC = re.compile(r"(?<![0-9A-Fa-f:-])((?:[0-9A-Fa-f]{2}[:-]){5}[0-9A-Fa-f]{2})(?![0-9A-Fa-f:-])")
+IPV6 = re.compile(r"(?<![0-9A-Fa-f:.])([0-9A-Fa-f]{0,4}(?::[0-9A-Fa-f]{0,4}){2,7})(?![0-9A-Fa-f:])")
+EUI64_IID = re.compile(r"(?<![0-9A-Fa-f])[0-9A-Fa-f]{1,4}:[0-9A-Fa-f]{0,2}ff:fe[0-9A-Fa-f]{0,2}:[0-9A-Fa-f]{1,4}(?![0-9A-Fa-f])",
+                       re.IGNORECASE)
+V6_DOC = ipaddress.ip_network("2001:db8::/32")
+V6_GLOBAL = ipaddress.ip_network("2000::/3")
+V6_ULA = ipaddress.ip_network("fc00::/7")
 PRIVATE_NETS = [ipaddress.ip_network(n) for n in
                 ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "169.254.0.0/16")]
 ALLOWED_NETS = [ipaddress.ip_network(n) for n in ("10.0.2.0/24", "10.0.9.0/24")]
@@ -84,12 +94,35 @@ def hardware_mac(text):
     return not first & 0x03          # universally administered unicast
 
 
+def ipv6_kinds(line):
+    kinds = set()
+    rest = line
+    for text in IPV6.findall(line):
+        try:
+            ip = ipaddress.IPv6Address(text)
+        except ValueError:
+            continue
+        rest = rest.replace(text, " ")
+        if ip in V6_DOC:
+            continue
+        if ip in V6_GLOBAL:
+            kinds.add("global IPv6 address")
+        elif ip in V6_ULA:
+            kinds.add("unique local IPv6 address")
+        if (int(ip) >> 24) & 0xFFFF == 0xFFFE:
+            kinds.add("EUI-64 interface ID")
+    if EUI64_IID.search(rest):
+        kinds.add("EUI-64 interface ID")
+    return sorted(kinds)
+
+
 def check_line(line, names):
     kinds = []
     if any(private_ip(m) for m in IPV4.findall(line)):
         kinds.append("private IPv4 address")
     if any(hardware_mac(m) for m in MAC.findall(line)):
         kinds.append("MAC address or BSSID")
+    kinds += ipv6_kinds(line)
     if names and names.search(line):
         kinds.append("local name from the private list")
     return kinds
