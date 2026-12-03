@@ -1,0 +1,28 @@
+start 21:44:37
+power on 21:44:50.737
+A1 rbc-load: ok chain 67724 bytes, start 0x80000200, SDRAM running 21:45:03.851
+A1 found after 18 s; power-on -> login (host) 31.2 s 21:45:22.116
+A1 fw lines: banner 1, boot64 0, eth 0, arm 0, q86 0, PLLB 0, ok-boot64 0, didnotfit 0 21:45:27.388
+A1 first lines: ;redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector);VPU cpuid 0x4000140;from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 317209 us; 21:45:27.467
+A1 err: ; login 1; bad 0 21:45:27.582
+power on 21:45:40.267
+A2 rbc-load: ok chain 67724 bytes, start 0x80000200, SDRAM running 21:45:53.679
+A2 found after 18 s; power-on -> login (host) 31.5 s 21:46:11.780
+A2 fw lines: banner 1, boot64 0, eth 0, arm 0, q86 0, PLLB 0, ok-boot64 0, didnotfit 0 21:46:16.808
+A2 first lines: ;redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector);VPU cpuid 0x4000140;from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 317193 us; 21:46:16.816
+A2 err: ; login 1; bad 0 21:46:16.827
+power on 21:46:29.996
+B1 rbc-load: ok chain 67728 bytes, start 0x80000200, SDRAM running 21:46:43.478
+B1 found after 18 s; power-on -> login (host) 31.6 s 21:47:01.592
+B1 fw lines: banner 2, boot64 18, eth 6, arm 4, q86 1, PLLB 1, ok-boot64 1, didnotfit 0 21:47:06.635
+B1 first lines: ;redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector);VPU cpuid 0x4000140;from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 317274 us; 21:47:06.643
+B1 err: ; login 1; bad 0 21:47:06.654
+power on 21:47:19.764
+C1 rbc-load: ok chain 67728 bytes, start 0x80000200, SDRAM running 21:47:33.234
+C1 (no login expected) 21:48:33.240
+C1 fw lines: banner 1, boot64 0, eth 0, arm 0, q86 0, PLLB 0, ok-boot64 0, didnotfit 0 21:48:33.261
+C1 first lines: ;redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector);VPU cpuid 0x4000140;from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 317259 us; 21:48:33.268
+C1 err: err boot64: not found: missing-kernel.img;boot failed: see the line above; nothing else to try;; login 0; bad 0 21:48:33.277
+power on 21:48:45.436
+stable found after 34 s 21:49:19.541
+stable up 21:49:24.922
