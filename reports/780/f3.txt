@@ -1,0 +1,12 @@
+### oomtest fork-shared 64; echo RC $?  (typing 5.1 s, total 5.4 s)
+root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared root:~# oomtest fork-shared 6root:~# oomtest fork-shared 64root:~# oomtest fork-shared 64;root:~# oomtest fork-shared 64; root:~# oomtest fork-shared 64; eroot:~# oomtest fork-shared 64; ecroot:~# oomtest fork-shared 64; echroot:~# oomtest fork-shared 64; echoroot:~# oomtest fork-shared 64; echo root:~# oomtest fork-shared 64; echo Rroot:~# oomtest fork-shared 64; echo RCroot:~# oomtest fork-shared 64; echo RC root:~# oomtest fork-shared 64; echo RC $root:~# oomtest fork-shared 64; echo RC $?root:~# oomtest fork-shared 64; echo RC $?
+oomtest: mode fork-shared, 0 idle threads, pid 386
+oomtest: 64 MiB shared, forking
+oomtest: child status 0x0, last byte 0x5a (0x5a expected)
+RC 0
+⏎                                                                                root:~# root:~# 
+### ps | grep -c oomtest  (typing 3.0 s, total 3.3 s)
+root:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtest
+[src/procmgr.rs:380 WARN] Cancellation for unknown id Id(353)
+0
+⏎                                                                                root:~# root:~# 

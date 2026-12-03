@@ -1,0 +1,12 @@
+### oomtest fork-shared; echo RC $?  (typing 4.7 s, total 6.5 s)
+root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?root:~# oomtest fork-shared; echo RC $?
+oomtest: mode fork-shared, 0 idle threads, pid 379
+oomtest: 2048 MiB shared, forking
+oomtest: fork failed: Out of memory (os error 12)
+RC 4
+⏎                                                                                root:~# root:~# 
+### ps | grep -c oomtest  (typing 3.0 s, total 3.3 s)
+root:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtestroot:~# ps | grep -c oomtest
+[src/procmgr.rs:380 WARN] Cancellation for unknown id Id(348)
+0
+⏎                                                                                root:~# root:~# 
