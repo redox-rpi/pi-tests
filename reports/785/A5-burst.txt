@@ -1,0 +1,18 @@
+== round N=2 17:34:19
+  ok 2/2 in 1 s
+  probe: alive
+== round N=4 17:34:27
+  conn 1: rc=255 
+  conn 4: rc=255 
+  ok 2/4 in 1 s
+  probe: alive
+== round N=10 17:34:34
+  conn 3: rc=255 
+  conn 4: rc=255 
+  conn 5: rc=255 
+  conn 6: rc=255 ssh: connect to host <pi> port 22: Connection refused 
+  conn 7: rc=255 
+  conn 8: rc=255 
+  conn 10: rc=255 
+  ok 3/10 in 1 s
+  probe: alive

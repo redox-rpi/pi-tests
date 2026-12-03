@@ -1,0 +1,19 @@
+start 17:32:57
+staged build_id = "v0.8.0-dev-64-ga451341c+x230e" 17:32:58
+login: found after 22 s 17:33:31
+banner: redox-rpi v0.8.0-dev-64-ga451341c+x230e (netboot, 2026-12-03T17:16:01Z) 17:33:58
+A2 banner: SSH-2.0-OpenSSH_10.6 17:34:07
+A3 root: ok   user: uid=1001(user) gid=1001(user)  17:34:09
+A4: TTY-42 1 AFTER-43 1; RESULT: Ctrl-C stopped sleep, prompt back after 1 s 17:34:19
+A4 serial: TODO 0 /dev/tty-failed 0 cfset 0 17:34:19
+A5:   ok 2/2 in 1 s   probe: alive   ok 2/4 in 1 s   probe: alive   ok 3/10 in 1 s   probe: alive  17:34:41
+B7: eth1 <pi>/24 renewals so far 7 ssh ok  17:36:40
+B8: eth1 DHCP: eth1 sent Discover; ssh ok  17:37:39
+B9: eth1 default via 10.0.9.1 dev eth1 src 10.0.9.2 17:38:24
+B10: eth1 Not configured 17:38:50
+B11: eth1 <pi>/24; ssh ok  17:39:31
+B lines: lease20 3 renewed 13 not-answered 1 ended 1 NAK 1; eth0 lines 5 17:39:31
+C12: timesync: clock set to 2026-12-03 17:26:51 UTC from the saved time 17:39:31
+C13: timesync: 2026-12-03 17:39:34 UTC, offset -0.034 s (clock not set; <build host>:12301 (<build host>) -0.034 s, <build host>:12305 (<build host>) +7199.966 s, <build host>:12307 (<build host>) -0.034 s) == two timesync: two answers 7200 s apart, waiting for a third == 12302 timesync: <build host>:12302 (<build host>:12302): server not synchronized (leap indicator 3) timesync: 2026-12-03 17:40:05 UTC, offset -0.034 s (clock not set; <build host>:12301 (<build host>) -0.034 s) == 12303 timesync: <build host>:12303 (<build host>:12303): kiss-of-death RATE timesync: 2026-12-03 17:40:06 UTC, offset -0.034 s (clock not set; <build host>:12301 (<build host>) -0.034 s) == 12304 timesync: <build host>:12304 (<build host>:12304): answer does not match the request timesync: 2026-12-03 17:40:07 UTC, offset -0.034 s (clock not set; <build host>:12301  17:40:10
+serial: OOM 0 panic 0 UNHANDLED 0 17:40:10
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" redox-rpi v0.8.0-dev-41-g04d924f2+x3e25 (netboot, 2026-12-03T03:32:22Z) 17:40:51
