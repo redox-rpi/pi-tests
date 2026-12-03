@@ -1,0 +1,10 @@
+start 17:11:21
+config: 20d19 < total_mem=1024 24a24,25 > hdmi_force_hotplug=1 > hdmi_drive=2  17:11:21
+staged ~/redox-rpi-graphics/keep/pin400-netboot (build_id = "v0.7.0-dev-170-g93aa31b2+x9637") 17:11:22
+boot: login, U-Boot retries 0, banner: redox-rpi v0.7.0-dev-170-g93aa31b2+x9637 (netboot, 2026-11-30T18:35:40Z) 17:12:18
+boot v3dd lines 40; vc4d: taking over channel 1 at 640x480 17:12:33
+reboots after login: 0; panic/UNHANDLED: 0; watchdog 4 page-fault 0 17:14:42
+config restored: same 17:14:43
+staged ~/redox-rpi-graphics/keep/pi400-fbshot-stage (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 17:14:43
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 17:15:25
+restore: login 17:15:25

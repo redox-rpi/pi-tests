@@ -1,0 +1,27 @@
+start 17:15:38
+config: 20d19 < total_mem=1024 24a24,25 > hdmi_force_hotplug=1 > hdmi_drive=2  17:15:38
+staged ~/redox-rpi-graphics/keep/pin400-netboot (build_id = "v0.7.0-dev-170-g93aa31b2+x9637") 17:15:38
+boot: login, U-Boot retries 0, banner: redox-rpi v0.7.0-dev-170-g93aa31b2+x9637 (netboot, 2026-11-30T18:35:40Z) 17:16:43
+boot lines 39; vc4d: taking over channel 1 at 640x480 17:17:03
+serial s1 done 17:17:13
+serial s2 done 17:17:16
+serial s3a done 17:17:19
+serial s3b done 17:17:28
+serial s3e0 done 17:17:33
+serial s3e1 done 17:17:41
+serial s3e2 done 17:17:48
+serial s3start done 17:18:14
+serial s3shot done 17:18:24
+serial s3res done 17:18:27
+serial s4 done 17:18:31
+serial s5 done 17:19:02
+s1: v3dprobe: v3dd: stats: bos 13 frees 12 jobs 100 cl_jobs 0 failed 0 mmu_faults 0 resets 0 job_us_max 36 outomem 0 overflow_chunks 1 spaces 1 spaces_made 1 space_loaded 1 irq /scheme/irq/phandle-1/0,74,4 irqs 100 irq_wakeups 88 timer_wakeups 12 maps 0 unmaps 0 live_bos 0 submitted 100 done_through 100 17:19:02
+s2: gles-probe: PASS: V3D 4.2.14, 1 of 1 frames right, 2080 red pixels, hash 57aafac5, 2.94 ms per frame  17:19:02
+s3shot: ### vc4shot /tmp/gd.ppm  (typing 2.9 s, total 6.2 s) root:~# v3dprobe --via-v3dd --loops 100 | tail -2root:~# vcroot:~# vc4root:~# vc4sroot:~# vc4shroot:~# vc4shoroot:~# vc4shotroot:~# vc4shot root:~# vc4shot /root:~# vc4shot /troot:~# vc4shot /tmroot:~# vc4shot /tmproot:~# vc4shot /tmp 17:19:02
+s3res: gles-demo: PASS: V3D 4.2.14, 1000 frames right, window yes, first frame hash 0748855e, last adf70129, 2.61 ms per frame (GL 1.14, window 1.48)  17:19:02
+s4: sdl-gles-probe: PASS: SDL_GL, V3D 4.2.14, 300 frames right, 32896 triangle pixels, hash a08d71c5, 4.39 ms per frame  17:19:02
+reboots after login: 0; panic/UNHANDLED: 0; page fault 0; watchdog reset 0 17:19:02
+config restored: same 17:19:02
+staged ~/redox-rpi-graphics/keep/pi400-fbshot-stage (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 17:19:02
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 17:19:41
+restore: login 17:19:41
