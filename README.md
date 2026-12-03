@@ -63,8 +63,15 @@ rule.
 3. **Large logs stay on the build host.** Raw logs over about 1 MB stay on
    the build host under `~/pitest-tools/t<row>/`, and the report gives that
    path. Short excerpts go into the report.
-4. **No secrets.** No passwords, tokens, Wi-Fi settings or keys, not even in
-   a log excerpt. Check excerpts before you commit them.
+4. **No secrets, no private network data.** No passwords, tokens, Wi-Fi
+   settings or keys, and no LAN addresses, hardware MAC addresses, BSSIDs,
+   SSIDs or local host names: write placeholders (`<build host>`,
+   `<router>`, `<Pi 3B+>`). Not even in a log excerpt.
+   `scripts/check-private.py` checks this; every clone that commits here
+   turns on the hooks once with `git config core.hooksPath hooks`
+   (pre-commit and pre-push run the check), and CI runs it on every push.
+   The list of local names lives outside the repository, in
+   `~/.config/redox-rpi/private-names.txt` (one name per line).
 5. **Plain English.** Reports start with the verdict and say what it means
    for the issue. A person's own observations are quoted as theirs.
 6. **Commits** end with the `Co-Authored-By` line that the session's rules
