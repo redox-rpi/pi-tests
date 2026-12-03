@@ -1361,7 +1361,7 @@ bcm2835-sdiod: mailbox from the firmware 0x00040008
 bcm2835-sdiod: event frame (channel 1), 0 bytes
 bcm2835-sdiod: firmware version: wl0: Nov  1 2021 00:37:12 version 7.45.241 (1a2f2fa CY) FWID 01-5209c09
 bcm2835-sdiod: mailbox from the firmware 0x00040002
-bcm2835-sdiod: MAC address b8:27:eb:5d:b5:ff
+bcm2835-sdiod: MAC address <Pi MAC>
 bcm2835-sdiod: OK
 ```
 
@@ -1378,7 +1378,7 @@ bcm2835-sdiod: firmware version: wl0: Aug 29 2023 01:47:08 version 7.45.265 (28b
   RAM 0x00198000, 800 KiB; minimal firmware 548728 bytes written in 298 ms
   and read back; NVRAM written; ARM started; HT clock on; function 2 ready,
   firmware running; `firmware version: wl0: Nov  1 2021 … version 7.45.241`;
-  MAC address `b8:27:eb:5d:b5:ff`; last line `OK`.
+  MAC address `<Pi MAC>`; last line `OK`.
 - Between `ARM started` and `OK`: mailbox `0x00040008`, one event frame
   (channel 1, 0 bytes), the version, mailbox `0x00040002`, the MAC.
 - Standard firmware: 609312 bytes in 303 ms, version 7.45.265 (Aug 29
@@ -1934,7 +1934,7 @@ Real Pi 3B+ over netboot. Experiments: `ctx-leak-fix`, `rtl8152`, `timesync`, `w
 - The 0-byte frame fix works: where test 63 stopped at `data frame of 0
   bytes`, the driver now reads `firmware version: wl0: Nov  1 2021 00:37:12
   version 7.45.241 (1a2f2fa CY) FWID 01-5209c09` and `MAC address
-  b8:27:eb:5d:b5:ff`. Everything test 60 checks passes.
+  <Pi MAC>`. Everything test 60 checks passes.
 - Then: `bcm2835-sdiod: /usr/lib/firmware/brcm/cyfmac43455-sdio.clm_blob: No
   such file or directory (os error 2)` and `bcm2835-sdiod: FAILED`. So there is
   no `CLM loaded`, `radio up` or scan. `/usr/lib/firmware/brcm/` has only
@@ -1966,7 +1966,7 @@ bcm2835-sdiod: function 2 ready, firmware running
 bcm2835-sdiod: mailbox from the firmware 0x00040008
 bcm2835-sdiod: firmware version: wl0: Nov  1 2021 00:37:12 version 7.45.241 (1a2f2fa CY) FWID 01-5209c09
 bcm2835-sdiod: mailbox from the firmware 0x00040002
-bcm2835-sdiod: MAC address b8:27:eb:5d:b5:ff
+bcm2835-sdiod: MAC address <Pi MAC>
 bcm2835-sdiod: /usr/lib/firmware/brcm/cyfmac43455-sdio.clm_blob: No such file or directory (os error 2)
 bcm2835-sdiod: FAILED
 ```
@@ -2636,7 +2636,7 @@ done:** my permission check blocked the change to the shared
 
 - Boot: `rpi-firmwared: Wi-Fi power 0, tag not marked answered` and `Wi-Fi
   power 1, tag not marked answered`, with no `I/O error` any more. Everything test
-  60 checks up to `MAC address b8:27:eb:5d:b5:ff`, then `CLM loaded (2676 bytes,
+  60 checks up to `MAC address <Pi MAC>`, then `CLM loaded (2676 bytes,
   2 chunks)`, `radio up`, `event other (54), status 0, reason 0, flags 0x0`,
   `frame on channel 3, 4 bytes`, `frame on channel 3, 1396 bytes`, **`9
   networks`**, `no /etc/net/wifi, not joining a network`, `bcm2835-sdiod: OK`:
