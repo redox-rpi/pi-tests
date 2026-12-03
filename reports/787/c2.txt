@@ -1,0 +1,7 @@
+### sigregs thread -n 5000; echo RC $?  (typing 5.1 s, total 155.3 s)
+root:~# sigregs; echo RC $?root:~# sigregs; echo RC $?root:~# sigregs; echo RC $?root:~# sigregs; echo RC $?root:~# sigregs; echo RC $?root:~# sigregs; echo RC $?root:~# sigregs; echo RC $?root:~# sigregs root:~# sigregs troot:~# sigregs throot:~# sigregs thrroot:~# sigregs threroot:~# sigregs threaroot:~# sigregs threadroot:~# sigregs thread root:~# sigregs thread -root:~# sigregs thread -nroot:~# sigregs thread -n root:~# sigregs thread -n 5root:~# sigregs thread -n 50root:~# sigregs thread -n 500root:~# sigregs thread -n 5000root:~# sigregs thread -n 5000;root:~# sigregs thread -n 5000; root:~# sigregs thread -n 5000; eroot:~# sigregs thread -n 5000; ecroot:~# sigregs thread -n 5000; echroot:~# sigregs thread -n 5000; echoroot:~# sigregs thread -n 5000; echo root:~# sigregs thread -n 5000; echo Rroot:~# sigregs thread -n 5000; echo RCroot:~# sigregs thread -n 5000; echo RC root:~# sigregs thread -n 5000; echo RC $root:~# sigregs thread -n 5000; echo RC $?root:~# sigregs thread -n 5000; echo RC $?
+netstack-watch: alive at 180 s, idle for 0 s, 3840 events (1419 network), 2030 frames in
+netstack-watch: alive at 240 s, idle for 0 s, 4360 events (1816 network), 2427 frames in
+PASS thread: 5000 signals, all registers kept
+RC 0
+⏎                                                                                root:~# root:~# 

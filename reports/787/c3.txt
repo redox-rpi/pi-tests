@@ -1,0 +1,10 @@
+### sigregs --x18; echo RC $?  (typing 3.8 s, total 64.1 s)
+root:~# sigregs thread -n 5000; echo RC $?root:~# sigregs thread -n 5000; echo RC $?root:~# sigregs thread -n 5000; echo RC $?root:~# sigregs thread -n 5000; echo RC $?root:~# sigregs thread -n 5000; echo RC $?root:~# sigregs thread -n 5000; echo RC $?root:~# sigregs thread -n 5000; echo RC $?root:~# sigregs thread -n 5000; echo RC $?root:~# sigregs -root:~# sigregs --root:~# sigregs --xroot:~# sigregs --x1root:~# sigregs --x18root:~# sigregs --x18;root:~# sigregs --x18; root:~# sigregs --x18; eroot:~# sigregs --x18; ecroot:~# sigregs --x18; echroot:~# sigregs --x18; echoroot:~# sigregs --x18; echo root:~# sigregs --x18; echo Rroot:~# sigregs --x18; echo RCroot:~# sigregs --x18; echo RC root:~# sigregs --x18; echo RC $root:~# sigregs --x18; echo RC $?root:~# sigregs --x18; echo RC $?
+process: sending from child 375 to 374
+netstack-watch: alive at 300 s, idle for 0 s, 4908 events (2242 network), 2857 frames in
+[src/procmgr.rs:380 WARN] Cancellation for unknown id Id(344)
+PASS process: 1000 signals, all registers kept
+PASS thread: 1000 signals, all registers kept
+PASS sender: si_pid 374 from the thread, 376 from the child
+RC 0
+⏎                                                                                root:~# root:~# 

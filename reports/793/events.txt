@@ -1,0 +1,8 @@
+start 18:08:18
+staged build_id = "v0.8.0-dev-60-gdda9ded1+xaa70" 18:08:19
+login: found after 24 s 18:08:54
+banner redox-rpi v0.8.0-dev-60-gdda9ded1+xaa70 (netboot, 2026-12-03T17:41:04Z) 18:09:14
+pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 379 lines of this boot: no panic, out of memory or program crash  18:09:56
+c1 [icachetest 10000; echo RC $?]: new-page: 0 of 10000 rounds ran stale code same-page: 0 of 10000 rounds ran stale code file-map: 0 of 10000 rounds ran stale code user-flush: 0 of 10000 rounds ran stale code PASS RC 0  18:11:04
+serial: panic 0 UNHANDLED 0 RELIBC 0 18:11:04
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 18:11:45

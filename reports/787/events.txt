@@ -1,0 +1,11 @@
+start 18:01:04
+staged build_id = "v0.8.0-dev-54-g916acdc8+xd70d" 18:01:04
+login: found after 24 s 18:01:39
+banner redox-rpi v0.8.0-dev-54-g916acdc8+xd70d (netboot, 2026-12-03T17:22:20Z) 18:01:59
+pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 380 lines of this boot: no panic, out of memory or program crash  18:02:40
+c1 [sigregs; echo RC $?]: PASS process: 1000 signals, all registers kept PASS thread: 1000 signals, all registers kept PASS sender: si_pid 366 from the thread, 368 from the child RC 0  18:03:40
+c2 [sigregs thread -n 5000; echo RC $?]: PASS thread: 5000 signals, all registers kept RC 0  18:06:16
+c3 [sigregs --x18; echo RC $?]: PASS process: 1000 signals, all registers kept PASS thread: 1000 signals, all registers kept PASS sender: si_pid 374 from the thread, 376 from the child RC 0  18:07:20
+c4 [sigregs segv -n 20; echo RC $?]: PASS segv: 20 faults, each handled and continued RC 0  18:07:28
+serial: panic 0 UNHANDLED 0 RELIBC 0 18:07:28
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 18:08:16
