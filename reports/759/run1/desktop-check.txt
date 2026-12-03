@@ -1,0 +1,5 @@
+PASS vc4d: vc4d runs (its check: in the serial log)
+PASS console: 6220817 bytes, 1920x1080, top colour 100%, 2 colours
+PASS desktop: Orbital runs; 6220817 bytes, 1920x1080, top colour 85%, 299 colours
+FAIL cursor: cursor plane in the HVS list at [('0', '0')]
+3 pass, 1 fail; output in ~/pitest-tools/t759/dc

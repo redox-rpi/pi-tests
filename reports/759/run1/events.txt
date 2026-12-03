@@ -1,0 +1,7 @@
+start 17:15:01
+staged build_id = "v0.7.0-dev-170-g93aa31b2+x4772" 17:15:02
+login: found after 26 s 17:15:39
+banner redox-rpi v0.7.0-dev-170-g93aa31b2+x4772 (netboot, 2026-11-30T18:44:09Z); vc4d lines 72 17:16:01
+desktop-check rc=1: PASS vc4d: vc4d runs (its check: in the serial log) PASS console: 6220817 bytes, 1920x1080, top colour 100%, 2 colours PASS desktop: Orbital runs; 6220817 bytes, 1920x1080, top colour 85%, 299 colours FAIL cursor: cursor plane in the HVS list at [('0', '0')]  17:17:47
+serial: panic 0 RELIBC 0 UNHANDLED 0 17:17:47
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" redox-rpi v0.8.0-dev-41-g04d924f2+x3e25 (netboot, 2026-12-03T03:32:22Z) 17:18:27
