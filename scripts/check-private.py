@@ -167,7 +167,10 @@ def main():
     if args.all:
         lines = all_lines()
     else:
-        cmd = ["diff", "--cached"] if args.staged else ["diff", args.range]
+        # A..B as A...B: only what B adds since it left A, also when A moved on.
+        rng = args.range if args.staged or "..." in (args.range or "") \
+            else (args.range or "").replace("..", "...", 1)
+        cmd = ["diff", "--cached"] if args.staged else ["diff", rng]
         lines = added_lines(git(*cmd, "--no-color", "--no-ext-diff", "-U0", "--text"))
     hits = 0
     for path, num, line in lines:
