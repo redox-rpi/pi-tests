@@ -1,0 +1,18 @@
+start 21:31:42
+staged build_id = "v0.8.0-dev-96-g16084a33+x9cc2" 21:31:42
+boot1 login: found after 20 s 21:32:13
+boot1: banner redox-rpi v0.8.0-dev-96-g16084a33+x9cc2 (netboot, 2026-12-03T21:11:08Z) | 2514 2 | 7800 4 | ready 'devices ready after 1322 ms' | polls-on-channel 0 | panic 0 UNHANDLED 0 21:32:35
+boot1 pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 111 lines of this boot: no panic, out of memory or program crash  21:33:17
+cycle: no-port line 1 | '⏎                                                                                root:~# root:~# dwc2d: cycle: no port for "keyboard" ' 21:33:59
+wakeups changed: yes | ping: 3 packets transmitted, 3 packets received, 0.00% packet loss 21:33:59
+boot2 login: found after 20 s 21:34:30
+boot2: banner redox-rpi v0.8.0-dev-96-g16084a33+x9cc2 (netboot, 2026-12-03T21:11:08Z) | 2514 2 | 7800 4 | ready 'devices ready after 1339 ms' | polls-on-channel 0 | panic 0 UNHANDLED 0 21:34:57
+boot2 pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 112 lines of this boot: no panic, out of memory or program crash  21:35:39
+boot3 login: found after 20 s 21:36:10
+boot3: banner redox-rpi v0.8.0-dev-96-g16084a33+x9cc2 (netboot, 2026-12-03T21:11:08Z) | 2514 2 | 7800 4 | ready 'devices ready after 1379 ms' | polls-on-channel 0 | panic 0 UNHANDLED 0 21:36:42
+boot3 pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 113 lines of this boot: no panic, out of memory or program crash  21:37:24
+boot4 login: found after 20 s 21:37:55
+boot4: banner redox-rpi v0.8.0-dev-96-g16084a33+x9cc2 (netboot, 2026-12-03T21:11:08Z) | 2514 2 | 7800 4 | ready 'devices ready after 1552 ms' | polls-on-channel 0 | panic 0 UNHANDLED 0 21:38:16
+boot4 pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 111 lines of this boot: no panic, out of memory or program crash  21:38:58
+all: panic 0 UNHANDLED 0 21:38:58
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 21:39:50
