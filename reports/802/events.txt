@@ -1,0 +1,24 @@
+start 19:06:05
+config: 24a25,26 > hdmi_force_hotplug=1 > hdmi_drive=2  19:06:05
+staged ~/redox-rpi-audio/keep/pi400-pixel-v0.8.0-dev-65-g61dd9909+x323a (build_id = "v0.8.0-dev-65-g61dd9909+x323a") 19:06:05
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-65-g61dd9909+x323a (netboot, 2026-12-03T18:49:00Z) 19:06:58
+boot: login 19:06:58
+(1) startup: 0 | bcm2835-hdmiaudiod: HDMI hdmi0 at 0xfef00700, hotplug yes, HDMI mode, pixel clock 148.500 MHz (phy), sample clock from 108.000 MHz (dvp), N 5644 CTS 148478, info frame sent, DMA channel 0 (DREQ 10), 8 x 512 frames | bcm2835-hdmiaudiod: HDMI hdmi0 at 0xfef00700, hotplug yes, HDMI mode, pixel clock 148.500 MHz (phy), sample clock from 108.000 MHz (dvp), N 5644 CTS 148478, info frame sent, DMA channel 0 (DREQ 10), 8 x 512 frames  19:06:58
+serial s2 done 19:07:05
+serial s3a done 19:07:08
+desktop:  19:08:08
+serial s3 done 19:08:12
+serial s4a done 19:08:24
+serial s4 done 19:09:44
+serial s5 done 19:10:27
+sopwith pid:  19:10:27
+serial s6 done 19:10:44
+panic/UNHANDLED: 0 19:10:44
+stats s2: cts 0x000243fe pixel_hz 148500000 phy pixel_changes 0 measured_rate_hz 44091 dma_faults 0 mai_underflow_polls 0  19:10:44
+stats s3: cts 0x000243fe pixel_hz 148500000 phy pixel_changes 0 measured_rate_hz 44097 dma_faults 0 mai_underflow_polls 0  19:10:44
+stats s4: elapsed_s,channel_map,chunks,crp_cfg,cts,dma_channel,dma_faults,dreq,hdmi,hsm_hz,long_gaps,loud_chunks,mai_ctl,mai_fmt,mai_overflow_polls,mai_smp,mai_thr,mai_underflow_polls,measured_rate_hz,peak,pixel_changes,pixel_hz,played_slots,queued,ram_packet_config,ram_packet_status,rate_last_measured_hz,rate_window_hz,reprogrammed,sample_rate,scheduler,sound_slots,tones,underruns,uptime_s cts 0x000243fe p 19:10:44
+stats s6:  19:10:44
+config restored: same 19:10:44
+staged ~/redox-rpi-graphics/keep/pi400-fbshot-stage (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 19:10:44
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 19:11:44
+restore: login 19:11:44

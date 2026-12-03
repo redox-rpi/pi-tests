@@ -1,0 +1,86 @@
+### audiotop -i 5 -n 12 -c /tmp/sop.csv  (typing 5.3 s, total 65.6 s)
+audiotop: /scheme/audiohw/stats every 5 s, mode hdmi-dma, port hdmi0
+   5.0s rate 44097 win 44101 loud +429 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 7
+  10.0s rate 44099 win 44104 loud +420 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 6
+  15.0s rate 44096 win 44100 loud +418 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 6
+netstack-watch: alive at 120 s, idle for 0 s, 1311 events (1 network), 0 frames in
+  20.0s rate 44097 win 44101 loud +427 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 6
+  25.0s rate 44099 win 44103 loud +429 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 6
+  30.0s rate 44100 win 44104 loud +427 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 6
+  35.0s rate 44098 win 44101 loud +416 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 6
+  40.1s rate 44099 win 44103 loud +429 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 6
+  45.1s rate 44100 win 44104 loud +425 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 6
+  50.1s rate 44098 win 44101 loud +427 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 7
+  55.1s rate 44099 win 44102 loud +410 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 6
+  60.1s rate 44099 win 44103 loud +430 under +0 dma +0 mai_uf +0 gaps +0 reprog +0 queued 6
+audiotop: 60.1 s, loud +5087, under +0, dma +0, mai_uf +0, gaps +0, reprog +0, rate 44103 of 44100 (+0.01 %), ok
+⏎                                                                                root:~# root:~# 
+### echo rc=$?  (typing 1.5 s, total 1.8 s)
+rc=0
+⏎                                                                                root:~# root:~# 
+### cat /tmp/sop.csv  (typing 2.4 s, total 3.0 s)
+elapsed_s,channel_map,chunks,crp_cfg,cts,dma_channel,dma_faults,dreq,hdmi,hsm_hz,long_gaps,loud_chunks,mai_ctl,mai_fmt,mai_overflow_polls,mai_smp,mai_thr,mai_underflow_polls,measured_rate_hz,peak,pixel_changes,pixel_hz,played_slots,queued,ram_packet_config,ram_packet_status,rate_last_measured_hz,rate_window_hz,reprogrammed,sample_rate,scheduler,sound_slots,tones,underruns,uptime_s
+0.0,16,8944,16782860,148478,0,0,10,4277143296,108000000,0,1871,12328,133120,0,30720048,269491228,0,44099,1533,0,148500000,8943,6,65557,21,44046,44105,0,44100,831499,8940,0,1,103.8
+5.0,16,9376,16782860,148478,0,0,10,4277143296,108000000,0,2300,12328,133120,0,30720048,269491228,0,44097,1533,0,148500000,9374,7,65557,21,44046,44101,0,44100,831499,9371,0,1,108.8
+10.0,16,9807,16782860,148478,0,0,10,4277143296,108000000,0,2720,12328,133120,0,30720048,269491228,0,44099,1533,0,148500000,9806,6,65557,21,44046,44104,0,44100,831499,9803,0,1,113.9
+15.0,16,10237,16782860,148478,0,0,10,4277143296,108000000,0,3138,12328,133120,0,30720048,269491228,0,44096,1533,0,148500000,10236,6,65557,21,44046,44100,0,44100,831499,10233,0,1,118.9
+20.0,16,10668,16782860,148478,0,0,10,4277143296,108000000,0,3565,12328,133120,0,30720048,269491228,0,44097,1533,0,148500000,10667,6,65557,21,44046,44101,0,44100,831499,10664,0,1,123.9
+25.0,16,11100,16782860,148478,0,0,10,4277143296,108000000,0,3994,12328,133120,0,30720048,269491228,0,44099,1533,0,148500000,11099,6,65557,21,44046,44103,0,44100,831499,11096,0,1,128.9
+30.0,16,11531,16782860,148478,0,0,10,4277143296,108000000,0,4421,12328,133120,0,30720048,269491228,0,44100,1533,0,148500000,11530,6,65557,21,44046,44104,0,44100,831499,11527,0,1,133.9
+35.0,16,11962,16782860,148478,0,0,10,4277143296,108000000,0,4837,12328,133120,0,30720048,269491228,0,44098,1533,0,148500000,11961,6,65557,21,44046,44101,0,44100,831499,11958,0,1,138.9
+40.1,16,12394,16782860,148478,0,0,10,4277143296,108000000,0,5266,12328,133120,0,30720048,269491228,0,44099,1533,0,148500000,12393,6,65557,21,44046,44103,0,44100,831499,12390,0,1,143.9
+45.1,16,12825,16782860,148478,0,0,10,4277143296,108000000,0,5691,12328,133120,0,30720048,269491228,0,44100,1533,0,148500000,12824,6,65557,21,44046,44104,0,44100,831499,12821,0,1,148.9
+50.1,16,13256,16782860,148478,0,0,10,4277143296,108000000,0,6118,12328,133120,0,30720048,269491228,0,44098,1533,0,148500000,13254,7,65557,21,44046,44101,0,44100,831499,13251,0,1,153.9
+55.1,16,13686,16782860,148478,0,0,10,4277143296,108000000,0,6528,12328,133120,0,30720048,269491228,0,44099,1533,0,148500000,13685,6,65557,21,44046,44102,0,44100,831499,13682,0,1,158.9
+60.1,16,14117,16782860,148478,0,0,10,4277143296,108000000,0,6958,12328,133120,0,30720048,269491228,0,44099,1533,0,148500000,14116,6,65557,21,44046,44103,0,44100,831499,14113,0,1,163.9
+⏎                                                                                root:~# root:~# 
+### cat /scheme/audiohw/stats  (typing 3.8 s, total 4.1 s)
+output hdmi
+mode hdmi-dma
+port hdmi0
+hdmi 0xfef00700
+dma_channel 0
+dreq 10
+mai_ctl 0x00003028
+mai_smp 0x01d4c030
+mai_thr 0x10101c1c
+mai_fmt 0x00020800
+channel_map 0x00000010
+crp_cfg 0x0100160c
+cts 0x000243fe
+ram_packet_config 0x00010015
+ram_packet_status 0x00000015
+infoframe_active yes
+hotplug_now yes
+video_now yes
+hotplug yes
+hdmi_mode yes
+forced_hdmi_mode no
+scheduler 0x000cb00b
+pixel_hz 148500000 phy
+pixel_changes 0
+hsm_hz 108000000 dvp
+dvp sw_init=0x00000000 misc_config=0x00000000
+phy rm_offset=0x8a500000 clk_div=0x00000300 powerdown=0x00000010->0x00000000
+infoframe_sent yes
+sample_rate 44100
+slots 8x512
+uptime_s 172.9
+played_slots 14889
+measured_rate_hz 44098
+rate_window_hz 44101 over 154.8 s
+rate_last_measured_hz 44046
+rate_settled yes
+long_gaps 0
+chunks 14890
+loud_chunks 7721
+peak 1533
+tones 0
+sound_slots 14886
+underruns 1
+queued 6
+dma_faults 0
+mai_underflow_polls 0
+mai_overflow_polls 0
+reprogrammed 0
+⏎                                                                                root:~# root:~# 

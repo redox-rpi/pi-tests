@@ -1,0 +1,10 @@
+rpi-fbd: EDID 256 bytes, monitor HP 27 FHD
+rpi-fbd: 1824x984 stride 1824 at 0x3dcfe000, double buffered
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+bcm2835-hdmiaudiod: HDMI hdmi0 at 0xfef00700, hotplug yes, HDMI mode, pixel clock 148.500 MHz (phy), sample clock from 108.000 MHz (dvp), N 5644 CTS 148478, info frame sent, DMA channel 0 (DREQ 10), 8 x 512 frames
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+desktop: Super+F2 goes back to the console, Super+F3 to the desktop
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# bcm2835-hdmiaudiod: measured 44046 frames/s
+startup-sound: no data partition, using /etc/startup-sound
+startup-sound: played (hdmi)
+39    0     0     UB    #0    F          00:00:01.53 00:00:00.92 717 KB  136 KB  1.78 MB /usr/bin/bcm2835-hdmiaudiod
