@@ -1057,8 +1057,8 @@ Test 47 ([#27](https://github.com/redox-rpi/redox-rpi/issues/27),
   also after 9.5 minutes, and no IPv6 default route in
   `/scheme/netcfg/route/list`. The Fritz!Box does send router
   advertisements with the global prefix: the build host has
-  `2a02:590:1507:c201::/64 proto ra` and `fdeb:d4ef:a7ac::/64 proto ra`,
-  with the default route via `fe80::b6fc:7dff:fe53:b289`. So the Pi takes
+  `<prefix>::/64 proto ra` and `<ula-prefix>::/64 proto ra`,
+  with the default route via `<router-ll>`. So the Pi takes
   the ULA prefix from the same advertisements and leaves out the global
   one and the default router.
 - Ping from <build host>: `fe80::<pi-iid>%wlp13s0` 3 of 3
@@ -1094,14 +1094,14 @@ scripts `udp-echo.py` and `mdns-query.py` from `mdns6`:
 - Addresses: `fe80::<pi-iid>/64` and the ULA
   `fdeb:d4ef:a7ac:0:<pi-iid>/64`; **no global `2a02:…` address
   and no IPv6 default route**, as in test 47.
-- `/scheme/netcfg/resolv/nameserver6`: `fdeb:d4ef:a7ac:0:b6fc:7dff:fe53:b289`
+- `/scheme/netcfg/resolv/nameserver6`: `<router-ula>`
   (the Fritz!Box, from RDNSS): **pass**.
 - `net6 resolve example.com` in 0.22 s: two IPv4 and two IPv6 addresses
-  (`2606:4700:10::ac42:93f3`, `2606:4700:10::6814:179a`): **pass**.
-- `net6 udp`: to the build host's ULA `[fdeb:…:4a45:e6ff:fea0:b063]:7777`
+  (`<example.com IPv6 1>`, `<example.com IPv6 2>`): **pass**.
+- `net6 udp`: to the build host's ULA `[<build host ULA>]:7777`
   and to `<host>:7777` the reply comes back (the echo saw the Pi's
   ULA and IPv4 address): **pass**. To the build host's global
-  `[2a02:590:1507:c201:4a45:e6ff:fea0:b063]:7777`: `receive: Connection
+  `[<prefix>::<build host IID>]:7777`: `receive: Connection
   timed out`, nothing reached the echo (no global address or IPv6 route on
   the Pi).
 - Ping from the build host to the Pi's ULA: 3 of 3; no `2a02` address to ping.
@@ -2451,28 +2451,28 @@ Stable image restored afterwards.
 Real Pi 3B+ over netboot. Experiments: `multicast`, `ipv6`, `lan78xx-multicast`, `mdns`, `rtl8152`, `timesync`. test 85 ([#27](https://github.com/redox-rpi/redox-rpi/issues/27) IPv6 global address and default route), Pi test agent
 
 **Pass.** Image `~/redox-rpi-zrtl/keep/slaac-v0.3.0-dev-217-g2d2f24c+xf552.img`.
-The Fritz!Box's global prefix today is `2a02:590:1504:9901::/64` (<build host>:
-`2a02:590:1504:9901:4a45:e6ff:fea0:b063`).
+The Fritz!Box's global prefix today is `<prefix>::/64` (<build host>:
+`<prefix>::<build host IID>`).
 
 - About a minute after boot, `eth0` addresses: `fe80::<pi-iid>/64`,
   **`2a02:590:1504:9901:<pi-iid>/64`**,
   `fdeb:d4ef:a7ac:0:<pi-iid>/64`, `<Pi 3B+>/24`: **pass**.
-- Routes: **`default via fe80::b6fc:7dff:fe53:b289 dev eth0 src
-  2a02:590:1504:9901:<pi-iid>`**, plus `2a02:590:1504:9901::/64`,
-  `fdeb:d4ef:a7ac::/64` and `fe80::/64` on eth0: **pass**.
+- Routes: **`default via <router-ll> dev eth0 src
+  2a02:590:1504:9901:<pi-iid>`**, plus `<prefix>::/64`,
+  `<ula-prefix>::/64` and `fe80::/64` on eth0: **pass**.
 - The serial log has no `router advertisement from …` lines (this image
   doesn't print them). The only router seen is the Fritz!Box,
-  `fe80::b6fc:7dff:fe53:b289`.
+  `<router-ll>`.
 - `ping -6` to the Pi's global address from <build host>: 3/3 (0.9–4.3 ms):
   **pass**.
 - `net6 udp [2a02:…:b063]:7777 hello`: reply `hello`, and `udp-echo.py` saw
   the Pi's `2a02:590:1504:9901:<pi-iid>` (it timed out in test 55):
   **pass**. To the ULA `fdeb:…:b063`: reply, echo saw the Pi's ULA: **pass**.
-- `net6 resolve example.com`: `2606:4700:10::6814:179a`,
-  `2606:4700:10::ac42:93f3` (and two IPv4 addresses). `net6 tcp
-  [2606:4700:10::6814:179a]:80 hello`: from `[2a02:…:e0aa]:49152`, reply
+- `net6 resolve example.com`: `<example.com IPv6 2>`,
+  `<example.com IPv6 1>` (and two IPv4 addresses). `net6 tcp
+  [<example.com IPv6 2>]:80 hello`: from `[2a02:…:e0aa]:49152`, reply
   `HTTP/1.1 400 Bad Request`, `Server: cloudflare`: **pass** (internet over IPv6).
-- `/scheme/netcfg/resolv/nameserver6`: `fdeb:d4ef:a7ac:0:b6fc:7dff:fe53:b289`.
+- `/scheme/netcfg/resolv/nameserver6`: `<router-ula>`.
 - `mdns-query.py redox-rpi.local AAAA -6 wlp13s0`: the Pi answers with three
   AAAA records (fe80, 2a02 and fdeb) and the A record. The Fritz!Box also
   answers from its cache: **pass**.
