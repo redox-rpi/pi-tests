@@ -1,0 +1,25 @@
+start 23:14:35
+staged ~/redox-rpi-usb/keep/p904-pi400-f8679797 (build_id = "v0.8.0-dev-97-gf8679797+x5d1b") 23:14:35
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-97-gf8679797+x5d1b (netboot, 2026-12-03T23:03:44Z) 23:15:25
+boot1: login 23:15:25
+boot1 usbhidd lines: 2026-12-04T00-03-46.476+01:00 [@usbhidd:235 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0;2026-12-04T00-03-46.482+01:00 [@usbhidd:235 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1;2026-12-04T00-03-46.498+01:00 [@usbhidd:247 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial "";2026-12-04T00-03-46.519+01:00 [@usbhidd:247 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial "";2026-12-04 23:15:25
+boot1 pad lines: gamepad 0 first-pad 0 joystick 0 23:15:25
+serial b1-ps1 done 23:16:29
+serial b1-ps2 done 23:16:41
+boot1 ps1: /usr/lib/drivers/xhcid 00:00:00.10 00:00:00.27;/usr/lib/drivers/xhcid 00:00:00.10 00:00:00.10;/usr/lib/drivers/xhcid 00:00:00.01 00:00:00.04;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.00;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.00;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.00;/usr/lib/drivers/usbhidd 00:00:00.00 00:00:00.10;/usr/lib/drivers/usbhidd 00:00:00.02 00:00:00.06; 23:16:41
+boot1 ps2: /usr/lib/drivers/xhcid 00:00:00.11 00:00:00.28;/usr/lib/drivers/xhcid 00:00:00.12 00:00:00.12;/usr/lib/drivers/xhcid 00:00:00.01 00:00:00.04;/usr/lib/drivers/xhcid 00:00:00.01 00:00:00.01;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.00;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.00;/usr/lib/drivers/usbhidd 00:00:00.00 00:00:00.10;/usr/lib/drivers/usbhidd 00:00:00.02 00:00:00.06; 23:16:41
+serial b1-log done 23:16:48
+boot1 panic 0 UNHANDLED 0 23:16:48
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-97-gf8679797+x5d1b (netboot, 2026-12-03T23:03:44Z) 23:17:36
+boot2: login 23:17:36
+boot2 usbhidd lines: 2026-12-04T00-03-46.853+01:00 [@usbhidd:235 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1;2026-12-04T00-03-46.875+01:00 [@usbhidd:247 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial "";2026-12-04T00-03-46.894+01:00 [@usbhidd:270 WARN] using endpoint 0x82 Interrupt In;2026-12-04T00-03-46.897+01:00 [@usbhidd:235 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0;2026-12-04T00-03-47.023+01:00 [@usbh 23:17:36
+boot2 pad lines: gamepad 0 first-pad 0 joystick 0 23:17:36
+serial b2-ps1 done 23:18:40
+serial b2-ps2 done 23:18:51
+boot2 ps1: /usr/lib/drivers/xhcid 00:00:00.10 00:00:00.28;/usr/lib/drivers/xhcid 00:00:00.10 00:00:00.10;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.02;/usr/lib/drivers/xhcid 00:00:00.01 00:00:00.01;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.00;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.00;/usr/lib/drivers/usbhidd 00:00:00.02 00:00:00.07;/usr/lib/drivers/usbhidd 00:00:00.00 00:00:00.06; 23:18:51
+boot2 ps2: /usr/lib/drivers/xhcid 00:00:00.11 00:00:00.28;/usr/lib/drivers/xhcid 00:00:00.11 00:00:00.11;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.02;/usr/lib/drivers/xhcid 00:00:00.01 00:00:00.01;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.00;/usr/lib/drivers/xhcid 00:00:00.00 00:00:00.00;/usr/lib/drivers/usbhidd 00:00:00.02 00:00:00.07;/usr/lib/drivers/usbhidd 00:00:00.00 00:00:00.06; 23:18:51
+serial b2-log done 23:18:59
+boot2 panic 0 UNHANDLED 0 23:18:59
+staged ~/redox-rpi-graphics/keep/pi400-fbshot-stage (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 23:18:59
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 23:19:49
+restore: login 23:19:49
