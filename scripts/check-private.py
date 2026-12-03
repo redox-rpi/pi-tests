@@ -40,6 +40,7 @@ MAC = re.compile(r"(?<![0-9A-Fa-f:-])((?:[0-9A-Fa-f]{2}[:-]){5}[0-9A-Fa-f]{2})(?
 PRIVATE_NETS = [ipaddress.ip_network(n) for n in
                 ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "169.254.0.0/16")]
 ALLOWED_NETS = [ipaddress.ip_network(n) for n in ("10.0.2.0/24", "10.0.9.0/24")]
+SELF = "scripts/check-private.py"
 ALLOWED_MACS = {"52:54:00:12:34:56", "00:00:00:00:00:00", "ff:ff:ff:ff:ff:ff"}
 
 
@@ -137,6 +138,8 @@ def main():
         lines = added_lines(git(*cmd, "--no-color", "--no-ext-diff", "-U0", "--text"))
     hits = 0
     for path, num, line in lines:
+        if path == SELF:                 # its own address ranges
+            continue
         for kind in check_line(line, names):
             print(f"{path}:{num}: {kind}")
             hits += 1
