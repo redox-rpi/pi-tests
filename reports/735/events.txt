@@ -1,0 +1,18 @@
+staged build_id = "v0.7.0-dev-184-g7cde1f1c+x329c" 12:22:01
+found after 24 s
+banner: redox-rpi v0.7.0-dev-184-g7cde1f1c+x329c (release-netboot, 2026-12-03T12:00:55Z) 12:23:01
+735 start, login 12:23:01
+A: free root:~# froot:~# frroot:~# freroot:~# freeroot:~# free / total      used      free / Mem:        768860     91460    677400; session procs {} 12:23:06
+r1 desktop returned prompt=True: ['kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2', 'desktop: Super+F2 goes back to the console, Super+F3 to the desktop', '⏎                                                                                root:~# root:~#'] 12:23:08
+r1 B: free root:~# freeroot:~# freeroot:~# freeroot:~# freeroot:~# free / total      used      free / Mem:        768860    150232    618628; session procs {'orbital': ['uid0', 'uid0'], 'desktop-session': ['uid0', 'uid0', 'uid0', 'uid0'], 'launcher': ['uid0'], 'orbterm': ['uid0'], 'desktop-welcome': ['uid0']} 12:23:53
+r1 quit rc=0; C: free root:~# freeroot:~# freeroot:~# freeroot:~# freeroot:~# free / total      used      free / Mem:        768860     93776    675084; left {} 12:24:15
+r2 desktop returned prompt=True: ['2026-12-03T12-24-17.847Z [@inputd:151 WARN] switch to non-existent VT #3 was requested', 'desktop: Super+F2 goes back to the console, Super+F3 to the desktop', '⏎                                                                                root:~# root:~#'] 12:24:18
+r2 B: free root:~# freeroot:~# freeroot:~# freeroot:~# freeroot:~# free / total      used      free / Mem:        768860    150844    618016; session procs {'orbital': ['uid0', 'uid0'], 'desktop-session': ['uid0', 'uid0', 'uid0', 'uid0'], 'launcher': ['uid0'], 'orbterm': ['uid0'], 'desktop-welcome': ['uid0']} 12:25:03
+r2 quit rc=0; C: free root:~# freeroot:~# freeroot:~# freeroot:~# freeroot:~# free / total      used      free / Mem:        768860     93920    674940; left {} 12:25:25
+su user prompt=True 12:25:26
+user desktop: sudo prompt seen, Enter sent, prompt=True 12:25:29
+user B: free user:~$ fuser:~$ fruser:~$ freuser:~$ freeuser:~$ free / total      used      free / Mem:        768860    155036    613824; session procs {'orbital': ['uid0', 'uid0'], 'desktop-session': ['uid1000', 'uid1000', 'uid1000', 'uid1000'], 'launcher': ['uid1000'], 'orbterm': ['uid1000'], 'desktop-welcome': ['uid1000']}; runas-error 0 12:26:15
+user quit rc=0; free user:~$ freeuser:~$ freenetstack-watch: alive at 240 s, idle for 0 s, 2997 events (1733 network), 1578 frames in / user:~$ freeuser:~$ freeuser:~$ free / total      used      free; left {} 12:26:36
+735 end: panic 0 relibc 0 12:26:37
+run735.py rc=0 12:26:37
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" banner redox-rpi v0.8.0-dev-41-g04d924f2+x3e25 (netboot, 2026-12-03T03:32:22Z) 12:27:20

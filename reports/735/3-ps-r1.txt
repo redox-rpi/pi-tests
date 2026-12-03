@@ -1,0 +1,52 @@
+### ps
+root:~# psroot:~# psroot:~# ps
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #0    F          00:00:00.03 00:00:00.00 89.0 KB 368 KB  1.32 MB initfs
+0     0     0     UB    #1    F          00:00:00.30 00:00:00.00 149 KB  632 KB  1.63 MB procmgr
+0     0     0     UB    #1    F          00:00:00.22 00:00:00.00 101 KB  360 KB  1.32 MB initnsmgr
+1     0     0     UB    #0    F          00:00:00.11 00:00:00.27 801 KB  76.0 KB 1.80 MB /scheme/initfs/bin/init
+2     0     0     UB    #2    F          00:00:00.00 00:00:00.00 525 KB  180 KB  3.59 MB /scheme/initfs/bin/logd
+2     0     0     UB    #0    F          00:00:00.33 00:00:00.00 525 KB  180 KB  3.59 MB /scheme/initfs/bin/logd
+3     0     0     UB    #1    F          00:00:00.00 00:00:00.00 573 KB  188 KB  1.66 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.02 577 KB  120 KB  1.61 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 413 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #1    F          00:00:00.00 00:00:00.00 417 KB  196 KB  1.56 MB /scheme/initfs/bin/zerod
+7     0     0     UB    #2    F          00:00:00.00 00:00:00.00 1.69 MB 120 KB  2.70 MB /scheme/initfs/bin/ramfs
+8     0     0     UB    #3    F          00:00:00.48 00:00:00.02 593 KB  216 KB  5.58 MB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #3    F          00:00:00.31 00:00:00.31 593 KB  216 KB  5.58 MB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #0    F          00:00:00.00 00:00:00.00 593 KB  216 KB  5.58 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #2    F          00:00:00.01 00:00:00.00 573 KB  116 KB  1.61 MB /scheme/initfs/bin/inputd
+10    0     0     UB    #1    F          00:00:00.14 00:00:00.01 513 KB  132 KB  1.55 MB /scheme/initfs/bin/lived
+11    0     0     UB    #0    F          00:00:00.09 00:00:00.04 633 KB  116 KB  1.67 MB /scheme/initfs/bin/vesad
+12    0     0     UB    #1    F          00:00:00.58 00:00:00.85 8.53 MB 148 KB  11.5 MB /scheme/initfs/bin/fbbootlogd
+13    0     0     UB    #2    F          00:00:00.28 00:00:00.06 557 KB  92.0 KB 1.55 MB /scheme/initfs/bin/bcm2835-sdhos
+14    0     0     UB    #3    F          00:00:00.49 00:00:00.74 7.57 MB 6.95 MB 15.4 MB /scheme/initfs/bin/rpi-fbd
+17    0     0     UB    #1    F          00:00:02.53 00:00:01.23 32.1 MB 80.0 KB 34.5 MB /scheme/initfs/bin/redoxfs
+18    0     0     UB    #2    F          00:00:00.05 00:00:00.04 481 KB  116 KB  1.50 MB /usr/bin/ptyd
+21    0     0     UB    #2    F          00:00:00.00 00:00:00.01 565 KB  128 KB  1.62 MB /usr/bin/sudo
+22    0     0     UB    #0    F          00:00:01.30 00:00:00.36 753 KB  160 KB  3.73 MB /usr/bin/dwc2d
+22    0     0     US    #1    F          00:00:00.03 00:00:00.12 753 KB  160 KB  3.73 MB /usr/bin/dwc2d
+23    0     0     UB    #2    F          00:00:00.00 00:00:00.01 489 KB  92.0 KB 1.49 MB /usr/bin/bcm2835-gpiod
+24    0     0     UB    #0    F          00:00:00.07 00:00:00.07 3.58 MB 7.02 MB 13.5 MB /usr/bin/fbcond
+25    0     0     UB    #2    F          00:00:02.54 00:00:02.38 737 KB  124 KB  1.80 MB /usr/bin/getty
+27    0     0     UB    #2    F          00:00:00.00 00:00:00.01 489 KB  92.0 KB 1.49 MB /usr/bin/bcm2835-i2cd
+28    0     0     UB    #0    F          00:00:00.00 00:00:00.01 489 KB  92.0 KB 1.49 MB /usr/bin/bcm2835-spid
+29    0     0     US    #0    F          00:00:00.08 00:00:00.13 681 KB  132 KB  2.75 MB /usr/bin/logsink
+30    0     0     UB    #0    F          00:00:00.16 00:00:00.24 1.87 MB 232 KB  6.94 MB /usr/bin/netstack
+30    0     0     US    #0    F          00:00:00.01 00:00:00.01 1.87 MB 232 KB  6.94 MB /usr/bin/netstack
+30    0     0     US    #0    F          00:00:00.01 00:00:00.01 1.87 MB 232 KB  6.94 MB /usr/bin/netstack
+32    0     0     UB    #3    F          00:00:00.68 00:00:00.38 593 KB  96.0 KB 1.59 MB /usr/bin/bcm2835-pwmaudiod
+33    0     0     UB    #0    F          00:00:00.00 00:00:00.07 737 KB  124 KB  1.80 MB /usr/bin/getty
+34    0     0     US    #1    F          00:00:00.00 00:00:00.02 637 KB  124 KB  1.75 MB /usr/bin/timesync
+35    0     0     UB    #3    F          00:00:00.00 00:00:00.01 801 KB  92.0 KB 1.73 MB /usr/bin/dhcpd
+36    0     0     UR    #1    F          00:00:00.12 00:00:00.13 521 KB  180 KB  3.57 MB /usr/bin/audiod
+36    0     0     UB    #3    F          00:00:00.52 00:00:01.01 521 KB  180 KB  3.57 MB /usr/bin/audiod
+39    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.14 MB 184 KB  2.29 MB /usr/bin/login
+41    0     0     UB    #1    F          00:00:00.26 00:00:00.10 1.20 MB 120 KB  2.23 MB /usr/bin/login
+43    0     0     UB    #2    F          00:00:00.06 00:00:00.11 2.95 MB 132 KB  4.06 MB /usr/bin/ion
+88    0     0     UR+   #1    F          00:00:00.01 00:00:00.05 3.63 MB 124 KB  4.87 MB /usr/bin/ps
+⏎                                                                                root:~# root:~# 

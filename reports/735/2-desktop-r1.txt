@@ -1,0 +1,22 @@
+### desktop
+root:~# droot:~# deroot:~# desroot:~# deskroot:~# desktroot:~# desktoroot:~# desktoproot:~# desktop
+Redox desktop (beta)
+
+  Super+F2   back to the text console
+  Super+F3   back to the desktop
+             (or type desktop on the console)
+  Super+T    a terminal
+  Quit desktop (launcher menu): back to the
+             console, the desktop ends
+
+Known limits:
+- Slow: everything draws in software; dragging a
+  window costs much of a core.
+- Quit desktop (in the launcher menu) ends it and
+  gives its memory back.
+- No browser, one screen resolution, no HDMI hotplug.
+
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+desktop: Super+F2 goes back to the console, Super+F3 to the desktop
+⏎                                                                                root:~# root:~# 
