@@ -1,0 +1,114 @@
+### cat /scheme/audiohw/stats  (typing 3.8 s, total 4.1 s)
+root:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/stats
+output hdmi
+mode hdmi-dma
+port hdmi0
+hdmi 0xfef00700
+dma_channel 0
+dreq 10
+mai_ctl 0x00003028
+mai_smp 0x01d4c030
+mai_thr 0x10101c1c
+mai_fmt 0x00020800
+channel_map 0x00000010
+crp_cfg 0x0100160c
+cts 0x000243fe
+ram_packet_config 0x00010015
+ram_packet_status 0x00000015
+infoframe_active yes
+hotplug_now yes
+video_now yes
+hotplug yes
+hdmi_mode yes
+forced_hdmi_mode no
+scheduler 0x000cb00b
+pixel_hz 148500000 phy
+pixel_changes 2
+hsm_hz 108000000 dvp
+dvp sw_init=0x00000000 misc_config=0x00000000
+phy rm_offset=0x8a500000 clk_div=0x00000300 powerdown=0x00000010->0x00000000
+infoframe_sent yes
+sample_rate 44100
+slots 8x512
+uptime_s 272.9
+played_slots 23506
+measured_rate_hz 44099
+rate_window_hz 44100 over 264.1 s
+rate_last_measured_hz 44029
+rate_settled yes
+long_gaps 1
+chunks 23504
+loud_chunks 19003
+peak 1533
+tones 0
+sound_slots 23503
+underruns 3
+queued 7
+dma_faults 0
+mai_underflow_polls 0
+mai_overflow_polls 0
+reprogrammed 0
+⏎                                                                                root:~# root:~# 
+### ps  (typing 0.3 s, total 1.2 s)
+root:~# proot:~# psroot:~# ps
+[src/procmgr.rs:380 WARN] Cancellation for unknown id Id(64)
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR    #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #2    F          00:00:00.02 00:00:00.00 89.0 KB 368 KB  1.32 MB initfs
+0     0     0     UR+   #1    F          00:00:00.67 00:00:00.00 133 KB  696 KB  1.68 MB procmgr
+0     0     0     UB    #0    F          00:00:00.22 00:00:00.00 101 KB  360 KB  1.32 MB initnsmgr
+1     0     0     UB    #2    F          00:00:00.07 00:00:00.24 809 KB  76.0 KB 1.80 MB /scheme/initfs/bin/init
+2     0     0     UB    #0    F          00:00:00.00 00:00:00.00 601 KB  200 KB  3.66 MB /scheme/initfs/bin/logd
+2     0     0     UB    #3    F          00:00:02.26 00:00:00.00 601 KB  200 KB  3.66 MB /scheme/initfs/bin/logd
+3     0     0     UB    #0    F          00:00:00.00 00:00:00.01 545 KB  152 KB  1.65 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.02 593 KB  120 KB  1.61 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 429 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #1    F          00:00:00.00 00:00:00.00 429 KB  180 KB  1.54 MB /scheme/initfs/bin/zerod
+7     0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.73 MB 84.0 KB 2.71 MB /scheme/initfs/bin/ramfs
+8     0     0     UB    #3    F          00:00:00.09 00:00:00.08 633 KB  256 KB  5.70 MB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #0    F          00:00:00.62 00:00:00.62 633 KB  256 KB  5.70 MB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #0    F          00:00:00.00 00:00:00.00 633 KB  256 KB  5.70 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #3    F          00:00:00.01 00:00:00.00 589 KB  116 KB  1.61 MB /scheme/initfs/bin/inputd
+10    0     0     UB    #1    F          00:00:00.06 00:00:00.01 529 KB  132 KB  1.55 MB /scheme/initfs/bin/lived
+11    0     0     UB    #1    F          00:00:00.16 00:00:00.01 7.42 MB 6.96 MB 15.3 MB /scheme/initfs/bin/vesad
+12    0     0     UB    #0    F          00:00:00.21 00:00:00.35 8.54 MB 148 KB  11.5 MB /scheme/initfs/bin/fbbootlogd
+16    0     0     UB    #1    F          00:00:02.17 00:00:00.48 31.7 MB 144 KB  34.6 MB /scheme/initfs/bin/redoxfs
+18    0     0     UB    #1    F          00:00:00.01 00:00:00.27 725 KB  120 KB  1.74 MB /usr/bin/pcid
+19    0     0     UB    #1    F          00:00:00.10 00:00:00.08 477 KB  132 KB  1.56 MB /usr/bin/ptyd
+22    0     0     UB    #1    F          00:00:00.00 00:00:00.00 565 KB  128 KB  1.62 MB /usr/bin/sudo
+25    0     0     UB    #1    F          00:00:00.04 00:00:00.05 3.59 MB 7.02 MB 13.5 MB /usr/bin/fbcond
+27    0     0     UB    #2    F          00:00:02.10 00:00:02.12 745 KB  124 KB  1.80 MB /usr/bin/getty
+29    0     0     UB    #2    F          00:00:00.13 00:00:00.13 1.20 MB 120 KB  2.23 MB /usr/bin/login
+30    0     0     UB    #0    F          00:00:00.00 00:00:00.03 525 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+31    0     0     UB    #2    F          00:00:00.00 00:00:00.00 525 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+32    0     0     UB    #2    F          00:00:00.00 00:00:00.00 525 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-spid
+34    0     0     UB    #0    F          00:00:00.35 00:00:00.33 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+34    0     0     US    #3    F          00:00:00.50 00:00:00.50 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+34    0     0     UB    #1    F          00:00:00.02 00:00:00.06 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+34    0     0     US    #1    F          00:00:00.05 00:00:00.05 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+34    0     0     UB    #2    F          00:00:00.00 00:00:00.00 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+34    0     0     UB    #1    F          00:00:00.00 00:00:00.00 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+35    0     0     UB    #2    F          00:00:00.10 00:00:00.10 1.64 MB 308 KB  6.81 MB /usr/bin/netstack
+35    0     0     US    #1    F          00:00:00.03 00:00:00.04 1.64 MB 308 KB  6.81 MB /usr/bin/netstack
+35    0     0     US    #1    F          00:00:00.03 00:00:00.03 1.64 MB 308 KB  6.81 MB /usr/bin/netstack
+36    0     0     UB    #1    F          00:00:00.00 00:00:00.06 745 KB  124 KB  1.80 MB /usr/bin/getty
+37    0     0     US    #3    F          00:00:00.22 00:00:00.28 733 KB  100 KB  2.74 MB /usr/bin/logsink
+38    0     0     UB    #2    F          00:00:00.00 00:00:00.00 773 KB  72.0 KB 1.73 MB /usr/bin/dhcpd
+39    0     0     UB    #3    F          00:00:00.00 00:00:00.00 597 KB  128 KB  1.68 MB /usr/bin/devshd
+41    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.14 MB 184 KB  2.29 MB /usr/bin/login
+42    0     0     UB    #2    F          00:00:02.56 00:00:01.43 717 KB  136 KB  1.78 MB /usr/bin/bcm2835-hdmiaudiod
+44    0     0     UB    #0    F          00:00:01.23 00:00:00.58 553 KB  172 KB  3.57 MB /usr/bin/audiod
+44    0     0     UB    #2    F          00:00:02.39 00:00:04.09 553 KB  172 KB  3.57 MB /usr/bin/audiod
+46    0     0     US    #0    F          00:00:00.16 00:00:00.62 613 KB  116 KB  1.67 MB /usr/lib/drivers/usbhubd
+50    0     0     US    #2    F          00:00:00.06 00:00:00.09 561 KB  128 KB  1.62 MB /usr/bin/timesync
+53    0     0     UB    #0    F          00:00:00.02 00:00:00.09 721 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+54    0     0     UB    #2    F          00:00:00.00 00:00:00.06 721 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+80    0     0     UR    #1    F          00:00:00.05 00:00:00.08 189 KB  2.98 MB 6.07 MB /usr/bin/ion
+80    0     0     US    #2    F          00:00:00.11 00:00:00.16 189 KB  2.98 MB 6.07 MB /usr/bin/ion
+90    0     0     UB    #0    F          00:00:00.00 00:00:00.00 177 KB  2.91 MB 4.06 MB /usr/bin/ion
+91    0     0     UB    #0    F          00:00:02.93 00:00:03.63 3.65 MB 124 KB  4.88 MB /usr/bin/tone
+100   0     0     UR+   #0    F          00:00:00.00 00:00:00.02 3.64 MB 124 KB  4.88 MB /usr/bin/ps
+⏎                                                                                root:~# root:~# 

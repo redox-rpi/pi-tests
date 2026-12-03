@@ -1,0 +1,53 @@
+### serial login done
+### cat /scheme/audiohw/stats  (typing 3.8 s, total 18.8 s, NO PROMPT)
+root:~# croot:~# caroot:~# catroot:~# cat root:~# cat /root:~# cat /sroot:~# cat /scroot:~# cat /schroot:~# cat /scheroot:~# cat /schemroot:~# cat /schemeroot:~# cat /scheme/root:~# cat /scheme/aroot:~# cat /scheme/auroot:~# cat /scheme/audstartup-sound: no data partition, using /etc/startup-sound
+root:~# cat /scheme/audiroot:~# cat /scheme/audioroot:~# cat /scheme/audiohroot:~# cat /scheme/audiohwroot:~# cat /scheme/audiohw/root:~# cat /scheme/audiohw/sroot:~# cat /scheme/audiohw/stroot:~# cat /scheme/audiohw/staroot:~# cat /scheme/audiohw/statroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/stats
+output hdmi
+mode hdmi-dma
+port hdmi0
+hdmi 0xfef00700
+dma_channel 0
+dreq 10
+mai_ctl 0x00003028
+mai_smp 0x01d4c030
+mai_thr 0x10101c1c
+mai_fmt 0x00020800
+channel_map 0x00000010
+crp_cfg 0x0100160c
+cts 0x000243fe
+ram_packet_config 0x00010015
+ram_packet_status 0x00000015
+infoframe_active yes
+hotplug_now yes
+video_now yes
+hotplug yes
+hdmi_mode yes
+forced_hdmi_mode no
+scheduler 0x000cb00b
+pixel_hz 148500000 phy
+pixel_changes 0
+hsm_hz 108000000 dvp
+dvp sw_init=0x00000000 misc_config=0x00000000
+phy rm_offset=0x8a500000 clk_div=0x00000300 powerdown=0x00000010->0x00000000
+infoframe_sent yes
+sample_rate 44100
+slots 8x512
+uptime_s 34.1
+played_slots 2939
+measured_rate_hz 44093
+rate_window_hz 44106 over 25.3 s
+rate_last_measured_hz 44029
+rate_settled yes
+long_gaps 1
+chunks 2941
+loud_chunks 133
+peak 1533
+tones 0
+sound_slots 2937
+underruns 1
+queued 6
+dma_faults 0
+mai_underflow_polls 0
+mai_overflow_polls 0
+reprogrammed 0
+⏎                                                                                root:~# root:~# startup-sound: played (hdmi)

@@ -1,0 +1,25 @@
+start 21:48:08
+config: 24a25,26 > hdmi_force_hotplug=1 > hdmi_drive=2  21:48:08
+staged ~/redox-rpi-graphics/keep/a720b-netboot (build_id = "v0.8.0-dev-66-ge610e7a0+x6220") 21:48:08
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-66-ge610e7a0+x6220 (netboot, 2026-12-03T21:44:43Z) 21:49:10
+boot: login; build build_id = "v0.8.0-dev-66-ge610e7a0+x6220"; vc4d lines so far 1 21:49:10
+(1) startup:  21:49:10
+serial s1 done 21:49:52
+stats s1: pixel_hz 148500000 phy pixel_changes 0 measured_rate_hz 44093 dma_faults 0 mai_underflow_polls 0  21:49:52
+serial s2 done 21:49:57
+(2) tone started; vc4d lines so far 1 21:49:57
+(3) vc4d: mode5: 720p: PASS 21:52:26
+serial s3 done 21:52:30
+stats s3: pixel_hz 74250000 phy pixel_changes 1 measured_rate_hz 44099 dma_faults 0 mai_underflow_polls 0  21:52:30
+(4) vc4d: mode5: restore: PASS 21:53:28
+serial s4 done 21:53:37
+stats s4: pixel_hz 148500000 phy pixel_changes 2 measured_rate_hz 44099 dma_faults 0 mai_underflow_polls 0  21:53:37
+tone pid: '' 21:53:37
+serial s5 done 21:53:49
+stats s5: pixel_hz 148500000 phy pixel_changes 2 measured_rate_hz 44014 dma_faults 0 mai_underflow_polls 0  21:53:49
+(5) time: real    2.973330021s  21:53:49
+panic/UNHANDLED: 1; audio lines around switch: bcm2835-hdmiaudiod: pixel clock 148.500 -> 74.250 MHz (mode change), CTS 74239;bcm2835-hdmiaudiod: pixel clock 74.250 -> 148.500 MHz (mode change), CTS 148478;42    0     0     UB    #2    F          00:00:02.56 00:00:01.43 717 KB  136 KB  1.78 MB /usr/bin/bcm2835-hdmiaudiod;44    0     0     UB    #0    F          00:00:01.23 00:00:00.58 553 KB  172 KB  3.57 MB /usr/bin/audiod;44    0     0     U 21:53:49
+config restored: same 21:53:49
+staged ~/redox-rpi-graphics/keep/pi400-fbshot-stage (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 21:53:49
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 21:54:40
+restore: login 21:54:40
