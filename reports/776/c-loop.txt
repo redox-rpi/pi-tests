@@ -1,0 +1,35 @@
+### for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/null; end  (typing 8.7 s, total 908.9 s, NO PROMPT)
+root:~# freeroot:~# foroot:~# forroot:~# for root:~# for iroot:~# for i root:~# for i iroot:~# for i inroot:~# for i in root:~# for i in 1root:~# for i in 1.root:~# for i in 1..root:~# for i in 1..8root:~# for i in 1..8;root:~# for i in 1..8; root:~# for i in 1..8; sroot:~# for i in 1..8; slroot:~# for i in 1..8; sleroot:~# for i in 1..8; sleeroot:~# for i in 1..8; sleeproot:~# for i in 1..8; sleep root:~# for i in 1..8; sleep 6root:~# for i in 1..8; sleep 60root:~# for i in 1..8; sleep 600root:~# for i in 1..8; sleep 600 root:~# for i in 1..8; sleep 600 &root:~# for i in 1..8; sleep 600 & root:~# for i in 1..8; sleep 600 & croot:~# for i in 1..8; sleep 600 & caroot:~# for i in 1..8; sleep 600 & catroot:~# for i in 1..8; sleep 600 & cat root:~# for i in 1..8; sleep 600 & cat /root:~# for i in 1..8; sleep 600 & cat /uroot:~# for i in 1..8; sleep 600 & cat /usroot:~# for i in 1..8; sleep 600 & cat /usrroot:~# for i in 1..8; sleep 600 & cat /usr/root:~# for i in 1..8; sleep 600 & cat /usr/broot:~# for i in 1..8; sleep 600 & cat /usr/biroot:~# for i in 1..8; sleep 600 & cat /usr/binroot:~# for i in 1..8; sleep 600 & cat /usr/bin/root:~# for i in 1..8; sleep 600 & cat /usr/bin/*root:~# for i in 1..8; sleep 600 & cat /usr/bin/* root:~# for i in 1..8; sleep 600 & cat /usr/bin/* >root:~# for i in 1..8; sleep 600 & cat /usr/bin/* > root:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /root:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /droot:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /deroot:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /devroot:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/root:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/nroot:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/nuroot:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/nulroot:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/nullroot:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/null;root:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/null; root:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/null; eroot:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/null; enroot:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/null; endroot:~# for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/null; end
+ion: bg [1] 382
+ion: bg [2] 384
+ion: bg [3] 386
+ion: bg [4] 388
+ion: bg [5] 390
+ion: bg [6] 392
+ion: bg [7] 394
+⏎                                                                                root:~# root:~# kernel::memory:ERROR -- OUT OF MEMORY: killing PID 376 NAME /usr/bin/oomtest (631784 kB private), the largest process that is not protected
+[src/procmgr.rs:204 WARN] out of memory: ended PID 376 (/usr/bin/oomtest)
+pipeline execution error: Killed: out of memory (process 376)
+ion: ([0] 375) exited with 126
+netstack-watch: alive at 180 s, idle for 0 s, 4021 events (1580 network), 2040 frames in
+netstack-watch: alive at 240 s, idle for 0 s, 4583 events (2019 network), 2442 frames in
+netstack-watch: alive at 300 s, idle for 0 s, 5133 events (2447 network), 2814 frames in
+netstack-watch: alive at 360 s, idle for 0 s, 5712 events (2904 network), 3234 frames in
+netstack-watch: alive at 420 s, idle for 0 s, 6305 events (3374 network), 3646 frames in
+netstack-watch: alive at 480 s, idle for 0 s, 6869 events (3816 network), 4027 frames in
+netstack-watch: alive at 540 s, idle for 0 s, 7444 events (4268 network), 4429 frames in
+netstack-watch: alive at 600 s, idle for 0 s, 7996 events (4698 network), 4821 frames in
+netstack-watch: alive at 660 s, idle for 0 s, 8587 events (5166 network), 5230 frames in
+netstack-watch: alive at 720 s, idle for 0 s, 9143 events (5600 network), 5618 frames in
+ion: ([6] 392) exited with 0
+ion: ([3] 386) exited with 0
+ion: ([2] 384) exited with 0
+ion: ([4] 388) exited with 0
+ion: ([1] 382) exited with 0
+ion: ([5] 390) exited with 0
+ion: ([7] 394) exited with 0
+netstack-watch: alive at 780 s, idle for 0 s, 9713 events (6047 network), 6018 frames in
+netstack-watch: alive at 840 s, idle for 0 s, 10259 events (6471 network), 6389 frames in
+netstack-watch: alive at 900 s, idle for 0 s, 10832 events (6921 network), 6785 frames in
+netstack-watch: alive at 960 s, idle for 0 s, 11413 events (7380 network), 7190 frames in
+netstack-watch: alive at 1020 s, idle for 0 s, 11984 events (7828 network), 7580 frames in

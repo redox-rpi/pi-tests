@@ -1,0 +1,13 @@
+staged build_id = "v0.8.0-dev-45-g544c03e3+x9cc2" 12:34:01
+login: found after 24 s 12:34:36
+pitest rc=0: PASS version: v0.8.0-dev-45-g544c03e3+x9cc2 PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 54 processes (piped) PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 386 lines of this boot: no panic, out of memory or program crash  12:35:38
+(a) free KiB 671708, N=615 MiB: Mem:        770004     98296    671708 12:35:42
+(b) after hold: Mem:        770004    731860     38144 12:36:49
+(c) loop: ### for i in 1..8; sleep 600 & cat /usr/bin/* > /dev/null; end  (typing 8.7 s, total 908.9 s, NO PROMPT) 12:51:58
+(d) ### free  (typing 0.6 s, total 0.9 s) ### ls /  (typing 0.6 s, total 0.9 s) ### echo hello > /tmp/x871  (typing 3.3 s, total 3.6 s) ### cat /tmp/x871  (typing 2.0 s, total 2.3 s) ### ps  (typing 0.3 s, total 0.9 s)  12:52:17
+(d) free: Mem:        770004     99072    670932; hello: 1 12:52:17
+(d) ps protected: redoxfs=2 init=1 procmgr=1 logd=3 netstack=3 smolnetd=0  12:52:17
+kill lines: 1; largest-unprotected: 1 12:52:17
+kill targets:       1 killing PID 376 NAME /usr/bin/oomtest (631784 kB private); 12:52:17
+bad: No-such-process 0 failed-to-locate 0 panic 0 UNHANDLED 0 12:52:17
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" redox-rpi v0.8.0-dev-41-g04d924f2+x3e25 (netboot, 2026-12-03T03:32:22Z) 12:52:56
