@@ -1,0 +1,14 @@
+start 22:05:27
+staged build_id = "v0.8.0-dev-59-gf237ae8e+x48b0-dirty.9f0b0cc2f154" 22:05:28
+login: found after 28 s 22:06:07
+banner redox-rpi v0.8.0-dev-59-gf237ae8e+x48b0-dirty.9f0b0cc2f154 (netboot, 2026-12-03T21:46:00Z) 22:06:34
+pitest rc=0: PASS ps-tty: 55 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 393 lines of this boot: no panic, out of memory or program crash  22:07:16
+c1 [free]:  22:07:20
+c2 [desktop --yes]:  22:07:23
+c4 [tuxtype --window --theme deutsch &> /tmp/tuxtype.log &]:  22:07:52
+c6 [cat /tmp/tuxtype.log]:  22:08:56
+c7 [ps | grep tuxtype]:  22:08:59
+c8 [free]:  22:09:00
+c9 [grep loud_chunks /scheme/audiohw/stats]:  22:09:36
+serial: panic 0 UNHANDLED 0 RELIBC 0 22:13:36
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 22:14:17
