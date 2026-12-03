@@ -1,0 +1,34 @@
+start 19:02:04
+config: 20d19 < total_mem=1024 24a24,26 > hdmi_force_hotplug=1 > hdmi_drive=2 > disable_overscan=1  19:02:04
+staged ~/redox-rpi-usb/keep/p377-pi400-3814ac09 (build_id = "v0.8.0-dev-68-g3814ac09+x5d1b") 19:02:04
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-68-g3814ac09+x5d1b (netboot, 2026-12-03T18:58:46Z) 19:02:57
+boot1: login 19:02:57
+boot1 banner redox-rpi v0.8.0-dev-68-g3814ac09+x5d1b (netboot, 2026-12-03T18:58:46Z; initfs released 2; rpi-fbd: rpi-fbd: EDID 256 bytes, monitor HP 27 FHD rpi-fbd: 1920x1080 stride 1920 at 0x3dadd000, double buffered rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)  19:03:22
+serial b1s0 done 19:03:26
+serial b1ls done 19:03:30
+serial b1f1 done 19:03:32
+serial b1f2 done 19:03:35
+serial b1ls2 done 19:03:39
+boot1 ls: -rwxrwxr-x 1 root root 595992 Dec  3  2026 /usr/bin/fbshot  19:03:39
+boot1 f1: rpi-fbd: screenshot 1920x1080 to /tmp/fbshot.ppm fbshot: 1920x1080, top colour 100%, 2 colours, 6220817 bytes in /tmp/fbshot.ppm  19:03:39
+boot1 f2: rpi-fbd: screenshot 1920x1080 to /tmp/fb.ppm fbshot: 1920x1080, top colour 100%, 2 colours, 6220817 bytes in /tmp/fb.ppm  19:03:39
+boot1 ls2: -rw-r--r-- 1 root root 6220817 Dec  3 19:59 /tmp/fb.ppm  19:03:39
+boot1 panic 0 UNHANDLED 0 19:03:39
+staged ~/redox-rpi-usb/keep/p377-pi400-3814ac09 (build_id = "v0.8.0-dev-68-g3814ac09+x5d1b") 19:03:39
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-68-g3814ac09+x5d1b (netboot, 2026-12-03T18:58:46Z) 19:04:29
+boot2: login 19:04:29
+boot2 banner redox-rpi v0.8.0-dev-68-g3814ac09+x5d1b (netboot, 2026-12-03T18:58:46Z; initfs released 2; rpi-fbd: rpi-fbd: EDID 256 bytes, monitor HP 27 FHD rpi-fbd: 1920x1080 stride 1920 at 0x3dadd000, double buffered rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)  19:04:54
+serial b2s0 done 19:04:59
+serial b2ls done 19:05:03
+serial b2f1 done 19:05:05
+serial b2f2 done 19:05:09
+serial b2ls2 done 19:05:12
+boot2 ls: -rwxrwxr-x 1 root root 595992 Dec  3  2026 /usr/bin/fbshot  19:05:12
+boot2 f1: rpi-fbd: screenshot 1920x1080 to /tmp/fbshot.ppm fbshot: 1920x1080, top colour 100%, 2 colours, 6220817 bytes in /tmp/fbshot.ppm  19:05:12
+boot2 f2: rpi-fbd: screenshot 1920x1080 to /tmp/fb.ppm fbshot: 1920x1080, top colour 100%, 2 colours, 6220817 bytes in /tmp/fb.ppm  19:05:12
+boot2 ls2: -rw-r--r-- 1 root root 6220817 Dec  3 19:59 /tmp/fb.ppm  19:05:12
+boot2 panic 0 UNHANDLED 0 19:05:12
+config restored: same 19:05:12
+staged ~/redox-rpi-graphics/keep/pi400-fbshot-stage (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 19:05:12
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 19:06:02
+restore: login build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a" 19:06:02
