@@ -1,0 +1,59 @@
+### serial login done
+### ps  (typing 0.3 s, total 0.9 s)
+root:~# proot:~# psroot:~# ps
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #3    F          00:00:00.02 00:00:00.00 89.0 KB 368 KB  1.32 MB initfs
+0     0     0     UB    #2    F          00:00:00.07 00:00:00.00 129 KB  680 KB  1.66 MB procmgr
+0     0     0     UB    #2    F          00:00:00.25 00:00:00.00 101 KB  360 KB  1.32 MB initnsmgr
+1     0     0     UB    #3    F          00:00:00.07 00:00:00.23 805 KB  72.0 KB 1.80 MB /scheme/initfs/bin/init
+2     0     0     UB    #0    F          00:00:00.00 00:00:00.00 537 KB  168 KB  3.59 MB /scheme/initfs/bin/logd
+2     0     0     UB    #3    F          00:00:01.08 00:00:00.00 537 KB  168 KB  3.59 MB /scheme/initfs/bin/logd
+3     0     0     UB    #2    F          00:00:00.00 00:00:00.01 517 KB  152 KB  1.57 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.02 577 KB  120 KB  1.61 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 413 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #2    F          00:00:00.00 00:00:00.00 413 KB  196 KB  1.56 MB /scheme/initfs/bin/zerod
+7     0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.72 MB 88.0 KB 2.70 MB /scheme/initfs/bin/ramfs
+8     0     0     UB    #0    F          00:00:05.46 00:00:01.74 617 KB  256 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #1    F          00:00:01.03 00:00:01.03 617 KB  256 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #3    F          00:00:00.00 00:00:00.00 617 KB  256 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #0    F          00:00:00.03 00:00:00.00 573 KB  116 KB  1.61 MB /scheme/initfs/bin/inputd
+10    0     0     UB    #2    F          00:00:00.05 00:00:00.01 513 KB  132 KB  1.55 MB /scheme/initfs/bin/lived
+11    0     0     UB    #2    F          00:00:00.04 00:00:00.02 633 KB  116 KB  1.67 MB /scheme/initfs/bin/vesad
+12    0     0     UB    #3    F          00:00:00.44 00:00:00.73 8.52 MB 148 KB  11.5 MB /scheme/initfs/bin/fbbootlogd
+14    0     0     UB    #0    F          00:00:01.59 00:00:04.54 7.57 MB 6.95 MB 15.4 MB /scheme/initfs/bin/rpi-fbd
+17    0     0     UB    #2    F          00:00:01.12 00:00:00.32 31.6 MB 76.0 KB 34.6 MB /scheme/initfs/bin/redoxfs
+19    0     0     UB    #1    F          00:00:00.01 00:00:00.27 709 KB  120 KB  1.74 MB /usr/bin/pcid
+20    0     0     UB    #2    F          00:00:00.15 00:00:00.11 465 KB  136 KB  1.50 MB /usr/bin/ptyd
+23    0     0     UB    #2    F          00:00:00.00 00:00:00.00 565 KB  128 KB  1.62 MB /usr/bin/sudo
+25    0     0     UB    #1    F          00:00:00.00 00:00:00.00 509 KB  72.0 KB 1.49 MB /usr/bin/bcm2835-gpiod
+26    0     0     UB    #0    F          00:00:03.31 00:00:00.41 3.58 MB 7.02 MB 13.5 MB /usr/bin/fbcond
+27    0     0     UB    #2    F          00:00:00.58 00:00:00.59 737 KB  124 KB  1.80 MB /usr/bin/getty
+28    0     0     UB    #3    F          00:00:00.00 00:00:00.00 509 KB  72.0 KB 1.49 MB /usr/bin/bcm2835-i2cd
+29    0     0     UB    #3    F          00:00:00.00 00:00:00.00 509 KB  72.0 KB 1.49 MB /usr/bin/bcm2835-spid
+31    0     0     UB    #3    F          00:00:00.68 00:00:00.40 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+31    0     0     US    #3    F          00:00:00.92 00:00:00.92 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:00.01 00:00:00.05 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+31    0     0     US    #0    F          00:00:00.07 00:00:00.07 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:00.10 00:00:00.06 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:00.00 00:00:00.00 3.93 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #3    F          00:00:00.19 00:00:00.15 1.61 MB 308 KB  6.81 MB /usr/bin/netstack
+32    0     0     US    #2    F          00:00:00.06 00:00:00.06 1.61 MB 308 KB  6.81 MB /usr/bin/netstack
+32    0     0     US    #3    F          00:00:00.06 00:00:00.07 1.61 MB 308 KB  6.81 MB /usr/bin/netstack
+34    0     0     UB    #0    F          00:00:00.08 00:00:03.97 737 KB  124 KB  1.80 MB /usr/bin/getty
+35    0     0     US    #1    F          00:00:00.26 00:00:00.35 677 KB  124 KB  2.74 MB /usr/bin/logsink
+36    0     0     UB    #1    F          00:00:00.00 00:00:00.00 765 KB  72.0 KB 1.73 MB /usr/bin/dhcpd
+37    0     0     UB    #3    F          00:00:00.02 00:00:00.03 581 KB  128 KB  1.62 MB /usr/bin/devshd
+39    0     0     UB    #0    F          00:00:00.00 00:00:00.02 1.16 MB 164 KB  2.29 MB /usr/bin/login
+40    0     0     US    #1    F          00:00:00.28 00:00:00.98 597 KB  116 KB  1.61 MB /usr/lib/drivers/usbhubd
+45    0     0     US    #3    F          00:00:00.09 00:00:00.15 553 KB  128 KB  1.62 MB /usr/bin/timesync
+48    0     0     UB    #2    F          00:00:00.18 00:00:00.19 1.20 MB 120 KB  2.23 MB /usr/bin/login
+51    0     0     UB    #3    F          00:00:00.38 00:00:00.49 697 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+52    0     0     UB    #1    F          00:00:00.00 00:00:00.06 697 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+57    1000  1000  UB    #0    F          00:00:00.09 00:00:00.15 3.00 MB 136 KB  4.06 MB /usr/bin/ion
+70    0     0     UB    #2    F          00:00:00.00 00:00:00.02 2.95 MB 132 KB  4.06 MB /usr/bin/ion
+72    0     0     UR+   #2    F          00:00:00.00 00:00:00.01 3.63 MB 124 KB  4.87 MB /usr/bin/ps
+⏎                                                                                root:~# root:~# 
