@@ -1,0 +1,18 @@
+778 start, logging in 16:22:44
+A A600: governor powersave; arm 600 MHz core 1250000 before socdump, 600 MHz core 1250000 after; socdump ok 16:23:44
+A A1000: governor performance; arm 1000 MHz core 1256250 before socdump, 1000 MHz core 1256250 after; socdump ok 16:24:32
+A end: {'A600': (600, 1250000, 600, 1250000), 'A1000': (1000, 1256250, 1000, 1256250)}, faults 0 16:24:32
+B start: 240 changes, 30 s apart 16:24:32
+B 20 changes: mismatches 10, faults 0 16:36:06
+B 40 changes: mismatches 20, faults 0 16:45:05
+B 60 changes: mismatches 30, faults 0 16:55:31
+B 80 changes: mismatches 40, faults 0 17:05:14
+B 100 changes: mismatches 50, faults 0 17:15:03
+B 120 changes: mismatches 60, faults 0 17:25:03
+B 140 changes: mismatches 70, faults 0 17:36:02
+B 160 changes: mismatches 80, faults 0 17:47:01
+B 180 changes: mismatches 90, faults 0 17:55:03
+B 200 changes: mismatches 100, faults 0 18:04:38
+B 220 changes: mismatches 110, faults 0 18:15:10
+B 240 changes: mismatches 120, faults 0 18:26:09
+778 end: hang=0 mismatches=120 faults=0 18:26:23
