@@ -1,0 +1,10 @@
+start 23:43:14
+staged build_id = "v0.8.0-dev-73-ga3c6f521+x59a4" 23:43:14
+login: found after 24 s 23:43:49
+(1) link-local 4 lines | global present | fd present | default-via-fe80 1 | ff00::/8 1 | /64 lines 6 23:44:56
+(2) ping6 global: 5 sent, 5 received, 0 lost, rtt min/avg/max 0.45/1.14/3.42 ms | ula: 5 sent, 5 received, 0 lost, rtt min/avg/max 0.63/0.79/1.01 ms 23:45:06
+(3) net6 resolve: v6 answers 2, v4 answers 2; udp echo skipped (no echo server on the build host) 23:45:08
+(4) IPv4: dhcpd.status eth0 lines 1, bound 1 | v4 default route 1 23:45:09
+pitest rc=0: PASS ps-tty: 57 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 383 lines of this boot: no panic, out of memory or program crash  23:45:51
+serial: panic 0 UNHANDLED 0 RELIBC 0 23:45:51
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 23:46:33
