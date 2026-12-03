@@ -1,0 +1,16 @@
+start 20:51:25
+staged build_id = "v0.8.0-dev-53-gee9ec212+xfe0c" 20:51:25
+login: found after 28 s 20:52:04
+banner redox-rpi v0.8.0-dev-53-gee9ec212+xfe0c (netboot, 2026-12-03T17:34:22Z) 20:52:24
+pitest rc=0: PASS ps-tty: 55 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 393 lines of this boot: no panic, out of memory or program crash  20:53:06
+c1 [desktop --yes]:  20:53:12
+c3 [Ri_li &> /tmp/rili.log &]:  20:53:36
+c5 [cat /tmp/rili.log]:  20:54:04
+c6 [ps]:  20:54:06
+c7 [grep -E '^(chunks|loud_chunks|output|dma_faults)' /scheme/audiohw/stats]:  20:54:17
+c9 [cat /tmp/rili.log]:  20:54:35
+c10 [ps]:  20:54:37
+c11 [grep -E '^(chunks|loud_chunks|output|dma_faults)' /scheme/audiohw/stats]:  20:54:48
+c12 [echo SHOT-NOW]:  20:54:51
+serial: panic 0 UNHANDLED 0 RELIBC 0 20:57:21
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 20:58:07
