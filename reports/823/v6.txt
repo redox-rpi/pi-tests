@@ -1,0 +1,15 @@
+<lan>/24
+fe80::<iid>/64
+<prefix>::<iid>/64
+<ula-prefix>::<iid>/64
+default via <lan> dev eth0 src <lan>
+default via fe80::<iid> dev eth0 src <prefix>::<iid>
+224.0.0.0/4  dev eth0 src <lan>
+ff00::/8  dev eth0 src fe80::<iid>
+127.0.0.0/8  dev loopback src 127.0.0.1
+<lan>/24  dev eth0 src <lan>
+<prefix>::/64  dev eth0 src <prefix>::<iid>
+<ula-prefix>::/64  dev eth0 src <ula-prefix>::<iid>
+fe80::/64  dev eth0 src fe80::<iid>
+<v6>/128  dev loopback src <v6>
+<ula-prefix>::<iid>
