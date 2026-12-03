@@ -1,0 +1,32 @@
+772 start 12:02:05
+staged jack build_id = "v0.8.0-dev-47-gab9643f0+x1497" manifest matches 12:02:13
+found after 22 s
+jack up 12:02:53
+jack banner: redox-rpi v0.8.0-dev-47-gab9643f0+x1497 (netboot, 2026-12-02T06:27:20Z) 12:03:23
+jack sound lines: bcm2835-pwmaudiod: stopped, outputs at 0 V;bcm2835-pwmaudiod: PWM at 0x3f20c000, clock 250 MHz (PLLD/2), range 2834 (44107 Hz), DMA channel 2 at 0x3f007000, 8 x 512 frames;audiod: uring communication is not supported by the audio driver. falling back to standard IO;startup-sound: played (jack); 12:03:23
+jack not-found: 0 panic=0 unhandled=0 12:03:23
+jack: output jack;output jack;30    0     0     UB    #1    F          00:00:00.17 00:00:00.10 597 KB  96.0 KB 1.59 MB /usr/bin/bcm2835-pwmaudiod;31    0     0     UB    #1    F          00:00:00.12 00:00:00.24 521 KB  180 KB  3.57 MB /usr/bin/audiod;31    0     0     UB    #1    F          00:00:00.03 00 12:03:25
+jack pitest --all rc=2:  12:03:25
+staged hdmi build_id = "v0.8.0-dev-47-gab9643f0+x6617" manifest matches 12:03:33
+found after 24 s
+hdmi up 12:04:13
+hdmi banner: redox-rpi v0.8.0-dev-47-gab9643f0+x6617 (netboot, 2026-12-02T06:29:21Z) 12:04:43
+hdmi sound lines: bcm2835-pwmaudiod: stopped, outputs at 0 V;bcm2835-hdmiaudiod: no pixel clock from rpi-firmwared (no pixel line in the clocks file), using pllh;bcm2835-hdmiaudiod: HDMI vc4 at 0x3f902000, hotplug no, HDMI mode, pixel clock 148.500 MHz (pllh), sample clock from 163.683 MHz (cprman), N 5644 CTS 148478, info frame sent, DMA channel 0 (DREQ 17), 8 x 512 frames;audiod: uring communication is not supported by the audio driver. falling back to standard IO;experiments: hdmi-audio netstack-watch oom-test 12:04:43
+hdmi not-found: 0 panic=0 unhandled=0 12:04:43
+hdmi stats: output hdmi;mode hdmi-dma;hotplug_now no;video_now yes;hotplug no;hdmi_mode yes;loud_chunks 144;dma_faults 0;output hdmi;mode hdmi-dma;hotplug_now no;video_now yes;hotplug no;hdmi_mode yes;loud_chunks 403;dma_faults 0; TONE 0 12:04:48
+hdmi pitest rc=0: PASS version: v0.8.0-dev-47-gab9643f0+x6617 PASS manifest: build ID and libc.so hash match netboot-v0.8.0-dev-47-gab9643f0+x6617.toml PASS ps: 59 processes (piped) PASS ps-tty: 59 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 387 lines of this boot: no panic, out of memory or program crash  12:05:30
+found after 24 s
+stable up 12:06:10
+stable banner: redox-rpi v0.8.0-dev-41-g04d924f2+x3e25 (netboot, 2026-12-03T03:32:22Z) 12:06:40
+stable sound lines: bcm2835-hdmiaudiod: stopped;bcm2835-pwmaudiod: PWM at 0x3f20c000, clock 250 MHz (PLLD/2), range 2834 (44107 Hz), DMA channel 2 at 0x3f007000, 8 x 512 frames;⏎                                                                                redox login: redox login: audiod: uring communication is not supported by the audio driver. falling back to standard IO;startup-sound: played; 12:06:40
+stable not-found: 0 panic=0 unhandled=0 12:06:40
+stable build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 12:06:40
+staged jack again manifest matches 12:07:10
+found after 23 s
+jack2 up 12:07:50
+jack2 banner: redox-rpi v0.8.0-dev-47-gab9643f0+x1497 (netboot, 2026-12-02T06:27:20Z) panic=0 12:08:20
+jack pitest --extended rc=0: PASS version: v0.8.0-dev-47-gab9643f0+x1497 PASS manifest: build ID and libc.so hash match netboot-v0.8.0-dev-47-gab9643f0+x1497.toml PASS ps: 54 processes (piped) PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS audio: mode pwm-dma, measured 44113 Hz, dma_faults 0, pwm_errors 0; tone -s 3 took 2.96 s, rc=0; audiod running PASS time: set by NTP at 12:07:53 UTC; Pi clock +0 s against this host PASS tcp: 10 MiB from the build host in 3.1 s, 3.2 MiB/s, SHA-256 matches PASS starts: 0 of 300 failed PASS serial: 387 lines of this boot: no panic, out of memory or program crash PASS cpu: ARM clock up to 1400 MHz, throttled 0x00000000 PASS reboot: devsh back 37 s after reboot  12:09:51
+found after 24 s
+stable2 up 12:10:31
+stable2 banner: redox-rpi v0.8.0-dev-41-g04d924f2+x3e25 (netboot, 2026-12-03T03:32:22Z) panic=0 12:11:01
+stable again build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 12:11:01

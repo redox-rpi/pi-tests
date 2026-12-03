@@ -1,0 +1,7 @@
+PASS version: v0.8.0-dev-47-gab9643f0+x6617
+PASS manifest: build ID and libc.so hash match netboot-v0.8.0-dev-47-gab9643f0+x6617.toml
+PASS ps: 59 processes (piped)
+PASS ps-tty: 59 lines straight to the terminal, rc=0
+PASS sdcard: write, read back, delete on /scheme/data
+PASS starts: 0 of 300 failed
+PASS serial: 387 lines of this boot: no panic, out of memory or program crash
