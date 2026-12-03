@@ -1,0 +1,30 @@
+name: Private data
+
+# Fails when a push or pull request adds a private IPv4 address, a MAC
+# address or BSSID, or a name from the private list (secret PRIVATE_NAMES,
+# optional). The log names file, line and kind only, never the value.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  private:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check added lines
+        env:
+          PRIVATE_NAMES: ${{ secrets.PRIVATE_NAMES }}
+          BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+          HEAD: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.event.after }}
+        run: |
+          if [ "$BASE" = "0000000000000000000000000000000000000000" ]; then
+            python3 scripts/check-private.py --all
+          else
+            python3 scripts/check-private.py --range "$BASE..$HEAD"
+          fi
