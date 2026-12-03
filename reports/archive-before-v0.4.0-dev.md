@@ -2642,7 +2642,7 @@ done:** my permission check blocked the change to the shared
   networks`**, `no /etc/net/wifi, not joining a network`, `bcm2835-sdiod: OK`:
   **pass**.
 - Scan list (BSSIDs and the neighbours' names left out here; all `Wpa2`): the
-  Fritz!Box `zehrer.net` on ch 1 (−57 dBm) and ch 64 (−60 dBm), `zehrer.xyz`
+  Fritz!Box `<home network>` on ch 1 (−57 dBm) and ch 64 (−60 dBm), `<home network>`
   on ch 1 (−58 dBm), and six other networks on ch 6 (−70, −71), 11 (−75),
   108 (−79, −79) and 116 (−85). Channels and levels look plausible.
 - Over devsh: `echo 0 > /scheme/rpi-firmware/wifi_power; echo $?` → `0`, `cat`
