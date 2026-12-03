@@ -6,11 +6,11 @@
 > now points to this page. The nightly run reads this file and stops while
 > a row is marked **on the Pi**.
 
-There is one Raspberry Pi 3B+ on the test network and one build host
-([lab.md](lab.md)), and several people and agent sessions want to use them.
-This page says who has the Pi now and which test comes next. Only the test
-marked **on the Pi** may stage files on the TFTP server, reboot the Pi or run
-tests on it. Results go to [reports/](reports/), one file per row.
+The lab has several boards on the test network (Pi 3B+, Pi 400, Zero 2 W)
+and one build host ([lab.md](lab.md)), and several people and agent
+sessions want to use them. This page says who has which board now and which
+test comes next. Only the test marked on a board (rule 2) may stage files
+for that board, reboot it or run tests on it. Results go to [reports/](reports/), one file per row.
 
 ## Rules
 
@@ -25,8 +25,13 @@ tests on it. Results go to [reports/](reports/), one file per row.
    (`Rerun: …`, `Step 7: …`) and in the Done line, with the word right
    after the number (`598 rerun …`, `598 rerun 2 …`, `109 step 7 …`). `scripts/check-numbers.py` (run in CI) fails on a
    number used twice.
-2. **Take the Pi** only when your test is next (see the order below) and
-   the previous one is marked done. Set it to **on the Pi** and commit.
+2. **Take the board** only when your test is next for that board (see the
+   order below) and the board's previous row is marked done. Set the
+   Status to **on the Pi** for the Pi 3B+, or name the other board:
+   **on the Pi 400**, **on the lab Zero**, **on the HomeNode Zero**; then
+   commit. Rows on different boards may run at the same time. The nightly
+   run (Pi 3B+) stops for **on the Pi** only, so a row on another board
+   never uses that marker.
    Automated rows are taken by the Pi test agent, not by their owner (see
    below); only tests that need a person are taken by their owner.
 3. **Build** (in your own redox-rpi clone): `scripts/build-image.sh` waits for any other build on the
@@ -51,6 +56,11 @@ tests on it. Results go to [reports/](reports/), one file per row.
 
 Tests that need a person at the Pi (keyboard, screen, power) say so; the
 owner then asks that person before taking the Pi.
+
+**Card writes:** a row that writes, formats or swaps an SD card (also a
+restored boot partition, also when the rest runs automated) says so in
+bold in its Test cell and starts only after the maintainer's OK, typed in
+the Pi Tests session. A coordinator's or owner's message is not that OK.
 
 Automated tests (network, serial console, `pi-test.py`; no person, no
 card swap, no power switching) need no extra OK from the maintainer: for the
@@ -88,8 +98,8 @@ and:
 - may change the order for a reason (for example a release candidate)
   by saying so in the row.
 
-**Order** when the Pi becomes free: rows for the current sprint's
-milestone first, then by queue number. A row is ready when its image is
+**Order** when a board becomes free, per board: rows for the current
+sprint's milestone first, then by queue number. A row is ready when its image is
 built and its checks are written; a row that is not ready is skipped, not
 waited for.
 
