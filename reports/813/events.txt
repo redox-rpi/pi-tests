@@ -1,0 +1,19 @@
+start 21:37:02
+config: 24a25,26 > hdmi_force_hotplug=1 > hdmi_drive=2  21:37:02
+staged ~/redox-rpi-graphics/keep/a720-netboot (build_id = "v0.8.0-dev-66-g24fcdcb3+x6220") 21:37:02
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-66-g24fcdcb3+x6220 (netboot, 2026-12-03T21:29:55Z) 21:40:03
+boot: login; build build_id = "v0.8.0-dev-66-g24fcdcb3+x6220" 21:40:03
+(1) mode5 so far: vc4d: mode5: PASS: pixel valve 2 for 1920x1080@60 equals the firmware's;vc4d: mode5: pv2 raw 00-3c: 07174001 00000003 00000000 004a0016 002c03c0 00240005 00040438 00000000 00000000 00000000 00000000 00000442 00000000 00000020 00000001 00020000;vc4d: mode5: PASS: HDMI0 timing for 1920x1080@60 equals  21:40:03
+serial s2 done 21:40:17
+stats s2: pixel_hz 148500000 phy pixel_changes 0 measured_rate_hz 44080 dma_faults 0 mai_underflow_polls 0  21:40:17
+(2) done 14 s after login 21:40:17
+(1) mode5 lines: vc4d: mode5: PASS: pixel valve 2 for 1920x1080@60 equals the firmware's;vc4d: mode5: pv2 raw 00-3c: 07174001 00000003 00000000 004a0016 002c03c0 00240005 00040438 00000000 00000000 00000000 00000000 00000442 00000000 00000020 00000001 00020000;vc4d: mode5: PASS: HDMI0 timing for 1920x1080@60 equals the firmware's;vc4d: mode5: PASS: pixel valve 2 and HDMI0 timing for 1920x1080@60 equal the firmware's;vc4d: mode5: hdmi 000: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000;vc 21:40:17
+serial s3 done 21:40:33
+stats s3: pixel_hz 148500000 phy pixel_changes 0 measured_rate_hz 44087 dma_faults 0 mai_underflow_polls 0  21:40:33
+serial s4 done 21:40:36
+(4) desktop: ⏎                                                                                root:~# root:~# root:~# droot:~# deroot:~# desroot:~# deskroot:~# desktroot:~# desktoroot:~# desktoproot:~# desktop root:~# desktop -root:~# desktop --]0;root: /home/ 21:41:36
+panic/UNHANDLED: 0 21:41:36
+config restored: same 21:41:36
+staged ~/redox-rpi-graphics/keep/pi400-fbshot-stage (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 21:41:36
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 21:42:29
+restore: login 21:42:29

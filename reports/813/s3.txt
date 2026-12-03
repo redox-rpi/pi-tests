@@ -1,0 +1,57 @@
+### tone -s 3 > /scheme/audio  (typing 3.8 s, total 6.8 s)
+root:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audiovc4d: check: after 30 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2176 active 2176 stat 0xa0064007 (mode 2, frame 36)
+root:~# tone -s 3 > /scheme/audioroot:~# tone -s 3 > /scheme/audio
+⏎                                                                                root:~# root:~# 
+### cat /scheme/audiohw/stats  (typing 3.8 s, total 4.1 s)
+root:~# cat /scheme/audiohw/statsstartup-sound: no data partition, using /etc/startup-sound
+root:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsstartup-sound: played (hdmi)
+root:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/statsroot:~# cat /scheme/audiohw/stats
+output hdmi
+mode hdmi-dma
+port hdmi0
+hdmi 0xfef00700
+dma_channel 0
+dreq 10
+mai_ctl 0x00003028
+mai_smp 0x01d4c030
+mai_thr 0x10101c1c
+mai_fmt 0x00020800
+channel_map 0x00000010
+crp_cfg 0x0100160c
+cts 0x000243fe
+ram_packet_config 0x00010015
+ram_packet_status 0x00000015
+infoframe_active yes
+hotplug_now yes
+video_now yes
+hotplug yes
+hdmi_mode yes
+forced_hdmi_mode no
+scheduler 0x000cb00b
+pixel_hz 148500000 phy
+pixel_changes 0
+hsm_hz 108000000 dvp
+dvp sw_init=0x00000000 misc_config=0x00000000
+phy rm_offset=0x8a500000 clk_div=0x00000300 powerdown=0x00000010->0x00000000
+infoframe_sent yes
+sample_rate 44100
+slots 8x512
+uptime_s 36.3
+played_slots 3126
+measured_rate_hz 44087
+rate_window_hz 44099 over 24.4 s
+rate_last_measured_hz 44052
+rate_settled yes
+long_gaps 1
+chunks 3129
+loud_chunks 651
+peak 1533
+tones 0
+sound_slots 3124
+underruns 1
+queued 7
+dma_faults 0
+mai_underflow_polls 0
+mai_overflow_polls 0
+reprogrammed 0
+⏎                                                                                root:~# root:~# 
