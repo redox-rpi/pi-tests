@@ -1,0 +1,14 @@
+start 17:49:27
+staged build_id = "v0.8.0-dev-64-ga451341c+x230e" 17:49:27
+login: found after 24 s 17:50:02
+S1: <lan>/24 default via <lan> dev eth0 src <lan> eth0: bound <lan>/24 via <lan> ; ssh ok  17:50:57
+S2: dhcpd count 0 17:51:09
+S2: <lan>/24 default via <lan> dev eth0 src <lan> eth0: bound <lan>/24 via <lan> ; ssh ok  17:51:33
+S4: <lan>/24 10.0.9.2/24 default via <lan> dev eth0 src <lan> eth0: bound <lan>/24 via <lan> eth1: bound 10.0.9.2/24 via 10.0.9.1 ; ssh ok  17:53:20
+S5: <lan>/24 Not configured default via <lan> dev eth0 src <lan> eth0: bound <lan>/24 via <lan> eth1: asking ; ssh ok  17:54:38
+S6on: <lan>/24 10.0.9.2/24 default via <lan> dev eth0 src <lan> eth0: bound <lan>/24 via <lan> eth1: bound 10.0.9.2/24 via 10.0.9.1 ; ssh ok  17:55:35
+S6: <lan>/24 Not configured default via <lan> dev eth0 src <lan> eth0: bound <lan>/24 via <lan> eth1: asking ; ssh ok  17:56:39
+S7: <lan>/24 10.0.9.2/24 default via <lan> dev eth0 src <lan> eth0: bound <lan>/24 via <lan> eth1: bound 10.0.9.2/24 via 10.0.9.1 ; ssh ok  17:57:21
+lines: renewed-eth1 14 ended 1 NAK 1 eth0-lines 17 17:57:21
+serial: OOM 0 panic 0 UNHANDLED 0 17:57:21
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 17:57:56
