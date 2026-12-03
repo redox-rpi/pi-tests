@@ -1,0 +1,22 @@
+start 17:53:17
+config: 20d19 < total_mem=1024 24a24,27 > hdmi_force_hotplug=1 > hdmi_drive=2 > hdmi_group=1 > hdmi_mode=16  17:53:17
+staged ~/redox-rpi-graphics/keep/g4c-netboot (build_id = "v0.8.0-dev-56-g47bef399+x6913") 17:53:17
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-56-g47bef399+x6913 (netboot, 2026-12-03T17:36:03Z) 17:54:14
+boot login; lines 41; vc4d: taking over channel 1 at 1920x1080 17:54:39
+serial s1 done 17:54:51
+serial s2 done 17:55:02
+serial s3a done 17:56:34
+serial s3b done 17:56:44
+serial s3e0 done 17:56:48
+serial s3e1 done 17:56:56
+serial s3e2 done 17:57:03
+serial s3log done 17:57:27
+serial s3shot done 17:57:33
+s1: prime-probe: foreign: v3dd refused the display handle (no buffer) (errno 22) prime-probe: PASS: V3D 4.2.14, 1920x1080, 300 frames into display buffers, frame 0 hash 20a571aa, 13.00 ms per frame ; refusals 2 17:57:34
+s2: prime-probe: compose: 4 windows of 960x540 at 1920x1080; texture upload of a whole window 3.29 ms; GPU frame 10.85 ms (upload of 256x256 0.22 ms, draw+glFinish 10.63 ms); CPU frame 15.82 ms; 0 pixels differ prime-probe: PASS: V3D 4.2.14, 1920x1080, 30 frames into display buffers, frame 0 hash 20a571aa, 12.12 ms per frame  17:57:34
+s3: root:~# groot:~# grroot:~# greroot:~# greproot:~# grep root:~# grep -root:~# grep -Eroot:~# grep -E root:~# grep -E 'root:~# grep -E 'Groot:~# grep -E 'GLroot:~# grep -E 'GL|root:~# grep -E 'GL|Eroot:~# grep -E 'GL|ERroot:~# grep -E 'GL|ERRroot:~# grep -E 'GL|ERROroot:~# grep -E 'GL; imports 1; shot vc4shot: channel 1 1920x1080, list at 2304, 1 planes, ctrl 0x87800438 bkgnd 0x81000000 list 2304 active 2304 stat 0xa386 17:57:34
+reboots after login: 0; panic/UNHANDLED: 0; page fault 0; watchdog reset 0 17:57:34
+config restored: same 17:57:34
+staged ~/redox-rpi-graphics/keep/pi400-fbshot-stage (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 17:57:34
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 17:58:21
+restore: login 17:58:21
