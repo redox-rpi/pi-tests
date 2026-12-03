@@ -1,0 +1,20 @@
+start 18:21:45
+config: 20d19 < total_mem=1024 24a24,25 > hdmi_force_hotplug=1 > hdmi_drive=2  18:21:45
+staged ~/redox-rpi-usb/keep/p302-pi400-cea00761 (build_id = "v0.8.0-dev-44-gcea00761+x5d1b") 18:21:45
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-44-gcea00761+x5d1b (netboot, 2026-12-03T17:10:17Z) 18:22:38
+boot 1: login, reboot command to login 48.0 s (includes the 5 s settle in waitb) 18:22:58
+serial b1-fbshot done 18:23:02
+boot 1 rpi-fbd: rpi-fbd: no EDID (no monitor, or the firmware does not read it) rpi-fbd: 640x480 stride 640 at 0x3e857000, double buffered rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)  18:23:02
+boot 1 fbshot: root:~# froot:~# fbroot:~# fbsroot:~# fbshroot:~# fbshoroot:~# fbshotroot:~# fbshot  18:23:02
+boot 1 keyboard: 2026-12-03T18-10-19.515+01:00 [@usbhidd:241 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial "" 2026-12-03T18-10-19.557+01:00 [@usbhidd:241 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial "" ; VL805 2 xhcid 16 18:23:02
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-44-gcea00761+x5d1b (netboot, 2026-12-03T17:10:17Z) 18:23:59
+boot 2: login, reboot command to login 51.9 s (includes the 5 s settle in waitb) 18:24:19
+serial b2-fbshot done 18:24:23
+boot 2 rpi-fbd: rpi-fbd: no EDID (no monitor, or the firmware does not read it) rpi-fbd: 640x480 stride 640 at 0x3e857000, double buffered rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)  18:24:23
+boot 2 fbshot: root:~# froot:~# fbroot:~# fbsroot:~# fbshroot:~# fbshoroot:~# fbshotroot:~# fbshot  18:24:23
+boot 2 keyboard: 2026-12-03T18-10-19.249+01:00 [@usbhidd:241 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial "" 2026-12-03T18-10-19.269+01:00 [@usbhidd:241 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial "" ; VL805 2 xhcid 16 18:24:23
+panic/UNHANDLED boot1 0 boot2 0 18:24:23
+config restored: same 18:24:23
+staged ~/redox-rpi-graphics/keep/pi400-fbshot-stage (build_id = "v0.6.0-dev-105-gbef6d90a+xcf2a") 18:24:23
+boot: login, U-Boot retries 0, banner: redox-rpi v0.6.0-dev-105-gbef6d90a+xcf2a (netboot, 2026-11-18T04:35:59Z) 18:25:02
+restore: login 18:25:02
