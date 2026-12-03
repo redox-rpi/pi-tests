@@ -1,0 +1,18 @@
+743 start, config.txt sha 220ef1acce83b14022305eca360aef2ae4058e25a5be59bcaaa2d3b4bd277968, image build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 12:18:05
+power cycle 12:18:17
+base1 power-on to login 34.3 s (power off 12 s not counted) 12:18:51
+base1 mode:  12:19:16
+base1 free/ps: total used free|Mem: 770068 119648 650420|12 0 0 UB #0 F 00:00:00.64 00:00:00.92 8.52 MB 148 KB 11.5 MB /scheme/initfs/bin/fbbootlogd|23 0 0 UB #1 F 00:00:00.07 00:00:00.07 3.58 MB 7.02 MB 13.5 MB /usr/bin/fbcond|cat: 2: No such file or directory| 12:19:18
+base1 panic 0 relibc 0 12:19:18
+appended hdmi_force_hotplug=1: hdmi_force_hotplug=1 12:19:18
+power cycle 12:19:31
+force1 power-on to login 34.3 s (power off 12 s not counted) 12:20:05
+force1 mode:  12:20:30
+force1 free/ps: total used free|Mem: 770068 119864 650204|12 0 0 UB #0 F 00:00:00.56 00:00:00.82 8.52 MB 148 KB 11.5 MB /scheme/initfs/bin/fbbootlogd|23 0 0 UB #3 F 00:00:00.07 00:00:00.06 3.58 MB 7.02 MB 13.5 MB /usr/bin/fbcond|cat: 2: No such file or directory| 12:20:32
+force1 panic 0 relibc 0 12:20:32
+config.txt restored, sha 220ef1acce83b14022305eca360aef2ae4058e25a5be59bcaaa2d3b4bd277968 same 12:20:32
+power cycle 12:20:45
+base2 power-on to login 34.5 s (power off 12 s not counted) 12:21:19
+base2 mode:  12:21:43
+base2 free/ps: total used free|Mem: 770068 119776 650292|12 0 0 UB #0 F 00:00:00.65 00:00:00.95 8.52 MB 148 KB 11.5 MB /scheme/initfs/bin/fbbootlogd|23 0 0 UB #2 F 00:00:00.08 00:00:00.07 3.58 MB 7.02 MB 13.5 MB /usr/bin/fbcond|cat: 2: No such file or directory| 12:21:45
+base2 panic 0 relibc 0 12:21:45

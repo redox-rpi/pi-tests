@@ -1,0 +1,8 @@
+### free  (0.3 s)
+total      used      free
+Mem:        770068    119648    650420
+### ps | grep -E "rpi-fbd|fbbootlogd|fbcond|hdmiaudiod"  (0.3 s)
+12    0     0     UB    #0    F          00:00:00.64 00:00:00.92 8.52 MB 148 KB  11.5 MB /scheme/initfs/bin/fbbootlogd
+23    0     0     UB    #1    F          00:00:00.07 00:00:00.07 3.58 MB 7.02 MB 13.5 MB /usr/bin/fbcond
+### cat /scheme/audiohw/stats 2>/dev/null | grep -E "hotplug|video_now|output"  (0.4 s)
+cat: 2: No such file or directory
