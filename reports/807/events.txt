@@ -1,0 +1,28 @@
+start 21:14:24
+power on 21:14:37.256
+A1 rbc-load: ok chain 67692 bytes, start 0x80000200, SDRAM running 21:14:50.507
+A1 timeout waiting for: redox login:; power-on -> login (host) 194.0 s 21:17:51.308
+A1 fw lines: banner 2, boot64 4, eth 6, arm 0, q86 1, PLLB 0, ok-boot64 0, didnotfit 0 21:17:56.331
+A1 first lines: ;redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector);VPU cpuid 0x4000140;from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 317213 us; 21:17:56.339
+A1 err: err tftp: timeout after 0 bytes;err tftp: timeout after 0 bytes;err tftp: timeout after 0 bytes;; login 0; bad 0 21:17:56.350
+power on 21:18:09.473
+A2 rbc-load: ok chain 67692 bytes, start 0x80000200, SDRAM running 21:18:22.967
+A2 timeout waiting for: redox login:; power-on -> login (host) 194.2 s 21:21:23.685
+A2 fw lines: banner 2, boot64 4, eth 6, arm 0, q86 1, PLLB 0, ok-boot64 0, didnotfit 0 21:21:28.716
+A2 first lines: ;redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector);VPU cpuid 0x4000140;from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 317193 us; 21:21:28.728
+A2 err: err tftp: timeout after 0 bytes;err tftp: timeout after 0 bytes;err tftp: timeout after 0 bytes;; login 0; bad 0 21:21:28.751
+power on 21:21:41.894
+B1 rbc-load: ok chain 67696 bytes, start 0x80000200, SDRAM running 21:21:55.156
+B1 timeout waiting for: redox login:; power-on -> login (host) 194.1 s 21:24:56.101
+B1 fw lines: banner 2, boot64 4, eth 6, arm 0, q86 1, PLLB 0, ok-boot64 0, didnotfit 0 21:25:01.335
+B1 first lines: ;redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector);VPU cpuid 0x4000140;from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 317255 us; 21:25:01.419
+B1 err: err tftp: timeout after 0 bytes;err tftp: timeout after 0 bytes;err tftp: timeout after 0 bytes;; login 0; bad 0 21:25:01.539
+power on 21:25:14.211
+C1 rbc-load: ok chain 67696 bytes, start 0x80000200, SDRAM running 21:25:27.659
+C1 (no login expected) 21:26:27.667
+C1 fw lines: banner 2, boot64 4, eth 6, arm 0, q86 1, PLLB 0, ok-boot64 0, didnotfit 0 21:26:27.689
+C1 first lines: ;redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector);VPU cpuid 0x4000140;from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 317255 us; 21:26:27.697
+C1 err: err tftp: timeout after 0 bytes;err tftp: timeout after 0 bytes;err tftp: timeout after 0 bytes;; login 0; bad 0 21:26:27.709
+power on 21:26:39.830
+stable found after 32 s 21:27:11.932
+stable up 21:27:18.330
