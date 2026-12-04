@@ -1,0 +1,64 @@
+bcm2835-sdiod: OK
+dwc2d: link up on the LAN7800 at address 3, flow control on
+DHCP: eth0 got <lan>/24
+DHCP: default route via <lan> (eth0)
+timesync: clock set to 2026-12-04 12:24:37 UTC from pool.ntp.org
+logsink: sending the log to the syslog server <lan>:514 (LOG_SERVER) as rpi-netboot-08e0aa
+netstack-watch: alive at 60 s, idle for 0 s, 2763 events (590 network), 1099 frames in
+rpi-firmwared: Wi-Fi power 0, tag not marked answered
+rpi-firmwared: Wi-Fi power 1, tag not marked answered
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+netstack-watch: alive at 120 s, idle for 0 s, 3975 events (1151 network), 1760 frames in
+netstack-watch: alive at 180 s, idle for 0 s, 4889 events (1647 network), 2293 frames in
+kernel::context::memory:DEBUG -- Lacks grant
+kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=100100)
+FAR_EL1: 0x27aff0
+ELR_EL1: 00000000004AC2A0
+SPSR_EL1: 0000000000000000
+ESR_EL1: 0000000092000006
+SP_EL0: 00007FFFFFFFFE20
+X0:    00007FFFFFFFFEC8
+X1:    400000000000003C
+X2:    0000000000002000
+X3:    0000000000000000
+X4:    0000000000000000
+X5:    0000000000000008
+X6:    0000000000000006
+X7:    0000000000000040
+X8:    000000000027AFF0
+X9:    0000000000000001
+X10:   0000000000000000
+X11:   000000000000205C
+X12:   0000000000000001
+X13:   0000000000000001
+X14:   0000000000000038
+X15:   000000006474E552
+X16:   0000000000000000
+X17:   0000000000002100
+X18:   0000000000000000
+X19:   000000000046B67C
+X20:   0000000000000001
+X21:   00007FFFFFFFFEE0
+X22:   00007FFFFFFFFEC8
+X23:   400000000000003C
+X24:   0000000000491298
+X25:   0000000000695670
+X26:   00007FFFFFFFFED0
+X27:   0000000000000000
+X28:   00000000006978C0
+X29:   4000000000000001
+X30:   00000000004AC288
+  FP ffff80003e41fd20: PC ffffff00000c0ff8
+    FFFFFF00000BE60C+29EC
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff80003e41fdd0: PC ffffff0000010478
+    FFFFFF00000101D0+02A8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff80003e41fe80: PC ffffff000000a748
+    FFFFFF000000A6E4+0064
+    synchronous_exception_at_el0
+  FP ffff80003e41fee0: PC 0000000092000006
+  00007ffffffffe20: GUARD PAGE
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #2, PID 405, NAME /usr/bin/login, CONTEXT 0xfffffe800019aa40
+netstack-watch: alive at 240 s, idle for 0 s, 5885 events (2166 network), 2833 frames in
+netstack-watch: alive at 300 s, idle for 0 s, 6828 events (2689 network), 3385 frames in

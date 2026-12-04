@@ -1,0 +1,12 @@
+start 12:19:54
+staged build_id = "v0.8.0-dev-75-gc89d8cd2+x1e14" 12:19:54
+login: found after 24 s 12:20:29
+pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 432 lines of this boot: no panic, out of memory or program crash  12:21:36
+part A: chip 1 fw 3 f2 1 clm 1 radio 1 networks '11 networks' nojoin 1 12:21:36
+wifi-config rc=0: /etc/net/wifi: ssid 10 bytes, psk 20 bytes; 79 of 79 bytes written 12:21:39
+join: joining 1 linkup 1 keys 1 joined 1 ok 1 wlan0-reg 1 | fwerr 0 hsfail 0 nolink 0 12:22:22
+net: wlan0 iface 0 | wlan0 address MISSING | dhcpd wlan0 0 | default via eth0 1 default via wlan0 0 12:22:45
+devsh on eth0 after: 1 12:22:46
+serial: panic 0 UNHANDLED 0 RELIBC 0 12:22:46
+leak check: no values in 6 files (2 values checked) 12:22:46
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 12:23:21
