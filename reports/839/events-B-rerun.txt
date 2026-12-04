@@ -1,0 +1,10 @@
+start 19:28:54
+staged build_id = "v0.8.0-dev-107-g4f1a894e+x3ab3" 19:28:54
+login: found after 20 s 19:29:25
+booted: redox-rpi v0.8.0-dev-107-g4f1a894e+x3ab3 (netboot, 2026-12-04T19:15:38 19:29:58
+B1 jack: RC 0;RC 0;output jack;mode pwm-dma;output_uptime_s 12.6;dma_faults 0;pwm_errors 0 bits=0x000;outputs jack hdmi;switches 1;loud_chunks 1997; 19:30:27
+B2 hdmi: RC 0;RC 0;output hdmi;mode hdmi-dma;output_uptime_s 12.5;dma_faults 0;mai_underflow_polls 0;outputs jack hdmi;switches 2;loud_chunks 3847; 19:30:49
+B3 jack: RC 0;RC 0;output jack;mode pwm-dma;output_uptime_s 12.6;dma_faults 0;pwm_errors 0 bits=0x000;outputs jack hdmi;switches 3;loud_chunks 5725; 19:31:10
+B4 hdmi: RC 0;RC 0;output hdmi;mode hdmi-dma;output_uptime_s 12.5;dma_faults 0;mai_underflow_polls 0;outputs jack hdmi;switches 4;loud_chunks 7573; 19:31:31
+B log: output lines 'bcm2835-audiohwd: output jack,bcm2835-audiohwd: output hdmi,bcm2835-audiohwd: output jack,bcm2835-audiohwd: output hdmi,' panic 0 UNHANDLED 0 19:31:32
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 19:32:11
