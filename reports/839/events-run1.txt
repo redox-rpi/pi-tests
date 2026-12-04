@@ -1,0 +1,18 @@
+start 19:22:33
+staged build_id = "v0.8.0-dev-107-g4f1a894e+x3ab3" 19:22:33
+login: found after 20 s 19:23:04
+A: audiohwd lines 5 jack 2 hdmi 4 | pwmaudiod 1 hdmiaudiod 0 | '' 19:23:41
+A cmds: output hdmi;outputs jack hdmi;default hdmi (built-in);output hdmi;mode hdmi-dma;infoframe_active yes;infoframe_sent yes;output_uptime_s 46.8;outputs jack hdmi; 19:23:51
+B1 jack: RC 0;RC 0;output jack;mode pwm-dma;output_uptime_s 12.6;dma_faults 0;pwm_errors 0 bits=0x000;outputs jack hdmi;switches 1;loud_chunks 2171; 19:24:19
+B2 hdmi: RC 0;RC 0;output hdmi;mode hdmi-dma;output_uptime_s 12.6;dma_faults 0;mai_underflow_polls 0;outputs jack hdmi;switches 2;loud_chunks 2728; 19:24:43
+B3 jack: RC 0;RC 0;output jack;mode pwm-dma;output_uptime_s 12.6;dma_faults 0;pwm_errors 0 bits=0x000;outputs jack hdmi;switches 3;loud_chunks 2728; 19:25:06
+B log: output lines 'bcm2835-audiohwd: output jack,bcm2835-audiohwd: output hdmi,bcm2835-audiohwd: output jack,' 19:25:06
+C: output jack;outputs jack hdmi;jack;cat: /etc/audio-output: No such file or directory;audio-output: jack from /scheme/data/audio-output;RC 0; 19:25:28
+reboot: found after 26 s 19:26:00
+C boot: '' '' | output jack;outputs jack hdmi;default hdmi (built-in); 19:26:25
+D bootargs rc=0: Image Name:   redox-rpi netboot Created:      Fri Dec  4 19:26:35 2026 Image Type:   AArch64 Linux Script (uncompressed) Data Size:    7360 Bytes = 7.19 KiB = 0.01 MiB Load Address: 00000000 Entry Poi 19:26:35
+reboot: found after 26 s 19:27:07
+D: output jack;outputs jack hdmi;default jack (cmdline.txt audio=jack); | bootargs in log 1 19:27:33
+panicked at 0 | panic 0 UNHANDLED 0 19:27:33
+netboot.scr restored: same 19:27:33
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 19:28:20
