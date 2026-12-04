@@ -1,0 +1,14 @@
+start 00:10:36
+staged build_id = "v0.8.0-dev-62-gcd0f5c54+x48b0" 00:10:36
+login: found after 26 s 00:11:13
+banner redox-rpi v0.8.0-dev-62-gcd0f5c54+x48b0 (netboot, 2026-12-04T00:00:56Z) 00:11:41
+pitest rc=0: PASS ps-tty: 55 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 393 lines of this boot: no panic, out of memory or program crash  00:12:23
+c1 [grep loud_chunks /scheme/audiohw/stats]:  00:12:32
+c2 [desktop --yes]:  00:12:34
+c4 [tuxtype --window --theme deutsch &> /tmp/tuxtype.log &]:  00:13:03
+c6 [cat /tmp/tuxtype.log]:  00:14:07
+c7 [ps | grep tuxtype]:  00:14:10
+c8 [grep -E 'loud_chunks|dma_faults|output' /scheme/audiohw/stats]:  00:14:20
+c10 [grep loud_chunks /scheme/audiohw/stats]:  00:14:56
+serial: panic 0 UNHANDLED 0 RELIBC 0 00:18:56
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 00:19:35
