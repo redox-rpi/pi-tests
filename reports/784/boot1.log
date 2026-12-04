@@ -1,0 +1,255 @@
+bcm2835-pwmaudiod: stopped, outputs at 0 V
+kreset
+
+
+redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector)
+VPU cpuid 0x4000140
+from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 214141 us
+rbc> monitor: press Enter within 5 s
+rbc> no input, normal boot
+rbc> chain built-in bootcode.bin, 52624 bytes, crc32 53C9B136
+ok chain 52624 bytes, start 0x80000200, SDRAM untouched
+
+
+U-Boot 2026.10 (Oct 25 2026 - 08:30:37 +0000)
+
+DRAM:  998 MiB
+RPI 3 Model B+ (0xa020d3)
+Core:  86 devices, 14 uclasses, devicetree: board
+MMC:   mmc@7e300000: 2
+Loading Environment from FAT...** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   No ethernet found.
+
+starting USB...
+USB DWC2
+Bus usb@7e980000: 8 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot: 2Hit any key to stop autoboot: 1Hit any key to stop autoboot: 0
+78Cannot persist EFI variables without system partition
+Missing RNG device for EFI_RNG_PROTOCOL
+** Booting bootflow '<NULL>' with efi_mgr
+Loading Boot0000 'mmc 2' failed
+EFI boot manager: Cannot load any image
+Boot failed (err=-14)
+** Booting bootflow 'mmc@7e300000.bootdev.part_1' with script
+lan78xx_eth Waiting for PHY auto negotiation to complete...... done
+DHCP client bound to address <lan> (3 ms)
+Using lan78xx_eth device
+TFTP from server <lan>; our IP address is <lan>
+Filename 'redox/netboot.scr'.
+Load address: 0x5400000
+Loading: ##################################################  7.2 KiB
+	 1.2 MiB/s
+done
+Bytes transferred = 7361 (1cc1 hex)
+## Executing script at 05400000
+Unknown command 'bootmenu' - try 'help'
+redox-rpi: boot net redox/
+redox-rpi: network boot from <lan>
+##################################################
+51133265 bytes transferred in 2227 ms (21.9 MiB/s)
+Bytes transferred = 51133265 (30c3b51 hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 268435456 = 0x10000000
+Created "redox"
+Block 0x0+0x80000 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000022	0x000007ff	"BIOS"
+	attrs:	0x0000000000000000
+	type:	21686148-6449-6e6f-744e-656564454649
+	guid:	5afafc1d-58bb-4070-8f8e-849c617dcfef
+  2	0x00000800	0x000107ff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	702f0eeb-e024-4fc4-9efc-424c8494d3a8
+  3	0x00010800	0x0007f7ff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	e068e6c1-8191-42ba-b0b0-77a358eb2dc5
+##################################################
+166400 bytes transferred in 7 ms (22.7 MiB/s)
+Bytes transferred = 166400 (28a00 hex)
+Booting /\redox\bootloader-live.efi
+WARN - Failed to get EFI EDID from handle Handle(1039321440): Status(0x8000000000000003) "unsupported"
+INFO - Currently in EL2
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Hardware descriptor: DeviceTree(3ce64000, 9000)
+Looking for RedoxFS:
+WARN - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+RedoxFS on Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 0, 0, 0, 0, 0, 0, 0, 0]/Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 72, 0, 0, 0, 0, 0, 0, 0]/Messaging 0x1A [2]/Messaging 0x1A [0]/HD(0x2,MBR,0x5F2953C5) has no kernel, skipping
+RedoxFS 8b6d164d-1726-448b-9763-3b6b85b1ad97: 222 MiB
+
+Output 0, best resolution: 1824x984
+Arrow keys and enter select mode
+Press l to disable live mode
+Press e to edit boot environment
+Continuing with the selected mode in 5 seconds
+
+ 1824x984   76:41 
+live: 0/222 MiBlive: 0/222 MiBlive: 1/222 MiBlive: 2/222 MiBlive: 3/222 MiBlive: 4/222 MiBlive: 5/222 MiBlive: 6/222 MiBlive: 7/222 MiBlive: 8/222 MiBlive: 9/222 MiBlive: 10/222 MiBlive: 11/222 MiBlive: 12/222 MiBlive: 13/222 MiBlive: 14/222 MiBlive: 15/222 MiBlive: 16/222 MiBlive: 17/222 MiBlive: 18/222 MiBlive: 19/222 MiBlive: 20/222 MiBlive: 21/222 MiBlive: 22/222 MiBlive: 23/222 MiBlive: 24/222 MiBlive: 25/222 MiBlive: 26/222 MiBlive: 27/222 MiBlive: 28/222 MiBlive: 29/222 MiBlive: 30/222 MiBlive: 31/222 MiBlive: 32/222 MiBlive: 33/222 MiBlive: 34/222 MiBlive: 35/222 MiBlive: 36/222 MiBlive: 37/222 MiBlive: 38/222 MiBlive: 39/222 MiBlive: 40/222 MiBlive: 41/222 MiBlive: 42/222 MiBlive: 43/222 MiBlive: 44/222 MiBlive: 45/222 MiBlive: 46/222 MiBlive: 47/222 MiBlive: 48/222 MiBlive: 49/222 MiBlive: 50/222 MiBlive: 51/222 MiBlive: 52/222 MiBlive: 53/222 MiBlive: 54/222 MiBlive: 55/222 MiBlive: 56/222 MiBlive: 57/222 MiBlive: 58/222 MiBlive: 59/222 MiBlive: 60/222 MiBlive: 61/222 MiBlive: 62/222 MiBlive: 63/222 MiBlive: 64/222 MiBlive: 65/222 MiBlive: 66/222 MiBlive: 67/222 MiBlive: 68/222 MiBlive: 69/222 MiBlive: 70/222 MiBlive: 71/222 MiBlive: 72/222 MiBlive: 73/222 MiBlive: 74/222 MiBlive: 75/222 MiBlive: 76/222 MiBlive: 77/222 MiBlive: 78/222 MiBlive: 79/222 MiBlive: 80/222 MiBlive: 81/222 MiBlive: 82/222 MiBlive: 83/222 MiBlive: 84/222 MiBlive: 85/222 MiBlive: 86/222 MiBlive: 87/222 MiBlive: 88/222 MiBlive: 89/222 MiBlive: 90/222 MiBlive: 91/222 MiBlive: 92/222 MiBlive: 93/222 MiBlive: 94/222 MiBlive: 95/222 MiBlive: 96/222 MiBlive: 97/222 MiBlive: 98/222 MiBlive: 99/222 MiBlive: 100/222 MiBlive: 101/222 MiBlive: 102/222 MiBlive: 103/222 MiBlive: 104/222 MiBlive: 105/222 MiBlive: 106/222 MiBlive: 107/222 MiBlive: 108/222 MiBlive: 109/222 MiBlive: 110/222 MiBlive: 111/222 MiBlive: 112/222 MiBlive: 113/222 MiBlive: 114/222 MiBlive: 115/222 MiBlive: 116/222 MiBlive: 117/222 MiBlive: 118/222 MiBlive: 119/222 MiBlive: 120/222 MiBlive: 121/222 MiBlive: 122/222 MiBlive: 123/222 MiBlive: 124/222 MiBlive: 125/222 MiBlive: 126/222 MiBlive: 127/222 MiBlive: 128/222 MiBlive: 129/222 MiBlive: 130/222 MiBlive: 131/222 MiBlive: 132/222 MiBlive: 133/222 MiBlive: 134/222 MiBlive: 135/222 MiBlive: 136/222 MiBlive: 137/222 MiBlive: 138/222 MiBlive: 139/222 MiBlive: 140/222 MiBlive: 141/222 MiBlive: 142/222 MiBlive: 143/222 MiBlive: 144/222 MiBlive: 145/222 MiBlive: 146/222 MiBlive: 147/222 MiBlive: 148/222 MiBlive: 149/222 MiBlive: 150/222 MiBlive: 151/222 MiBlive: 152/222 MiBlive: 153/222 MiBlive: 154/222 MiBlive: 155/222 MiBlive: 156/222 MiBlive: 157/222 MiBlive: 158/222 MiBlive: 159/222 MiBlive: 160/222 MiBlive: 161/222 MiBlive: 162/222 MiBlive: 163/222 MiBlive: 164/222 MiBlive: 165/222 MiBlive: 166/222 MiBlive: 167/222 MiBlive: 168/222 MiBlive: 169/222 MiBlive: 170/222 MiBlive: 171/222 MiBlive: 172/222 MiBlive: 173/222 MiBlive: 174/222 MiBlive: 175/222 MiBlive: 176/222 MiBlive: 177/222 MiBlive: 178/222 MiBlive: 179/222 MiBlive: 180/222 MiBlive: 181/222 MiBlive: 182/222 MiBlive: 183/222 MiBlive: 184/222 MiBlive: 185/222 MiBlive: 186/222 MiBlive: 187/222 MiBlive: 188/222 MiBlive: 189/222 MiBlive: 190/222 MiBlive: 191/222 MiBlive: 192/222 MiBlive: 193/222 MiBlive: 194/222 MiBlive: 195/222 MiBlive: 196/222 MiBlive: 197/222 MiBlive: 198/222 MiBlive: 199/222 MiBlive: 200/222 MiBlive: 201/222 MiBlive: 202/222 MiBlive: 203/222 MiBlive: 204/222 MiBlive: 205/222 MiBlive: 206/222 MiBlive: 207/222 MiBlive: 208/222 MiBlive: 209/222 MiBlive: 210/222 MiBlive: 211/222 MiBlive: 212/222 MiBlive: 213/222 MiBlive: 214/222 MiBlive: 215/222 MiBlive: 216/222 MiBlive: 217/222 MiBlive: 218/222 MiBlive: 219/222 MiBlive: 220/222 MiBlive: 221/222 MiBlive: 222/222 MiB
+Switching to live disk
+usr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 1/1 MiBusr/lib/boot/kernel: 1/1 MiB
+usr/lib/boot/initfs: 0/9 MiBusr/lib/boot/initfs: 0/9 MiBusr/lib/boot/initfs: 1/9 MiBusr/lib/boot/initfs: 2/9 MiBusr/lib/boot/initfs: 3/9 MiBusr/lib/boot/initfs: 4/9 MiBusr/lib/boot/initfs: 5/9 MiBusr/lib/boot/initfs: 6/9 MiBusr/lib/boot/initfs: 7/9 MiBusr/lib/boot/initfs: 8/9 MiBusr/lib/boot/initfs: 9/9 MiBusr/lib/boot/initfs: 9/9 MiB
+kernel_entry(0x3ce73000, 0xffff80003cd5b000, 0xffffff00000a2030, 0x3df00df0)
+KernelArgs {
+    kernel_base: 0x2ec85000,
+    kernel_size: 0x17a960,
+    stack_base: 0x3cd3b000,
+    stack_size: 0x20000,
+    env_base: 0x3cd2b000,
+    env_size: 0x174,
+    acpi_rsdp_base: 0x3ce64000,
+    acpi_rsdp_size: 0x9000,
+    areas_base: 0x3cea6030,
+    areas_size: 0x6000,
+    bootstrap_base: 0x2d8a7000,
+    bootstrap_size: 0x9ef000,
+}
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 754 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 1608 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3e356000, idmap=0x3e357000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0x3f104000 (1 ms)
+rpi-firmwared: mailbox at 0x3f00b880, revision 0x00a020d3, model Raspberry Pi 3 Model B+
+rpi-firmwared: ARM clock 600 -> 1400 MHz
+vesad: 1824x984 stride 1824 at 0x3E914000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhostd: controller at 0x3f202000
+bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200924 GPFSEL5 0x00000924
+bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+bcm2835-sdhostd: SDHC/SDXC card, 15193 MiB, 4-bit bus, high speed, up to 50 MHz
+bcm2835-sdhostd: serving /scheme/disk.mmc
+removing handle: id: 2, Some(Disk(0))
+removing handle: id: 4, Some(Disk(0))
+removing handle: id: 5, Some(Partition(0, 0))
+removing handle: id: 6, Some(Partition(0, 1))
+removing handle: id: 3, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+removing handle: id: 2, Some(List([48, 10]))
+init: switchroot to /usr /etc
+dwc2d: controller at 0x3f980000, core id 0x4f54280a
+dwc2d: at start HPRT0 0x100d PCGCCTL 0x0
+dwc2d: root port working at start, no core reset
+dwc2d: host mode, 8 channels
+1970-01-01T01-00-20.743+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+bcm2835-gpiod: 54 pins at 0x3f200000
+bcm2835-i2cd: bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
+dwc2d: device on root port, High speed
+dwc2d: address 1: 0424:2514, USB 2.00, class 0x09, High speed
+dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d: hub at address 1: 4 ports, power switching per port
+bcm2835-spid: bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
+logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+1970-01-01T01-00-20.981+01:00 [smolnetd@netstack:30 WARN] no network adapter yet
+dwc2d: hub 1 port 1: device connected
+dwc2d:   address 2: 0424:2514, USB 2.00, class 0x09, High speed
+dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:   hub at address 2: 3 ports, power switching per port
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.8.0-dev-96-g16084a33+x9cc2 (netboot, 2026-12-03T21:11:08Z)
+experiments: netstack-watch oom-test
+
+⏎                                                                                redox login: redox login: timesync: clock set to 2026-12-04 13:38:39 UTC from the saved time
+dwc2d:   hub 2 port 2: device connected
+devshd: listening on port 2323
+dwc2d:     address 3: 093a:2510, USB 1.10, class 0x00, Low speed
+dwc2d:       interface 0 alt 0: class 0x03 subclass 0x01 protocol 0x02
+dwc2d:         endpoint 0x81: interrupt max packet 4
+bootstrap: initfs released, 9932 KiB back to the kernel
+init: initfs released
+dwc2d:   hub 2 port 3: device connected
+fbbootlogd: another VT is active, display released
+dwc2d:     address 4: 0079:0011, USB 1.00, class 0x00, Low speed
+dwc2d:       interface 0 alt 0: class 0x03 subclass 0x00 protocol 0x00
+dwc2d:         endpoint 0x81: interrupt max packet 8
+dwc2d: hub 1 port 3: device connected
+dwc2d:   address 5: 05e3:0610, USB 2.00, class 0x09, High speed
+dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:   hub at address 5: 4 ports, power switching ganged
+dwc2d:   hub 5 port 1: device connected
+dwc2d:     address 6: 04d9:0006, USB 2.00, class 0x00, Low speed
+dwc2d:       interface 0 alt 0: class 0x03 subclass 0x01 protocol 0x01
+dwc2d:         endpoint 0x81: interrupt max packet 8
+dwc2d:       interface 1 alt 0: class 0x03 subclass 0x00 protocol 0x00
+dwc2d:         endpoint 0x82: interrupt max packet 5
+dwc2d: 6 device(s) enumerated
+dwc2d: mouse at address 3: relative, 3 button(s), wheel
+dwc2d: mouse at address 3 polls on channel 3
+dwc2d: gamepad report descriptor: 05010904a101a10275089505150026ff00350046ff00093009300930093009318102750495012507463b0165140900814265007501950a2501450105091901290a81020600ff7501950a2501450109018102c0a1027508950446ff0026ff0009029102c0c0
+dwc2d: mouse at address 4: gamepad, 2 axis(es), 10 button(s), mapped as DragonRise SNES-style pad
+dwc2d: gamepad at address 4 polls on channel 4, controller 0
+dwc2d: keyboard at address 6
+dwc2d: keyboard at address 6 polls on channel 5
+dwc2d:   hub 2 port 1: device connected
+dwc2d:     address 7: 0424:7800, USB 2.10, class 0xff, High speed
+dwc2d:       interface 0 alt 0: class 0xff subclass 0x00 protocol 0xff
+dwc2d:         endpoint 0x81: bulk max packet 512
+dwc2d:         endpoint 0x02: bulk max packet 512
+dwc2d:         endpoint 0x83: interrupt max packet 16
+dwc2d: LAN7800 at address 7
+dwc2d: LAN78xx chip 7800 rev 0002
+dwc2d: devices ready after 1763 ms
+dwc2d: network on the adapter at address 7
+dwc2d: network address <mac>
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+dwc2d: gamepad report: 01 7f 7f 7f 7f 0f 00 00
+dwc2d: LAN7800 multicast filter: 1 groups
+dwc2d: link up on the LAN7800 at address 7, flow control on
+DHCP: eth0 got <lan>/24
+DHCP: default route via <lan> (eth0)
+logsink: sending the log to the syslog server <lan>:514 (LOG_SERVER) as rpi-netboot-08e0aa
+timesync: clock set to 2026-12-04 13:40:17 UTC from time.cloudflare.com
