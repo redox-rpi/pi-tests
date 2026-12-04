@@ -1,0 +1,23 @@
+start 13:39:35
+staged build_id = "v0.8.0-dev-96-g16084a33+x9cc2" 13:39:35
+boot1 login: found after 20 s 13:40:06
+boot1: banner redox-rpi v0.8.0-dev-96-g16084a33+x9cc2 (netboot, 2026-12-03T21:11:08Z) | 2514 2 | 7800 4 | ready 'devices ready after 1763 ms' | polls-on-channel 3 | panic 0 UNHANDLED 0 13:40:28
+boot1 input: mouse at address 3 polls on channel 3;gamepad at address 4 polls on channel 4, controller 0;keyboard at address 6 polls on channel 5; | devsh 1 13:40:29
+boot1 pitest rc=0: PASS ps-tty: 59 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 140 lines of this boot: no panic, out of memory or program crash  13:41:11
+cycle: no-port line 0 | 'dwc2d: cycle: hub 5 port 1 power off dwc2d: cycle: hub 5 port 1 disconnected after 100 ms ' 13:44:03
+cycle detail: removed 2 | hub 5 port 1: device at address 6 removed;keyboard removed (address 6, channel 5);keyboard at address 6 polls on channel 5;hub 2 port 2: device at address 3 removed;mouse removed (address 3, channel 3);mouse at address 3 polls on channel 3; 13:44:03
+wakeups changed: yes | devsh 1 13:44:04
+boot2 login: found after 20 s 13:44:35
+boot2: banner redox-rpi v0.8.0-dev-96-g16084a33+x9cc2 (netboot, 2026-12-03T21:11:08Z) | 2514 2 | 7800 4 | ready 'devices ready after 1905 ms' | polls-on-channel 3 | panic 0 UNHANDLED 0 13:45:02
+boot2 input: mouse at address 3 polls on channel 3;gamepad at address 4 polls on channel 4, controller 0;keyboard at address 6 polls on channel 5; | devsh 1 13:45:04
+boot2 pitest rc=0: PASS ps-tty: 59 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 143 lines of this boot: no panic, out of memory or program crash  13:45:46
+boot3 login: found after 20 s 13:46:17
+boot3: banner redox-rpi v0.8.0-dev-96-g16084a33+x9cc2 (netboot, 2026-12-03T21:11:08Z) | 2514 2 | 7800 4 | ready 'devices ready after 1836 ms' | polls-on-channel 3 | panic 0 UNHANDLED 0 13:46:44
+boot3 input: mouse at address 3 polls on channel 3;gamepad at address 4 polls on channel 4, controller 0;keyboard at address 6 polls on channel 5; | devsh 1 13:46:45
+boot3 pitest rc=0: PASS ps-tty: 59 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 140 lines of this boot: no panic, out of memory or program crash  13:47:27
+boot4 login: found after 21 s 13:47:59
+boot4: banner redox-rpi v0.8.0-dev-96-g16084a33+x9cc2 (netboot, 2026-12-03T21:11:08Z) | 2514 2 | 7800 4 | ready 'devices ready after 1649 ms' | polls-on-channel 3 | panic 0 UNHANDLED 0 13:48:20
+boot4 input: mouse at address 3 polls on channel 3;gamepad at address 4 polls on channel 4, controller 0;keyboard at address 6 polls on channel 5; | devsh 1 13:48:21
+boot4 pitest rc=0: PASS ps-tty: 59 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 140 lines of this boot: no panic, out of memory or program crash  13:49:03
+all: panic 0 UNHANDLED 0 13:49:03
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 13:49:55
