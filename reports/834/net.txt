@@ -1,0 +1,14 @@
+### ls /scheme/netcfg/ifaces  (0.3 s)
+eth0  wlan0
+### cat /scheme/netcfg/ifaces/wlan0/addr/list  (0.3 s)
+<wlan>/24
+### cat /tmp/dhcpd.status  (0.3 s)
+eth0: bound <lan>/24 via <lan>
+wlan0: bound <wlan>/24 via <wlan>
+### cat /scheme/netcfg/route/list  (0.3 s)
+default via <lan> dev eth0 src <lan>
+224.0.0.0/4  dev wlan0 src <wlan>
+224.0.0.0/4  dev eth0 src <lan>
+127.0.0.0/8  dev loopback src 127.0.0.1
+<wlan>/24  dev wlan0 src <wlan>
+<lan>/24  dev eth0 src <lan>

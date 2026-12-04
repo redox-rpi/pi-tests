@@ -1,0 +1,16 @@
+### ping -c 10 <wlan>; echo RC $?  (9.3 s)
+PING <wlan> (<wlan>) 40(68) bytes of data.
+From <wlan> icmp_seq=0 time=22.568ms
+From <wlan> icmp_seq=1 time=10.418ms
+From <wlan> icmp_seq=2 time=10.524ms
+From <wlan> icmp_seq=3 time=10.857ms
+From <wlan> icmp_seq=4 time=10.861ms
+From <wlan> icmp_seq=5 time=10.864ms
+From <wlan> icmp_seq=6 time=10.856ms
+From <wlan> icmp_seq=7 time=10.853ms
+From <wlan> icmp_seq=8 time=10.872ms
+From <wlan> icmp_seq=9 time=10.864ms
+--- <wlan> ping statistics ---
+10 packets transmitted, 10 packets received, 0.00% packet loss
+rtt min/avg/max = 10.418/11.954/22.568 ms
+RC 0
