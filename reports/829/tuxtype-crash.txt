@@ -1,0 +1,67 @@
+Warning: I could not open the display in fullscreen mode.
+The Simple DirectMedia error that occured was:
+Invalid width or height
+
+Setting mode 640x480@32
+/usr/share/tuxtypelibpng warning: iCCP: known incorrect sRGB profile
+156   0     0     US    #1    F          00:00:01.49 00:00:04.10 33.4 MB 1.51 MB 38.5 MB /usr/bin/tuxtype
+156   0     0     UB    #1    F          00:00:00.13 00:00:00.18 33.4 MB 1.51 MB 38.5 MB /usr/bin/tuxtype
+⏎                                                                                root:~# root:~# netstack-watch: alive at 12430 s, idle for 0 s, 127786 events (1 network), 0 frames in
+netstack-watch: alive at 12490 s, idle for 0 s, 128355 events (1 network), 0 frames in
+netstack-watch: alive at 12550 s, idle for 0 s, 128995 events (1 network), 0 frames in
+kernel::context::memory:DEBUG -- Lacks grant
+kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=100100)
+FAR_EL1: 0xa0a362e392e30
+ELR_EL1: 0000000000441CE8
+SPSR_EL1: 0000000060000000
+ESR_EL1: 0000000092000004
+SP_EL0: 00007FFFFFFFFA80
+X0:    000A0A362E392E30
+X1:    00007FFFFFFFFAD8
+X2:    00007FFFFFFFFAD8
+X3:    000000000047E6F0
+X4:    0000000000000000
+X5:    0000000000000000
+X6:    0000000000477B30
+X7:    00007FFFFFFF7A70
+X8:    0000000000000000
+X9:    00007FFFFFFF7BDC
+X10:   00007FFFFFFF7BD8
+X11:   0000000000000001
+X12:   0000000000008040
+X13:   00000000003413B0
+X14:   0000000001ADC010
+X15:   0000000000000051
+X16:   0000000000492F08
+X17:   0000000000186250
+X18:   0000000001B2D910
+X19:   0000000001B4B360
+X20:   0000000000000000
+X21:   0000000000000000
+X22:   0000000000000096
+X23:   0000000000000000
+X24:   0000000000000000
+X25:   0000000000340000
+X26:   0000000000340148
+X27:   0000000000000001
+X28:   0000000000000000
+X29:   00007FFFFFFFFA80
+X30:   0000000000441CE4
+  FP 00007ffffffffa80: PC 00000000004392bc
+  FP 00007ffffffffc90: PC 0000000000439a58
+  FP 00007ffffffffcb0: PC 0000000000435ef8
+  FP 00007ffffffffce0: PC 000000000041b6a4
+  FP 00007ffffffffd40: PC 0000000000171614
+  <Invalid next frame pointer 0x0000000000000000; stack walk ended>
+  FP ffff80000362fb80: PC ffffff0000062468
+    FFFFFF000005FA7C+29EC
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff80000362fc30: PC ffffff000001d454
+    FFFFFF000001D1AC+02A8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff80000362fe80: PC ffffff00000152bc
+    FFFFFF0000015258+0064
+    synchronous_exception_at_el0
+  FP ffff80000362fee0: PC 0000000092000004
+  00007ffffffffa80: GUARD PAGE
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #2, PID 156, NAME /usr/bin/tuxtype, CONTEXT 0xfffffe800017c310

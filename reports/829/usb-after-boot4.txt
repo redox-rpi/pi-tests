@@ -1,0 +1,48 @@
+⏎                                                                                redox login: redox login: 2026-12-04T14-31-24.121+01:00 [@usbhubd:252 INFO] power on port 1
+2026-12-04T14-31-24.165+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-04T14-31-24.193+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-04T14-31-24.225+01:00 [@usbhubd:252 INFO] power on port 4
+2026-12-04T14-31-25.253+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-04T14-31-25.275+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-04T14-31-25.296+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-04T14-31-25.316+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-04T14-31-25.336+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-04T14-31-26.373+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T14-31-26.427+01:00 [@usbhubd:150 INFO] attach port 1.1 at xHCI speed 2
+2026-12-04T14-31-26.598+01:00 [@usbhidd:231 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1, interface 0
+2026-12-04T14-31-26.619+01:00 [@usbhidd:243 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-04T14-31-26.637+01:00 [@usbhidd:266 WARN] using endpoint 0x81 Interrupt In
+2026-12-04T14-31-26.683+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-04T14-31-27.756+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T14-31-27.803+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-04T14-31-28.036+01:00 [@usbhidd:231 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-04T14-31-28.088+01:00 [@usbhidd:231 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-04T14-31-28.109+01:00 [@usbhidd:243 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-04T14-31-28.128+01:00 [@usbhidd:266 WARN] using endpoint 0x82 Interrupt In
+2026-12-04T14-31-28.145+01:00 [@usbhidd:243 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-04T14-31-28.164+01:00 [@usbhidd:266 WARN] using endpoint 0x81 Interrupt In
+2026-12-04T14-31-28.390+01:00 [@usbhidd:139 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-04T14-33-08.170+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T14-33-09.302+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-04T14-33-09.324+01:00 [@usbhubd:295 INFO] reset port 2
+2026-12-04T14-33-10.388+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T14-33-10.444+01:00 [@usbhubd:150 INFO] attach port 1.2 at xHCI speed 2
+2026-12-04T14-33-10.695+01:00 [@usbhidd:231 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2, interface 0
+2026-12-04T14-33-10.716+01:00 [@usbhidd:243 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-04T14-33-10.734+01:00 [@usbhidd:266 WARN] using endpoint 0x81 Interrupt In
+usbhidd
+1970-01-01T00-06-26.612Z [@usbhubd:201 INFO] power on port 1
+1970-01-01T00-06-26.636Z [@usbhubd:201 INFO] power on port 2
+1970-01-01T00-06-26.677Z [@usbhubd:201 INFO] power on port 3
+1970-01-01T00-06-26.730Z [@usbhubd:201 INFO] power on port 4
+⏎                                                                                redox login: redox login: 2026-11-18T04-35-59.685Z [@usbhubd:196 INFO] port 1 status V2(HubPortStatusV2(POWER))
+2026-11-18T04-35-59.711Z [@usbhubd:196 INFO] port 2 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-11-18T04-35-59.732Z [@usbhubd:230 INFO] reset port 2
+2026-11-18T04-35-59.765Z [@usbhubd:196 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-11-18T04-35-59.785Z [@usbhubd:196 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-11-18T04-35-59.806Z [@usbhubd:230 INFO] reset port 4
+2026-11-18T04-36-00.845Z [@usbhubd:196 INFO] port 2 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-11-18T04-36-00.868Z [@usbhubd:133 INFO] attach port 1.2 at xHCI speed 2
+thread 'main' (1) panicked at drivers/usb/usbhubd/src/main.rs:136:22:
+[ERROR usbhubd@src/header/stdlib/mod.rs:121] Abort
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #0, PID 29, NAME /usr/lib/drivers/usbhubd, CONTEXT 0xfffffe800011ab90
