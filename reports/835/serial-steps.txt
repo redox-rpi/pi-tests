@@ -1,0 +1,43 @@
+### serial login done
+### whoami  (typing 0.9 s, total 1.2 s)
+ wh whoa whoamiuser:~$ whoami
+user
+⏎                                                                                 
+### id  (typing 0.3 s, total 0.6 s)
+ iduser:~$ id
+uid=1000(user) gid=1000(user)
+⏎                                                                                 
+### ls -l /scheme/ddc /etc/ddc-inputs; cat /etc/ddc-inputs  (typing 8.1 s, total 8.4 s)
+ls: cannot access '/scheme/ddc': No such device
+-rw-r--r-- 1 root root 37 Dec  4  2026 /etc/ddc-inputs
+15=Mac (DVI)
+17=Pi 400 (HDMI)
+19=USB
+⏎                                                                                 
+### ddc detect; echo RC $?  (typing 3.3 s, total 3.6 s)
+ dd ddc user:~$ ddc duser:~$ ddc deuser:~$ ddc detuser:~$ ddc deteuser:~$ ddc detecuser:~$ ddc detectuser:~$ ddc detect;user:~$ ddc detect; user:~$ ddc detect; euser:~$ ddc detect; ecuser:~$ ddc detect; echuser:~$ ddc detect; echouser:~$ ddc detect; echo user:~$ ddc detect; echo Ruser:~$ ddc detect; echo RCuser:~$ ddc detect; echo RC user:~$ ddc detect; echo RC $user:~$ ddc detect; echo RC $?user:~$ ddc detect; echo RC $?
+ddc: /scheme/ddc: No such device (os error 19) (vc4d running, with the EDID read on the Pi 4/400? root or group display?)
+RC 1
+⏎                                                                                 
+### ddc get input; echo RC $?  (typing 3.8 s, total 4.1 s)
+ddc: /scheme/ddc: No such device (os error 19) (vc4d running, with the EDID read on the Pi 4/400? root or group display?)
+RC 1
+⏎                                                                                 
+### serial login done
+### id  (typing 0.3 s, total 0.6 s)
+uid=0(root) gid=0(root)
+### ddc detect; echo RC $?  (typing 3.3 s, total 3.6 s)
+DDC/CI: yes
+VCP 0x10 (brightness): 90, max 100
+MCCS version 2.2
+RC 0
+### grep display /etc/group; echo RC $?  (typing 5.3 s, total 5.6 s)
+display;x;1001;user
+RC 0
+### id user  (typing 1.1 s, total 1.4 s)
+error: Found argument 'user' which wasn't expected, or isn't valid in this context
+
+USAGE:
+    id [FLAGS]
+
+For more information try --help
