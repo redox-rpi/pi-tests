@@ -1,0 +1,12 @@
+start 17:18:15
+staged build_id = "v0.8.0-dev-81-g9a56a2de+x1e14" 17:18:15
+login: found after 24 s 17:18:50
+wifi-config rc=0: /etc/net/wifi: ssid 10 bytes, psk 20 bytes; 79 of 79 bytes written 17:19:17
+dhcp wait: found after 8 s 17:19:25
+wlan0 gateway found 17:19:32
+ping gateway over wlan0: 10 packets transmitted, 10 packets received, 0.00% packet loss RC 0  17:19:44
+sdiod ACTTIME 00:00:00.66 -> 00:00:01.17 over 62 s; netstack ACTTIME 00:00:00.16 -> 00:00:00.41 17:20:35
+serial: stuck 0 frames lines: 14 frames in, 14 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit | panic 0 UNHANDLED 0 17:20:35
+devsh on eth0 after: 1 17:20:41
+leak check: no values in 5 files (2 values checked) 17:20:41
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 17:21:22

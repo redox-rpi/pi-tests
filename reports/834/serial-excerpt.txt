@@ -1,0 +1,67 @@
+bcm2835-sdiod: ARM started, reset vector 0xb83ef198
+bcm2835-sdiod: HT clock on (CHIPCLKCSR 0xd0)
+bcm2835-sdiod: function 2 ready, firmware running
+bcm2835-sdiod: mailbox from the firmware 0x00040008
+bcm2835-sdiod: firmware version: wl0: Nov  1 2021 00:37:12 version 7.45.241 (1a2f2fa CY) FWID 01-5209c09
+bcm2835-sdiod: mailbox from the firmware 0x00040002
+bcm2835-sdiod: MAC address <mac>
+bcm2835-sdiod: CLM loaded (2676 bytes, 2 chunks)
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+bcm2835-sdiod: radio up
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: 7 networks
+bcm2835-sdiod:   ch   6  -50 dBm
+bcm2835-sdiod:   ch   6  -50 dBm
+bcm2835-sdiod:   ch  60  -61 dBm
+bcm2835-sdiod:   ch  60  -61 dBm
+bcm2835-sdiod:   ch  11  -72 dBm
+bcm2835-sdiod:   ch  11  -73 dBm
+bcm2835-sdiod:   ch  11  -73 dBm
+bcm2835-sdiod: no /etc/net/wifi, not joining <redacted>
+bcm2835-sdiod: OK
+dwc2d: link up on the LAN7800 at address 3, flow control on
+DHCP: eth0 got <lan>/24
+DHCP: default route via <lan> (eth0)
+timesync: clock set to 2026-12-04 17:12:10 UTC from pool.ntp.org
+logsink: sending the log to the syslog server <lan>:514 (LOG_SERVER) as rpi-netboot-08e0aa
+[src/procmgr.rs:380 WARN] Cancellation for unknown id Id(18)
+netstack-watch: alive at 60 s, idle for 0 s, 2796 events (609 network), 1125 frames in
+[src/procmgr.rs:380 WARN] Cancellation for unknown id Id(336)
+bcm2835-sdiod: /etc/net/wifi is there
+bcm2835-sdiod: joining <redacted>
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: event LINK (16), status 0, reason 0, flags 0x1
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <ssid>
+bcm2835-sdiod: OK
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+bcm2835-sdiod: network.wlan0 registered, MAC <mac>
+bcm2835-sdiod: network schemes in /scheme here: network.usb_lan78xx, network.wlan0
+bcm2835-sdiod: event JOIN (1), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event SET_SSID <redacted>
+netstack: network schemes in /scheme: network.usb_lan78xx, network.wlan0
+netstack: opening network.wlan0
+netstack: network.wlan0: scheme root open
+netstack: network.wlan0: data file open
+netstack: network.wlan0: MAC read
+netstack: adapter network.wlan0 as wlan0
+dwc2d: LAN7800 multicast filter: 1 groups
+DHCP: wlan0 got <wlan>/24
+[src/procmgr.rs:375 WARN] State Id(346) was placeholder!
+netstack-watch: alive at 120 s, timer event for 0 s, 4073 events (1147 network), 1781 frames in
+[src/procmgr.rs:375 WARN] State Id(350) was placeholder!
+bcm2835-sdiod: 2 frames in, 2 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+[src/procmgr.rs:375 WARN] State Id(354) was placeholder!
+[src/procmgr.rs:375 WARN] State Id(337) was placeholder!
+[src/procmgr.rs:375 WARN] State Id(362) was placeholder!
+netstack-watch: alive at 180 s, idle for 0 s, 5187 events (1716 network), 2448 frames in
+[src/procmgr.rs:375 WARN] State Id(366) was placeholder!
+[src/procmgr.rs:375 WARN] State Id(370) was placeholder!
+[src/procmgr.rs:375 WARN] State Id(374) was placeholder!
+netstack-watch: alive at 240 s, idle for 0 s, 6150 events (2242 network), 3030 frames in
+[src/procmgr.rs:375 WARN] State Id(378) was placeholder!
+[src/procmgr.rs:375 WARN] State Id(387) was placeholder!
+[src/procmgr.rs:375 WARN] State Id(392) was placeholder!

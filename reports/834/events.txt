@@ -1,0 +1,29 @@
+start 17:11:31
+staged build_id = "v0.8.0-dev-81-g9a56a2de+x1e14" 17:11:31
+login: found after 24 s 17:12:06
+pitest rc=0: PASS ps-tty: 52 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 434 lines of this boot: no panic, out of memory or program crash  17:13:13
+part A: chip 1 fw 3 f2 1 clm 1 radio 1 networks '7 networks' nojoin 1 waiting 1 sdiod-ps 1 17:13:14
+wifi-config rc=0: /etc/net/wifi: ssid 10 bytes, psk 20 bytes; 79 of 79 bytes written 17:13:18
+serial wait: found after 4 s 17:13:22
+file seen 1 linkvariant: link up (<bssid>) superframe 0 17:13:25
+join: joining 1 linkup 1 keys 1 joined 1 ok 1 wlan0-reg 1 | fwerr 0 hsfail 0 nolink 0 17:13:25
+poll 1 (+20 s): wlan0 in ifaces 0 17:13:46
+poll 2 (+40 s): wlan0 in ifaces 0 17:14:08
+poll 3 (+60 s): wlan0 in ifaces 0 17:14:30
+poll 4 (+80 s): wlan0 in ifaces 0 17:14:51
+poll 5 (+100 s): wlan0 in ifaces 0 17:15:13
+poll 6 (+120 s): wlan0 in ifaces 0 17:15:35
+poll 7 (+140 s): wlan0 in ifaces 0 17:15:56
+poll 8 (+160 s): wlan0 in ifaces 0 17:16:18
+poll 9 (+180 s): wlan0 in ifaces 0 17:16:40
+top sdiod:  17:16:44
+serial DHCP wlan0: 1 17:16:44
+net: wlan0 iface 1 | wlan0 address present | dhcpd wlan0 1 | default via eth0 1 default via wlan0 0 17:16:46
+ping wlan0: 5 sent, 0 received 17:16:54
+devsh on eth0 after: 1 17:16:55
+sdiod after joined: 7 lines, stuck 0:  17:16:55
+netstack lines 13: 2 adapter, 0 cannot use, wlan0 in lists 7 17:16:55
+serial: panic 0 UNHANDLED 0 RELIBC 0 17:16:55
+stuck lines 0 | DHCP wlan0 1 | credit lines: 2 frames in, 2 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit; 17:16:55
+leak check: no values in 6 files (2 values checked) 17:16:55
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 17:17:41
