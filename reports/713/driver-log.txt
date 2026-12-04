@@ -1,0 +1,68 @@
+bcm2835-sdiod: Pi Zero 2 W, EMMC at 0x3f300000
+bcm2835-sdiod: GPIO 43 function 4, GPCLK2 ctl 0x00000291 div 0x00249f00
+bcm2835-sdiod: WL_ON (GPIO 41) function 1 level false
+bcm2835-sdiod: WL_ON cycled, level true
+bcm2835-sdiod: GPFSEL3 0x3ffff000 GPFSEL4 0x24200849 GPFSEL5 0x00000924
+bcm2835-sdiod: base clock 200000000 Hz, SLOTISR_VER 0x99020000
+bcm2835-sdiod: CMD5 R4 0x20ffff00, 2 functions
+bcm2835-sdiod: card selected, RCA 0x0001
+bcm2835-sdiod: CCCR revision 0x32, capability 0x02
+bcm2835-sdiod: CIS vendor 0x02d0 device 0xa9a6
+bcm2835-sdiod: function 1 ready
+bcm2835-sdiod: ALP clock on (CHIPCLKCSR 0x68)
+bcm2835-sdiod: CMD52 chipid 0x1541a9a6: chip 0xa9a6 rev 1 cores 5
+bcm2835-sdiod: CMD53 chipid 0x1541a9a6: chip 0xa9a6 rev 1 cores 5
+bcm2835-sdiod: at 25000000 Hz, 4 bits:
+bcm2835-sdiod: CMD53 chipid 0x1541a9a6: chip 0xa9a6 rev 1 cores 5
+bcm2835-sdiod: chip ID OK (0xa9a6 rev 1)
+bcm2835-sdiod: core 0x800 rev 49 at 0x18000000, wrapper 0x18100000
+bcm2835-sdiod: core 0x812 rev 39 at 0x18001000, wrapper 0x18101000
+bcm2835-sdiod: core 0x829 rev 21 at 0x18002000, wrapper 0x18102000
+bcm2835-sdiod: core 0x82a rev 9 at 0x18003000, wrapper 0x18103000
+bcm2835-sdiod: core 0x80e rev 22 at 0x18004000, wrapper 0x18104000
+bcm2835-sdiod: ARM CM3, SOCRAM RAM 0x00000000, 512 KiB
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/brcmfmac43436s-sdio.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43436s-sdio.txt
+bcm2835-sdiod: brcmfmac43436s-sdio, 442211 bytes; NVRAM 704 bytes
+redox-rpi v0.8.0-dev-82-g5fcb0211+x1e14 (direct, 2026-12-04T17:26:01Z)
+bcm2835-sdiod: firmware written (442212 bytes in 270 ms) and read back
+bcm2835-sdiod: NVRAM written at 0x0007fd40 (704 bytes)
+bcm2835-sdiod: ARM started, reset vector 0x00000000
+bcm2835-sdiod: HT clock on (CHIPCLKCSR 0xd0)
+bcm2835-sdiod: function 2 ready, firmware running
+bcm2835-sdiod: mailbox from the firmware 0x00040008
+bcm2835-sdiod: firmware version: wl0: Jun 14 2023 07:27:45 version 7.45.96.s1 (gf031a129) FWID 01-70bd2af7 es7
+bcm2835-sdiod: mailbox from the firmware 0x00040002
+bcm2835-sdiod: MAC address <mac>
+bcm2835-sdiod: no /usr/lib/firmware/brcm/brcmfmac43436s-sdio.clm_blob, using the firmware's own regulatory data
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+timesync: clock set to 2026-12-04 17:26:01 UTC from the build time
+bcm2835-sdiod: radio up
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: 7 networks
+bcm2835-sdiod:   ch   6  -72 dBm
+bcm2835-sdiod:   ch   6  -72 dBm
+bcm2835-sdiod:   ch   6  -72 dBm
+bcm2835-sdiod:   ch  13  -72 dBm
+bcm2835-sdiod:   ch  13  -74 dBm
+bcm2835-sdiod:   ch   1  -80 dBm
+bcm2835-sdiod:   ch  11  -82 dBm
+bcm2835-sdiod: no /etc/net/wifi, not joining a network; waiting for the file
+bcm2835-sdiod: OK
+bcm2835-sdiod: /etc/net/wifi is there
+bcm2835-sdiod: joining <redacted>
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: event LINK (16), status 0, reason 0, flags 0x1
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <ssid>
+bcm2835-sdiod: OK
+bcm2835-sdiod: network.wlan0 registered, MAC <mac>
+bcm2835-sdiod: event JOIN (1), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event SET_SSID <redacted>
+DHCP: wlan0 got <wlan>/24
+DHCP: default route via <wlan> (wlan0)
+timesync: no time server answered within a minute (last: time.cloudflare.com: Interrupted system call (os error 4))
+timesync: trying again every 30 s
+bcm2835-sdiod: 25 frames in, 252 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit

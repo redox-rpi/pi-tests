@@ -1,0 +1,12 @@
+start 18:13:31
+serial a2 done 18:21:48
+wifi-config rc=0: /etc/net/wifi: network name 10 of 10 bytes, passphrase 20 of 20 bytes; values in the log: no 18:21:49
+join wait: lease after 15 s 18:22:04
+join: file 1 keys 1 linkup 'link up (<bssid>)' joined 1 wlan0-reg 1 adapter 0 lease 1 | fail 0 18:22:04
+serial b5 done 18:22:19
+wlan0 gateway found; ifconfig wlan0 2 18:22:19
+serial b5p done 18:22:34
+ping gateway: 10 packets transmitted, 10 packets received, 0.00% packet loss RC 0  18:22:34
+frames line: 25 frames in, 252 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit 18:23:39
+serial: panic 0 UNHANDLED 0 RELIBC 0 stuck 0 18:23:39
+leak check: no values in 4 files (2 values checked) 18:23:39
