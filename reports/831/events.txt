@@ -1,0 +1,27 @@
+start 14:01:20
+staged build_id = "v0.8.0-dev-80-g5e32672b+x1e14" 14:01:20
+login: found after 25 s 14:01:56
+pitest rc=0: PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 460 lines of this boot: no panic, out of memory or program crash  14:03:03
+part A: chip 1 fw 3 f2 1 clm 1 radio 1 networks '10 networks' nojoin 1 waiting 1 sdiod-ps 1 14:03:04
+wifi-config rc=0: /etc/net/wifi: ssid 10 bytes, psk 20 bytes; 79 of 79 bytes written 14:03:08
+serial wait: found after 6 s 14:03:14
+file seen 1 linkvariant: link up (<bssid>) superframe 0 14:03:17
+join: joining 1 linkup 1 keys 1 joined 1 ok 1 wlan0-reg 1 | fwerr 0 hsfail 0 nolink 0 14:03:17
+poll 1 (+20 s): wlan0 in ifaces 0 14:03:38
+poll 2 (+40 s): wlan0 in ifaces 0 14:04:00
+poll 3 (+60 s): wlan0 in ifaces 0 14:04:21
+poll 4 (+80 s): wlan0 in ifaces 0 14:04:43
+poll 5 (+100 s): wlan0 in ifaces 0 14:05:04
+poll 6 (+120 s): wlan0 in ifaces 0 14:05:26
+poll 7 (+140 s): wlan0 in ifaces 0 14:05:47
+poll 8 (+160 s): wlan0 in ifaces 0 14:06:09
+poll 9 (+180 s): wlan0 in ifaces 0 14:06:31
+serial DHCP wlan0: 0 14:06:32
+net: wlan0 iface 0 | wlan0 address MISSING | dhcpd wlan0 0 | default via eth0 1 default via wlan0 0 14:06:34
+devsh on eth0 after: 1 14:06:35
+sdiod after joined: 44 lines, stuck 40: main loop stuck 200 s in idle sleep 14:06:36
+netstack lines 10: 1 adapter, 0 cannot use, wlan0 in lists 4 14:06:36
+serial: panic 0 UNHANDLED 0 RELIBC 0 14:06:36
+stuck lines 40 | DHCP wlan0 0 | credit lines:  14:06:36
+leak check: no values in 6 files (2 values checked) 14:06:36
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 14:07:15
