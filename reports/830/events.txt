@@ -1,0 +1,24 @@
+start 18:52:53
+staged build_id = "v0.8.0-dev-149-g1e5a0ec2+x9cc2" 18:52:53
+boot1 login: found after 20 s 18:53:24
+boot1: banner redox-rpi v0.8.0-dev-149-g1e5a0ec2+x9cc2 (netboot, 2026-12-04T13:51:55Z) | 2514 2 | 7800 4 | ready 'devices ready after 1517 ms' | polls-on-channel 0 | panic 0 UNHANDLED 0 18:53:51
+boot1 lsusb: 3 lines, 2514 2 7800 1 | serial-line 0 | link 1 18:53:53
+boot1 pitest rc=0: PASS ps-tty: 57 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 111 lines of this boot: no panic, out of memory or program crash  18:54:34
+boot1 extra: hwinfo '' | usb-serial 'RC 0' 18:54:36
+ping: 3 packets transmitted, 3 packets received, 0.00% packet loss 18:55:15
+cycle: no-port line 1 | '⏎                                                                                root:~# root:~# dwc2d: cycle: no port for "keyboard" ' 18:55:15
+wakeups changed: yes | ping:  18:55:15
+boot2 login: found after 20 s 18:55:46
+boot2: banner redox-rpi v0.8.0-dev-149-g1e5a0ec2+x9cc2 (netboot, 2026-12-04T13:51:55Z) | 2514 2 | 7800 4 | ready 'devices ready after 1339 ms' | polls-on-channel 0 | panic 0 UNHANDLED 0 18:56:18
+boot2 lsusb: 3 lines, 2514 2 7800 1 | serial-line 0 | link 1 18:56:19
+boot2 pitest rc=0: PASS ps-tty: 57 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 112 lines of this boot: no panic, out of memory or program crash  18:57:01
+boot3 login: found after 20 s 18:57:32
+boot3: banner redox-rpi v0.8.0-dev-149-g1e5a0ec2+x9cc2 (netboot, 2026-12-04T13:51:55Z) | 2514 2 | 7800 4 | ready 'devices ready after 1488 ms' | polls-on-channel 0 | panic 0 UNHANDLED 0 18:58:04
+boot3 lsusb: 3 lines, 2514 2 7800 1 | serial-line 0 | link 1 18:58:05
+boot3 pitest rc=0: PASS ps-tty: 57 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 111 lines of this boot: no panic, out of memory or program crash  18:58:47
+boot4 login: found after 20 s 18:59:18
+boot4: banner redox-rpi v0.8.0-dev-149-g1e5a0ec2+x9cc2 (netboot, 2026-12-04T13:51:55Z) | 2514 2 | 7800 4 | ready 'devices ready after 1476 ms' | polls-on-channel 0 | panic 0 UNHANDLED 0 18:59:50
+boot4 lsusb: 3 lines, 2514 2 7800 1 | serial-line 0 | link 1 18:59:51
+boot4 pitest rc=0: PASS ps-tty: 57 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 111 lines of this boot: no panic, out of memory or program crash  19:00:38
+all: panic 0 UNHANDLED 0 19:00:38
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 19:01:18
