@@ -1,0 +1,12 @@
+start 17:07:07
+staged build_id = "v0.8.0-dev-82-g7186c835+x5bb6" 17:07:07
+login: found after 25 s 17:07:43
+banner redox-rpi v0.8.0-dev-82-g7186c835+x5bb6 (netboot, 2026-12-04T17:03:45Z) 17:08:03
+pitest rc=0: PASS ps-tty: 54 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 459 lines of this boot: no panic, out of memory or program crash  17:08:45
+c1 [ddc detect; echo RC $?]: RC 1  17:08:52
+c2 [ddc caps; echo RC $?]: RC 1  17:08:56
+c3 [ddc get brightness; echo RC $?]: RC 1  17:09:01
+c4 [ddc get power; echo RC $?]: RC 1  17:09:05
+c5 [ls /scheme/ddc; echo RC $?]: RC 2  17:09:10
+serial: panic 0 UNHANDLED 0 RELIBC 0 17:09:10
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 17:09:49
