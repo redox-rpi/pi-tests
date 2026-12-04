@@ -1,0 +1,43 @@
+### serial login done
+### ls /usr/lib/firmware/brcm  (typing 3.8 s, total 4.7 s)
+LICENCE.broadcom_bcm43xx     brcmfmac43436s-sdio.txt
+LICENCE.cypress		     brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt
+brcmfmac43436-sdio.bin	     cyfmac43455-sdio-minimal.bin
+brcmfmac43436-sdio.clm_blob  cyfmac43455-sdio-standard.bin
+brcmfmac43436-sdio.txt	     cyfmac43455-sdio.clm_blob
+brcmfmac43436s-sdio.bin
+### ls /usr/bin/wifi-set  (typing 3.0 s, total 3.3 s)
+/usr/bin/wifi-set
+### ifconfig  (typing 1.2 s, total 1.5 s)
+Skipping interface 'eth0': Invalid IP address: Not configured
+wlan0:
+    MAC Address: <mac>
+    IP Address: <wlan>
+    Netmask: 255.255.255.0
+
+
+### cat /tmp/dhcpd.status  (typing 3.2 s, total 3.5 s)
+eth0: no link
+wlan0: bound <wlan>/24 via <wlan>
+### cat /scheme/netcfg/route/list  (typing 4.4 s, total 4.7 s)
+timesync: trying again every 30 s
+default via <wlan> dev wlan0 src <wlan>
+224.0.0.0/4  dev wlan0 src <wlan>
+127.0.0.0/8  dev loopback src 127.0.0.1
+<wlan>/24  dev wlan0 src <wlan>
+### ping -c 10 <wlan>; echo RC $?  (typing 5.4 s, total 14.7 s)
+PING <wlan> (<wlan>) 40(68) bytes of data.
+From <wlan> icmp_seq=0 time=3.696ms
+From <wlan> icmp_seq=1 time=10.479ms
+From <wlan> icmp_seq=2 time=10.479ms
+From <wlan> icmp_seq=3 time=8.574ms
+From <wlan> icmp_seq=4 time=10.74ms
+From <wlan> icmp_seq=5 time=10.78ms
+From <wlan> icmp_seq=6 time=10.783ms
+From <wlan> icmp_seq=7 time=10.783ms
+From <wlan> icmp_seq=8 time=10.19ms
+From <wlan> icmp_seq=9 time=10.783ms
+--- <wlan> ping statistics ---
+10 packets transmitted, 10 packets received, 0.00% packet loss
+rtt min/avg/max = 3.696/9.729/10.783 ms
+RC 0
