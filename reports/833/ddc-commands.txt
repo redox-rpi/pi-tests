@@ -1,0 +1,20 @@
+### serial login done
+### ddc detect; echo RC $?  (typing 3.3 s, total 3.6 s)
+vc4d: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (1 errors)
+ddc: no DDC/CI: write: I/O error (os error 5) (no monitor, or no DDC/CI)
+RC 1
+### ddc caps; echo RC $?  (typing 3.0 s, total 3.3 s)
+vc4d: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (2 errors)
+ddc: write: I/O error (os error 5) (no monitor, or no DDC/CI)
+RC 1
+### ddc get brightness; echo RC $?  (typing 4.5 s, total 4.8 s)
+vc4d: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (3 errors)
+ddc: write: I/O error (os error 5) (no monitor, or no DDC/CI)
+RC 1
+### ddc get power; echo RC $?  (typing 3.8 s, total 4.1 s)
+vc4d: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (4 errors)
+ddc: write: I/O error (os error 5) (no monitor, or no DDC/CI)
+RC 1
+### ls /scheme/ddc; echo RC $?  (typing 3.9 s, total 4.2 s)
+ls: cannot access '/scheme/ddc': Operation not supported on transport endpoint
+RC 2
