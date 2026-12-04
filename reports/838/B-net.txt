@@ -1,0 +1,16 @@
+### ls -l /etc/net/config.toml  (0.4 s)
+-rw------- 1 root root 414 Dec  4 20:11 /etc/net/config.toml
+### cat /tmp/dhcpd.status  (0.3 s)
+### cat /scheme/netcfg/route/list  (0.3 s)
+default via <lan> dev eth0 src <lan>
+224.0.0.0/4  dev wlan0 src <wlan>
+224.0.0.0/4  dev eth0 src <lan>
+<wlan>/24  dev wlan0 src <wlan>
+<lan>/24  dev eth0 src <lan>
+### net-setup  (0.3 s)
+Setup (/etc/net/config.toml, read at boot):
+eth0   IPv4 DHCP
+wlan0  IPv4 DHCP, Wi-Fi on, network name set (10 bytes), passphrase set
+Now:
+eth0   link up, <lan>/24
+wlan0  link up, <wlan>/24

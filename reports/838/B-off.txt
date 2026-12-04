@@ -1,0 +1,12 @@
+### net-setup wifi off  (0.3 s)
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+wlan0  IPv4 DHCP, Wi-Fi off, network name set (10 bytes), passphrase set
+### net-setup  (0.3 s)
+Setup (/etc/net/config.toml, read at boot):
+eth0   IPv4 DHCP
+wlan0  IPv4 DHCP, Wi-Fi off, network name set (10 bytes), passphrase set
+Now:
+eth0   link up, <lan>/24
+wlan0  link up, <wlan>/24
+### ls -l /etc/net/config.toml  (0.4 s)
+-rw------- 1 root root 415 Dec  4 20:12 /etc/net/config.toml
