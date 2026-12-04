@@ -1,0 +1,14 @@
+start 13:30:31
+staged build_id = "v0.8.0-dev-76-ga9b5c014+xe424" 13:30:31
+login: found after 24 s 13:31:06
+banner redox-rpi v0.8.0-dev-76-ga9b5c014+xe424 (netboot, 2026-12-03T21:16:49Z) 13:31:26
+pitest rc=0: PASS ps-tty: 52 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 394 lines of this boot: no panic, out of memory or program crash  13:32:08
+c1 [gamepad-test --console &> /tmp/gp.txt &]:  13:32:18
+c3 [gamepad-test --send]:  13:36:27
+c5 [cat /tmp/gp.txt]:  13:36:33
+reboot: found after 24 s 13:37:08
+c2 [gamepad-test --console &> /tmp/gp.txt &]:  13:37:38
+c4 [gamepad-test --send]:  13:37:49
+c6 [cat /tmp/gp.txt]:  13:37:56
+serial: panic 0 UNHANDLED 0 RELIBC 0 13:37:56
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 13:38:35
