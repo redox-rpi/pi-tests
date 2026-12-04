@@ -1,0 +1,17 @@
+start 19:01:22
+staged build_id = "v0.8.0-dev-120-g90704216+x83a9" from p927a-90704216 19:01:23
+login: found after 20 s 19:01:54
+A pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 112 lines of this boot: no panic, out of memory or program crash  19:03:08
+A: sdiod lines 1: 'bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)' | EMMC 0 CMD5 0 networks 0 | dhcpd config error 0 | mode '-rw-------' | sdiod ps 0 | panic 0 UNHANDLED 0 19:03:10
+staged build_id = "v0.8.0-dev-120-g90704216+x83a9" from p927b-90704216 19:03:10
+power cycle 19:03:37
+login: found after 30 s 19:04:07
+B wait: found after 0 s 19:04:44
+B wifi-config rc=0: /etc/net/config.toml: network name 10 of 10 bytes, passphrase 20 of 20 bytes; values in the log: no 19:04:49
+B lease wait: found after 8 s 19:04:57
+B join: name-from-config 1 keys 1 linkup 1 joined 1 wlan0-reg 1 lease 1 | fail 0 19:05:02
+B mode '-rw-------' | wlan0 gateway found 19:05:04
+B ping gateway: 10 packets transmitted, 10 packets received, 0.00% packet loss RC 0  19:05:14
+B serial: panic 0 UNHANDLED 0 RELIBC 0 stuck 0 19:05:14
+leak check: no values in 6 files (2 values checked), rerun by hand after a path fix
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 19:05:54
