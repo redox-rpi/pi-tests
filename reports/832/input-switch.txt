@@ -1,0 +1,21 @@
+### ddc get input; echo RC $?  (typing 3.8 s, total 4.1 s)
+VCP 0x60 (input): 15, max 19
+RC 0
+### ddc set input 17; echo RC $?  (typing 4.2 s, total 4.5 s)
+VCP 0x60 set to 17
+RC 0
+### ddc get input; echo RC $?  (typing 3.8 s, total 4.1 s)
+VCP 0x60 (input): 17, max 19
+RC 0
+### ddc set input 19; echo RC $?  (typing 4.2 s, total 4.5 s)
+VCP 0x60 set to 19
+RC 0
+### ddc get input; echo RC $?  (typing 3.8 s, total 4.4 s)
+VCP 0x60 (input): 17, max 19
+RC 0
+### ddc set input 15; echo RC $?  (typing 4.2 s, total 4.5 s)
+VCP 0x60 set to 15
+RC 0
+### ddc get input; echo RC $?  (typing 3.8 s, total 4.1 s)
+VCP 0x60 (input): 15, max 19
+RC 0
