@@ -1,0 +1,32 @@
+### net-setup  (0.3 s)
+Setup (/etc/net/config.toml, read at boot):
+eth0   IPv4 DHCP
+wlan0  IPv4 DHCP, Wi-Fi off, no network name
+Now:
+wlan0  not present
+eth0   link up, <lan>/24
+### net-setup static eth1 192.0.2.2/24 router 192.0.2.1 dns 192.0.2.1  (0.3 s)
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+eth1   IPv4 static 192.0.2.2/24, router 192.0.2.1, DNS 192.0.2.1
+### net-setup dhcp eth1  (0.3 s)
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+eth1   IPv4 DHCP
+### net-setup off eth1  (0.3 s)
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+eth1   IPv4 off
+### net-setup static eth1 192.0.2.300/24; echo RC $?  (0.3 s)
+net-setup: "192.0.2.300": not an IPv4 address
+RC 2
+### net-setup  (0.3 s)
+Setup (/etc/net/config.toml, read at boot):
+eth0   IPv4 DHCP
+wlan0  IPv4 DHCP, Wi-Fi off, no network name
+eth1   IPv4 off
+Now:
+wlan0  not present
+eth1   not present
+eth0   link up, <lan>/24
+### ls -l /etc/net/config.toml /usr/bin/net-setup /usr/bin/wifi-set  (0.4 s)
+-rw------- 1 root root    416 Dec  4 20:10 /etc/net/config.toml
+-rwxrwxr-x 1 root root 264280 Dec  4 20:02 /usr/bin/net-setup
+-rwxrwxr-x 1 root root 198744 Dec  4 20:02 /usr/bin/wifi-set

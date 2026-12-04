@@ -1,0 +1,26 @@
+start 19:08:42
+staged build_id = "v0.8.0-dev-122-g49d6975e+x83a9" from p928a-49d6975e 19:08:43
+login: found after 20 s 19:09:14
+A pitest rc=0: PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 112 lines of this boot: no panic, out of memory or program crash  19:10:29
+A net-setup: setup-line 2 eth0-dhcp 0 wlan0-off 2 wlan0-absent 0 eth0-up 0 | written 3 refused 1 | tools 2 19:10:32
+A: sdiod lines 1: 'bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)' | EMMC 0 CMD5 0 networks 0 | dhcpd config error 0 | mode '-rw-------
+Setup
+net-setup:
+net-setup:
+net-setup:
+Setup
+-rw-------' | sdiod ps 0 | panic 0 UNHANDLED 0 19:10:32
+staged build_id = "v0.8.0-dev-122-g49d6975e+x83a9" from p928b-49d6975e 19:10:32
+login: found after 20 s 19:11:03
+B wait: found after 0 s 19:11:36
+B wifi-config rc=0: /etc/net/config.toml: network name 10 of 10 bytes, passphrase 20 of 20 bytes; values in the log: no 19:11:40
+B lease wait: found after 6 s 19:11:46
+B join: name-from-config 1 keys 1 linkup 1 joined 1 wlan0-reg 1 lease 1 | fail 0 19:11:51
+B net-setup: wifi-on-line '' | wlan0 up 0 19:11:54
+B mode '-rw-------
+Setup' | wlan0 gateway found 19:11:54
+B wifi off: written 1 shows-off 2 mode '-rw-------' 19:12:06
+B ping gateway: 10 packets transmitted, 10 packets received, 0.00% packet loss RC 0  19:12:06
+B serial: panic 0 UNHANDLED 0 RELIBC 0 stuck 0 19:12:06
+leak check: no values in 8 files (2 values checked) 19:12:06
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 19:12:47
