@@ -1,0 +1,47 @@
+### ddc detect; echo RC $?  (typing 3.3 s, total 3.6 s)
+DDC/CI: yes
+VCP 0x10 (brightness): 90, max 100
+MCCS version 2.2
+RC 0
+### ddc get brightness; echo RC $?  (typing 4.5 s, total 4.8 s)
+VCP 0x10 (brightness): 90, max 100
+RC 0
+### ddc set brightness 30; echo RC $?  (typing 5.0 s, total 5.3 s)
+VCP 0x10 set to 30
+RC 0
+### ddc get brightness; echo RC $?  (typing 4.5 s, total 4.8 s)
+VCP 0x10 (brightness): 30, max 100
+RC 0
+### ddc set brightness 90; echo RC $?  (typing 5.0 s, total 5.3 s)
+VCP 0x10 set to 90
+RC 0
+### ddc get brightness; echo RC $?  (typing 4.5 s, total 4.8 s)
+VCP 0x10 (brightness): 90, max 100
+RC 0
+### ddc get contrast; echo RC $?  (typing 4.2 s, total 4.5 s)
+VCP 0x12 (contrast): 80, max 100
+RC 0
+### ddc get input; echo RC $?  (typing 3.8 s, total 4.1 s)
+VCP 0x60 (input): 15, max 19
+RC 0
+### ddc get power; echo RC $?  (typing 3.8 s, total 4.1 s)
+VCP 0xd6 (power): 1 (on), max 5
+RC 0
+### ddc get volume; echo RC $?  (typing 3.9 s, total 4.2 s)
+VCP 0x62 (volume): 60, max 100
+RC 0
+### ddc caps; echo RC $?  (typing 3.0 s, total 5.4 s)
+(prot(monitor)type(LCD)model(HP 27 FHD)cmds(01 02 03 07 0C E3 F3)vcp(02 04 05 08 0B 0C 10 12 14(04 05 08 0B) 16 18 1A 2E(00 01 02 03) 52 60(0F 11 13) 62 6C 6E 70 86(02 05) 87(01 02 03 04 05 06 07) AC AE B2 B6 C0 C6 C8 C9 CA(01 02) CC(01 02 03 04 05 06 08 0A 0D 14) D6(01 02 03 04 05) DA(00 02) DC(02 03 04 05 06 07 08 09) DF E6(00 01) E7(00 01) E9(00 01) EA(00 01) EB(01 02 03 04 05) EE(01 02 03)) mswhql(1)asset_eep(40)mccs_ver(2.2))
+RC 0
+### ddc set power standby; echo RC $?  (typing 5.0 s, total 5.3 s)
+VCP 0xd6 set to 2
+RC 0
+### ddc get power; echo RC $?  (typing 3.8 s, total 4.1 s)
+VCP 0xd6 (power): 2 (standby), max 5
+RC 0
+### ddc set power on; echo RC $?  (typing 4.2 s, total 4.5 s)
+VCP 0xd6 set to 1
+RC 0
+### ddc get power; echo RC $?  (typing 3.8 s, total 4.1 s)
+VCP 0xd6 (power): 1 (on), max 5
+RC 0
