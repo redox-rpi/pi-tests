@@ -1,0 +1,10 @@
+netstack: network schemes in /scheme: network.usb_lan78xx
+netstack: opening network.usb_lan78xx
+netstack: network.usb_lan78xx: scheme root open
+netstack: network.usb_lan78xx: data file open
+netstack: network.usb_lan78xx: MAC read
+netstack: adapter network.usb_lan78xx as eth0
+bcm2835-sdiod: network schemes in /scheme here: network.usb_lan78xx, network.wlan0
+netstack: network schemes in /scheme: network.usb_lan78xx, network.wlan0
+netstack: opening network.wlan0
+netstack: network.wlan0: scheme root open

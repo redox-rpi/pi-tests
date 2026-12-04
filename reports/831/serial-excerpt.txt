@@ -1,0 +1,83 @@
+bcm2835-sdiod:   ch   6  -52 dBm
+bcm2835-sdiod:   ch  60  -55 dBm
+bcm2835-sdiod:   ch  60  -55 dBm
+bcm2835-sdiod:   ch  11  -69 dBm
+bcm2835-sdiod:   ch  11  -76 dBm
+bcm2835-sdiod:   ch  11  -76 dBm
+bcm2835-sdiod:   ch   6  -78 dBm
+bcm2835-sdiod:   ch   6  -78 dBm
+bcm2835-sdiod:   ch 124  -82 dBm
+bcm2835-sdiod: no /etc/net/wifi, not joining
+bcm2835-sdiod: OK
+dwc2d: link up on the LAN7800 at address 7, flow control on
+DHCP: eth0 got <lan>/24
+DHCP: default route via <lan> (eth0)
+timesync: clock set to 2026-12-04 14:02:00 UTC from pool.ntp.org
+logsink: sending the log to the syslog server <lan>:514 (LOG_SERVER) as rpi-netboot-08e0aa
+netstack-watch: alive at 60 s, idle for 0 s, 2924 events (663 network), 1162 frames in
+bcm2835-sdiod: /etc/net/wifi is there
+bcm2835-sdiod: joining <redacted>
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: event LINK (16), status 0, reason 0, flags 0x1
+bcm2835-sdiod: event JOIN (1), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event SET_SSID <redacted>
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <ssid>
+bcm2835-sdiod: OK
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+bcm2835-sdiod: network.wlan0 registered, MAC <mac>
+bcm2835-sdiod: network schemes in /scheme here: network.usb_lan78xx, network.wlan0
+netstack: network schemes in /scheme: network.usb_lan78xx, network.wlan0
+netstack: opening network.wlan0
+netstack: network.wlan0: scheme root open
+bcm2835-sdiod: main loop stuck 5 s in idle sleep
+bcm2835-sdiod: main loop stuck 10 s in idle sleep
+bcm2835-sdiod: main loop stuck 15 s in idle sleep
+bcm2835-sdiod: main loop stuck 20 s in idle sleep
+bcm2835-sdiod: main loop stuck 25 s in idle sleep
+[src/procmgr.rs:375 WARN] State Id(346) was placeholder!
+bcm2835-sdiod: main loop stuck 30 s in idle sleep
+bcm2835-sdiod: main loop stuck 35 s in idle sleep
+netstack-watch: alive at 120 s, idle for 0 s, 4177 events (1223 network), 1841 frames in
+bcm2835-sdiod: main loop stuck 40 s in idle sleep
+bcm2835-sdiod: main loop stuck 45 s in idle sleep
+bcm2835-sdiod: main loop stuck 50 s in idle sleep
+bcm2835-sdiod: main loop stuck 55 s in idle sleep
+bcm2835-sdiod: main loop stuck 60 s in idle sleep
+bcm2835-sdiod: main loop stuck 65 s in idle sleep
+bcm2835-sdiod: main loop stuck 70 s in idle sleep
+bcm2835-sdiod: main loop stuck 75 s in idle sleep
+bcm2835-sdiod: main loop stuck 80 s in idle sleep
+bcm2835-sdiod: main loop stuck 85 s in idle sleep
+bcm2835-sdiod: main loop stuck 90 s in idle sleep
+[src/procmgr.rs:375 WARN] State Id(337) was placeholder!
+bcm2835-sdiod: main loop stuck 95 s in idle sleep
+netstack-watch: alive at 180 s, idle for 0 s, 5127 events (1716 network), 2402 frames in
+bcm2835-sdiod: main loop stuck 100 s in idle sleep
+bcm2835-sdiod: main loop stuck 105 s in idle sleep
+bcm2835-sdiod: main loop stuck 110 s in idle sleep
+bcm2835-sdiod: main loop stuck 115 s in idle sleep
+bcm2835-sdiod: main loop stuck 120 s in idle sleep
+bcm2835-sdiod: main loop stuck 125 s in idle sleep
+bcm2835-sdiod: main loop stuck 130 s in idle sleep
+[src/procmgr.rs:375 WARN] State Id(358) was placeholder!
+bcm2835-sdiod: main loop stuck 135 s in idle sleep
+bcm2835-sdiod: main loop stuck 140 s in idle sleep
+bcm2835-sdiod: main loop stuck 145 s in idle sleep
+bcm2835-sdiod: main loop stuck 150 s in idle sleep
+bcm2835-sdiod: main loop stuck 155 s in idle sleep
+netstack-watch: alive at 240 s, idle for 0 s, 6071 events (2203 network), 2994 frames in
+bcm2835-sdiod: main loop stuck 160 s in idle sleep
+bcm2835-sdiod: main loop stuck 165 s in idle sleep
+bcm2835-sdiod: main loop stuck 170 s in idle sleep
+bcm2835-sdiod: main loop stuck 175 s in idle sleep
+[src/procmgr.rs:375 WARN] State Id(374) was placeholder!
+bcm2835-sdiod: main loop stuck 180 s in idle sleep
+bcm2835-sdiod: main loop stuck 185 s in idle sleep
+bcm2835-sdiod: main loop stuck 190 s in idle sleep
+bcm2835-sdiod: main loop stuck 195 s in idle sleep
+[src/procmgr.rs:375 WARN] State Id(378) was placeholder!
+bcm2835-sdiod: main loop stuck 200 s in idle sleep
