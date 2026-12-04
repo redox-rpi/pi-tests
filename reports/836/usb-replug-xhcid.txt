@@ -1,0 +1,280 @@
+2026-12-04T21-14-44.488+01:00 [@xhcid::xhci:1382 INFO] Loading subdriver "USB HUB" for port 1.2 iface 0 alternate 0 class 9.0 proto 1
+2026-12-04T21-14-44.568+01:00 [@usbhubd:252 INFO] power on port 1
+2026-12-04T21-14-44.598+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-04T21-14-44.628+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-04T21-14-44.658+01:00 [@usbhubd:252 INFO] power on port 4
+2026-12-04T21-14-45.687+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-04T21-14-45.709+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-04T21-14-45.744+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-04T21-14-45.771+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-04T21-14-45.798+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(POWER))
+2026-12-04T21-14-46.821+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T21-14-46.868+01:00 [@usbhubd:150 INFO] attach port 1.2.1 at xHCI speed 2
+2026-12-04T21-14-46.885+01:00 [@xhcid::xhci:859 INFO] port 1.2.1: speed 2 from its hub (root port speed 3)
+2026-12-04T21-14-46.914+01:00 [@xhcid::xhci:1497 INFO] port 1.2.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-04T21-14-46.935+01:00 [@xhcid::xhci:1164 INFO] port 1.2.1 parent_hub_slot_id 4 parent_port_num 1
+2026-12-04T21-14-47.063+01:00 [@xhcid::xhci:1382 INFO] Loading subdriver "USB HID" for port 1.2.1 iface 0 alternate 0 class 3.1 proto 1
+2026-12-04T21-14-47.092+01:00 [@xhcid::xhci:1382 INFO] Loading subdriver "USB HID" for port 1.2.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-04T21-14-47.122+01:00 [@usbhidd:229 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2.1, interface 0
+2026-12-04T21-14-47.125+01:00 [@usbhidd:229 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2.1, interface 1
+2026-12-04T21-14-47.144+01:00 [@usbhidd:241 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-04T21-14-47.183+01:00 [@usbhidd:264 WARN] using endpoint 0x81 Interrupt In
+2026-12-04T21-14-47.200+01:00 [@usbhidd:241 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-04T21-14-47.218+01:00 [@usbhidd:264 WARN] using endpoint 0x82 Interrupt In
+2026-12-04T21-14-47.235+01:00 [@xhcid::xhci::scheme:3139 ERROR] CONTROL_TRANSFER transfer Trb { data: 0000000000000000, status: 00000000, control: 00011020 } failed with event Trb { data: 0000000008AF1060, status: 06000000, control: 05018000 }
+2026-12-04T21-14-47.266+01:00 [@xhcid::xhci::scheme:1347 WARN] port 1.2.1: SET_INTERFACE 0 refused (I/O error); it has one alternate setting, going on
+2026-12-04T21-14-47.318+01:00 [@xhcid::xhci::scheme:3139 ERROR] CONTROL_TRANSFER transfer Trb { data: 0000000000000000, status: 00000000, control: 00011020 } failed with event Trb { data: 0000000008AF1080, status: 06000000, control: 05018000 }
+2026-12-04T21-14-47.350+01:00 [@xhcid::xhci::scheme:1347 WARN] port 1.2.1: SET_INTERFACE 1 refused (I/O error); it has one alternate setting, going on
+2026-12-04T21-14-47.439+01:00 [@usbhidd:137 WARN] unknown usage_page 0x7 usage 0x0
+netstack-watch: alive at 5341 s, idle for 0 s, 54862 events (1 network), 0 frames in
+2026-12-04T21-15-48.009+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T21-15-48.031+01:00 [@xhcid::xhci:1006 INFO] killing driver process 88 for port 1.1
+2026-12-04T21-15-48.050+01:00 [@xhcid::xhci:1009 INFO] killed driver process 88 for port 1.1
+2026-12-04T21-15-48.069+01:00 [@xhcid::xhci:1022 WARN] driver process 88 for port 1.1 still running
+2026-12-04T21-15-50.199+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-04T21-15-50.220+01:00 [@usbhubd:295 INFO] reset port 3
+2026-12-04T21-15-51.279+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T21-15-51.332+01:00 [@usbhubd:150 INFO] attach port 1.3 at xHCI speed 2
+2026-12-04T21-15-51.349+01:00 [@xhcid::xhci:859 INFO] port 1.3: speed 2 from its hub (root port speed 3)
+2026-12-04T21-15-51.369+01:00 [@xhcid::xhci:1497 INFO] port 1.3: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-04T21-15-51.390+01:00 [@xhcid::xhci:1164 INFO] port 1.3 parent_hub_slot_id 1 parent_port_num 3
+2026-12-04T21-15-51.499+01:00 [@xhcid::xhci:1382 INFO] Loading subdriver "USB HID" for port 1.3 iface 0 alternate 0 class 3.1 proto 2
+2026-12-04T21-15-51.534+01:00 [@usbhidd:229 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.3, interface 0
+2026-12-04T21-15-51.556+01:00 [@usbhidd:241 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-04T21-15-51.573+01:00 [@usbhidd:264 WARN] using endpoint 0x81 Interrupt In
+
+thread '<unnamed>' (11) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chashmap-2.2.2/src/lib.rs:270:9:
+`CHashMap` scan_mut failed! No entry found.
+[ERROR xhcid@src/header/stdlib/mod.rs:118] Abort
+kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=111100)
+FAR_EL1: 0x184bfc0
+ELR_EL1: 0000000000548E04
+SPSR_EL1: 0000000080000000
+ESR_EL1: 00000000F2000001
+SP_EL0: 000000000184B760
+X0:    00000000000023C8
+X1:    0000000000574A55
+X2:    0000000000574A56
+X3:    0000000000538C5C
+X4:    0000000000000000
+X5:    0000000000000003
+X6:    000000000184BEE0
+X7:    0000000000000000
+X8:    0000000000000001
+X9:    0000000000000000
+X10:   FFFFFFFFFFFFFFFF
+X11:   0000000000643000
+X12:   00000000005C4F29
+X13:   0000000000000018
+X14:   01DF4CE5E3391D0F
+X15:   00000000000000A0
+X16:   0000000000000000
+X17:   0000000000000000
+X18:   0000000000000000
+X19:   0000000000000001
+X20:   0000000000000000
+X21:   000000000063AE90
+X22:   000000000184B870
+X23:   0000000000642380
+X24:   0000000000000048
+X25:   0000000000000002
+X26:   0000000000000100
+X27:   00000000006424F8
+X28:   00000000006424D8
+X29:   000000000184B760
+X30:   0000000000407FE0
+  FP 000000000184b760: PC 0000000000407de8
+  FP 000000000184b770: PC 00000000004071dc
+  FP 000000000184b780: PC 0000000000462864
+  FP 000000000184b790: PC 0000000000407198
+  FP 000000000184b7d0: PC 0000000000523324
+  FP 000000000184b830: PC 000000000051ad98
+  FP 000000000184b880: PC 0000000000406cd4
+  FP 000000000184b8b0: PC 000000000045eed4
+  FP 000000000184b8c0: PC 000000000045fea8
+  FP 000000000184b930: PC 000000000042f450
+  FP 000000000184bcf0: PC 0000000000431aa0
+  FP 000000000184bda0: PC 0000000000453214
+  FP 000000000184bf00: PC 0000000000524d50
+  FP 000000000184bf40: PC 000000000053d190
+  <Invalid next frame pointer 0x0000000000000000; stack walk ended>
+  FP ffff80000a81fb80: PC ffffff0000062468
+    FFFFFF000005FA7C+29EC
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff80000a81fc30: PC ffffff000001d454
+    FFFFFF000001D1AC+02A8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff80000a81fe80: PC ffffff00000152bc
+    FFFFFF0000015258+0064
+    synchronous_exception_at_el0
+  FP ffff80000a81fee0: PC 00000000f2000001
+  000000000184b760: GUARD PAGE
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #3, PID 32, NAME /usr/lib/drivers/xhcid, CONTEXT 0xfffffe8000183830
+netstack-watch: alive at 5402 s, idle for 0 s, 55567 events (1 network), 0 frames in
+2026-12-04T21-16-40.552+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T21-16-40.574+01:00 [@xhcid::xhci:1006 INFO] killing driver process 113 for port 1.3
+2026-12-04T21-16-40.593+01:00 [@xhcid::xhci:1009 INFO] killed driver process 113 for port 1.3
+2026-12-04T21-16-40.612+01:00 [@xhcid::xhci:1022 WARN] driver process 113 for port 1.3 still running
+2026-12-04T21-16-41.692+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-04T21-16-41.713+01:00 [@usbhubd:295 INFO] reset port 3
+2026-12-04T21-16-42.778+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T21-16-42.830+01:00 [@usbhubd:150 INFO] attach port 1.3 at xHCI speed 2
+2026-12-04T21-16-42.850+01:00 [@xhcid::xhci:859 INFO] port 1.3: speed 2 from its hub (root port speed 3)
+2026-12-04T21-16-42.868+01:00 [@xhcid::xhci:1497 INFO] port 1.3: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-04T21-16-42.889+01:00 [@xhcid::xhci:1164 INFO] port 1.3 parent_hub_slot_id 1 parent_port_num 3
+2026-12-04T21-16-42.987+01:00 [@xhcid::xhci:1382 INFO] Loading subdriver "USB HID" for port 1.3 iface 0 alternate 0 class 3.1 proto 2
+2026-12-04T21-16-43.022+01:00 [@usbhidd:229 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.3, interface 0
+2026-12-04T21-16-43.050+01:00 [@usbhidd:241 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-04T21-16-43.067+01:00 [@usbhidd:264 WARN] using endpoint 0x81 Interrupt In
+
+thread '<unnamed>' (12) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chashmap-2.2.2/src/lib.rs:270:9:
+`CHashMap` scan_mut failed! No entry found.
+[ERROR xhcid@src/header/stdlib/mod.rs:118] Abort
+kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=111100)
+FAR_EL1: 0x3718b8
+ELR_EL1: 0000000000548E04
+SPSR_EL1: 0000000080000000
+ESR_EL1: 00000000F2000001
+SP_EL0: 0000000001A4F760
+X0:    00000000000023C8
+X1:    0000000000574A55
+X2:    0000000000574A56
+X3:    0000000000538C5C
+X4:    0000000000000000
+X5:    0000000000000003
+X6:    0000000001A4FEE0
+X7:    0000000000000000
+X8:    0000000000000001
+X9:    0000000000000000
+X10:   FFFFFFFFFFFFFFFF
+X11:   0000000000643000
+X12:   00000000005C4F29
+X13:   0000000000000018
+X14:   01DF4CE611F3DD87
+X15:   000000000000516A
+X16:   0000000000000000
+X17:   0000000000000000
+X18:   0000000000000000
+X19:   0000000000000001
+X20:   0000000000000000
+X21:   000000000063AE90
+X22:   0000000001A4F870
+X23:   0000000000642380
+X24:   0000000000000048
+X25:   0000000000000002
+X26:   0000000000000100
+X27:   00000000006424F8
+X28:   00000000006424D8
+X29:   0000000001A4F760
+X30:   0000000000407FE0
+  FP 0000000001a4f760: PC 0000000000407de8
+  FP 0000000001a4f770: PC 00000000004071dc
+  FP 0000000001a4f780: PC 0000000000462864
+  FP 0000000001a4f790: PC 0000000000407198
+  FP 0000000001a4f7d0: PC 0000000000523324
+  FP 0000000001a4f830: PC 000000000051ad98
+  FP 0000000001a4f880: PC 0000000000406cd4
+  FP 0000000001a4f8b0: PC 000000000045eed4
+  FP 0000000001a4f8c0: PC 000000000045fea8
+  FP 0000000001a4f930: PC 000000000042f450
+  FP 0000000001a4fcf0: PC 0000000000431aa0
+  FP 0000000001a4fda0: PC 0000000000453214
+  FP 0000000001a4ff00: PC 0000000000524d50
+  FP 0000000001a4ff40: PC 000000000053d190
+  <Invalid next frame pointer 0x0000000000000000; stack walk ended>
+  FP ffff80000a82fb80: PC ffffff0000062468
+    FFFFFF000005FA7C+29EC
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff80000a82fc30: PC ffffff000001d454
+    FFFFFF000001D1AC+02A8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff80000a82fe80: PC ffffff00000152bc
+    FFFFFF0000015258+0064
+    synchronous_exception_at_el0
+  FP ffff80000a82fee0: PC 00000000f2000001
+  0000000001a4f760: GUARD PAGE
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #3, PID 32, NAME /usr/lib/drivers/xhcid, CONTEXT 0xfffffe800016a9b0
+2026-12-04T21-17-31.649+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T21-17-31.672+01:00 [@xhcid::xhci:1006 INFO] killing driver process 114 for port 1.3
+2026-12-04T21-17-31.691+01:00 [@xhcid::xhci:1009 INFO] killed driver process 114 for port 1.3
+2026-12-04T21-17-31.710+01:00 [@xhcid::xhci:1022 WARN] driver process 114 for port 1.3 still running
+2026-12-04T21-17-32.839+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-04T21-17-32.861+01:00 [@usbhubd:295 INFO] reset port 3
+2026-12-04T21-17-33.956+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-04T21-17-34.009+01:00 [@usbhubd:150 INFO] attach port 1.3 at xHCI speed 2
+2026-12-04T21-17-34.026+01:00 [@xhcid::xhci:859 INFO] port 1.3: speed 2 from its hub (root port speed 3)
+2026-12-04T21-17-34.059+01:00 [@xhcid::xhci:1497 INFO] port 1.3: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-04T21-17-34.080+01:00 [@xhcid::xhci:1164 INFO] port 1.3 parent_hub_slot_id 1 parent_port_num 3
+2026-12-04T21-17-34.215+01:00 [@xhcid::xhci:1382 INFO] Loading subdriver "USB HID" for port 1.3 iface 0 alternate 0 class 3.1 proto 2
+2026-12-04T21-17-34.246+01:00 [@usbhidd:229 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.3, interface 0
+2026-12-04T21-17-34.268+01:00 [@usbhidd:241 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-04T21-17-34.286+01:00 [@usbhidd:264 WARN] using endpoint 0x81 Interrupt In
+
+thread '<unnamed>' (13) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chashmap-2.2.2/src/lib.rs:270:9:
+`CHashMap` scan_mut failed! No entry found.
+[ERROR xhcid@src/header/stdlib/mod.rs:118] Abort
+kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=111100)
+FAR_EL1: 0x371928
+ELR_EL1: 0000000000548E04
+SPSR_EL1: 0000000080000000
+ESR_EL1: 00000000F2000001
+SP_EL0: 0000000001C53760
+X0:    00000000000023C8
+X1:    0000000000574A55
+X2:    0000000000574A56
+X3:    0000000000538C5C
+X4:    0000000000000000
+X5:    0000000000000003
+X6:    0000000001C53EE0
+X7:    0000000000000000
+X8:    0000000000000001
+X9:    0000000000000000
+X10:   FFFFFFFFFFFFFFFF
+X11:   0000000000643000
+X12:   00000000005C4F29
+X13:   0000000000000018
+X14:   01DF4CE61580D9A1
+X15:   00000000000052FF
+X16:   0000000000000000
+X17:   0000000000000000
+X18:   0000000000000000
+X19:   0000000000000001
+X20:   0000000000000000
+X21:   000000000063AE90
+X22:   0000000001C53870
+X23:   0000000000642380
+X24:   0000000000000048
+X25:   0000000000000002
+X26:   0000000000000100
+X27:   00000000006424F8
+X28:   00000000006424D8
+X29:   0000000001C53760
+X30:   0000000000407FE0
+  FP 0000000001c53760: PC 0000000000407de8
+  FP 0000000001c53770: PC 00000000004071dc
+  FP 0000000001c53780: PC 0000000000462864
+  FP 0000000001c53790: PC 0000000000407198
+  FP 0000000001c537d0: PC 0000000000523324
+  FP 0000000001c53830: PC 000000000051ad98
+  FP 0000000001c53880: PC 0000000000406cd4
+  FP 0000000001c538b0: PC 000000000045eed4
+  FP 0000000001c538c0: PC 000000000045fea8
+  FP 0000000001c53930: PC 000000000042f450
+  FP 0000000001c53cf0: PC 0000000000431aa0
+  FP 0000000001c53da0: PC 0000000000453214
+  FP 0000000001c53f00: PC 0000000000524d50
+  FP 0000000001c53f40: PC 000000000053d190
+  <Invalid next frame pointer 0x0000000000000000; stack walk ended>
+  FP ffff80000a82fb80: PC ffffff0000062468
+    FFFFFF000005FA7C+29EC
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff80000a82fc30: PC ffffff000001d454
+    FFFFFF000001D1AC+02A8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff80000a82fe80: PC ffffff00000152bc
+    FFFFFF0000015258+0064
+    synchronous_exception_at_el0
+  FP ffff80000a82fee0: PC 00000000f2000001
+  0000000001c53760: GUARD PAGE
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #2, PID 32, NAME /usr/lib/drivers/xhcid, CONTEXT 0xfffffe80001833a0
+netstack-watch: alive at 5462 s, idle for 0 s, 56137 events (1 network), 0 frames in
