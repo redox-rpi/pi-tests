@@ -1,0 +1,23 @@
+### lsusb -t  (0.3 s)
+root port: address 1, 0424:2514 Microchip USB2514 hub, high speed
+port 1: address 2, 0424:2514 Microchip USB2514 hub, high speed
+port 1: address 3, 0424:7800 Microchip LAN7800 Gigabit Ethernet (Pi 3B+), high speed
+### hwinfo  (0.3 s)
+build        v0.8.0-dev-149-g1e5a0ec2+x9cc2
+experiments  netstack-watch oom-test
+model        Raspberry Pi 3 Model B+
+revision     0x00a020d3
+serial       <serial>
+memory       1 GiB
+ARM memory   998 MiB
+GPU memory   16 MiB
+firmware     0x6aa809d0
+CPUs         4
+ARM clock    1400 MHz (max 1400 MHz)
+governor     ondemand, load 0 %
+clocks       emmc 200 MHz, uart 48 MHz, core 250 MHz, v3d 250 MHz, h264 250 MHz, isp 250 MHz, sdram 400 MHz
+temperature  52.6 °C
+throttling   0x00000000 (none now)
+USB          3 devices (lsusb for the list)
+### ls /scheme/usb-serial; echo RC $?  (0.4 s)
+RC 0
