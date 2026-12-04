@@ -1,0 +1,24 @@
+start 13:07:17
+staged build_id = "v0.8.0-dev-77-gdebad8ff+x1e14" 13:07:17
+login: found after 24 s 13:07:52
+pitest rc=0: PASS ps-tty: 52 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed PASS serial: 434 lines of this boot: no panic, out of memory or program crash  13:09:00
+part A: chip 1 fw 3 f2 1 clm 1 radio 1 networks '13 networks' nojoin 1 waiting 1 sdiod-ps 1 13:09:01
+wifi-config rc=0: /etc/net/wifi: ssid 10 bytes, psk 20 bytes; 79 of 79 bytes written 13:09:04
+serial wait: found after 6 s 13:09:10
+file seen 1 linkvariant: link up (<bssid>) superframe 0 13:09:13
+join: joining 1 linkup 1 keys 1 joined 1 ok 1 wlan0-reg 1 | fwerr 0 hsfail 0 nolink 0 13:09:13
+poll 1 (+20 s): wlan0 in ifaces 0 13:09:35
+poll 2 (+40 s): wlan0 in ifaces 0 13:09:56
+poll 3 (+60 s): wlan0 in ifaces 0 13:10:18
+poll 4 (+80 s): wlan0 in ifaces 0 13:10:39
+poll 5 (+100 s): wlan0 in ifaces 0 13:11:01
+poll 6 (+120 s): wlan0 in ifaces 0 13:11:22
+poll 7 (+140 s): wlan0 in ifaces 0 13:11:43
+poll 8 (+160 s): wlan0 in ifaces 0 13:12:05
+poll 9 (+180 s): wlan0 in ifaces 0 13:12:26
+serial DHCP wlan0: 0 13:12:27
+net: wlan0 iface 0 | wlan0 address MISSING | dhcpd wlan0 0 | default via eth0 1 default via wlan0 0 13:12:30
+devsh on eth0 after: 1 13:12:31
+serial: panic 0 UNHANDLED 0 RELIBC 0 13:12:31
+leak check: no values in 6 files (2 values checked) 13:12:31
+stable back build_id = "v0.8.0-dev-41-g04d924f2+x3e25" 13:13:18
