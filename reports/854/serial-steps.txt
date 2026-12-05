@@ -1,0 +1,52 @@
+## step 1
+### typed 'net-setup wifi', waited for '(?i)name[^\\n]*: *$': ok
+### typed 'redox-rpi-test-net', waited for '(?i)pass[^\\n]*: *$': ok
+### typed 'testpass1', waited for '# *$': ok
+net-setup: no network set
+net-setup: network name: redox-rpi-test-net
+net-setup: passphrase (not shown, empty for an open network): 
+net-setup: network "redox-rpi-test-net", passphrase 9 bytes
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+  wlan0  IPv4 DHCP, Wi-Fi on, network "redox-rpi-test-net", passphrase set
+## step 2
+### net-setup  (typing 1.4 s, total 1.7 s)
+Setup (/etc/net/config.toml, read at boot):
+  eth0   IPv4 DHCP
+  wlan0  IPv4 DHCP, Wi-Fi on, network "redox-rpi-test-net", passphrase set
+Now:
+  wlan0  not present
+  eth0   link up, <addr>/24
+## step 3
+### typed 'net-setup wifi', waited for '(?i)name[^\\n]*: *$': ok
+### typed '', waited for '(?i)pass[^\\n]*: *$': ok
+### typed 'testpass1', waited for '# *$': ok
+net-setup: network now "redox-rpi-test-net"
+net-setup: network name (Enter keeps it): 
+net-setup: passphrase (not shown, empty for an open network): 
+net-setup: network "redox-rpi-test-net", passphrase 9 bytes
+net-setup: /etc/net/config.toml unchanged
+### net-setup  (typing 1.4 s, total 1.7 s)
+Setup (/etc/net/config.toml, read at boot):
+  eth0   IPv4 DHCP
+  wlan0  IPv4 DHCP, Wi-Fi on, network "redox-rpi-test-net", passphrase set
+Now:
+  wlan0  not present
+  eth0   link up, <addr>/24
+## step 4
+### typed 'wifi-set', waited for '(?i)name[^\\n]*: *$': ok
+### typed 'redox-rpi-test-net', waited for '(?i)pass[^\\n]*: *$': ok
+### typed 'testpass1', waited for '# *$': ok
+wifi-set: network name (not shown): 
+wifi-set: passphrase (not shown, empty for an open network): 
+wifi-set: /etc/net/config.toml written: network name 18 bytes, passphrase 9 bytes
+## step 5
+### net-setup wifi off  (typing 2.7 s, total 3.0 s)
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+  wlan0  IPv4 DHCP, Wi-Fi off, network "redox-rpi-test-net", passphrase set
+### net-setup  (typing 1.4 s, total 1.7 s)
+Setup (/etc/net/config.toml, read at boot):
+  eth0   IPv4 DHCP
+  wlan0  IPv4 DHCP, Wi-Fi off, network "redox-rpi-test-net", passphrase set
+Now:
+  wlan0  not present
+  eth0   link up, <addr>/24
