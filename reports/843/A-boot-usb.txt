@@ -1,0 +1,35 @@
+1970-01-01T01-00-28.329+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-28.374+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-05T11-58-11.001+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-05T11-58-11.040+01:00 [@usbhubd:252 INFO] power on port 4
+redox-rpi v0.8.0-dev-116-g06eb66ab+x5d1b (netboot, 2026-12-05T10:58:11Z)
+⏎                                                                                redox login: redox login: 2026-12-05T11-58-12.085+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(POWER))
+2026-12-05T11-58-12.113+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-05T11-58-12.133+01:00 [@usbhubd:295 INFO] reset port 2
+2026-12-05T11-58-12.168+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-05T11-58-12.195+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-05T11-58-13.246+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-05T11-58-13.299+01:00 [@usbhubd:150 INFO] attach port 1.2 at xHCI speed 1
+2026-12-05T11-58-13.578+01:00 [@usbhidd:235 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2, interface 1
+2026-12-05T11-58-13.604+01:00 [@usbhidd:235 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2, interface 2
+2026-12-05T11-58-13.615+01:00 [@usbhidd:247 INFO] USB HID driver: "USB Receiver" serial ""
+2026-12-05T11-58-13.654+01:00 [@usbhidd:270 WARN] using endpoint 0x82 Interrupt In
+2026-12-05T11-58-13.639+01:00 [@usbhidd:235 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2, interface 0
+2026-12-05T11-58-13.657+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-05T11-58-13.654+01:00 [@usbhidd:247 INFO] USB HID driver: "USB Receiver" serial ""
+2026-12-05T11-58-13.724+01:00 [@usbhidd:270 WARN] using endpoint 0x83 Interrupt In
+2026-12-05T11-58-13.747+01:00 [@usbhidd:247 INFO] USB HID driver: "USB Receiver" serial ""
+2026-12-05T11-58-13.765+01:00 [@usbhidd:270 WARN] using endpoint 0x81 Interrupt In
+2026-12-05T11-58-14.767+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-05T11-58-14.821+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-05T11-58-15.048+01:00 [@usbhidd:235 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-05T11-58-15.078+01:00 [@usbhidd:235 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-05T11-58-15.090+01:00 [@usbhidd:247 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-05T11-58-15.111+01:00 [@usbhidd:247 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-05T11-58-15.130+01:00 [@usbhidd:270 WARN] using endpoint 0x81 Interrupt In
+2026-12-05T11-58-15.148+01:00 [@usbhidd:270 WARN] using endpoint 0x82 Interrupt In
+2026-12-05T11-58-15.201+01:00 [@xhcid::xhci::scheme:3139 ERROR] CONTROL_TRANSFER transfer Trb { data: 0000000000000000, status: 00000000, control: 00011020 } failed with event Trb { data: 000000002A3BE060, status: 06000000, control: 03018001 }
+2026-12-05T11-58-15.232+01:00 [@xhcid::xhci::scheme:1347 WARN] port 1.4: SET_INTERFACE 0 refused (I/O error); it has one alternate setting, going on
+2026-12-05T11-58-15.278+01:00 [@xhcid::xhci::scheme:3139 ERROR] CONTROL_TRANSFER transfer Trb { data: 0000000000000000, status: 00000000, control: 00011020 } failed with event Trb { data: 000000002A3BE080, status: 06000000, control: 03018001 }
+2026-12-05T11-58-15.309+01:00 [@xhcid::xhci::scheme:1347 WARN] port 1.4: SET_INTERFACE 1 refused (I/O error); it has one alternate setting, going on
+2026-12-05T11-58-15.419+01:00 [@usbhidd:143 WARN] unknown usage_page 0x7 usage 0x0
