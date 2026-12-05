@@ -69,6 +69,21 @@ cp -p /srv/tftp/stable/* /srv/tftp/redox/
 
 then reset the Pi. Older stable images stay in `/srv/tftp/backup-<build ID>/`.
 
+### Fallback image of each board
+
+Between rows every lab board boots its fallback image. **Rule (PM,
+2026-12-05):** the fallback is the newest build of main that passed on that
+board (the stable promotion); only where no such build exists, the latest
+published release for that board. Never an untested nightly, so a broken
+build cannot strand a board. Every row restores its board's fallback when it
+is done.
+
+| Board | Fallback | Restore |
+|---|---|---|
+| Pi 3B+ | the stable image above (nightly promotion) | `cp -p /srv/tftp/stable/* /srv/tftp/redox/`, reset |
+| Pi 400 | main `06eb66ab`, `v0.8.0-dev-116-g06eb66ab+x5d1b` (Test 843 part A), until the nightly Pi 400 promotion (#939) takes over | copy `harddrive.img.gz` and `manifest.toml` into `/srv/tftp/pi400/` (the `*.325` files stay), reboot over serial |
+| Zero 2 W (lab) | its SD card; it gets the next release card in a person test (card writes need the maintainer's OK) | – |
+
 ### Nightly update
 
 **The Pi may reboot at night.** Every night at 03:30 UTC the build host runs
