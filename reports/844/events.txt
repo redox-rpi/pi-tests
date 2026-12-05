@@ -1,0 +1,45 @@
+start 11:29:47
+efi 5081dd454dd29ab9 11:29:47
+staged build_id = "v0.8.0-dev-118-g30cd4218+xec29" image = "netboot" 11:29:47
+A up 11:30:36
+A1 banner: redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (netboot, 2026-12-05T11:17:37Z) | sound 1 | hdmiaudiod bcm2835-hdmiaudiod: HDMI vc4 at 0x3f902000, hotplug no, HDMI mode, pixel clock 148.500 MHz (pllh), sample clock from 163 | nocore 1 | sdiod lines 1: 'bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)' | sdiod ps 0 11:30:58
+A2 pitest rc=0: PASS manifest: build ID and libc.so hash match manifest.toml PASS ps: 58 processes (piped) PASS ps-tty: 58 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 100 failed PASS serial: 122 lines of this boot: no panic, out of memory or program crash  11:31:14
+A3 date: Sat Dec  5 12:31:15 CET 2026 Sat Dec  5 11:31:16 UTC 2026  | host UTC 11:31:16 11:31:16
+A4 1 ok 50 s; nocore=1 11:32:15
+A4 2 ok 55 s; nocore=1 11:33:14
+A4 3 ok 50 s; nocore=1 11:34:07
+A4 4 ok 50 s; nocore=1 11:35:01
+A4 5 ok 50 s; nocore=1 11:35:54
+A4 5/5 on the first reset, 0 needed more 11:35:54
+A5 wifi-config rc=0: /etc/net/config.toml: network name 10 of 10 bytes, passphrase 20 of 20 bytes; values in the log: no 11:36:18
+A5 lease wait: timeout waiting for: DHCP: wlan0 got|sdiod: FAILED|no link within|handshake failed 11:38:19
+A5 join: keys 0 joined <network>
+A5 gateway MISSING ping:  11:38:25
+A6 net-setup: setup-line 1 eth0-dhcp 0 eth0-up 0 wlan0-up 0 wlan0-line '' 11:38:27
+A serial: panic=0 relibc=0 exc=0 stuck=0 11:38:27
+power cycle 11:38:39
+B1 up 11:39:30
+B1 banner: redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (netboot, 2026-12-05T11:17:37Z) | startup-sound: played (hdmi) 11:39:50
+B1 t683 rc=0: RESULT chime fresh: 2.0 s RESULT chime after desktop: 2.0 s  11:40:36
+### stats 1 fresh  (0.4 s) ### stats 2 after fresh chime  (0.3 s) ### stats 3 sopwith 30 s  (0.4 s) ### stats 4 after desktop  (0.3 s) ### stats 5 after second chime  (0.3 s) 
+B1 console: panic=0 relibc=0 exc=0 stuck=0 11:40:39
+power cycle 11:40:52
+B2 up 11:41:43
+B2 banner: redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (netboot, 2026-12-05T11:17:37Z) | startup-sound: played (hdmi) 11:42:03
+B2 t683 rc=0: RESULT chime fresh: 2.0 s RESULT chime after desktop: 2.0 s  11:42:50
+### stats 1 fresh  (0.4 s) ### stats 2 after fresh chime  (0.3 s) ### stats 3 sopwith 30 s  (0.4 s) ### stats 4 after desktop  (0.3 s) ### stats 5 after second chime  (0.3 s) 
+B2 console: panic=0 relibc=0 exc=0 stuck=0 11:42:53
+power cycle 11:43:05
+B3 up 11:43:46
+B3 banner: redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (netboot, 2026-12-05T11:17:37Z) | startup-sound: played (hdmi) 11:44:06
+B3 t683 rc=0: RESULT chime fresh: 2.0 s RESULT chime after desktop: 2.0 s  11:44:52
+### stats 1 fresh  (0.4 s) ### stats 2 after fresh chime  (0.3 s) ### stats 3 sopwith 30 s  (0.4 s) ### stats 4 after desktop  (0.3 s) ### stats 5 after second chime  (0.3 s) 
+B3 console: panic=0 relibc=0 exc=0 stuck=0 11:44:55
+staged build_id = "v0.8.0-dev-118-g30cd4218+xec29" image = "release-netboot" 11:44:55
+C1 banner: redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (release-netboot, 2026-12-05T11:15:07Z) | sdiod: 'bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)' (1 lines) 11:46:01
+C2 nc 2323 rc=1 nc: connect to <pi> port 2323 (tcp) failed: Connection refused  11:46:01
+C2 open TCP ports: [] 11:46:08
+C3: login ok=1 ps-devshd=0 11:46:16
+C serial: panic=0 relibc=0 exc=0 stuck=0 11:46:16
+leak check: no values in 6 files (2 values checked) 11:46:16
+stable up build_id = "v0.8.0-dev-110-gdd8c8d32+x6d71" 11:46:55

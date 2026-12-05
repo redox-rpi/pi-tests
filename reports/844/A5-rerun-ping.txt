@@ -1,0 +1,16 @@
+### ping -c 10 <lan>; echo RC $?  (9.4 s)
+PING <lan> (<lan>) 40(68) bytes of data.
+From <lan> icmp_seq=0 time=18.062ms
+From <lan> icmp_seq=1 time=10.363ms
+From <lan> icmp_seq=2 time=20.658ms
+From <lan> icmp_seq=3 time=10.697ms
+From <lan> icmp_seq=4 time=10.727ms
+From <lan> icmp_seq=5 time=11.249ms
+From <lan> icmp_seq=6 time=10.71ms
+From <lan> icmp_seq=7 time=5.894ms
+From <lan> icmp_seq=8 time=10.748ms
+From <lan> icmp_seq=9 time=100.891ms
+--- <lan> ping statistics ---
+10 packets transmitted, 10 packets received, 0.00% packet loss
+rtt min/avg/max = 5.894/21.000/100.891 ms
+RC 0
