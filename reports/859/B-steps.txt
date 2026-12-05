@@ -1,0 +1,10 @@
+--- B driver
+bcm2835-sdiod: wifi.wlan0 registered
+bcm2835-sdiod: no ssid in /etc/net/config.toml and no /etc/net/wifi, not joining a network; waiting for the settings
+--- B6
+cat /scheme/wifi.wlan0/status
+state=waiting
+link=down
+--- B7
+net-setup wifi scan | wc -l
+8
