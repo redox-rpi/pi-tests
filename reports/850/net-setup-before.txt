@@ -1,0 +1,6 @@
+Setup (/etc/net/config.toml, read at boot):
+  eth0   IPv4 DHCP
+  wlan0  IPv4 off, Wi-Fi on, network name set, passphrase set
+Now:
+  eth0   link down, no address
+  wlan0  link up, no address

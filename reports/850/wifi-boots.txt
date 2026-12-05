@@ -1,0 +1,43 @@
+# Wi-Fi lines of the rc1 boots on the lab Zero 2 W, Test 850 (names, addresses removed)
+## boot 1
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+bcm2835-sdiod: joining <name>
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <name>
+bcm2835-sdiod: OK
+
+## boot 2
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+bcm2835-sdiod: joining <name>
+bcm2835-sdiod: event AUTH (3), status 2, reason 0, flags 0x0
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <name>
+bcm2835-sdiod: OK
+dhcpd: wlan0: no DHCP answer within 60 s, asking again every 30 s
+bcm2835-sdiod: link down (<bssid>), reason 1
+
+## boot 3
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+bcm2835-sdiod: joining <name>
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <name>
+bcm2835-sdiod: OK
+DHCP: wlan0 got <addr>/24
+DHCP: default route via <addr> (wlan0)
+timesync: clock set to 2026-12-05 17:18:12 UTC, offset +1602.506 s (pool.ntp.org (<addr>) +1602.506 s, pool.ntp.org (<addr>) +1602.502 s, pool.ntp.org (<addr>) +1602.509 s)
+
+## boot 4
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+bcm2835-sdiod: joining <name>
+bcm2835-sdiod: event AUTH (3), status 2, reason 0, flags 0x0
+bcm2835-sdiod: join <name>
+bcm2835-sdiod: FAILED
