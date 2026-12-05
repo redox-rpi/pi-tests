@@ -1,0 +1,26 @@
+## boot 1
+DHCP client bound to address <addr> (3 ms)
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC <mac> from the devicetree
+bcmgenetd: link up, Mbit1000
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+redox-rpi v0.8.0-dev-134-g35e8b28a+x5d1b (netboot, 2026-12-05T14:43:44Z)
+## ifconfig
+<addr>/24
+eth0:
+    MAC Address: <board MAC, Raspberry Pi vendor prefix, not 00:00>
+    IP Address: <addr>
+    Netmask: <addr>
+
+
+## ping
+20 packets transmitted, 20 packets received, 0.00% packet loss
+rtt min/avg/max = 0.660/0.982/1.447 ms
+## irq 27 and 189 before/after
+27: 3900
+189: 751
+27: 5864
+189: 1276
+## uptime 2 min after login
+2m 30s

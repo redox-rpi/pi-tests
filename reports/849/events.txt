@@ -1,0 +1,35 @@
+start 16:57:26
+harddrive.img.gz: OK
+manifest.toml: OK
+staged ~/zrtl-q/keep/p382-pi400-35e8b28a (build_id = "v0.8.0-dev-134-g35e8b28a+x5d1b") 16:57:26
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-134-g35e8b28a+x5d1b (netboot, 2026-12-05T14:43:44Z) 16:58:04
+b1 1 bcmgenetd: bcmgenetd: GENET at 0xfd580000, revision 0x06000000|bcmgenetd: MAC <mac> from the devicetree|bcmgenetd: link up, Mbit1000| 16:58:24
+b1 1 polling only: 0, link up 1000: 1 16:58:24
+b1 DHCP: DHCP: eth0 got <addr>/24|DHCP: default route via <addr> (eth0)| 16:58:24
+serial b1-1-addr done 16:58:35
+b1 address: found 16:58:35
+b1 ping: 20 packets transmitted, 20 packets received, 0.00% packet loss rtt min/avg/max = 0.660/0.982/1.447 ms  16:59:00
+serial b1-3-uptime done 17:00:11
+b1 echo 2 min after login: 0 up-lines 17:00:11
+pitest rc=1 17:00:38
+PASS version: v0.8.0-dev-134-g35e8b28a+x5d1b
+PASS manifest: build ID and libc.so hash match manifest.toml
+PASS ps: 64 processes (piped)
+PASS ps-tty: 64 lines straight to the terminal, rc=0
+FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to file '/scheme/data/pi-test.txt': No such device (os error 19)
+PASS starts: 0 of 300 failed
+PASS serial: 236 lines of this boot: no panic, out of memory or program crash
+b1 panic: 0, exception: 0, no timer event: 0 17:00:38
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-134-g35e8b28a+x5d1b (netboot, 2026-12-05T14:43:44Z) 17:01:16
+b2 1 bcmgenetd: bcmgenetd: GENET at 0xfd580000, revision 0x06000000|bcmgenetd: MAC <mac> from the devicetree|bcmgenetd: link up, Mbit1000| 17:01:36
+b2 1 polling only: 0, link up 1000: 1 17:01:36
+b2 DHCP: DHCP: eth0 got <addr>/24|DHCP: default route via <addr> (eth0)| 17:01:36
+serial b2-1-addr done 17:01:47
+b2 address: found 17:01:47
+b2 ping: 20 packets transmitted, 20 packets received, 0.00% packet loss rtt min/avg/max = 0.641/0.944/1.064 ms  17:02:12
+serial b2-3-uptime done 17:03:23
+b2 echo 2 min after login: 0 up-lines 17:03:23
+b2 panic: 0, exception: 0, no timer event: 0 17:03:23
+staged ~/redox-rpi-pitest-p400/keep/m904-pi400 (build_id = "v0.8.0-dev-116-g06eb66ab+x5d1b") 17:03:23
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-116-g06eb66ab+x5d1b (netboot, 2026-12-05T10:58:11Z) 17:04:08
+fallback: login 17:04:08
