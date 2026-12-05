@@ -1,0 +1,22 @@
+start 20:27:56
+P-harddrive.img.gz: OK
+P-manifest.toml: OK
+cmdline.txt: none 20:27:56
+staged /home/zehrer/pitest-tools/t856/stage (build_id = "v0.9.0-dev-15-g4bd5fa72+x5d1b") 20:27:56
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-15-g4bd5fa72+x5d1b (netboot, 2026-12-05T20:23:37Z) 20:28:43
+country lines: 2026-12-05T21-28-38.735+01:00 [@usbhidd:349 INFO] interface 2: HID country code 0|2026-12-05T21-28-38.732+01:00 [@usbhidd:349 INFO] interface 1: HID country code 0|2026-12-05T21-28-38.781+01:00 [@usbhidd:349 INFO] interface 0: HID country code 0|2026-12-05T21-28-40.213+01:00 [@usbhidd:349 INFO] interface 1: HID country code 0|2026-12-05T21-28-40.215+01:00 [@usbhidd:349 INFO] interface 0: HID count 20:29:03
+serial keymap done 20:29:11
+inputd: us|us|de| 20:29:11
+serial addr done 20:29:12
+pitest rc=1 20:29:39
+PASS version: v0.9.0-dev-15-g4bd5fa72+x5d1b
+PASS manifest: build ID and libc.so hash match P-manifest.toml
+PASS ps: 64 processes (piped)
+PASS ps-tty: 64 lines straight to the terminal, rc=0
+FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to file '/scheme/data/pi-test.txt': No such device (os error 19)
+PASS starts: 0 of 300 failed
+PASS serial: 231 lines of this boot: no panic, out of memory or program crash
+panic: 0, exception: 0 20:29:39
+staged /home/zehrer/redox-rpi-pitest-p400/keep/m904-pi400 (build_id = "v0.8.0-dev-116-g06eb66ab+x5d1b") 20:29:39
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-116-g06eb66ab+x5d1b (netboot, 2026-12-05T10:58:11Z) 20:30:15
+fallback: login 20:30:15
