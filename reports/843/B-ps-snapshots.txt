@@ -1,0 +1,67 @@
+### ps1
+### (typing 5.6 s)
+2026-12-05T12-27-33.228+01:00 2 from 3)
+2026-12-05T12-27-33.258+01:00 ID 2 true
+2026-12-05T12-27-33.279+01:00 1 parent_port_num 3
+2026-12-05T12-27-33.407+01:00 spawned with 0
+2026-12-05T12-27-33.429+01:00 "USB Optical ""
+2026-12-05T12-27-33.447+01:00 Interrupt In In
+2026-12-05T12-27-33.532+01:00 usage 0x1:0x82 1
+2026-12-05T12-27-33.583+01:00 usage 0x1:0x82 0
+46 00:00:01.12 00:00:01.24 /usr/lib/drivers/usbhidd
+50 00:00:00.00 00:00:00.08 /usr/lib/drivers/usbhidd
+51 00:00:00.03 00:00:00.09 /usr/lib/drivers/usbhidd
+61 00:00:00.19 00:00:00.16 /usr/bin/orbital
+79 00:00:00.07 00:00:00.14 /usr/lib/drivers/usbhidd
+80 00:00:00.07 00:00:00.42 /usr/lib/drivers/usbhidd
+81 00:00:00.08 00:00:00.14 /usr/lib/drivers/usbhidd
+84 00:00:00.00 00:00:00.06 /usr/lib/drivers/usbhidd
+root:~# |root:~# ps CONNECTION_CHANGED))
+### ps2
+### (typing 5.3 s)
+33 00:00:00.38 00:00:01.01 /usr/lib/drivers/xhcid
+46 00:00:01.12 00:00:01.24 /usr/lib/drivers/usbhidd
+50 00:00:00.00 00:00:00.08 /usr/lib/drivers/usbhidd
+51 00:00:00.03 00:00:00.09 /usr/lib/drivers/usbhidd
+79 00:00:00.07 00:00:00.14 /usr/lib/drivers/usbhidd
+80 00:00:00.07 00:00:00.42 /usr/lib/drivers/usbhidd
+81 00:00:00.08 00:00:00.14 /usr/lib/drivers/usbhidd
+88 00:00:00.00 00:00:00.06 /usr/lib/drivers/usbhidd
+root:~# ps | in
+### ps3
+### (typing 4.2 s)
+33 00:00:00.43 00:00:01.25 /usr/lib/drivers/xhcid
+50 00:00:00.00 00:00:00.08 /usr/lib/drivers/usbhidd
+51 00:00:00.03 00:00:00.09 /usr/lib/drivers/usbhidd
+root:~# ps | "usbhidd|xhcid"
+### ps4a
+### (typing 4.2 s)
+33 00:00:01.32 00:00:01.59 /usr/lib/drivers/xhcid
+50 00:00:00.00 00:00:00.08 /usr/lib/drivers/usbhidd
+51 00:00:00.03 00:00:00.09 /usr/lib/drivers/usbhidd
+97 00:00:10.33 00:00:10.62 /usr/lib/drivers/usbhidd
+98 00:00:00.00 00:00:00.06 /usr/lib/drivers/usbhidd
+root:~# ps | "usbhidd|xhcid"
+### ps4b
+### (typing 4.2 s)
+33 00:00:01.39 00:00:01.63 /usr/lib/drivers/xhcid
+50 00:00:00.00 00:00:00.08 /usr/lib/drivers/usbhidd
+51 00:00:00.03 00:00:00.09 /usr/lib/drivers/usbhidd
+98 00:00:00.00 00:00:00.06 /usr/lib/drivers/usbhidd
+root:~# ps | "usbhidd|xhcid"
+### ps5
+### (typing 4.2 s)
+108 00:00:05.61 00:00:05.75 /usr/lib/drivers/usbhidd
+33 00:00:01.93 00:00:01.75 /usr/lib/drivers/xhcid
+50 00:00:00.00 00:00:00.08 /usr/lib/drivers/usbhidd
+51 00:00:00.03 00:00:00.09 /usr/lib/drivers/usbhidd
+98 00:00:00.71 00:00:00.76 /usr/lib/drivers/usbhidd
+root:~# ps | "usbhidd|xhcid"
+### ps6
+### (typing 4.2 s)
+108 00:00:06.82 00:00:06.99 /usr/lib/drivers/usbhidd
+33 00:00:02.02 00:00:01.75 /usr/lib/drivers/xhcid
+50 00:00:00.00 00:00:00.08 /usr/lib/drivers/usbhidd
+51 00:00:00.03 00:00:00.09 /usr/lib/drivers/usbhidd
+98 00:00:00.71 00:00:00.76 /usr/lib/drivers/usbhidd
+root:~# ps | "usbhidd|xhcid"
