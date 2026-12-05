@@ -1,0 +1,11 @@
+start A5 rerun 12:01:23
+staged build_id = "v0.8.0-dev-118-g30cd4218+xec29" 12:01:23
+up 12:02:05
+wifi-config rc=0: /etc/net/config.toml: network name 10 of 10 bytes, passphrase 20 of 20 bytes; values in the log: no 12:02:29
+lease wait: found after 4 s 12:02:49
+join: keys 1 joined <network>
+gateway found ping: 10 packets transmitted, 10 packets received, 0.00% packet loss RC 0  12:03:06
+net-setup: eth0-up 0 wlan0-up 0 12:03:07
+serial: panic=0 relibc=0 exc=0 stuck=0 12:03:07
+leak check: no values in 7 files (2 values checked) 12:03:07
+stable up build_id = "v0.8.0-dev-110-gdd8c8d32+x6d71" 12:03:46

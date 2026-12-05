@@ -1,0 +1,7 @@
+### net-setup  (0.3 s)
+Setup (/etc/net/config.toml, read at boot):
+eth0   IPv4 DHCP
+wlan0  IPv4 DHCP, Wi-Fi on, network name set (10 bytes), passphrase set
+Now:
+eth0   link up, <lan>/24
+wlan0  link up, <lan>/24
