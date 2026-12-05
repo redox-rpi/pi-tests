@@ -1,0 +1,19 @@
+harddrive-A.img.gz: OK
+harddrive-B.img.gz: OK
+manifest.toml: OK
+staged A build_id = "v0.8.0-dev-128-g4408b557+x83a9" 17:37:31
+found after 20 s
+up 17:38:08
+A wifi-config rc=0: /etc/net/config.toml: network name and passphrase set; values in the log: no 17:38:33
+A lease wait: found after 4 s 17:38:47
+A join: joined 1 OK 1 lease 1 retries 0 FAILED 0 17:38:52
+A gateway found ping: 10 packets transmitted, 10 packets received, 0.00% packet loss RC 0  17:39:04
+A serial: panic=0 exc=0 17:39:04
+staged B build_id = "v0.8.0-dev-128-g4408b557+x83a9" 17:39:04
+found after 20 s
+up 17:39:42
+B: join failed lines 6, FAILED 0, sdiod in ps 1, panic 0 17:42:52
+B pauses: try 1; again in 5 s|try 2; again in 10 s|try 3; again in 20 s|try 4; again in 40 s|try 5; again in 60 s|try 6; again in 60 s|
+leak check: no values in 6 files (2 values checked) 17:42:52
+found after 28 s
+stable up build_id = "v0.8.0-dev-110-gdd8c8d32+x6d71" 17:43:31
