@@ -1,0 +1,49 @@
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+growfs: partition 3 from 64 MiB to 30026 MiB (the whole card), then restart
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+growfs: RedoxFS on /scheme/disk.mmc/0p2 from 64 MiB to 30026 MiB
+bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+experiments: cosmic-apps-source desktop hdmi-audio orbital orbital-apps rpi-fb sound tcc timesync wifi
+timesync: clock set to 2026-12-05 11:15:07 UTC from the build time
+startup-sound: played (hdmi)
+net-setup: network name (not shown): 
+net-setup: passphrase (not shown, empty for an open network): 
+net-setup: network name 10 bytes, passphrase 20 bytes
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+experiments: cosmic-apps-source desktop hdmi-audio orbital orbital-apps rpi-fb sound tcc timesync wifi
+bcm2835-sdiod: network name from /etc/net/config.toml
+bcm2835-sdiod: joining <network>
+bcm2835-sdiod: link up (<bssid>)
+timesync: clock set to 2026-12-05 11:16:07 UTC from the saved time
+startup-sound: played (hdmi)
+bcm2835-sdiod: DISASSOC_IND from the access point, reason 2
+bcm2835-sdiod: FAILED
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+experiments: cosmic-apps-source desktop hdmi-audio orbital orbital-apps rpi-fb sound tcc timesync wifi
+bcm2835-sdiod: network name from /etc/net/config.toml
+bcm2835-sdiod: joining <network>
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <network>
+bcm2835-sdiod: OK
+bcm2835-sdiod: network.wlan0 registered, MAC <mac>
+timesync: clock set to 2026-12-05 11:17:07 UTC from the saved time
+DHCP: wlan0 got <lan>/24
+timesync: clock set to 2026-12-05 11:50:04 UTC, offset +1976.563 s (pool.ntp.org (<ip>) +1976.563 s, pool.ntp.org (<ip>) +1976.563 s, pool.ntp.org (<ip>) +1976.566 s)
+startup-sound: played (hdmi)
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+experiments: cosmic-apps-source desktop hdmi-audio orbital orbital-apps rpi-fb sound tcc timesync wifi
+bcm2835-sdiod: network name from /etc/net/config.toml
+bcm2835-sdiod: joining <network>
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <network>
+bcm2835-sdiod: OK
+bcm2835-sdiod: network.wlan0 registered, MAC <mac>
+timesync: clock set to 2026-12-05 11:50:04 UTC from the saved time
+startup-sound: played (hdmi)
