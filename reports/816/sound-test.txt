@@ -1,0 +1,32 @@
+sound-test: three tones of 1 s (low 220 Hz, middle 440 Hz, high 880 Hz),
+            a sweep of 2 s, then 1 s left only and 1 s right only.
+            Volume: 70  (change it with: volume 70)
+  220 Hz
+  440 Hz
+  880 Hz
+  sweep, low to high
+  left only
+  right only
+sound-test: done. The driver's counters (loud_chunks grows when sound
+            reaches the driver):
+output jack
+mode pwm-dma
+pwm 0x3f20c000
+dma_channel 2
+clock_hz 250000000
+range 2834
+sample_rate 44107
+slots 8x512
+uptime_s 114.6
+played_slots 9875
+measured_rate_hz 44112
+chunks 9877
+loud_chunks 726
+peak 5615
+sound_slots 9875
+underruns 0
+queued 6
+dma_faults 0
+pwm_errors 0 bits=0x000
+pwm_gap_polls 4454
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# netstack-watch: alive at 120 s, idle for 0 s, 2023 events (933 network), 898 frames in

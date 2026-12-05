@@ -1,0 +1,7 @@
+PASS version: v0.8.0-dev-82-g839cdfef+x1497
+PASS manifest: build ID and libc.so hash match netboot-v0.8.0-dev-82-g839cdfef+x1497.toml
+PASS ps: 56 processes (piped)
+PASS ps-tty: 56 lines straight to the terminal, rc=0
+PASS sdcard: write, read back, delete on /scheme/data
+PASS starts: 0 of 300 failed
+PASS serial: 461 lines of this boot: no panic, out of memory or program crash
