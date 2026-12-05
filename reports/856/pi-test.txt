@@ -1,0 +1,7 @@
+PASS version: v0.9.0-dev-15-g4bd5fa72+x5d1b
+PASS manifest: build ID and libc.so hash match P-manifest.toml
+PASS ps: 64 processes (piped)
+PASS ps-tty: 64 lines straight to the terminal, rc=0
+FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to file '/scheme/data/pi-test.txt': No such device (os error 19)
+PASS starts: 0 of 300 failed
+PASS serial: 231 lines of this boot: no panic, out of memory or program crash
