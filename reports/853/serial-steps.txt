@@ -1,0 +1,59 @@
+### serial login done
+### net-setup off wlan0  (typing 2.9 s, total 3.2 s)
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+  wlan0  IPv4 off, Wi-Fi off, no network name
+### net-setup  (typing 1.4 s, total 1.7 s)
+Setup (/etc/net/config.toml, read at boot):
+  eth0   IPv4 DHCP
+  wlan0  IPv4 off, Wi-Fi off, no network name
+Now:
+  wlan0  not present
+  eth0   link up, <addr>/24
+### net-setup wifi on  (typing 2.6 s, total 2.9 s)
+net-setup: wlan0 had no IPv4; DHCP switched on with Wi-Fi
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+  wlan0  IPv4 DHCP, Wi-Fi on, no network name
+### net-setup  (typing 1.4 s, total 1.7 s)
+Setup (/etc/net/config.toml, read at boot):
+  eth0   IPv4 DHCP
+  wlan0  IPv4 DHCP, Wi-Fi on, no network name
+Now:
+  wlan0  not present
+  eth0   link up, <addr>/24
+### net-setup static wlan0 192.0.2.2/24  (typing 5.3 s, total 5.6 s)
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+  wlan0  IPv4 static 192.0.2.2/24, Wi-Fi on, no network name
+### net-setup wifi on  (typing 2.6 s, total 2.9 s)
+net-setup: /etc/net/config.toml unchanged
+### net-setup  (typing 1.4 s, total 1.7 s)
+Setup (/etc/net/config.toml, read at boot):
+  eth0   IPv4 DHCP
+  wlan0  IPv4 static 192.0.2.2/24, Wi-Fi on, no network name
+Now:
+  wlan0  not present
+  eth0   link up, <addr>/24
+### net-setup wifi off  (typing 2.7 s, total 3.0 s)
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+  wlan0  IPv4 static 192.0.2.2/24, Wi-Fi off, no network name
+### net-setup  (typing 1.4 s, total 1.7 s)
+Setup (/etc/net/config.toml, read at boot):
+  eth0   IPv4 DHCP
+  wlan0  IPv4 static 192.0.2.2/24, Wi-Fi off, no network name
+Now:
+  wlan0  not present
+  eth0   link up, <addr>/24
+### net-setup off wlan0  (typing 2.9 s, total 3.2 s)
+net-setup: /etc/net/config.toml written; it takes effect at the next boot
+  wlan0  IPv4 off, Wi-Fi off, no network name
+### wifi-set on  (typing 1.7 s, total 2.0 s)
+wifi-set: wlan0 had no IPv4; DHCP switched on with Wi-Fi
+wifi-set: Wi-Fi on in /etc/net/config.toml; it takes effect at the next boot
+### net-setup  (typing 1.4 s, total 1.7 s)
+Setup (/etc/net/config.toml, read at boot):
+  eth0   IPv4 DHCP
+  wlan0  IPv4 DHCP, Wi-Fi on, no network name
+Now:
+  wlan0  not present
+  eth0   link up, <addr>/24
+### ls -l /etc/net/config.toml  (typing 3.9 s, total 4.2 s)
+-rw------- 1 root root 384 Dec  5 18:47 /etc/net/config.toml
