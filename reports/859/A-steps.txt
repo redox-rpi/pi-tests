@@ -1,0 +1,62 @@
+--- A1
+ls /scheme | grep wifi
+netstack-watch: alive at 60 s, idle for 0 s, 1450 events (421 network), 440 frames in
+2026-12-05T21-16-44.731Z [@inputd:329 ERROR] invalid path ''
+wifi.wlan0
+--- A2a
+time net-setup wifi scan | wc -l
+6
+real    3.263460398s
+--- A2b (net-setup wifi scan | cut -f1-3): 3 numbered lines; left out, because the list is not tab-separated and cut kept the names
+--- A3
+state=joined
+link=up
+1
+--- A4
+net-setup wifi scan | cut -f1-3[src/procmgr.rs:375 WARN] State Id(39) was placeholder!
+net-setup wifi scan | wc -l
+6
+ping -c 10 <ip>; echo RC $?
+PING <ip> (<ip>) 40(68) bytes of data.
+From <ip> icmp_seq=0 time=20.363ms
+From <ip> icmp_seq=1 time=10.752ms
+From <ip> icmp_seq=2 time=10.399ms
+bcm2835-sdiod: 6 frames in, 6 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+From <ip> icmp_seq=3 time=20.742ms
+From <ip> icmp_seq=4 time=10.75ms
+From <ip> icmp_seq=5 time=11.323ms
+From <ip> icmp_seq=6 time=10.754ms
+From <ip> icmp_seq=7 time=10.758ms
+From <ip> icmp_seq=8 time=30.744ms
+From <ip> icmp_seq=9 time=10.753ms
+--- <ip> ping statistics ---
+10 packets transmitted, 10 packets received, 0.00% packet loss
+rtt min/avg/max = 10.399/14.734/30.744 ms
+RC 0
+--- A4b
+time net-setup wifi scan | wc -l
+netstack-watch: alive at 120 s, read from the network device for 0 s, 2229 events (961 network), 909 frames in
+5
+real    3.075186253s
+time net-setup wifi scan | wc -l
+5
+real    3.154501915s
+time net-setup wifi scan | wc -l
+7
+real    3.138010979s
+ping -c 10 <ip>; echo RC $?
+PING <ip> (<ip>) 40(68) bytes of data.
+From <ip> icmp_seq=0 time=13.582ms
+From <ip> icmp_seq=1 time=10.887ms
+From <ip> icmp_seq=2 time=10.78ms
+From <ip> icmp_seq=3 time=10.789ms
+From <ip> icmp_seq=4 time=10.782ms
+From <ip> icmp_seq=5 time=10.791ms
+From <ip> icmp_seq=6 time=10.784ms
+From <ip> icmp_seq=7 time=10.779ms
+From <ip> icmp_seq=8 time=10.698ms
+From <ip> icmp_seq=9 time=10.782ms
+--- <ip> ping statistics ---
+10 packets transmitted, 10 packets received, 0.00% packet loss
+rtt min/avg/max = 10.698/11.065/13.582 ms
+RC 0
