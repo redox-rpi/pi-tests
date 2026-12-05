@@ -1,0 +1,23 @@
+P-harddrive.img.gz: OK
+P-manifest.toml: OK
+staged build_id = "v0.8.0-dev-12-g949b3d11+x9cc2" 19:58:19
+170:bootefi ${kernel_addr_r} ${fdtcontroladdr}
+found after 24 s
+up 19:58:58
+1 keymap: us 19:59:14
+1 country lines: 2, layout lines 0 19:59:14
+2 bootargs 'KEYMAP=de' rc=0: Image Name:   redox-rpi netboot Created:      Sat Dec  5 19:59:27 2026 Image Type:   AArch64 Linux Script (uncompressed) Data Size:    7359 Bytes = 7.19 KiB = 0.01 MiB Load Address: 00000000 Entry Poi 19:59:27
+found after 32 s
+2 up 20:00:07
+2 keymap: de | layout line: inputd: keyboard layout de from the command line  | cmdline:  20:00:22
+3us bootargs 'KEYMAP=us' rc=0: Image Name:   redox-rpi netboot Created:      Sat Dec  5 20:09:04 2026 Image Type:   AArch64 Linux Script (uncompressed) Data Size:    7359 Bytes = 7.19 KiB = 0.01 MiB Load Address: 00000000 Entry Poi 20:09:04
+found after 32 s
+3us up 20:09:43
+3us keymap: us | layout line: inputd: keyboard layout us from the command line  | cmdline:  20:09:59
+3rest bootargs '' rc=0: Image Name:   redox-rpi netboot Created:      Sat Dec  5 20:12:40 2026 Image Type:   AArch64 Linux Script (uncompressed) Data Size:    7297 Bytes = 7.13 KiB = 0.01 MiB Load Address: 00000000 Entry Poi 20:12:40
+found after 32 s
+3rest up 20:13:28
+3rest keymap: us | layout line:  | cmdline:  20:13:44
+serial: panic=0 exc=0 20:13:44
+found after 28 s
+stable up build_id = "v0.8.0-dev-110-gdd8c8d32+x6d71" 20:14:28
