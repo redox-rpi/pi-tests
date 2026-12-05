@@ -1,0 +1,23 @@
+--- B driver
+bcm2835-sdiod: wifi.wlan0 registered
+bcm2835-sdiod: no ssid in /etc/net/config.toml and no /etc/net/wifi, not joining a network; waiting for the settings
+--- B6
+cat /scheme/wifi.wlan0/status
+state=waiting
+link=down
+--- B7
+net-setup wifi scan | wc -l
+5
+--- B8: numbered lines: 7 (names left out)
+net-setup wifi < /dev/null; echo RC $?
+net-setup: no network set
+net-setup: number or network name: net-setup: no input
+RC 1
+net-setup
+Setup (/etc/net/config.toml, read at boot):
+  eth0   IPv4 DHCP
+  wlan0  IPv4 DHCP, Wi-Fi on, no network name
+Now:
+  wlan0  not present
+  eth0   link up, <ip>/24
+  Wi-Fi  radio on, waiting for a network name

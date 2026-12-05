@@ -1,0 +1,8 @@
+net-setup wifi scan; echo RC $?
+net-setup: no scan list: the Wi-Fi driver is not running (it runs only with Wi-Fi on)
+RC 1
+net-setup wifi < /dev/null; echo RC $?
+net-setup: no network set
+net-setup: no scan list: the Wi-Fi driver is not running (it runs only with Wi-Fi on); type the name
+net-setup: network name: net-setup: no input
+RC 1
