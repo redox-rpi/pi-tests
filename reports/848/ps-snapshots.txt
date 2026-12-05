@@ -1,0 +1,224 @@
+# ps snapshots, Test 848 (usbhidd ACTTIME is column 7)
+
+## ps-boot1
+45    0     0     UB    #2    F          00:00:00.00 00:00:00.06 725 KB  112 KB  1.73 MB /usr/lib/drivers/usbhidd
+46    0     0     US    #1    F          00:00:00.03 00:00:00.14 737 KB  100 KB  1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #3    F          00:00:00.00 00:00:00.06 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #1    F          00:00:00.00 00:00:00.08 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+
+## ps-boot2
+45    0     0     UB    #2    F          00:00:00.00 00:00:00.06 725 KB  112 KB  1.73 MB /usr/lib/drivers/usbhidd
+46    0     0     US    #1    F          00:00:00.05 00:00:00.18 737 KB  100 KB  1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #3    F          00:00:00.00 00:00:00.06 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #1    F          00:00:00.00 00:00:00.08 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+
+## ps-idle-long
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+31    0     0     US    #0    F          00:00:36.62 00:00:36.62 3.99 MB 580 KB  19.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:30.13 00:00:02.65 3.99 MB 580 KB  19.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:00:00.01 00:00:00.05 3.99 MB 580 KB  19.2 MB /usr/lib/drivers/xhcid
+31    0     0     US    #1    F          00:00:01.55 00:00:01.55 3.99 MB 580 KB  19.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:00:00.00 00:00:00.00 3.99 MB 580 KB  19.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:00.00 00:00:00.00 3.99 MB 580 KB  19.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:00.00 00:00:00.00 3.99 MB 580 KB  19.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:01:14.73 00:00:44.21 3.99 MB 580 KB  19.2 MB /usr/lib/drivers/xhcid
+45    0     0     UB    #2    F          00:00:00.00 00:00:00.06 725 KB  112 KB  1.73 MB /usr/lib/drivers/usbhidd
+46    0     0     US    #1    F          00:00:38.63 00:00:59.86 737 KB  100 KB  1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #3    F          00:00:00.00 00:00:00.06 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #1    F          00:00:00.00 00:00:00.08 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+
+## ps-logitech
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+9     0     0     UB    #1    F          00:00:00.00 00:00:00.00 593 KB  116 KB  1.61 MB /scheme/initfs/bin/inputd
+31    0     0     US    #2    F          00:00:37.14 00:00:37.14 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:30.55 00:00:02.94 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #0    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:00:00.01 00:00:00.05 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     US    #0    F          00:00:01.60 00:00:01.60 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #0    F          00:00:00.01 00:00:00.01 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:01:15.09 00:00:44.41 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+47    0     0     UB    #3    F          00:00:00.02 00:00:00.08 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #1    F          00:00:00.00 00:00:00.08 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+62    0     0     UB    #2    F          00:00:00.06 00:00:00.13 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+63    0     0     UB    #1    F          00:00:00.07 00:00:00.16 745 KB  92.0 KB 1.73 MB /usr/lib/drivers/usbhidd
+64    0     0     UB    #3    F          00:00:00.05 00:00:00.13 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+
+## ps-hang1
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.01 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #0    F          00:00:00.03 00:00:00.00 89.0 KB 368 KB  1.32 MB initfs
+0     0     0     UB    #3    F          00:00:00.06 00:00:00.00 137 KB  712 KB  1.70 MB procmgr
+0     0     0     UB    #1    F          00:00:01.05 00:00:00.00 101 KB  360 KB  1.32 MB initnsmgr
+1     0     0     UB    #0    F          00:00:00.07 00:00:00.15 809 KB  76.0 KB 1.80 MB /scheme/initfs/bin/init
+2     0     0     UB    #0    F          00:00:00.02 00:00:00.02 585 KB  156 KB  3.60 MB /scheme/initfs/bin/logd
+2     0     0     UB    #1    F          00:00:02.22 00:00:00.00 585 KB  156 KB  3.60 MB /scheme/initfs/bin/logd
+3     0     0     UB    #3    F          00:00:00.00 00:00:00.01 573 KB  156 KB  1.68 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.00 593 KB  120 KB  1.61 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 429 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #3    F          00:00:00.00 00:00:00.00 429 KB  188 KB  1.55 MB /scheme/initfs/bin/zerod
+7     0     0     UB    #1    F          00:00:00.01 00:00:00.00 1.77 MB 104 KB  2.77 MB /scheme/initfs/bin/ramfs
+8     0     0     UB    #1    F          00:01:06.37 00:00:26.72 633 KB  256 KB  5.70 MB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #0    F          00:00:15.49 00:00:15.49 633 KB  256 KB  5.70 MB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #2    F          00:00:00.10 00:00:00.10 633 KB  256 KB  5.70 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #1    F          00:00:00.00 00:00:00.00 593 KB  116 KB  1.61 MB /scheme/initfs/bin/inputd
+10    0     0     UB    #3    F          00:00:00.04 00:00:00.00 533 KB  132 KB  1.55 MB /scheme/initfs/bin/lived
+11    0     0     UB    #0    F          00:00:00.04 00:00:00.01 645 KB  116 KB  1.67 MB /scheme/initfs/bin/vesad
+12    0     0     UB    #0    F          00:00:00.39 00:00:00.64 8.92 MB 148 KB  11.9 MB /scheme/initfs/bin/fbbootlogd
+14    0     0     UB    #1    F          00:00:02.68 00:00:47.79 8.61 MB 8.02 MB 17.6 MB /scheme/initfs/bin/rpi-fbd
+17    0     0     UR    #1    F          00:00:06.39 00:00:00.29 31.3 MB 76.0 KB 34.6 MB /scheme/initfs/bin/redoxfs
+19    0     0     UB    #3    F          00:00:00.01 00:00:00.27 725 KB  120 KB  1.74 MB /usr/bin/pcid
+20    0     0     UB    #1    F          00:00:01.98 00:00:01.95 485 KB  128 KB  1.56 MB /usr/bin/ptyd
+23    0     0     UB    #1    F          00:00:00.00 00:00:00.00 573 KB  128 KB  1.62 MB /usr/bin/sudo
+25    0     0     UB    #1    F          00:00:00.36 00:00:00.16 3.70 MB 8.05 MB 14.6 MB /usr/bin/fbcond
+26    0     0     UB    #0    F          00:00:02.46 00:00:02.27 745 KB  124 KB  1.80 MB /usr/bin/getty
+27    0     0     UB    #2    F          00:00:00.00 00:00:00.00 525 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+28    0     0     UB    #2    F          00:00:00.00 00:00:00.01 525 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+29    0     0     UB    #2    F          00:00:00.00 00:00:00.01 525 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-spid
+33    0     0     UB    #1    F          00:00:00.01 00:00:00.50 745 KB  124 KB  1.80 MB /usr/bin/getty
+34    0     0     US    #2    F          00:00:04.03 00:00:05.24 737 KB  92.0 KB 2.74 MB /usr/bin/logsink
+35    0     0     UB    #2    F          00:00:00.00 00:00:00.00 781 KB  72.0 KB 1.80 MB /usr/bin/dhcpd
+36    0     0     UB    #2    F          00:00:00.00 00:00:00.01 597 KB  128 KB  1.68 MB /usr/bin/devshd
+40    0     0     US    #3    F          00:00:04.57 00:00:12.15 617 KB  116 KB  1.67 MB /usr/lib/drivers/usbhubd
+42    0     0     US    #3    F          00:00:01.33 00:00:02.05 613 KB  128 KB  1.67 MB /usr/bin/timesync
+43    0     0     UB    #1    F          00:00:00.16 00:00:00.17 1.21 MB 180 KB  2.35 MB /usr/bin/login
+44    0     0     UB    #3    F          00:00:00.14 00:00:00.06 1.20 MB 120 KB  2.23 MB /usr/bin/login
+47    0     0     UB    #3    F          00:00:00.02 00:00:00.08 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #1    F          00:00:00.00 00:00:00.08 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+49    0     0     UB    #3    F          00:00:00.07 00:00:00.11 2.96 MB 132 KB  4.12 MB /usr/bin/ion
+62    0     0     UB    #2    F          00:00:00.07 00:00:00.15 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+63    0     0     UB    #1    F          00:00:00.09 00:00:00.36 745 KB  92.0 KB 1.73 MB /usr/lib/drivers/usbhidd
+64    0     0     UB    #3    F          00:00:00.05 00:00:00.13 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+68    0     0     UR+   #3    F          00:00:00.01 00:00:00.04 3.64 MB 124 KB  4.88 MB /usr/bin/ps
+69    0     0     UB    #1    F          00:00:00.01 00:00:00.04 4.97 MB 240 KB  6.40 MB /usr/bin/grep
+
+## ps-slow1
+9     0     0     UB    #0    F          00:00:00.00 00:00:00.00 593 KB  116 KB  1.61 MB /scheme/initfs/bin/inputd
+14    0     0     UB    #1    F          00:00:02.73 00:00:48.74 8.61 MB 8.02 MB 17.6 MB /scheme/initfs/bin/rpi-fbd
+25    0     0     UB    #0    F          00:00:00.42 00:00:00.17 3.70 MB 8.05 MB 14.6 MB /usr/bin/fbcond
+26    0     0     UB    #0    F          00:00:03.65 00:00:03.48 745 KB  124 KB  1.80 MB /usr/bin/getty
+31    0     0     US    #2    F          00:00:37.62 00:00:37.62 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:30.90 00:00:03.02 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #0    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:00:00.01 00:00:00.05 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     US    #2    F          00:00:01.64 00:00:01.64 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #0    F          00:00:00.01 00:00:00.01 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:01:15.09 00:00:44.41 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+33    0     0     UB    #1    F          00:00:00.01 00:00:00.56 745 KB  124 KB  1.80 MB /usr/bin/getty
+40    0     0     US    #3    F          00:00:04.63 00:00:12.32 617 KB  116 KB  1.67 MB /usr/lib/drivers/usbhubd
+43    0     0     UB    #1    F          00:00:00.16 00:00:00.17 1.21 MB 180 KB  2.35 MB /usr/bin/login
+44    0     0     UB    #3    F          00:00:00.14 00:00:00.06 1.20 MB 120 KB  2.23 MB /usr/bin/login
+47    0     0     UB    #3    F          00:00:00.02 00:00:00.09 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #1    F          00:00:00.00 00:00:00.08 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+49    0     0     UB    #3    F          00:00:00.09 00:00:00.15 117 KB  2.98 MB 4.12 MB /usr/bin/ion
+62    0     0     UB    #2    F          00:00:00.07 00:00:00.15 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+63    0     0     UB    #1    F          00:00:00.10 00:00:00.48 745 KB  92.0 KB 1.73 MB /usr/lib/drivers/usbhidd
+64    0     0     UB    #3    F          00:00:00.05 00:00:00.13 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+72    0     0     UB    #3    F          00:00:00.00 00:00:00.02 137 KB  4.73 MB 6.25 MB /usr/bin/ion
+
+## ps-slow2
+9     0     0     UB    #0    F          00:00:00.00 00:00:00.00 593 KB  116 KB  1.61 MB /scheme/initfs/bin/inputd
+14    0     0     UB    #1    F          00:00:02.74 00:00:48.91 8.61 MB 8.02 MB 17.6 MB /scheme/initfs/bin/rpi-fbd
+25    0     0     UB    #0    F          00:00:00.42 00:00:00.17 3.70 MB 8.05 MB 14.6 MB /usr/bin/fbcond
+26    0     0     UB    #0    F          00:00:04.83 00:00:04.67 745 KB  124 KB  1.80 MB /usr/bin/getty
+31    0     0     US    #2    F          00:00:37.65 00:00:37.65 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:30.92 00:00:03.02 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #0    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:00:00.01 00:00:00.05 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     US    #2    F          00:00:01.64 00:00:01.64 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #0    F          00:00:00.01 00:00:00.01 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:00.00 00:00:00.00 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:01:15.09 00:00:44.41 4.02 MB 724 KB  23.2 MB /usr/lib/drivers/xhcid
+33    0     0     UB    #1    F          00:00:00.01 00:00:00.56 745 KB  124 KB  1.80 MB /usr/bin/getty
+40    0     0     US    #3    F          00:00:04.64 00:00:12.35 617 KB  116 KB  1.67 MB /usr/lib/drivers/usbhubd
+43    0     0     UB    #1    F          00:00:00.16 00:00:00.17 1.21 MB 180 KB  2.35 MB /usr/bin/login
+44    0     0     UB    #3    F          00:00:00.14 00:00:00.06 1.20 MB 120 KB  2.23 MB /usr/bin/login
+47    0     0     UB    #3    F          00:00:00.02 00:00:00.09 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #1    F          00:00:00.00 00:00:00.08 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+49    0     0     UB    #3    F          00:00:00.12 00:00:00.18 2.96 MB 132 KB  4.12 MB /usr/bin/ion
+62    0     0     UB    #2    F          00:00:00.07 00:00:00.15 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+63    0     0     UB    #1    F          00:00:00.10 00:00:00.48 745 KB  92.0 KB 1.73 MB /usr/lib/drivers/usbhidd
+64    0     0     UB    #3    F          00:00:00.05 00:00:00.13 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+
+## ps-pad1
+gamepad-test: controller 12: button Y released        | held X LB RB | axes -
+gamepad-test: controller 12: button LB released       | held X RB | axes -
+gamepad-test: controller 12: button RB released       | held X | axes -
+gamepad-test: controller 12: button X released        | held - | axes -
+45    0     0     UB    #2    F          00:00:00.47 00:00:00.55 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+46    0     0     UB    #2    F          00:00:00.44 00:00:00.93 745 KB  92.0 KB 1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #2    F          00:00:00.03 00:00:00.09 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #3    F          00:00:00.21 00:00:00.36 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+49    0     0     UB    #3    F          00:00:00.00 00:00:00.06 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+56    0     0     US    #3    F          00:00:01.70 00:00:02.73 737 KB  100 KB  1.73 MB /usr/lib/drivers/usbhidd
+59    0     0     US    #0    F          00:00:00.76 00:00:01.09 1.44 MB 124 KB  2.49 MB /usr/bin/gamepad-test
+
+## ps-rest1
+31    0     0     US    #2    F          00:00:13.97 00:00:13.97 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:01.24 00:00:00.78 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:00:10.59 00:00:02.62 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:00.01 00:00:00.05 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     US    #1    F          00:00:01.23 00:00:01.23 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #0    F          00:00:00.05 00:00:00.03 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:00.00 00:00:00.00 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:01.19 00:00:00.69 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:01.10 00:00:00.80 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:00.28 00:00:00.17 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+45    0     0     UB    #2    F          00:00:00.47 00:00:00.55 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+46    0     0     UB    #2    F          00:00:00.44 00:00:00.93 745 KB  92.0 KB 1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #2    F          00:00:00.03 00:00:00.09 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #3    F          00:00:00.21 00:00:00.36 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+49    0     0     UB    #3    F          00:00:00.00 00:00:00.06 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+56    0     0     UB    #2    F          00:00:01.76 00:00:02.82 737 KB  100 KB  1.73 MB /usr/lib/drivers/usbhidd
+59    0     0     US    #0    F          00:00:00.81 00:00:01.15 1.44 MB 124 KB  2.49 MB /usr/bin/gamepad-test
+16:31:50
+
+## ps-rest2
+31    0     0     US    #2    F          00:00:14.06 00:00:14.06 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:01.24 00:00:00.78 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #2    F          00:00:10.67 00:00:02.62 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:00.01 00:00:00.05 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     US    #0    F          00:00:01.23 00:00:01.23 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #0    F          00:00:00.05 00:00:00.03 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:00.00 00:00:00.00 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:01.19 00:00:00.69 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #3    F          00:00:01.27 00:00:00.91 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+31    0     0     UB    #1    F          00:00:00.28 00:00:00.17 4.04 MB 728 KB  23.2 MB /usr/lib/drivers/xhcid
+45    0     0     UB    #2    F          00:00:00.47 00:00:00.55 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+46    0     0     UB    #2    F          00:00:00.44 00:00:00.93 745 KB  92.0 KB 1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #2    F          00:00:00.03 00:00:00.09 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #3    F          00:00:00.21 00:00:00.36 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+49    0     0     UB    #3    F          00:00:00.00 00:00:00.06 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+56    0     0     UB    #2    F          00:00:01.85 00:00:02.96 737 KB  100 KB  1.73 MB /usr/lib/drivers/usbhidd
+59    0     0     US    #0    F          00:00:00.87 00:00:01.23 1.44 MB 124 KB  2.49 MB /usr/bin/gamepad-test
+16:32:08
+
+## ps-mouse
+45    0     0     UB    #2    F          00:00:00.47 00:00:00.55 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+46    0     0     UB    #3    F          00:00:00.95 00:00:01.49 745 KB  92.0 KB 1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #2    F          00:00:00.03 00:00:00.09 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #3    F          00:00:00.21 00:00:00.36 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+49    0     0     UB    #3    F          00:00:00.00 00:00:00.06 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+56    0     0     US    #0    F          00:00:02.18 00:00:03.48 737 KB  100 KB  1.73 MB /usr/lib/drivers/usbhidd
+
+## ps-replug
+gamepad-test: controller 14: button DOWN pressed      | held DOWN | axes Y -32767
+gamepad-test: controller 14: axis Y = 0               | held DOWN | axes -
+gamepad-test: controller 14: button DOWN released     | held - | axes -
+45    0     0     UB    #2    F          00:00:00.65 00:00:00.73 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+46    0     0     UB    #3    F          00:00:02.01 00:00:02.68 745 KB  92.0 KB 1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #2    F          00:00:00.03 00:00:00.09 733 KB  104 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #3    F          00:00:00.28 00:00:00.43 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+49    0     0     UB    #3    F          00:00:00.00 00:00:00.06 729 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+59    0     0     US    #2    F          00:00:01.40 00:00:01.95 1.44 MB 124 KB  2.49 MB /usr/bin/gamepad-test
+83    0     0     UB    #3    F          00:00:00.29 00:00:00.54 737 KB  100 KB  1.73 MB /usr/lib/drivers/usbhidd

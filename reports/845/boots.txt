@@ -1,0 +1,30 @@
+growfs: partition 3 from 64 MiB to 30026 MiB (the whole card), then restart
+growfs: RedoxFS on /scheme/disk.mmc/0p2 from 64 MiB to 30026 MiB
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+experiments: cosmic-apps-source desktop hdmi-audio orbital orbital-apps rpi-fb sound tcc timesync wifi
+timesync: clock set to 2026-12-05 11:15:07 UTC from the build time
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+timesync: clock set to 2026-12-05 16:41:09 UTC, offset +19557.476 s (pool.ntp.org (<addr>) +19557.474 s, pool.ntp.org (<addr>) +19557.477 s, pool.ntp.org (<addr>) +19557.476 s)
+EXPERIMENTS="cosmic-apps-source desktop hdmi-audio orbital orbital-apps rpi-fb sound tcc timesync wifi"
+  wlan0  IPv4 DHCP, Wi-Fi on, network name set, passphrase set
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+experiments: cosmic-apps-source desktop hdmi-audio orbital orbital-apps rpi-fb sound tcc timesync wifi
+timesync: clock set to 2026-12-05 16:41:09 UTC from the saved time
+bcm2835-sdiod: network name from /etc/net/config.toml
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+timesync: clock set to 2026-12-05 16:44:58 UTC, offset +225.885 s (pool.ntp.org (<addr>) +225.887 s, pool.ntp.org (<addr>) +225.885 s, pool.ntp.org (<addr>) +225.882 s)
+redox-rpi v0.8.0-rc1 (v0.8.0-dev-118-g30cd4218+xec29) (direct, 2026-12-05T11:15:07Z)
+experiments: cosmic-apps-source desktop hdmi-audio orbital orbital-apps rpi-fb sound tcc timesync wifi
+timesync: clock set to 2026-12-05 16:44:59 UTC from the saved time
+bcm2835-sdiod: network name from /etc/net/config.toml
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: network.wlan0 registered, MAC <mac>
+timesync: clock set to 2026-12-05 16:48:29 UTC, offset +206.056 s (pool.ntp.org (<addr>) +206.057 s, pool.ntp.org (<addr>) +206.056 s, pool.ntp.org (<addr>) +206.055 s)
+DHCP: wlan0 got <addr>/24
+DHCP: eth0 link down, <addr>/24 and its routes removed
+DHCP: default route via <addr> (wlan0)
