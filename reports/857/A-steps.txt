@@ -1,0 +1,24 @@
+--- A1
+ls /scheme | grep wifi
+wifi.wlan0
+--- A2..A4 (the first scan never returned; every later command only shows netstack-watch lines)
+time net-setup wifi scan | wc -l
+netstack-watch: alive at 60 s, read from the network device for 4 s, 1423 events (392 network), 420 frames in
+netstack-watch: main loop stuck in read from the network device for 5 s
+net-setup wifi scan | cut -f1-3
+netstack-watch: main loop stuck in read from the network device for 35 s
+netstack-watch: main loop stuck in read from the network device for 95 s
+net-setup wifi scan | wc -l
+netstack-watch: main loop stuck in read from the network device for 155 s
+ping -c 10 ; echo RC $?
+netstack-watch: alive at 240 s, read from the network device for 184 s, 1423 events (392 network), 420 frames in
+netstack-watch: main loop stuck in read from the network device for 185 s
+netstack-watch: main loop stuck in read from the network device for 215 s
+time net-setup wifi scan | wc -l
+netstack-watch: alive at 300 s, read from the network device for 244 s, 1423 events (392 network), 420 frames in
+netstack-watch: main loop stuck in read from the network device for 245 s
+netstack-watch: main loop stuck in read from the network device for 275 s
+time net-setup wifi scan | wc -l
+netstack-watch: alive at 360 s, read from the network device for 304 s, 1423 events (392 network), 420 frames in
+netstack-watch: main loop stuck in read from the network device for 305 s
+netstack-watch: main loop stuck in read from the network device for 335 s
