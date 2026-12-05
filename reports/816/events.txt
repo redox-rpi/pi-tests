@@ -1,0 +1,15 @@
+staged build_id = "v0.8.0-dev-82-g839cdfef+x1497" 19:52:29
+found after 24 s
+up 19:53:09
+boot: redox-rpi v0.8.0-dev-82-g839cdfef+x1497 (netboot, 2026-12-03T21:56:09Z) startup-sound: played (jack)  19:53:14
+pitest rc=0 19:56:26
+PASS version: v0.8.0-dev-82-g839cdfef+x1497
+PASS manifest: build ID and libc.so hash match netboot-v0.8.0-dev-82-g839cdfef+x1497.toml
+PASS ps: 56 processes (piped)
+PASS ps-tty: 56 lines straight to the terminal, rc=0
+PASS sdcard: write, read back, delete on /scheme/data
+PASS starts: 0 of 300 failed
+PASS serial: 461 lines of this boot: no panic, out of memory or program crash
+serial: panic=0 exc=0 19:56:26
+found after 20 s
+stable up build_id = "v0.8.0-dev-110-gdd8c8d32+x6d71" 19:57:10
