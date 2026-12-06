@@ -1,0 +1,14 @@
+ddcd: BCM2711 HDMI0 I2C, the bus opens at the first use of /scheme/ddc
+ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
+ddcd: ddc: passed on try 2 (1 transfers needed a retry)
+ddcd: ddc: passed on try 2 (2 transfers needed a retry)
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (1 errors)
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (2 errors)
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (3 errors)
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (4 errors)
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (5 errors)
+ddcd: edid: BCM2711 HDMI0 DDC controller at 0xfef04500, auto-i2c at 0xfef00b00, released
+redox-rpi v0.9.0-dev-18-g02fe9556+xfdde (netboot, 2026-12-06T14:21:30Z)
+rpi-fbd: 1920x1080 stride 1920 at 0x3dadd000, double buffered
+rpi-fbd: monitor connected: HP 27 FHD (EDID 256 bytes)
+rpi-fbd: monitor gone (no EDID)

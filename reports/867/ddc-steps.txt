@@ -1,0 +1,55 @@
+### serial login done
+### whoami
+### ddc detect
+DDC/CI: yes
+VCP 0x10 (brightness): 90, max 100
+MCCS version 2.2
+### ddc get brightness
+VCP 0x10 (brightness): 90, max 100
+### ddc set brightness 30
+VCP 0x10 set to 30
+### ddc get brightness
+VCP 0x10 (brightness): 30, max 100
+### ddc set brightness 90
+VCP 0x10 set to 90
+### ddc get brightness
+VCP 0x10 (brightness): 90, max 100
+### ddc set input 15
+VCP 0x60 set to 15
+### ddc set input 17
+VCP 0x60 set to 17
+### ddc detect
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 (brightness): 80, max 100
+DDC/CI: yes
+VCP 0x10 (brightness): 80, max 100
+MCCS version 2.2
+
+# loop: for i in 1..60; ddc get brightness; sleep 1; end (HDMI cable pulled and put back while it ran)
+     12 ddc: write: I/O error (os error 5) (no monitor, or no DDC/CI)
+     47 VCP 0x10 (brightness): 80, max 100
+LOOPEND lines: 1
