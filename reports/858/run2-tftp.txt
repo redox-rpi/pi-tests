@@ -1,0 +1,17 @@
+# Run 2 (tftp, blocksize 1468), read from the maintainer's photo (LAN addresses removed)
+redox-rpi: boot net redox-zero2w-r8152d/
+redox-rpi: network boot from <server>
+Using r8152_eth device
+TFTP from server <server>; our IP address is <zero>
+Filename 'redox-zero2w-r8152d/harddrive.img.gz'.
+Load address: 0x10000000
+Loading: dwc2 rx: ret -110 hcint 020 ch on got 0/16384 x1
+Rx: failed to receive: -5
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x1
+Rx: failed to receive: -5
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x2
+Rx: failed to receive: -5   (2 lines)
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x4
+Rx: failed to receive: -5
+Timeout!
+Rx: failed to receive: -5

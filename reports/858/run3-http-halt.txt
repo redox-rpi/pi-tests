@@ -1,0 +1,13 @@
+# Run 3 (http, dwc2_halt=1), read from the maintainer's photo (LAN address removed)
+redox-rpi: boot net redox-zero2w-r8152d/
+redox-rpi: network boot from <server>
+#########################dwc2 rx: ret -110 hcint 020 ch on got 0/16384 x1 halt-fail
+Rx: failed to receive: -5
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x1 halt-fail
+Rx: failed to receive: -5
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x2 halt-fail
+Rx: failed to receive: -5   (2 lines)
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x4 halt-fail
+Rx: failed to receive: -5   (4 lines)
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x8 halt-fail
+Rx: failed to receive: -5   (photo ends)
