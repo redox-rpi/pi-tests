@@ -1,0 +1,15 @@
+# config.txt used (diff against the lab baseline)
+< total_mem=1024
+> disable_overscan=1
+> hdmi_force_hotplug=1
+> hdmi_drive=2
+
+# Boot lines
+DRAM:  3.9 GiB
+Output 0, best resolution: 1920x1080
+vesad: 1920x1080 stride 1920 at 0x3E2B7000
+rpi-fbd: EDID 256 bytes, monitor HP 27 FHD
+rpi-fbd: 1920x1080 stride 1920 at 0x3dadd000, double buffered
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+redox-rpi v0.9.0-dev-2-g69104896+x30a2 (netboot, 2026-12-05T17:38:19Z)
+experiments: desktop netstack-watch oom-test orbital orbital-apps pi400 pi400-mem rpi-fb timesync
