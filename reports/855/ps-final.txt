@@ -1,0 +1,22 @@
+# ps after the last Exit (only /usr/bin programs)
+19 0 #1 /usr/bin/pcid
+20 0 #2 /usr/bin/ptyd
+23 0 #2 /usr/bin/sudo
+25 0 #1 /usr/bin/fbcond
+26 0 #3 /usr/bin/getty
+28 0 #1 /usr/bin/bcm2835-gpiod
+29 0 #1 /usr/bin/bcm2835-i2cd
+30 0 #1 /usr/bin/bcm2835-spid
+33 0 #0 /usr/bin/netstack
+34 0 #1 /usr/bin/getty
+35 0 #1 /usr/bin/logsink
+36 0 #1 /usr/bin/dhcpd
+37 0 #0 /usr/bin/devshd
+43 0 #0 /usr/bin/timesync
+44 0 #3 /usr/bin/login
+54 1000 #3 /usr/bin/ion
+114 0 #2 /usr/bin/login
+115 0 #2 /usr/bin/ion
+214 0 #2 /usr/bin/ps
+
+# grep orbital|launcher|orbterm|sopwith|cosmic-files|desktop: 0 lines
