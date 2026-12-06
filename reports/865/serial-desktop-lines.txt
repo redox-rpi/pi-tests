@@ -1,0 +1,40 @@
+[src/initnsmgr.rs:47 WARN] Scheme orbital not found in namespace
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+2026-12-06T13-54-37.083Z [@inputd:159 WARN] switch to non-existent VT #3 was requested
+2026-12-06T13-54-37.280Z [@inputd:159 WARN] switch to non-existent VT #3 was requested
+2026-12-06T13-54-37.533Z [@inputd:159 WARN] switch to non-existent VT #3 was requested
+2026-12-06T13-54-37.700Z [@inputd:159 WARN] switch to non-existent VT #3 was requested
+2026-12-06T13-54-39.143Z [@inputd:159 WARN] switch to non-existent VT #3 was requested
+2026-12-06T13-54-39.370Z [@inputd:159 WARN] switch to non-existent VT #3 was requested
+2026-12-06T13-54-41.394Z [@inputd:159 WARN] switch to non-existent VT #3 was requested
+2026-12-06T13-54-41.584Z [@inputd:159 WARN] switch to non-existent VT #3 was requested
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+2026-12-06T13-54-59.123Z [@inputd:159 WARN] switch to non-existent VT #4 was requested
+2026-12-06T13-54-59.283Z [@inputd:159 WARN] switch to non-existent VT #4 was requested
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+2026-12-06T13-57-00.352Z [@inputd:159 WARN] switch to non-existent VT #3 was requested
+2026-12-06T13-57-00.513Z [@inputd:159 WARN] switch to non-existent VT #3 was requested
+2026-12-06T13-57-05.512Z [@inputd:159 WARN] switch to non-existent VT #12 was requested
+2026-12-06T13-57-05.631Z [@inputd:159 WARN] switch to non-existent VT #12 was requested
+2026-12-06T14-57-28.510+01:00 [@usbhidd:715 INFO] unsupported generic desktop usage 0x1:0x82 (Some(SystemSleep)) value 1
+Type `desktop` to start the graphical desktop (beta).
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# p]0;root: /home/rootroot:~# ps
+417   0     0     UB    #3    F          00:00:00.00 00:00:00.00 2.96 MB 72.0 KB 3.94 MB /usr/bin/desktop
+419   0     0     UB    #1    F          00:00:00.49 00:00:00.08 6.62 MB 8.57 MB 18.3 MB /usr/bin/orbital
+419   0     0     UB    #2    F          00:00:00.00 00:00:00.00 6.62 MB 8.57 MB 18.3 MB /usr/bin/orbital
+422   1000  1000  US    #3    F          00:00:00.03 00:00:00.06 177 KB  2.92 MB 5.95 MB /usr/bin/desktop-session
+422   1000  1000  US    #1    F          00:00:00.09 00:00:00.12 177 KB  2.92 MB 5.95 MB /usr/bin/desktop-session
+423   1000  1000  UB    #2    F          00:00:00.00 00:00:00.00 165 KB  2.85 MB 3.94 MB /usr/bin/desktop-session
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# c]0;root: /home/rootroot:~# ca
+[src/initnsmgr.rs:92 WARN] nsmgr: scheme orbital ended, registering it again
+2026-12-06T15-02-49.846+01:00 [@usbhidd:715 INFO] unsupported generic desktop usage 0x1:0x82 (Some(SystemSleep)) value 0
+2026-12-06T15-02-49.921+01:00 [@usbhidd:715 INFO] unsupported generic desktop usage 0x1:0x82 (Some(SystemSleep)) value 1
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ps | grep -E "orbital|launcher|o
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# cat /tmp/desktop.vt]0;root: /ho
