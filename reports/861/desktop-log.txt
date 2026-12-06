@@ -1,0 +1,6 @@
+# cat /tmp/desktop.log (after `desktop` as user on the HDMI console)
+thread 'main' (1) panicked at src/main.rs:33:29:
+`VT` environment variable not set: NotPresent
+
+# cat /tmp/desktop.vt
+cat: /tmp/desktop.vt: No such file or directory
