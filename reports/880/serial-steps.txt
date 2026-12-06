@@ -1,0 +1,52 @@
+## fb0
+fbshot: 1920x1080, top colour 100%, 2 colours, 6220817 bytes in /tmp/c0.ppm
+rc 0
+rpi-fbd: screenshot 1920x1080 to /tmp/c0.ppm
+## c1-start
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+## c1-on
+3
+70 /usr/bin/orbital
+75 /usr/bin/launcher
+84 /usr/bin/orbterm
+fbshot: 1920x1080, top colour 56%, 823 colours, 6220817 bytes in /tmp/d1.ppm
+rpi-fbd: screenshot 1920x1080 to /tmp/d1.ppm
+## c1-quit
+end
+fbshot: 1920x1080, top colour 100%, 2 colours, 6220817 bytes in /tmp/q1.ppm
+rc 0
+rpi-fbd: screenshot 1920x1080 to /tmp/q1.ppm
+## c2-start
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+## c2-on
+133 /usr/bin/orbital
+138 /usr/bin/launcher
+147 /usr/bin/orbterm
+3
+fbshot: 1920x1080, top colour 56%, 815 colours, 6220817 bytes in /tmp/d2.ppm
+rpi-fbd: screenshot 1920x1080 to /tmp/d2.ppm
+## c2-quit
+end
+fbshot: 1920x1080, top colour 100%, 2 colours, 6220817 bytes in /tmp/q2.ppm
+rc 0
+rpi-fbd: screenshot 1920x1080 to /tmp/q2.ppm
+## c3-start
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+## c3-on
+196 /usr/bin/orbital
+201 /usr/bin/launcher
+210 /usr/bin/orbterm
+3
+fbshot: 1920x1080, top colour 56%, 818 colours, 6220817 bytes in /tmp/d3.ppm
+rpi-fbd: screenshot 1920x1080 to /tmp/d3.ppm
+## c3-quit
+end
+fbshot: 1920x1080, top colour 100%, 2 colours, 6220817 bytes in /tmp/q3.ppm
+rc 0
+rpi-fbd: screenshot 1920x1080 to /tmp/q3.ppm
+## s4u
+inputd: cannot open the control handle: No such device (os error 19) (it needs root)
+rc 1
+## s4r
+rc 0
+us
