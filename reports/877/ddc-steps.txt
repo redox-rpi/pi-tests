@@ -1,0 +1,60 @@
+# (a) ddv1-netboot, rpi-fbd + ddcd
+rpi-fbd: 1920x1080 stride 1920 at 0x3dadd000, double buffered
+ddcd: BCM2711 HDMI0 I2C, the bus opens at the first use of /scheme/ddc
+ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
+## a2
+DDC/CI: yes
+VCP 0x10 (brightness): 90, max 100
+MCCS version 2.2
+VCP 0x10 (brightness): 90, max 100
+VCP 0x10 set to 100
+VCP 0x10 (brightness): 100, max 100
+VCP 0x10 set to 90
+VCP 0x10 (brightness): 90, max 100
+## a3q
+ddcd: ddc: passed on try 2 (2 transfers needed a retry)
+VCP 0x60 set to 15
+VCP 0x60 (input): 0, max 19
+VCP 0x60 set to 17
+VCP 0x60 (input): 17, max 19
+ddcd: ddc: passed on try 2 (3 transfers needed a retry)
+ddc: the monitor lists 3 inputs, no #99
+rc 1
+VCP 0x60 set to 15
+VCP 0x60 (input): 0, max 19
+## caps input list
+60(0F 11 13)
+## loop (ion 1..30 = 29 reads)
+     29 brightness): 90
+ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
+ddcd: ddc: passed on try 2 (1 transfers needed a retry)
+ddcd: ddc: passed on try 2 (2 transfers needed a retry)
+ddcd: ddc: passed on try 2 (3 transfers needed a retry)
+
+# (b) ddv2-netboot, vc4d
+vc4d: edid: PASS: HPN product 0x3573 "HP 27 FHD", EDID 1.3, made week 45 of 2018, digital, 60x34 cm, 1 extension(s)
+vc4d: edid: preferred 1920x1080@60.000 Hz, pixel clock 148.500 MHz, h 1920 fp 88 sync 44 bp 148 (total 2200), v 1080 fp 4 sync 5 bp 36 (total 1125), sync ++
+vc4d: ddc: DDC/CI at 0x37 on /scheme/ddc
+## ddcd processes: 0
+## b2
+DDC/CI: yes
+VCP 0x10 (brightness): 90, max 100
+MCCS version 2.2
+VCP 0x10 (brightness): 90, max 100
+VCP 0x10 set to 100
+VCP 0x10 (brightness): 100, max 100
+VCP 0x10 set to 90
+VCP 0x10 (brightness): 90, max 100
+## b3
+VCP 0x60 set to 15
+VCP 0x60 (input): 0, max 19
+VCP 0x60 set to 17
+VCP 0x60 (input): 17, max 19
+ddc: the monitor lists 3 inputs, no #99
+rc 1
+VCP 0x60 set to 15
+VCP 0x60 (input): 0, max 19
+## caps input list
+60(0F 11 13)
+## loop (1...30 = 30 reads)
+     30 brightness): 90
