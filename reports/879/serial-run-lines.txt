@@ -1,0 +1,34 @@
+== run 1
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joining <ssid>
+DHCP: reload, no change
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <name>
+DHCP: wlan0 got <ip>/24
+bcm2835-sdiod: left the network
+bcm2835-sdiod: chip powered down
+bcm2835-sdiod: reload: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+DHCP: reload, no change
+DHCP: wlan0 link down, <ip>/24 and its routes removed
+== run 2
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joining <ssid>
+DHCP: reload, no change
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <name>
+DHCP: wlan0 got <ip>/24
+bcm2835-sdiod: left the network
+bcm2835-sdiod: chip powered down
+bcm2835-sdiod: reload: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+DHCP: reload, no change
+DHCP: wlan0 link down, <ip>/24 and its routes removed
+== run 3
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joining <ssid>
+DHCP: reload, no change
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <name>
+DHCP: wlan0 got <ip>/24
