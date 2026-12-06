@@ -1,0 +1,35 @@
+### serial login done
+### whoami
+### ddc detect
+DDC/CI: yes
+VCP 0x10 (brightness): 90, max 100
+MCCS version 2.2
+### ddc get brightness
+VCP 0x10 (brightness): 90, max 100
+### ddc set brightness 30
+VCP 0x10 set to 30
+### ddc get brightness
+VCP 0x10 (brightness): 30, max 100
+### ddc set brightness 90
+VCP 0x10 set to 90
+### ddc get brightness
+VCP 0x10 (brightness): 90, max 100
+### ddc set input 15
+VCP 0x60 set to 15
+### ddc set input 17
+VCP 0x60 set to 17
+### ddc set input 15
+VCP 0x60 set to 15
+### serial login done
+### ddc help
+usage: ddc detect | get <code> | set <code> <value> | caps
+codes: brightness contrast input volume power version, or 0x-hex / decimal
+power values: on standby suspend off hard-off
+### ddc get 0x62
+VCP 0x62 (volume): 50, max 100
+### serial login done
+### ddc set input 17
+VCP 0x60 set to 17
+### serial login done
+### ddc set input 15
+VCP 0x60 set to 15
