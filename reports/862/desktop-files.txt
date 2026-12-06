@@ -1,0 +1,9 @@
+# /tmp after the third desktop start and Exit
+-rw-r--r-- 1 root root 1330 Dec  6 14:22 desktop.log
+-rw-r--r-- 1 root root    1 Dec  6 14:22 desktop.vt
+
+# od -c /tmp/desktop.vt
+0000000   3
+0000001
+
+# cat /tmp/desktop.log
