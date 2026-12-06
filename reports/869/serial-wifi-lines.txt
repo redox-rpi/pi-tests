@@ -1,0 +1,30 @@
+experiments: netstack-watch oom-test wifi
+bcm2835-sdiod: reload: Wi-Fi stays off
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joined <name>
+DHCP: wlan0 got <ip>/24
+bcm2835-sdiod: left the network
+bcm2835-sdiod: chip powered down
+bcm2835-sdiod: reload: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+netstack-watch: main loop stuck in netcfg scheme request for 5 s
+netstack-watch: alive at 120 s, netcfg scheme request for 12 s, 2666 events (877 network), 898 frames in
+netstack-watch: main loop stuck in netcfg scheme request for 35 s
+netstack-watch: alive at 180 s, netcfg scheme request for 72 s, 2666 events (877 network), 898 frames in
+netstack-watch: main loop stuck in netcfg scheme request for 95 s
+netstack-watch: alive at 300 s, netcfg scheme request for 192 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 360 s, netcfg scheme request for 252 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 480 s, netcfg scheme request for 372 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 540 s, netcfg scheme request for 432 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 600 s, netcfg scheme request for 492 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 660 s, netcfg scheme request for 552 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 720 s, netcfg scheme request for 612 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 780 s, netcfg scheme request for 672 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 840 s, netcfg scheme request for 732 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 900 s, netcfg scheme request for 792 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 960 s, netcfg scheme request for 852 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 1020 s, netcfg scheme request for 912 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 1080 s, netcfg scheme request for 972 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 1140 s, netcfg scheme request for 1032 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 1200 s, netcfg scheme request for 1092 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 1260 s, netcfg scheme request for 1152 s, 2666 events (877 network), 898 frames in
+netstack-watch: alive at 1320 s, netcfg scheme request for 1212 s, 2666 events (877 network), 898 frames in
