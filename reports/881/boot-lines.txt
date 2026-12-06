@@ -1,0 +1,20 @@
+## try 1: default load addresses
+      4 Bytes transferred = 118602297 (711ba39 hex)
+      4 Bytes transferred = 5146 (141a hex)
+      4 Error: inflate() returned -3
+      1 U-Boot> 
+      3 U-Boot> boot
+## try 2: setenv redox_gz_addr 0x30000000 (this boot only)
+Bytes transferred = 5146 (141a hex)
+Bytes transferred = 118602297 (711ba39 hex)
+Error: inflate() returned -3
+Bytes transferred = 5146 (141a hex)
+Bytes transferred = 118602297 (711ba39 hex)
+Partition Map for blkmap device 0  --   Partition Type: EFI
+Bytes transferred = 166400 (28a00 hex)
+Booting /\pi400\bootloader-live.efi
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Switching to live disk
+ERROR - READ_BLOCK: INCORRECT HASH 0x7AD6348702DA2905 != 0xAACB39F28DC2C571 for block 0x5DC2
+SETUP PANIC: panicked at src/main.rs:388:39:
+Failed to find usr: I/O error
