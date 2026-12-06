@@ -1,0 +1,67 @@
+## s1
+## c1-ps
+3
+59    0     0     UB    #0    F          00:00:00.00 00:00:00.00 8.99 MB 11.5 MB 23.6 MB /usr/bin/orbital
+59    0     0     UB    #2    F          00:00:00.10 00:00:00.05 8.99 MB 11.5 MB 23.6 MB /usr/bin/orbital
+64    1000  1000  UB    #2    F          00:00:00.06 00:00:00.21 7.96 MB 664 KB  9.83 MB /usr/bin/launcher
+73    1000  1000  UB    #3    F          00:00:00.01 00:00:00.09 4.57 MB 3.11 MB 8.93 MB /usr/bin/orbterm
+## c2-quit
+inputd: failed to open control handle: Os { code: 19, kind: Uncategorized, message: "No such device" }
+ion: pipeline execution error: process (85) ended by signal SIGTRAP
+thread 'main' (1) panicked at drivers/inputd/src/main.rs:862:50:
+## c2-ps0
+## c2-start
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+desktop: starting Orbital for user, its log goes to /tmp/desktop.log
+## c2-vt
+120   0     0     UB    #0    F          00:00:00.00 00:00:00.00 8.99 MB 11.5 MB 23.6 MB /usr/bin/orbital
+120   0     0     UB    #2    F          00:00:00.05 00:00:00.05 8.99 MB 11.5 MB 23.6 MB /usr/bin/orbital
+125   1000  1000  UB    #2    F          00:00:00.03 00:00:00.11 7.96 MB 664 KB  9.83 MB /usr/bin/launcher
+134   1000  1000  UB    #3    F          00:00:00.01 00:00:00.10 4.57 MB 3.11 MB 8.93 MB /usr/bin/orbterm
+3
+## c3-quit
+inputd: failed to open control handle: Os { code: 19, kind: Uncategorized, message: "No such device" }
+ion: pipeline execution error: process (146) ended by signal SIGTRAP
+thread 'main' (1) panicked at drivers/inputd/src/main.rs:862:50:
+## c3-ps0
+## c3-start
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+desktop: starting Orbital for user, its log goes to /tmp/desktop.log
+## c3-vt
+181   0     0     UB    #0    F          00:00:00.00 00:00:00.00 8.99 MB 11.5 MB 23.6 MB /usr/bin/orbital
+181   0     0     UB    #3    F          00:00:00.06 00:00:00.06 8.99 MB 11.5 MB 23.6 MB /usr/bin/orbital
+186   1000  1000  UB    #3    F          00:00:00.03 00:00:00.11 7.96 MB 664 KB  9.83 MB /usr/bin/launcher
+195   1000  1000  UB    #0    F          00:00:00.01 00:00:00.09 4.57 MB 3.11 MB 8.93 MB /usr/bin/orbterm
+3
+## c4-quit
+inputd: failed to open control handle: Os { code: 19, kind: Uncategorized, message: "No such device" }
+ion: pipeline execution error: process (207) ended by signal SIGTRAP
+thread 'main' (1) panicked at drivers/inputd/src/main.rs:862:50:
+## c4-ps0
+## c4-start
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+desktop: starting Orbital for user, its log goes to /tmp/desktop.log
+## c4-vt
+242   0     0     UB    #3    F          00:00:00.00 00:00:00.00 8.99 MB 11.5 MB 23.6 MB /usr/bin/orbital
+242   0     0     UB    #3    F          00:00:00.05 00:00:00.04 8.99 MB 11.5 MB 23.6 MB /usr/bin/orbital
+247   1000  1000  UB    #3    F          00:00:00.03 00:00:00.11 7.96 MB 664 KB  9.83 MB /usr/bin/launcher
+256   1000  1000  UB    #2    F          00:00:00.01 00:00:00.10 4.57 MB 3.11 MB 8.93 MB /usr/bin/orbterm
+3
+## s4a
+inputd: failed to open control handle: Os { code: 19, kind: Uncategorized, message: "No such device" }
+ion: pipeline execution error: process (268) ended by signal SIGTRAP
+thread 'main' (1) panicked at drivers/inputd/src/main.rs:862:50:
+## s4c
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+## s4d
+242   0     0     UB    #3    F          00:00:00.00 00:00:00.00 8.99 MB 11.5 MB 23.6 MB /usr/bin/orbital
+242   0     0     UB    #3    F          00:00:00.14 00:00:00.05 8.99 MB 11.5 MB 23.6 MB /usr/bin/orbital
+247   1000  1000  UB    #3    F          00:00:00.09 00:00:00.32 7.96 MB 664 KB  9.83 MB /usr/bin/launcher
+256   1000  1000  UB    #2    F          00:00:00.01 00:00:00.10 4.57 MB 3.11 MB 8.93 MB /usr/bin/orbterm
+3
+## s4root
+rc 0
+root
+## s5
+end
+rc 0
