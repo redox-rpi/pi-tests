@@ -1,0 +1,23 @@
+## s2
+DDC/CI: yes
+VCP 0x10 (brightness): 80, max 100
+MCCS version 2.2
+VCP 0x10 (brightness): 80, max 100
+VCP 0x10 set to 30
+VCP 0x10 (brightness): 30, max 100
+## s3a
+VCP 0x10 set to 80
+VCP 0x10 (brightness): 80, max 100
+VCP 0x60 set to 15
+## s3b
+VCP 0x60 set to 17
+## step 4 loop (60 x ddc get brightness)
+      2 VCP 0x10 (brightness): 80
+      9 ddc: write: I/O error (os error 5)
+     48 VCP 0x10 (brightness): 80
+## after
+DDC/CI: yes
+VCP 0x10 (brightness): 80, max 100
+MCCS version 2.2
+VCP 0x10 (brightness): 80, max 100
+VCP 0x60 set to 15

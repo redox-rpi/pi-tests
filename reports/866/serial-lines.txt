@@ -1,0 +1,15 @@
+rpi-fbd: EDID 256 bytes, monitor HP 27 FHD
+rpi-fbd: boot framebuffer 1920x1080 stride 1920 at 0x1f203000
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+redox-rpi v0.9.0-dev-18-g02fe9556+x6734 (direct, 2026-12-06T14:24:02Z)
+ddcd: BCM283x BSC2, the bus opens at the first use of /scheme/ddc
+ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
+ddcd: edid: DDC controller at 0x3f805000
+# step 4 (cable pulled)
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (1 errors)
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (2 errors)
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (3 errors)
+rpi-fbd: monitor gone (no EDID)
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (4 errors)
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (5 errors)
+rpi-fbd: monitor connected: HP 27 FHD (EDID 256 bytes)
