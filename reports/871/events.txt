@@ -1,0 +1,18 @@
+start 15:03:56
+power on 15:04:09.696
+r1 rbc-load: ok chain 71712 bytes, start 0x80000200, SDRAM running 15:04:23.809
+r1 found after 16 s 15:04:39.870
+r1: banner redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector) | banner->login 29.26 s | login 1 15:04:44.909
+r1 net: eth: LAN7800 rev 2, endpoints in 1 out 2 (max packet 512), MAC <mac>;eth: FIFOs and receive filter set;eth: PHY 0007:C132, autonegotiation kept from power-on (0), flags 2;eth: 11 ms: BMSR 79C9;eth: 2965 ms: BMSR 79ED;eth: link up after 2966 ms, 1000 full duplex (LPA CDE1, 1000 3C00);net: DHCP in 2 ms: IP <ip>, mask <ip>, router <ip>, DHCP server <ip>, next server <ip>;tftp: rof-zrtl/config.txt: 795 bytes (tsize 795) in 3 ms, 0.21 MB/s, b 15:04:44.915
+r1 arm: arm: PLLB locked in 65 us;arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 000016;rpi-firmwared: ARM clock 469 -> 1200 MHz; 15:04:44.922
+r1 bad:  (count 0) 15:04:44.932
+power on 15:04:58.367
+r2 rbc-load: ok chain 71712 bytes, start 0x80000200, SDRAM running 15:05:12.179
+r2 found after 16 s 15:05:28.244
+r2: banner redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector) | banner->login 29.18 s | login 1 15:05:33.284
+r2 net: eth: LAN7800 rev 2, endpoints in 1 out 2 (max packet 512), MAC <mac>;eth: FIFOs and receive filter set;eth: PHY 0007:C132, autonegotiation kept from power-on (0), flags 2;eth: 11 ms: BMSR 79C9;eth: 2999 ms: BMSR 79ED;eth: link up after 2999 ms, 1000 full duplex (LPA CDE1, 1000 3C00);net: DHCP in 2 ms: IP <ip>, mask <ip>, router <ip>, DHCP server <ip>, next server <ip>;tftp: rof-zrtl/config.txt: 795 bytes (tsize 795) in 1 ms, 0.48 MB/s, b 15:05:33.291
+r2 arm: arm: PLLB locked in 65 us;arm: clock 1200 MHz set (ndiv 62 frac 80000 div 1, PLLB relocked in 43 us), CM_LOCK 000016;rpi-firmwared: ARM clock 469 -> 1200 MHz; 15:05:33.298
+r2 bad:  (count 0) 15:05:33.307
+power on 15:05:45.440
+stable found after 30 s 15:06:15.543
+stable up 15:06:27.723
