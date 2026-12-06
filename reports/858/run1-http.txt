@@ -1,0 +1,16 @@
+# Run 1 (http), read from the maintainer's photo of the screen (LAN address removed)
+redox-rpi: boot net redox-zero2w-r8152d/
+redox-rpi: network boot from <server>
+###############dwc2 rx: ret -110 hcint 020 ch on got 0/16384 x1
+Rx: failed to receive: -5
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x1
+Rx: failed to receive: -5
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x2
+Rx: failed to receive: -5   (2 lines)
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x4
+Rx: failed to receive: -5   (4 lines)
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x8
+Rx: failed to receive: -5   (8 lines)
+dwc2 rx: ret -110 hcint 000 ch on got 0/16384 x16
+Rx: failed to receive: -5   (3 lines, photo ends)
+# Not on the screen: "redox-rpi: diag run http, dwc2_halt=..." and "r8152: tcr ... version ...".
