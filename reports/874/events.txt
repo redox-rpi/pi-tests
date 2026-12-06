@@ -1,0 +1,21 @@
+start 20:05:25
+config.txt as Test 855 20:05:25
+staged /home/zehrer/redox-rpi-graphics/keep/ds1-netboot (build_id = "v0.9.0-dev-19-g2c5c9d4b+x30a2") 20:05:25
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-19-g2c5c9d4b+x30a2 (netboot, 2026-12-06T14:57:03Z) 20:06:25
+a boot: ddcd: BCM2711 HDMI0 I2C, the bus opens at the first use of /scheme/ddc;rpi-fbd: 1920x1080 stride 1920 at 0x3dadd000, double buffered;vc4d), display left as it is; 20:06:25
+a panic 0, UNHANDLED 0 20:06:25
+a session: panic 0, panicked 0 20:07:48
+cmdline.txt created: DISPLAY_DRIVER=vc4d 20:07:48
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-19-g2c5c9d4b+x30a2 (netboot, 2026-12-06T14:57:03Z) 20:08:39
+b boot: vc4d);vc4d), it serves /scheme/ddc;vc4d-edid-on reads it); 20:08:39
+b panic 0, UNHANDLED 0 20:08:39
+b session: panic 0, panicked 0 20:10:03
+cmdline.txt removed 20:10:03
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-19-g2c5c9d4b+x30a2 (netboot, 2026-12-06T14:57:03Z) 20:10:50
+c boot: ddcd: BCM2711 HDMI0 I2C, the bus opens at the first use of /scheme/ddc;rpi-fbd: 1920x1080 stride 1920 at 0x3dadd000, double buffered;vc4d), display left as it is; 20:10:50
+c panic 0, UNHANDLED 0 20:10:50
+c session: panic 0, panicked 0 20:12:12
+config.txt restored (diff same) 20:12:12
+cmdline.txt absent as before 20:12:12
+staged /home/zehrer/redox-rpi-pitest-p400/keep/m904-pi400 (build_id = "v0.8.0-dev-116-g06eb66ab+x5d1b") 20:12:13
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-116-g06eb66ab+x5d1b (netboot, 2026-12-05T10:58:11Z) 20:13:06
