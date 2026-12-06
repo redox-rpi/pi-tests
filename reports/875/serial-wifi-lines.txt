@@ -1,0 +1,22 @@
+experiments: netstack-watch oom-test wifi
+netstack-watch: alive at 60 s, idle for 0 s, 1621 events (438 network), 510 frames in
+bcm2835-sdiod: reload: Wi-Fi stays off
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joined <name>
+DHCP: wlan0 got <ip>/24
+bcm2835-sdiod: left the network
+bcm2835-sdiod: chip powered down
+bcm2835-sdiod: reload: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+DHCP: wlan0 link down, <ip>/24 and its routes removed
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joined <name>
+DHCP: wlan0 got <ip>/24
+bcm2835-sdiod: left the network
+bcm2835-sdiod: reload: joining with the new settings
+DHCP: wlan0 link down, <ip>/24 and its routes removed
+bcm2835-sdiod: join failed (join failed: SET_SSID status 3), try 2; again in 10 s
+bcm2835-sdiod: join failed (join failed: SET_SSID status 3), try 3; again in 20 s
+netstack-watch: alive at 240 s, idle for 0 s, 7855 events (1776 network), 1769 frames in
+bcm2835-sdiod: reload: joining with the new settings
+bcm2835-sdiod: joined <name>
+DHCP: wlan0 got <ip>/24
