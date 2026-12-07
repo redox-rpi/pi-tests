@@ -54,9 +54,9 @@ The systemd user service `redox-serial.service` records everything to
 ## Stable image
 
 <!-- stable-image: written by scripts/update-stable.sh -->
-Staged on the TFTP server whenever no test runs: `v0.8.0-dev-110-gdd8c8d32+x6d71`, tested
-2026-12-05 with `scripts/pi-test.py` ([report](reports/stable-2026-12-05.md), starts:
-0 of 300 failed). A copy is in `/srv/tftp/backup-v0.8.0-dev-110-gdd8c8d32+x6d71/`, and
+Staged on the TFTP server whenever no test runs: `v0.9.0-dev-14-gac2ac5da+x6d71`, tested
+2026-12-07 with `scripts/pi-test.py` ([report](reports/stable-2026-12-07.md), starts:
+0 of 300 failed). A copy is in `/srv/tftp/backup-v0.9.0-dev-14-gac2ac5da+x6d71/`, and
 `/srv/tftp/stable` points to it.
 <!-- /stable-image -->
 
