@@ -1,0 +1,38 @@
+### s1
+cut -d' ' -f1-2 /scheme/dhcpd/status
+eth0: bound
+### s2
+net-setup off eth0
+net-setup: /etc/net/config.toml written
+DHCP: eth0 setting changed, <ip>/24 and its routes removed
+  eth0   IPv4 off
+DHCP: reload, new setting for eth0
+Now:
+  eth0   no IPv4 from dhcpd
+cut -d' ' -f1-2 /scheme/dhcpd/status2026-12-07T22-18-17.789+01:00 [smolnetd@netstack::router:60 WARN] No route found for destination: <ip>
+cut -d' ' -f1-2 /scheme/dhcpd/status
+### s3
+net-setup dhcp eth0
+net-setup: /etc/net/config.toml written
+DHCP: reload, new setting for eth0
+  eth0   IPv4 DHCP
+DHCP: eth0 got <ip>/24
+DHCP: default route via <ip> (eth0)
+Now:
+  eth0   bound <ip>/24 via <ip>
+sleep 10
+netstack-watch: alive at 180 s, idle for 0 s, 2889 events (1259 network), 1310 frames in
+cut -d' ' -f1-2 /scheme/dhcpd/status
+eth0: bound
+### s3p
+ping -c 5 <ip>; echo RC $?
+PING <ip> (<ip>) 40(68) bytes of data.
+From <ip> icmp_seq=0 time=7.668ms
+From <ip> icmp_seq=1 time=0.827ms
+From <ip> icmp_seq=2 time=0.811ms
+From <ip> icmp_seq=3 time=1.202ms
+From <ip> icmp_seq=4 time=1.221ms
+--- <ip> ping statistics ---
+5 packets transmitted, 5 packets received, 0.00% packet loss
+rtt min/avg/max = 0.811/2.346/7.668 ms
+RC 0
