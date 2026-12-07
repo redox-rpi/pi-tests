@@ -1,0 +1,141 @@
+### s1
+cat /scheme/wifi.wlan0/status
+netstack-watch: alive at 60 s, idle for 0 s, 723 events (1 network), 0 frames in
+state=off
+link=down
+### s2
+time net-setup wifi on > /tmp/on1.txt
+real    0.153498590s
+grep -v Wi-Fi /tmp/on1.txt
+net-setup: /etc/net/config.toml unchanged
+0
+cat /tmp/dhcpd.status
+eth0: no link
+### s3
+time net-setup wifi off > /tmp/off1.txt
+bcm2835-sdiod: reload: Wi-Fi stays off
+DHCP: reload, no change
+real    0.723774135s
+1
+grep -c "^wlan0.*bound" /tmp/off1.txt
+0
+cat /scheme/wifi.wlan0/status
+state=off
+link=down
+cut -d' ' -f1-2 /scheme/dhcpd/status
+eth0: no
+### s3on
+time net-setup wifi off > /tmp/off1.txtnetstack-watch: alive at 120 s, idle for 0 s, 1467 events (1 network), 0 frames in
+time net-setup wifi on > /tmp/on2.txt
+bcm2835-sdiod: Pi Zero 2 W, EMMC at 0x3f300000
+bcm2835-sdiod: GPIO 43 function 4, GPCLK2 ctl 0x00000291 div 0x00249f00
+bcm2835-sdiod: WL_ON (GPIO 41) function 1 level false
+bcm2835-sdiod: WL_ON cycled, level true
+bcm2835-sdiod: GPFSEL3 0x3ffff000 GPFSEL4 0x24200849 GPFSEL5 0x00000924
+bcm2835-sdiod: base clock 200000000 Hz, SLOTISR_VER 0x99020000
+bcm2835-sdiod: CMD5 R4 0x20ffff00, 2 functions
+bcm2835-sdiod: card selected, RCA 0x0001
+bcm2835-sdiod: CCCR revision 0x32, capability 0x02
+bcm2835-sdiod: CIS vendor 0x02d0 device 0xa9a6
+bcm2835-sdiod: function 1 ready
+bcm2835-sdiod: ALP clock on (CHIPCLKCSR 0x68)
+bcm2835-sdiod: CMD52 chipid 0x1541a9a6: chip 0xa9a6 rev 1 cores 5
+bcm2835-sdiod: CMD53 chipid 0x1541a9a6: chip 0xa9a6 rev 1 cores 5
+bcm2835-sdiod: at 25000000 Hz, 4 bits:
+bcm2835-sdiod: CMD53 chipid 0x1541a9a6: chip 0xa9a6 rev 1 cores 5
+bcm2835-sdiod: chip ID OK (0xa9a6 rev 1)
+bcm2835-sdiod: core 0x800 rev 49 at 0x18000000, wrapper 0x18100000
+bcm2835-sdiod: core 0x812 rev 39 at 0x18001000, wrapper 0x18101000
+bcm2835-sdiod: core 0x829 rev 21 at 0x18002000, wrapper 0x18102000
+bcm2835-sdiod: core 0x82a rev 9 at 0x18003000, wrapper 0x18103000
+bcm2835-sdiod: core 0x80e rev 22 at 0x18004000, wrapper 0x18104000
+bcm2835-sdiod: ARM CM3, SOCRAM RAM 0x00000000, 512 KiB
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/brcmfmac43436s-sdio.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43436s-sdio.txt
+bcm2835-sdiod: brcmfmac43436s-sdio, 442211 bytes; NVRAM 704 bytes
+bcm2835-sdiod: firmware written (442212 bytes in 232 ms) and read back
+bcm2835-sdiod: NVRAM written at 0x0007fd40 (704 bytes)
+bcm2835-sdiod: ARM started, reset vector 0x00000000
+bcm2835-sdiod: HT clock on (CHIPCLKCSR 0xd0)
+bcm2835-sdiod: function 2 ready, firmware running
+bcm2835-sdiod: mailbox from the firmware 0x00040008
+bcm2835-sdiod: firmware version: wl0: Jun 14 2023 07:27:45 version 7.45.96.s1 (gf031a129) FWID 01-70bd2af7 es7
+bcm2835-sdiod: mailbox from the firmware 0x00040002
+bcm2835-sdiod: MAC address <mac>
+bcm2835-sdiod: no /usr/lib/firmware/brcm/brcmfmac43436s-sdio.clm_blob, using the firmware's own regulatory data
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+bcm2835-sdiod: radio up
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: 8 networks
+bcm2835-sdiod:   ch   6  -65 dBm
+bcm2835-sdiod:   ch   6  -66 dBm
+bcm2835-sdiod:   ch  13  -75 dBm
+bcm2835-sdiod:   ch  11  -77 dBm
+bcm2835-sdiod:   ch   6  -82 dBm
+bcm2835-sdiod:   ch   1  -86 dBm
+bcm2835-sdiod:   ch   1  -87 dBm
+bcm2835-sdiod:   ch  11  -87 dBm
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+DHCP: reload, no change
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: event LINK (16), status 0, reason 0, flags 0x1
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: network.wlan0 registered, MAC <mac>
+bcm2835-sdiod: OK
+bcm2835-sdiod: event JOIN (1), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event SET_SSID (0), status 0, reason 0, flags 0x0
+DHCP: wlan0 got <ip>/24
+DHCP: default route via <ip> (wlan0)
+real    3.944232464s
+grep -v Wi-Fi /tmp/on1.txtlogsink: sending the log to the syslog server <ip>:514 (LOG_SERVER) as <host>
+grep -v Wi-Fi /tmp/on2.txt
+net-setup: /etc/net/config.toml written
+Now:
+  wlan0  bound <ip>/24 via <ip>
+1
+### s4
+grep -v ^networnetstack-watch: alive at 60 s, idle for 0 s, 1100 events (8 network), 7 frames in
+grep -v ^network= /schemebcm2835-sdiod: 7 frames in, 244 out, 0 dropped, 0 send errors; 1 waited for credit, 0 dropped without credit
+grep -v ^network= /scheme/wifi.wlan0/status
+state=joined
+link=up
+cut -d' ' -f1-2 /scheme/dhcpd/status
+eth0: no
+wlan0: bound
+cat /tmp/dhcpd.status
+eth0: no link
+wlan0: bound <ip>/24 via <ip>
+### s4p
+ping -c 10 <ip>; echo RC $?
+PING <ip> (<ip>) 40(68) bytes of data.
+From <ip> icmp_seq=0 time=47.043ms
+From <ip> icmp_seq=1 time=20.785ms
+From <ip> icmp_seq=2 time=110.472ms
+From <ip> icmp_seq=3 time=10.153ms
+From <ip> icmp_seq=4 time=101.463ms
+From <ip> icmp_seq=5 time=50.162ms
+From <ip> icmp_seq=6 time=50.756ms
+From <ip> icmp_seq=7 time=20.381ms
+From <ip> icmp_seq=8 time=11.131ms
+From <ip> icmp_seq=9 time=10.356ms
+--- <ip> ping statistics ---
+10 packets transmitted, 10 packets received, 0.00% packet loss
+rtt min/avg/max = 10.153/43.270/110.472 ms
+RC 0
+### s5
+cat /scheme/wifi.wlan0/status
+state=off
+link=down
+cut -d' ' -f1-2 /scheme/dhcpd/status
+eth0: no
+### s6d
+sed 's/network .*/network <n>/' /tmp/on6.txt
+ion: command not found: sed
+tion: <ip>
+grep -c wifi /etc/net/config.toml
+3
+grep '^wifi\|^ *wifi =' /etc/net/confnetstack-watch: alive at 360 s, idle for 0 s, 8166 events (8 network), 7 frames in
+grep '^wifi\|^ *wifi =' /etc/net/config.toml | cut -c1-20
+wifi = "on"
