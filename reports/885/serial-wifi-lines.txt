@@ -1,0 +1,16 @@
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: joined <name>
+DHCP: wlan0 got <ip>/24
+state=joined
+bcm2835-sdiod: reload: no change
+state=joined
+bcm2835-sdiod: left the network
+bcm2835-sdiod: chip powered down
+bcm2835-sdiod: reload: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+DHCP: wlan0 link down, <ip>/24 and its routes removed
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: joined <name>
+DHCP: wlan0 got <ip>/24
+state=joined
