@@ -1,0 +1,22 @@
+start 19:52:34
+config: 20d19 < total_mem=1024 24a24,27 > hdmi_force_hotplug=1 > hdmi_drive=2 > hdmi_group=1 > hdmi_mode=16  19:52:34
+staged /home/zehrer/redox-rpi-graphics/keep/g4f-netboot (build_id = "v0.9.0-dev-15-g2c33e1e5+x7928") 19:52:34
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-15-g2c33e1e5+x7928 (netboot, 2026-12-06T21:42:31Z) 19:53:27
+boot login; lines 41; vc4d: taking over channel 1 at 1920x1080 19:53:52
+serial s1 done 19:54:04
+serial s2 done 19:54:15
+serial s3a done 19:54:51
+serial s3b done 19:55:00
+serial s3e0 done 19:55:05
+serial s3e1 done 19:55:12
+serial s3e2 done 19:55:20
+serial s3log done 19:55:44
+serial s3shot done 19:55:50
+s1: prime-probe: foreign: v3dd refused the display handle (no buffer) (errno 22) prime-probe: PASS: V3D 4.2.14, 1920x1080, 300 frames into display buffers, frame 0 hash 20a571aa, 11.29 ms per frame ; refusals 2 19:55:50
+s2: prime-probe: compose: 4 windows of 960x540 at 1920x1080; texture upload of a whole window 2.94 ms; GPU frame 10.85 ms (upload of 256x256 0.23 ms, draw+glFinish 10.63 ms); CPU frame 15.96 ms; 0 pixels differ prime-probe: PASS: V3D 4.2.14, 1920x1080, 30 frames into display buffers, frame 0 hash 20a571aa, 12.12 ms per frame  19:55:50
+s3: ; imports 1; shot vc4shot: channel 1 1920x1080, list at 2304, 1 planes, ctrl 0x87800438 bkgnd 0x81000000 list 2304 active 2304 stat 0xa005 19:55:51
+reboots after login: 0; panic/UNHANDLED: 0; page fault 0; watchdog reset 0 19:55:51
+config restored: same 19:55:51
+staged /home/zehrer/redox-rpi-pitest-p400/keep/m904-pi400 (build_id = "v0.8.0-dev-116-g06eb66ab+x5d1b") 19:55:51
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-116-g06eb66ab+x5d1b (netboot, 2026-12-05T10:58:11Z) 19:56:38
+restore: login 19:56:38
