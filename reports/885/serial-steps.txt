@@ -1,0 +1,215 @@
+### s1a
+cat /scheme/wifi.wlan0/status
+state=off
+link=down
+### s1b
+grep -v ^network= /scheme/wifi.wlan0/status
+state=off
+link=down
+### s2
+time net-setup 60 s, idle for 0 s, 1583 events (450 network), 508 frames in
+time net-setup wifi on > /tmp/on1.txt
+bcm2835-sdiod: Pi 3B+, EMMC at 0x3f300000
+bcm2835-sdiod: wifi_power was 0
+rpi-firmwared: Wi-Fi power 0, tag not marked answered
+rpi-firmwared: Wi-Fi power 1, tag not marked answered
+bcm2835-sdiod: GPFSEL3 0x3ffff000 GPFSEL4 0x24200924 GPFSEL5 0x00000924
+bcm2835-sdiod: base clock 200000000 Hz, SLOTISR_VER 0x99020000
+bcm2835-sdiod: CMD5 R4 0x30ffff00, 3 functions
+bcm2835-sdiod: card selected, RCA 0x0001
+bcm2835-sdiod: CCCR revision 0x32, capability 0x02
+bcm2835-sdiod: CIS vendor 0x02d0 device 0xa9a6
+bcm2835-sdiod: function 1 ready
+bcm2835-sdiod: ALP clock on (CHIPCLKCSR 0x68)
+bcm2835-sdiod: CMD52 chipid 0x15264345: chip 0x4345 rev 6 cores 5
+bcm2835-sdiod: CMD53 chipid 0x15264345: chip 0x4345 rev 6 cores 5
+bcm2835-sdiod: at 25000000 Hz, 4 bits:
+bcm2835-sdiod: CMD53 chipid 0x15264345: chip 0x4345 rev 6 cores 5
+bcm2835-sdiod: chip ID OK (0x4345 rev 6)
+bcm2835-sdiod: core 0x800 rev 51 at 0x18000000, wrapper 0x18100000
+bcm2835-sdiod: core 0x812 rev 54 at 0x18001000, wrapper 0x18101000
+bcm2835-sdiod: core 0x83e rev 9 at 0x18002000, wrapper 0x18102000
+bcm2835-sdiod: core 0x83c rev 14 at 0x18003000, wrapper 0x18103000
+bcm2835-sdiod: core 0x829 rev 21 at 0x18004000, wrapper 0x18104000
+bcm2835-sdiod: ARM CR4, RAM 0x00198000, 800 KiB
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/cyfmac43455-sdio-minimal.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt
+bcm2835-sdiod: minimal firmware, 548728 bytes; NVRAM 1748 bytes
+bcm2835-sdiod: firmware written (548728 bytes in 275 ms) and read back
+bcm2835-sdiod: NVRAM written at 0x0025f92c (1748 bytes)
+bcm2835-sdiod: ARM started, reset vector 0xb83ef198
+bcm2835-sdiod: HT clock on (CHIPCLKCSR 0xd0)
+bcm2835-sdiod: function 2 ready, firmware running
+bcm2835-sdiod: mailbox from the firmware 0x00040008
+bcm2835-sdiod: firmware version: wl0: Nov  1 2021 00:37:12 version 7.45.241 (1a2f2fa CY) FWID 01-5209c09
+bcm2835-sdiod: mailbox from the firmware 0x00040002
+bcm2835-sdiod: MAC address <mac>
+bcm2835-sdiod: CLM loaded (2676 bytes, 2 chunks)
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+bcm2835-sdiod: radio up
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: 9 networks
+bcm2835-sdiod:   ch   6  -57 dBm
+bcm2835-sdiod:   ch   6  -58 dBm
+bcm2835-sdiod:   ch 100  -63 dBm
+bcm2835-sdiod:   ch   6  -74 dBm
+bcm2835-sdiod:   ch  11  -75 dBm
+bcm2835-sdiod:   ch  36  -76 dBm
+bcm2835-sdiod:   ch  36  -76 dBm
+bcm2835-sdiod:   ch  11  -80 dBm
+bcm2835-sdiod:   ch  60  -87 dBm
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+DHCP: reload, no change
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: event LINK (16), status 0, reason 0, flags 0x1
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <name>
+bcm2835-sdiod: network.wlan0 registered, MAC <mac>
+bcm2835-sdiod: OK
+bcm2835-sdiod: event JOIN (1), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event SET_SSID (0), status 0, reason 0, flags 0x0
+dwc2d: LAN7800 multicast filter: 1 groups
+DHCP: wlan0 got <ip>/24
+real    7.096340656s
+grep -c unchanged /tmp/on1.txt
+1
+grep -c 'Wi-Fi  joined' /tmp/on1.txt
+1
+grep -v ^network= /scheme/wifi.wlan0/status
+state=joined
+link=up
+### s2p
+ping -c 10 <ip>; echo RC $?
+PING <ip> (<ip>) 40(68) bytes of data.
+From <ip> icmp_seq=0 time=4.468ms
+From <ip> icmp_seq=1 time=1.66ms
+From <ip> icmp_seq=2 time=1.581ms
+From <ip> icmp_seq=3 time=1.645ms
+From <ip> icmp_seq=4 time=1.691ms
+From <ip> icmp_seq=5 time=1.708ms
+From <ip> icmp_seq=6 time=1.669ms
+From <ip> icmp_seq=7 time=1.724ms
+From <ip> icmp_seq=8 time=1.684ms
+From <ip> icmp_seq=9 time=1.607ms
+--- <ip> ping statistics ---
+10 packets transmitted, 10 packets received, 0.00% packet loss
+rtt min/avg/max = 1.581/1.944/4.468 ms
+RC 0
+### s3
+time net-setup wifi on > /tmp/on2.txt
+bcm2835-sdiod: reload: no change
+DHCP: reload, no change
+real    0.100063026s
+grep -c unchanged /tmp/on2.txt
+1
+grep -v ^network= /scheme/wifi.wlan0/statusnetstack-watch: alive at 120 s, idle for 0 s, 2958 events (859 network), 895 frames in
+grep -v ^network= /scheme/wifi.wlan0/status
+state=joined
+link=up
+### s4a
+net-setbcm2835-sdiod: 2 frames in, 2 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+net-setup wifi off > /dev/null
+bcm2835-sdiod: left the network
+rpi-firmwared: Wi-Fi power 0, tag not marked answered
+bcm2835-sdiod: chip powered down
+bcm2835-sdiod: reload: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+DHCP: reload, no change
+DHCP: wlan0 link down, <ip>/24 and its routes removed
+grep -v ^network= /scheme/wifi.wlan0/status
+state=off
+link=down
+wifi-set on
+wifi-set: Wi-Fi on in /etc/net/config.toml; run net-setup apply to use it now
+grep -v ^network= /scheme/wifi.wlan0/status
+state=off
+link=down
+### s4
+time net-setup wifi on > /tmp/on3.txt
+bcm2835-sdiod: Pi 3B+, EMMC at 0x3f300000
+bcm2835-sdiod: wifi_power was 0
+rpi-firmwared: Wi-Fi power 0, tag not marked answered
+rpi-firmwared: Wi-Fi power 1, tag not marked answered
+bcm2835-sdiod: GPFSEL3 0x3ffff000 GPFSEL4 0x24200924 GPFSEL5 0x00000924
+bcm2835-sdiod: base clock 200000000 Hz, SLOTISR_VER 0x99020000
+bcm2835-sdiod: CMD5 R4 0x30ffff00, 3 functions
+bcm2835-sdiod: card selected, RCA 0x0001
+bcm2835-sdiod: CCCR revision 0x32, capability 0x02
+bcm2835-sdiod: CIS vendor 0x02d0 device 0xa9a6
+bcm2835-sdiod: function 1 ready
+bcm2835-sdiod: ALP clock on (CHIPCLKCSR 0x68)
+bcm2835-sdiod: CMD52 chipid 0x15264345: chip 0x4345 rev 6 cores 5
+bcm2835-sdiod: CMD53 chipid 0x15264345: chip 0x4345 rev 6 cores 5
+bcm2835-sdiod: at 25000000 Hz, 4 bits:
+bcm2835-sdiod: CMD53 chipid 0x15264345: chip 0x4345 rev 6 cores 5
+bcm2835-sdiod: chip ID OK (0x4345 rev 6)
+bcm2835-sdiod: core 0x800 rev 51 at 0x18000000, wrapper 0x18100000
+bcm2835-sdiod: core 0x812 rev 54 at 0x18001000, wrapper 0x18101000
+bcm2835-sdiod: core 0x83e rev 9 at 0x18002000, wrapper 0x18102000
+bcm2835-sdiod: core 0x83c rev 14 at 0x18003000, wrapper 0x18103000
+bcm2835-sdiod: core 0x829 rev 21 at 0x18004000, wrapper 0x18104000
+bcm2835-sdiod: ARM CR4, RAM 0x00198000, 800 KiB
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/cyfmac43455-sdio-minimal.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt
+bcm2835-sdiod: minimal firmware, 548728 bytes; NVRAM 1748 bytes
+bcm2835-sdiod: firmware written (548728 bytes in 276 ms) and read back
+bcm2835-sdiod: NVRAM written at 0x0025f92c (1748 bytes)
+bcm2835-sdiod: ARM started, reset vector 0xb83ef198
+bcm2835-sdiod: HT clock on (CHIPCLKCSR 0xd0)
+bcm2835-sdiod: function 2 ready, firmware running
+bcm2835-sdiod: mailbox from the firmware 0x00040008
+bcm2835-sdiod: firmware version: wl0: Nov  1 2021 00:37:12 version 7.45.241 (1a2f2fa CY) FWID 01-5209c09
+bcm2835-sdiod: mailbox from the firmware 0x00040002
+bcm2835-sdiod: MAC address <mac>
+bcm2835-sdiod: CLM loaded (2676 bytes, 2 chunks)
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+bcm2835-sdiod: radio up
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: 7 networks
+bcm2835-sdiod:   ch   6  -57 dBm
+bcm2835-sdiod:   ch   6  -58 dBm
+bcm2835-sdiod:   ch 100  -62 dBm
+bcm2835-sdiod:   ch   6  -75 dBm
+bcm2835-sdiod:   ch  36  -76 dBm
+bcm2835-sdiod:   ch  36  -77 dBm
+bcm2835-sdiod:   ch  11  -79 dBm
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+DHCP: reload, no change
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: event LINK (16), status 0, reason 0, flags 0x1
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <name>
+bcm2835-sdiod: event JOIN (1), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event SET_SSID (0), status 0, reason 0, flags 0x0
+DHCP: wlan0 got <ip>/24
+real    7.084648609s
+grep -c unchanged /tmp/on3.txt
+1
+grep -c 'Wi-Fi  joined' /tmp/on3.txt
+1
+grep -v ^network= /scheme/wifi.wlan0/status
+state=joined
+link=up
+### s4p
+ping -c 10 <ip>; echo RC $?bcm2835-sdiod: 4 frames in, 4 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+ping -c 10 <ip>; echo RC $?
+PING <ip> (<ip>) 40(68) bytes of data.
+From <ip> icmp_seq=0 time=1.698ms
+From <ip> icmp_seq=1 time=1.005ms
+From <ip> icmp_seq=2 time=1.04ms
+From <ip> icmp_seq=3 time=1.615ms
+From <ip> icmp_seq=4 time=1.589ms
+From <ip> icmp_seq=5 time=1.591ms
+From <ip> icmp_seq=6 time=1.603ms
+From <ip> icmp_seq=7 time=1.614ms
+From <ip> icmp_seq=8 time=1.606ms
+From <ip> icmp_seq=9 time=1.637ms
+--- <ip> ping statistics ---
+10 packets transmitted, 10 packets received, 0.00% packet loss
+rtt min/avg/max = 1.005/1.500/1.698 ms
+RC 0
