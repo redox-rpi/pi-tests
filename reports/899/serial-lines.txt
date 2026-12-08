@@ -1,0 +1,97 @@
+# serial lines from the ssh logins to the #1008 abort (all.log lines 236-297)
+Accepted publickey for root from <lan> port 49008 ssh2: ED25519 SHA256:<key>
+Received disconnect from <lan> port 49008:11: disconnected by user
+Disconnected from user root <lan> port 49008
+Accepted publickey for root from <prefix>::<iid> port 55106 ssh2: ED25519 SHA256:<key>
+Received disconnect from <prefix>::<iid> port 55106:11: disconnected by user
+Disconnected from user root <prefix>::<iid> port 55106
+[src/procmgr.rs:375 WARN] State Id(46) was placeholder!
+Accepted publickey for root from <ula-prefix>::<iid><prefix>::<iid> port 36390 ssh2: ED25519 SHA256:<key>
+Received disconnect from <ula-prefix>::<iid><prefix>::<iid> port 36390:11: disconnected by user
+Disconnected from user root <ula-prefix>::<iid><prefix>::<iid> port 36390
+ptyd: pty 681 hangup, SIGHUP to groups [89, 91]
+netstack-watch: alive at 120 s, idle for 0 s, 3851 events (1254 network), 1629 frames in
+kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=100100)
+FAR_EL1: 0x259ff0
+ELR_EL1: 00000000004AC2A0
+SPSR_EL1: 0000000000000000
+ESR_EL1: 0000000092000006
+SP_EL0: 00007FFFFFFFFE20
+X0:    00007FFFFFFFFEC8
+X1:    4000000000000039
+X2:    0000000000002000
+X3:    0000000000000000
+X4:    0000000000000000
+X5:    0000000000000008
+X6:    0000000000000006
+X7:    0000000000000040
+X8:    0000000000259FF0
+X9:    0000000000000001
+X10:   0000000000000000
+X11:   000000000000205C
+X12:   0000000000000003
+X13:   0000000000000001
+X14:   0000000000000038
+X15:   000000006474E552
+X16:   0000000000000000
+X17:   00000000000020A0
+X18:   0000000000000000
+X19:   000000000046B67C
+X20:   0000000000000001
+X21:   00007FFFFFFFFEE0
+X22:   00007FFFFFFFFEC8
+X23:   4000000000000039
+X24:   0000000000491298
+X25:   0000000000210670
+X26:   00007FFFFFFFFED0
+X27:   0000000000000000
+X28:   00000000002128C0
+X29:   4000000000000003
+X30:   00000000004AC288
+  FP ffff800007e6fd20: PC ffffff00000a77d8
+    FFFFFF00000A4DEC+29EC
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff800007e6fdd0: PC ffffff0000096864
+    FFFFFF00000965BC+02A8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff800007e6fe80: PC ffffff000008db60
+    FFFFFF000008DAFC+0064
+    synchronous_exception_at_el0
+  FP ffff800007e6fee0: PC 0000000092000006
+  00007ffffffffe20: GUARD PAGE
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #2, PID 109, NAME /usr/bin/login, CONTEXT 0xfffffe800015bdb0
+ptyd: pty 928 hangup, SIGHUP to groups []
+
+# err/WARN lines, test boot
+<n> bytes transferred in <n> ms (22.3 MiB/s)
+<n> bytes transferred in <n> ms (22.7 MiB/s)
+Boot failed (err=-14)
+Bytes transferred = <n>
+Err:   serial,vidconsole
+WARN - Failed to find SimpleFileSystem protocol: Status(<x>) "unsupported"
+WARN - Failed to get EFI EDID from handle Handle(<n>): Status(<x>) "unsupported"
+[smolnetd@netstack:N WARN] no network adapter yet
+dwc2d:         endpoint <x>: interrupt max packet 16
+dwc2d:       endpoint <x>: interrupt max packet 1
+dwc2d:     endpoint <x>: interrupt max packet 1
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+kernel::arch::aarch<addr>vi<addr>irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch<addr>vi<addr>psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+rpi-firmwared: mailbox at <x>, revision <x>, model Raspberry Pi 3 Model B+
+
+# err/WARN lines, stable boot
+<n> bytes transferred in <n> ms (22.3 MiB/s)
+<n> bytes transferred in <n> ms (22.7 MiB/s)
+Boot failed (err=-14)
+Bytes transferred = <n>
+Err:   serial,vidconsole
+WARN - Failed to find SimpleFileSystem protocol: Status(<x>) "unsupported"
+WARN - Failed to get EFI EDID from handle Handle(<n>): Status(<x>) "unsupported"
+[smolnetd@netstack:N WARN] no network adapter yet
+dwc2d:         endpoint <x>: interrupt max packet 16
+dwc2d:       endpoint <x>: interrupt max packet 1
+dwc2d:     endpoint <x>: interrupt max packet 1
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+kernel::arch::aarch<addr>vi<addr>irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch<addr>vi<addr>psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+rpi-firmwared: mailbox at <x>, revision <x>, model Raspberry Pi 3 Model B+

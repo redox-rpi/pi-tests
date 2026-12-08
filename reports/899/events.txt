@@ -1,0 +1,16 @@
+start 22:33:39
+staged build_id = "v0.9.0-dev-34-g97213794+x1ac2" 22:33:39
+(1) login: found after 20 s 22:34:11
+(2) link-local 4 lines | global present | fd present | default-via-fe80 1 | /64 lines 6 | v4 default 1 22:35:25
+(2) dhcpd.status eth0 bound 1 22:35:26
+(3) ping6 global: 5 sent, 5 received, 0 lost, rtt min/avg/max 0.36/0.59/0.93 ms | ula: 5 sent, 5 received, 0 lost, rtt min/avg/max 0.50/0.58/0.84 ms 22:35:36
+(4) net6 resolve: v6 answers 2, v4 answers 2 22:35:38
+(5) udp: host saw 2 datagrams; Pi global: udp reply from [<addr>]:7777: hello  | Pi ULA: udp reply from [<addr>]:7777: hello  22:35:44
+(6) ssh IPv4 rc=0: Redox redox 0.5.12 c951af42c02ba6b7e6355923d46650ea4eadb367 aarch64 Redox  22:35:52
+(6) ssh IPv6 rc=0: Redox redox 0.5.12 c951af42c02ba6b7e6355923d46650ea4eadb367 aarch64 Redox  22:35:53
+(6) ssh IPv6 ULA rc=0: Redox redox 0.5.12 c951af42c02ba6b7e6355923d46650ea4eadb367 aarch64 Redox  22:35:55
+(8) after ssh: getnameinfo 0, Not an SVC 0 22:36:15
+(7) stats: 24 lines, retry in a new session: no output for: cat /scheme/netcfg/stats frames_in 1741 frames_in_ipv4 1373  22:36:16
+serial: panic 0 UNHANDLED 1 RELIBC 0 22:36:16
+stable back build_id = "v0.9.0-dev-14-gac2ac5da+x6d71" 22:37:04
+(8) reboot to stable: Not an SVC before U-Boot 0, whole stable slice 0 22:38:04
