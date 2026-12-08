@@ -1,0 +1,15 @@
+start 21:48:38
+harddrive.img.gz: OK
+manifest.toml: OK
+config: 20d19 < total_mem=1024 24a24,27 > hdmi_force_hotplug=1 > hdmi_drive=2 > hdmi_group=1 > hdmi_mode=16  21:48:38
+staged /home/zehrer/redox-rpi-graphics/keep/p1001-edid-netboot (build_id = "v0.9.0-dev-29-g775b88eb+x7928") 21:48:38
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-29-g775b88eb+x7928 (netboot, 2026-12-08T21:41:00Z) 21:49:31
+boot login; edid: vc4d: edid: FAIL: offset 0: no acknowledge (no monitor, or it does not answer at 0x50); vc4d: taking over channel 1 at 1920x1080 21:49:56
+try 1: whoami=user 21:50:16
+user ddc: ddc;ddc: no DDC/CI: write: I/O error (os error 5) (no monitor, or no DDC/CI);ddc: write: I/O error (os error 5) (no monitor, or no DDC/CI);uid=1000(user) gid=1000(user);vc4d: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (1 errors);vc4d: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (2 errors);; vc4d ddc lines 2 21:50:16
+monitor not on the Pi () 21:50:21
+reboots after login: 0; panic/UNHANDLED: 0; page fault 0 21:50:21
+config restored: same 21:50:21
+staged /home/zehrer/redox-rpi-pitest-p400/keep/m904-pi400 (build_id = "v0.8.0-dev-116-g06eb66ab+x5d1b") 21:50:21
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-116-g06eb66ab+x5d1b (netboot, 2026-12-05T10:58:11Z) 21:51:06
+restore: login 21:51:06
