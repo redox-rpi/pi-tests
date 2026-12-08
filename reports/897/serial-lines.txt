@@ -1,0 +1,92 @@
+# sshd lines (test image)
+Server listening on 0.0.0.0 port 22.
+Accepted publickey for root from <lan> port 47812 ssh2: ED25519 SHA256:<key>
+Disconnected from user root <lan> port 47812
+get_sock_port: getnameinfo NI_NUMERICSERV failed: Unrecognized address family or invalid length
+
+# right after the reboot command on the test image, before U-Boot
+kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=100100)
+FAR_EL1: 0x263ff0
+ELR_EL1: 00000000004AC2A0
+SPSR_EL1: 0000000000000000
+ESR_EL1: 0000000092000006
+SP_EL0: 00007FFFFFFFFE20
+X0:    00007FFFFFFFFEC8
+X1:    4000000000000036
+X2:    0000000000002000
+X3:    0000000000000000
+X4:    0000000000000000
+X5:    0000000000000008
+X6:    0000000000000006
+X7:    0000000000000040
+X8:    0000000000263FF0
+X9:    0000000000000001
+X10:   0000000000000000
+X11:   000000000000205C
+X12:   0000000000000003
+X13:   0000000000000001
+X14:   0000000000000038
+X15:   000000006474E552
+X16:   0000000000000000
+X17:   0000000000002100
+X18:   0000000000000000
+X19:   000000000046B67C
+X20:   0000000000000001
+X21:   00007FFFFFFFFEE0
+X22:   00007FFFFFFFFEC8
+X23:   4000000000000036
+X24:   0000000000491298
+X25:   0000000001095670
+X26:   00007FFFFFFFFED0
+X27:   0000000000000000
+X28:   00000000010978C0
+X29:   4000000000000003
+X30:   00000000004AC288
+  FP ffff800007d0fd20: PC ffffff00000a77d8
+    FFFFFF00000A4DEC+29EC
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff800007d0fdd0: PC ffffff0000096864
+    FFFFFF00000965BC+02A8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff800007d0fe80: PC ffffff000008db60
+    FFFFFF000008DAFC+0064
+    synchronous_exception_at_el0
+
+# err/WARN lines, test boot
+2026-12-08T22-42-58.059+01:00 [smolnetd@netstack::schem<addr>udp:154 ERROR] Opening a UDP connection with a probably invalid source IP as no route have been found for destination: <ip>:53
+2026-12-08T22-42-58.085+01:00 [smolnetd@netstack::router:60 WARN] No route found for destination: <ip>
+<n> bytes transferred in <n> ms (22.3 MiB/s)
+<n> bytes transferred in <n> ms (22.7 MiB/s)
+Boot failed (err=-14)
+Bytes transferred = <n>
+Err:   serial,vidconsole
+WARN - Failed to find SimpleFileSystem protocol: Status(<x>) "unsupported"
+WARN - Failed to get EFI EDID from handle Handle(<n>): Status(<x>) "unsupported"
+[smolnetd@netstack:31 WARN] no network adapter yet
+dwc2d:         endpoint <x>: interrupt max packet 16
+dwc2d:       endpoint <x>: interrupt max packet 1
+dwc2d:     endpoint <x>: interrupt max packet 1
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+kernel::arch::aarch<addr>vi<addr>irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch<addr>vi<addr>psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+rpi-firmwared: mailbox at <x>, revision <x>, model Raspberry Pi 3 Model B+
+
+# err/WARN lines, stable boot (its first lines are the test image's exception above)
+    <kernel::arch::aarch<addr>interrupt::handler::InterruptStack>::trace
+    kernel::arch::aarch<addr>interrupt::exception::synchronous_exception_at_el<addr>inner
+<n> bytes transferred in <n> ms (22.3 MiB/s)
+<n> bytes transferred in <n> ms (22.7 MiB/s)
+Boot failed (err=-14)
+Bytes transferred = <n>
+Err:   serial,vidconsole
+WARN - Failed to find SimpleFileSystem protocol: Status(<x>) "unsupported"
+WARN - Failed to get EFI EDID from handle Handle(<n>): Status(<x>) "unsupported"
+[smolnetd@netstack:30 WARN] no network adapter yet
+dwc2d:         endpoint <x>: interrupt max packet 16
+dwc2d:       endpoint <x>: interrupt max packet 1
+dwc2d:     endpoint <x>: interrupt max packet 1
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+kernel::arch::aarch<addr>interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=100100)
+kernel::arch::aarch<addr>vi<addr>irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch<addr>vi<addr>psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+rpi-firmwared: mailbox at <x>, revision <x>, model Raspberry Pi 3 Model B+
