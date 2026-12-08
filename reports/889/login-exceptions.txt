@@ -1,0 +1,33 @@
+X28:   0000000000A978C0
+X29:   4000000000000002
+X30:   00000000004AC288
+  FP ffff80000426fd20: PC ffffff000001e25c
+    FFFFFF000001B870+29EC
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff80000426fdd0: PC ffffff000002df3c
+    FFFFFF000002DC94+02A8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff80000426fe80: PC ffffff0000027f64
+    FFFFFF0000027F00+0064
+    synchronous_exception_at_el0
+  FP ffff80000426fee0: PC 0000000092000006
+  00007ffffffffe20: GUARD PAGE
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #2, PID 92, NAME /usr/bin/login, CONTEXT 0xfffffe800017b950
+[src/procmgr.rs:380 WARN] Cancellation for unknown id Id(66)
+--
+X28:   0000000000A978C0
+X29:   4000000000000002
+X30:   00000000004AC288
+  FP ffff80000507fd20: PC ffffff000001e25c
+    FFFFFF000001B870+29EC
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff80000507fdd0: PC ffffff000002df3c
+    FFFFFF000002DC94+02A8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff80000507fe80: PC ffffff0000027f64
+    FFFFFF0000027F00+0064
+    synchronous_exception_at_el0
+  FP ffff80000507fee0: PC 0000000092000006
+  00007ffffffffe20: GUARD PAGE
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #3, PID 92, NAME /usr/bin/login, CONTEXT 0xfffffe8000182b30
+netstack-watch: alive at 60 s, read from the network device for 0 s, 487429 events (477335 network), 266746 frames in

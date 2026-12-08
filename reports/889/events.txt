@@ -1,0 +1,53 @@
+start 20:57:00
+staged /home/zehrer/zrtl-q/keep/p549A-pi400-edf43d39 (build_id = "v0.9.0-dev-33-gedf43d39+x18d7") 20:57:00
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-33-gedf43d39+x18d7 (netboot, 2026-12-08T20:50:09Z) 20:57:47
+A boot: login 20:57:47
+A devsh up 20:57:48
+A serial: bcmgenetd: MAC <mac> from the devicetree|bcmgenetd: link up, Mbit1000|DHCP: eth0 got <ip>/24| 20:57:53
+devsh A-ifconfig rc=0: ifconfig 20:57:54
+A ifconfig: eth0: MAC Address: <mac> IP Address: <ip> Netmask: <ip>  20:57:54
+devsh A-0-ctx rc=0: cat /scheme/sys/context 20:57:55
+devsh A-0-irq rc=0: cat /scheme/sys/irq 20:57:56
+A nc 1: real    10.111127853s host sendall of 100 MiB took 8.59 s  20:58:08
+devsh A-1-ctx rc=0: cat /scheme/sys/context 20:58:09
+devsh A-1-irq rc=0: cat /scheme/sys/irq 20:58:10
+A nc 2: real    10.173481941s host sendall of 100 MiB took 8.65 s  20:58:21
+devsh A-2-ctx rc=0: cat /scheme/sys/context 20:58:22
+devsh A-2-irq rc=0: cat /scheme/sys/irq 20:58:24
+A nc 3: real    10.091556549s host sendall of 100 MiB took 8.57 s  20:58:35
+devsh A-3-ctx rc=0: cat /scheme/sys/context 20:58:36
+devsh A-3-irq rc=0: cat /scheme/sys/irq 20:58:37
+devsh A-curl1 rc=0: time curl -s -o /tmp/net8.bin http://<ip>:8080/ne 20:58:50
+A curl 1: ### time curl -s -o /tmp/net8.bin http://<ip>:8080/net8/req-net-8-100mib.bin; sha256sum /tmp/net8.bin; rm /tmp/net8.bin  (11.8 s) real    10.012989044s 3a314ea781cc57d121aaf88d0d3f9eda5b7204f33fdacc85922be2c6ed811b29  /tmp/net8.bin  20:58:50
+devsh A-curl2 rc=0: time curl -s -o /tmp/net8.bin http://<ip>:8080/ne 20:59:03
+A curl 2: ### time curl -s -o /tmp/net8.bin http://<ip>:8080/net8/req-net-8-100mib.bin; sha256sum /tmp/net8.bin; rm /tmp/net8.bin  (12.0 s) real    10.186256409s 3a314ea781cc57d121aaf88d0d3f9eda5b7204f33fdacc85922be2c6ed811b29  /tmp/net8.bin  20:59:03
+devsh A-piping rc=0: ping -c 100 -i 1 <ip> 21:00:43
+A Pi-side ping: 100 packets transmitted, 100 packets received, 0.00% packet loss rtt min/avg/max = 0.289/0.657/0.978 ms  21:00:43
+staged /home/zehrer/zrtl-q/keep/p549B-pi400-edf43d39 (build_id = "v0.9.0-dev-33-gedf43d39+xc520") 21:00:43
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-33-gedf43d39+xc520 (netboot, 2026-12-08T20:51:36Z) 21:01:30
+B boot: login 21:01:30
+B devsh up 21:01:31
+B serial: bcmgenetd: MAC <mac> from the devicetree|bcmgenetd: link up, Mbit1000|DHCP: eth0 got <ip>/24|experiments: genet-coalesce ifconfig-mac netstack-watch oom-test pi400| 21:01:36
+devsh B-ifconfig rc=0: ifconfig 21:01:37
+B ifconfig: eth0: MAC Address: <mac> IP Address: <ip> Netmask: <ip>  21:01:37
+devsh B-0-ctx rc=0: cat /scheme/sys/context 21:01:38
+devsh B-0-irq rc=0: cat /scheme/sys/irq 21:01:39
+B nc 1: real    8.563302040s host sendall of 100 MiB took 7.04 s  21:01:49
+devsh B-1-ctx rc=0: cat /scheme/sys/context 21:01:50
+devsh B-1-irq rc=0: cat /scheme/sys/irq 21:01:51
+B nc 2: real    8.953107834s host sendall of 100 MiB took 7.43 s  21:02:02
+devsh B-2-ctx rc=0: cat /scheme/sys/context 21:02:03
+devsh B-2-irq rc=0: cat /scheme/sys/irq 21:02:04
+B nc 3: real    9.012364388s host sendall of 100 MiB took 7.49 s  21:02:14
+devsh B-3-ctx rc=0: cat /scheme/sys/context 21:02:15
+devsh B-3-irq rc=0: cat /scheme/sys/irq 21:02:16
+devsh B-curl1 rc=0: time curl -s -o /tmp/net8.bin http://<ip>:8080/ne 21:02:28
+B curl 1: ### time curl -s -o /tmp/net8.bin http://<ip>:8080/net8/req-net-8-100mib.bin; sha256sum /tmp/net8.bin; rm /tmp/net8.bin  (11.0 s) real    9.126255035s 3a314ea781cc57d121aaf88d0d3f9eda5b7204f33fdacc85922be2c6ed811b29  /tmp/net8.bin  21:02:28
+devsh B-curl2 rc=0: time curl -s -o /tmp/net8.bin http://<ip>:8080/ne 21:02:40
+B curl 2: ### time curl -s -o /tmp/net8.bin http://<ip>:8080/net8/req-net-8-100mib.bin; sha256sum /tmp/net8.bin; rm /tmp/net8.bin  (10.6 s) real    8.780684471s 3a314ea781cc57d121aaf88d0d3f9eda5b7204f33fdacc85922be2c6ed811b29  /tmp/net8.bin  21:02:40
+devsh B-piping rc=0: ping -c 100 -i 1 <ip> 21:04:20
+B Pi-side ping: 100 packets transmitted, 100 packets received, 0.00% packet loss rtt min/avg/max = 0.413/0.765/1.060 ms  21:04:20
+bad: panic 0, UNHANDLED 2, main loop stuck 0 21:04:20
+staged /home/zehrer/redox-rpi-pitest-p400/keep/m904-pi400 (build_id = "v0.8.0-dev-116-g06eb66ab+x5d1b") 21:04:20
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-116-g06eb66ab+x5d1b (netboot, 2026-12-05T10:58:11Z) 21:04:58
+back on the usual image: login 21:04:58
