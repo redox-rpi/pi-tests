@@ -1,0 +1,14 @@
+P-harddrive.img.gz: OK
+P-manifest.toml: OK
+staged build_id = "v0.9.0-dev-30-gf6b67b90+x9cc2" 21:26:16
+found after 20 s
+up 21:27:04
+(1) 0 0  boot sdiod lines 0 21:27:33
+(2) bound before 1, after 1, serial no-change 2 21:28:05
+(3) 0 RC 0   21:28:13
+(4) ping: 10 packets transmitted, 10 packets received 21:28:28
+regr rc=0 21:28:45
+PASS tcp: 100 MiB from the build host in 14.7 s, 6.8 MiB/s, SHA-256 matches
+serial: panic 0, UNHANDLED 0, leak check: no values in 1 files (2 values checked) 21:28:49
+found after 28 s
+stable up build_id = "v0.9.0-dev-14-gac2ac5da+x6d71" 21:29:38
