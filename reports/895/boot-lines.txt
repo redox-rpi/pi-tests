@@ -1,0 +1,40 @@
+# err/WARN lines (sorted, unique, times and sizes removed), test boot
+<n> bytes transferred in <n> ms (22.3 MiB/s)
+<n> bytes transferred in <n> ms (22.7 MiB/s)
+Boot failed (err=-14)
+Bytes transferred = <n>
+Err:   serial,vidconsole
+WARN - Failed to find SimpleFileSystem protocol: Status(<x>) "unsupported"
+WARN - Failed to get EFI EDID from handle Handle(1039309600): Status(<x>) "unsupported"
+[smolnetd@netstack:30 WARN] no network adapter yet
+dwc2d:         endpoint <x>: interrupt max packet 16
+dwc2d:       endpoint <x>: interrupt max packet 1
+dwc2d:     endpoint <x>: interrupt max packet 1
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch64::device::psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+rpi-firmwared: mailbox at <x>, revision <x>, model Raspberry Pi 3 Model B+
+
+# same, 3B+ stable boot
+<n> bytes transferred in <n> ms (22.3 MiB/s)
+<n> bytes transferred in <n> ms (22.7 MiB/s)
+Boot failed (err=-14)
+Bytes transferred = <n>
+Err:   serial,vidconsole
+WARN - Failed to find SimpleFileSystem protocol: Status(<x>) "unsupported"
+WARN - Failed to get EFI EDID from handle Handle(1039309600): Status(<x>) "unsupported"
+[smolnetd@netstack:30 WARN] no network adapter yet
+dwc2d:         endpoint <x>: interrupt max packet 16
+dwc2d:       endpoint <x>: interrupt max packet 1
+dwc2d:     endpoint <x>: interrupt max packet 1
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch64::device::psci:WARN -- PSCI v0.2+ node not found; reset and power-off are unavailable
+rpi-firmwared: mailbox at <x>, revision <x>, model Raspberry Pi 3 Model B+
+
+# LAN7800 lines, test boot
+dwc2d: LAN7800 at address 3
+dwc2d: LAN78xx chip 7800 rev 0002
+dwc2d: LAN7800 multicast filter: 1 groups
+dwc2d: link up on the LAN7800 at address 3, flow control on
+DHCP: eth0 got <ip>/24

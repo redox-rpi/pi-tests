@@ -1,0 +1,15 @@
+P-harddrive.img.gz: OK
+P-manifest.toml: OK
+staged build_id = "v0.9.0-dev-29-ge1315cdb+x9cc2" 21:34:43
+found after 21 s
+up 21:35:21
+(1) LAN7800 lines 3, LAN78xx link up 0, DHCP eth0 got 1, LAN9514 0 21:35:36
+(4) ping: 10 packets transmitted, 10 packets received 21:35:54
+regr rc=0 21:36:11
+PASS tcp: 100 MiB from the build host in 14.8 s, 6.7 MiB/s, SHA-256 matches
+(4) ifconfig MAC lines 1 21:36:13
+serial: panic 0, UNHANDLED 0, leak check: no values in 1 files (2 values checked) 21:36:16
+found after 28 s
+stable up build_id = "v0.9.0-dev-14-gac2ac5da+x6d71" 21:37:05
+stable regr rc=0 21:37:42
+PASS tcp: 100 MiB from the build host in 14.8 s, 6.7 MiB/s, SHA-256 matches
