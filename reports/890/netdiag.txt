@@ -1,0 +1,160 @@
+### netdiag1
+cpu/[kmain] 0
+cpu/bcm2835-gpiod 0
+cpu/bcm2835-i2cd 0
+cpu/bcm2835-spid 0
+cpu/bcmgenetd 2
+cpu/devshd 0
+cpu/dhcpd 0
+cpu/fbbootlogd 0
+cpu/fbcond 18
+cpu/getty 84
+cpu/init 6
+cpu/initfs 3
+cpu/initnsmgr 0
+cpu/inputd 0
+cpu/ion 1
+cpu/ipcd 0
+cpu/lived 3
+cpu/logd 108
+cpu/login 25
+cpu/logsink 1
+cpu/netstack 5
+cpu/pcid 0
+cpu/procmgr 3
+cpu/ptyd 0
+cpu/ramfs 0
+cpu/randd 0
+cpu/redoxfs 34
+cpu/rpi-firmwared 10
+cpu/sudo 0
+cpu/timesync 0
+cpu/usbhidd 2
+cpu/usbhubd 1
+cpu/xhcid 5
+cpu/zerod 0
+irq/189 552
+irq/27 904
+netcfg/eth0/addr/list <ip>/24
+netcfg/eth0/mac <mac>
+netcfg/route default via <ip> dev eth0 src <ip>; <ip>/4  dev eth0 src <ip>; <ip>/8  dev loopback src <ip>; <ip>/24  dev eth0 src <ip>
+netstack/arp_expired 0
+netstack/arp_queue_full 0
+netstack/arp_requests 2
+netstack/arp_unresolved 0
+netstack/frames_in 217
+netstack/frames_in_arp 7
+netstack/frames_in_ipv4 185
+netstack/frames_in_malformed 0
+netstack/frames_in_not_ours 4
+netstack/frames_in_other 21
+netstack/frames_out 327
+netstack/no_route 0
+netstack/read_errors 0
+netstack/router_rx_full 0
+netstack/router_tx_full 0
+netstack/sockets_icmp 0
+netstack/sockets_other 0
+netstack/sockets_tcp 3
+netstack/sockets_udp 1
+netstack/tcp_2323_<ip>_<port> CLOSE-WAIT rx_queue 0/65535 tx_queue 0/65535
+netstack/tcp_2323_<ip>_<port> ESTABLISHED rx_queue 9/65535 tx_queue 0/65535
+netstack/tcp_state_close_wait 1
+netstack/tcp_state_established 1
+netstack/tcp_state_listen 1
+netstack/write_errors 0
+network.genet/hw_rbuf_errors 0
+network.genet/hw_rbuf_overflows 0
+network.genet/hw_rx_fcs_errors 0
+network.genet/hw_rx_good 217
+network.genet/hw_rx_oversize 0
+network.genet/hw_rx_pkts 217
+network.genet/hw_tx_pkts 327
+network.genet/irqs 552
+network.genet/link Mbit1000
+network.genet/link_changes 1
+network.genet/rx_bad 0
+network.genet/rx_frames 217
+network.genet/rx_pending 0
+network.genet/rx_too_big 0
+network.genet/tx_dropped 0
+network.genet/tx_frames 327
+network.genet/tx_full 0
+network.genet/tx_in_flight 0
+time_ms 1796764360525
+### ifconfig
+eth0:
+MAC Address: <mac>
+IP Address: <ip>
+Netmask: <ip>
+### diffa
+36.1 s since the snapshot
+cpu/bcmgenetd +9.46 s
+cpu/initnsmgr +0.01 s
+cpu/ion -0.01 s
+cpu/login -0.25 s
+cpu/logsink +0.01 s
+cpu/netstack +17.13 s
+cpu/procmgr +0.03 s
+cpu/ptyd +0.03 s
+cpu/redoxfs +0.14 s
+cpu/rpi-firmwared +0.04 s
+cpu/usbhubd +0.01 s
+cpu/xhcid +0.10 s
+cpu/zerod +0.05 s
+irq/189 860 -> 294245 (+293385)
+irq/27 1111 -> 4724 (+3613)
+netstack/frames_in 390 -> 221995 (+221605)
+netstack/frames_in_arp 9 -> 38 (+29)
+netstack/frames_in_ipv4 345 -> 221777 (+221432)
+netstack/frames_in_not_ours 6 -> 24 (+18)
+netstack/frames_in_other 30 -> 156 (+126)
+netstack/frames_out 467 -> 10458 (+9991)
+netstack/sockets_tcp 5 -> 3 (-2)
+netstack/tcp_2323_<ip>_<port> CLOSE-WAIT rx_queue 0/65535 tx_queue 0/65535 (new)
+netstack/tcp_2323_<ip>_<port> ESTABLISHED rx_queue 0/65535 tx_queue 26/65535 (new)
+netstack/tcp_state_close_wait 3 -> 1 (-2)
+network.genet/hw_rx_good 390 -> 221995 (+221605)
+network.genet/hw_rx_pkts 390 -> 221995 (+221605)
+network.genet/hw_tx_pkts 467 -> 10458 (+9991)
+network.genet/irqs 860 -> 294245 (+293385)
+network.genet/rx_frames 390 -> 221995 (+221605)
+network.genet/tx_frames 467 -> 10458 (+9991)
+netstack/tcp_2323_<ip>_<port> gone
+netstack/tcp_2323_<ip>_<port> gone
+netstack/tcp_2323_<ip>_<port> gone
+netstack/tcp_2323_<ip>_<port> gone
+### diffb
+16.0 s since the snapshot
+cpu/bcmgenetd +3.18 s
+cpu/ion -0.02 s
+cpu/lived +0.18 s
+cpu/login -0.25 s
+cpu/netstack +5.74 s
+cpu/procmgr +0.02 s
+cpu/ptyd +0.03 s
+cpu/redoxfs +1.44 s
+cpu/rpi-firmwared +0.02 s
+cpu/xhcid +0.03 s
+irq/189 294454 -> 391085 (+96631)
+irq/27 4829 -> 6431 (+1602)
+netstack/arp_requests 2 -> 3 (+1)
+netstack/frames_in 222110 -> 296236 (+74126)
+netstack/frames_in_arp 41 -> 63 (+22)
+netstack/frames_in_ipv4 221889 -> 295957 (+74068)
+netstack/frames_in_not_ours 24 -> 32 (+8)
+netstack/frames_in_other 156 -> 184 (+28)
+netstack/frames_out 10561 -> 14133 (+3572)
+netstack/sockets_tcp 4 -> 3 (-1)
+netstack/tcp_2323_<ip>_<port> ESTABLISHED rx_queue 0/65535 tx_queue 0/65535 (new)
+netstack/tcp_state_closed 1 (new)
+network.genet/hw_rx_good 222110 -> 296236 (+74126)
+network.genet/hw_rx_pkts 222110 -> 296236 (+74126)
+network.genet/hw_tx_pkts 10561 -> 14133 (+3572)
+network.genet/irqs 294454 -> 391085 (+96631)
+network.genet/rx_frames 222110 -> 296236 (+74126)
+network.genet/tx_frames 10561 -> 14133 (+3572)
+netstack/tcp_2323_<ip>_<port> gone
+netstack/tcp_2323_<ip>_<port> gone
+netstack/tcp_2323_<ip>_<port> gone
+netstack/tcp_state_close_wait gone
