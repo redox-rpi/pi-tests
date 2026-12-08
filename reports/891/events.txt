@@ -1,0 +1,20 @@
+start 21:05:29
+config: 20d19 < total_mem=1024 24a24,27 > hdmi_force_hotplug=1 > hdmi_drive=2 > hdmi_group=1 > hdmi_mode=16  21:05:29
+staged /home/zehrer/redox-rpi-graphics/keep/p1001a-netboot (build_id = "v0.9.0-dev-28-g66f3fc12+x7928") 21:05:29
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-28-g66f3fc12+x7928 (netboot, 2026-12-08T20:54:57Z) 21:06:31
+boot login; lines 41; vc4d: taking over channel 1 at 1920x1080 21:06:56
+serial s1 done 21:07:08
+serial s2 done 21:07:19
+user ddc: ddc: /scheme/ddc: No such device (os error 19) (vc4d running, with the EDID read on the Pi 4/400? root or group display?);uid=0(root) gid=0(root); 21:07:32
+serial s3a done 21:08:10
+serial s3log done 21:08:46
+serial s3shot done 21:08:51
+s1: prime-probe: foreign: v3dd refused the display handle (no buffer) (errno 22) prime-probe: PASS: V3D 4.2.14, 1920x1080, 300 frames into display buffers, frame 0 hash 20a571aa, 11.29 ms per frame ; refusals 2 21:08:51
+s2: prime-probe: compose: 4 windows of 960x540 at 1920x1080; texture upload of a whole window 3.26 ms; GPU frame 10.86 ms (upload of 256x256 0.24 ms, draw+glFinish 10.62 ms); CPU frame 16.19 ms; 0 pixels differ prime-probe: PASS: V3D 4.2.14, 1920x1080, 30 frames into display buffers, frame 0 hash 20a571aa, 12.12 ms per frame  21:08:51
+s3: ; imports 1; shot vc4shot: channel 1 1920x1080, list at 2176, 2 planes, ctrl 0x87800438 bkgnd 0x81000000 list 2176 active 2176 stat 0xa1e6 21:08:51
+monitor not on the Pi () 21:08:53
+reboots after login: 0; panic/UNHANDLED: 0; page fault 0; watchdog reset 0 21:08:53
+config restored: same 21:08:53
+staged /home/zehrer/redox-rpi-pitest-p400/keep/m904-pi400 (build_id = "v0.8.0-dev-116-g06eb66ab+x5d1b") 21:08:53
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-116-g06eb66ab+x5d1b (netboot, 2026-12-05T10:58:11Z) 21:09:32
+restore: login 21:09:32
