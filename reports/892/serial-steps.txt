@@ -1,0 +1,36 @@
+### run 1
+whoami
+user
+ddc detect; echo rc $?
+ddcd: edid: DDC controller at 0x3f805000
+ddcd: ddc: write: no acknowledge (no monitor, or it does not answer at 0x37) (1 errors)
+ddc: no DDC/CI: write: I/O error (os error 5) (no monitor, or no DDC/CI)
+rc 1
+### run 2 (step 3 again)
+desktop --yes
+Redox desktop (beta)
+  Super+F2   back to the text console
+  desktop    on the console: back to the desktop
+  Super+T    a terminal
+  Exit (launcher menu): back to the console,
+             the desktop ends
+Known limits:
+- Slow: everything draws in software; dragging a
+  window costs much of a core.
+- Exit (in the launcher menu) ends it and gives
+  its memory back.
+- No browser, one screen resolution, no HDMI hotplug.
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+sleep 25
+ps | grep -E 'orbitanetstack-watch: alive at 60 s, idle for 0 s, 1394 events (409 network), 433 frames in
+ps | grep -E 'orbital|launcher|orbterm'
+54    0     0     UB    #1    F          00:00:00.14 00:00:00.07 8.96 MB 10.4 MB 22.6 MB /usr/bin/orbital
+54    0     0     UB    #3    F          00:00:00.00 00:00:00.00 8.96 MB 10.4 MB 22.6 MB /usr/bin/orbital
+59    0     0     UB    #1    F          00:00:00.08 00:00:00.29 7.96 MB 640 KB  9.80 MB /usr/bin/launcher
+68    0     0     UB    #2    F          00:00:00.02 00:00:00.12 4.57 MB 3.11 MB 8.93 MB /usr/bin/orbterm
+desktop-quit; echo rc $?
+rc 0
+sleep 3
+ps | grep -cE 'orbital|launcher|orbterm'
+0
