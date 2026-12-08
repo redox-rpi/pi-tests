@@ -1,0 +1,15 @@
+start 22:24:57
+harddrive.img.gz: OK
+netboot-v0.9.0-dev-30-gd29accdc+xf46f.toml: OK
+staged build_id = "v0.9.0-dev-30-gd29accdc+xf46f" 22:24:58
+found after 20 s
+up 22:25:35
+c1: mkdir -p /root/b/sub 22:25:57
+c2: cp /usr/bin/ls /root/b/ 22:25:59
+c3: echo hello > /root/b/sub/a.txt 22:26:05
+c4: ls -l /root/b /root/b/sub 22:26:06
+mkcard: /root/card.img: 64 MiB, MBR, disk id f989498f partition 1: Fat16, 31 MiB, 2 files (10628 KiB) from /root/b partition 2: 32 MiB, empty RedoxFS with the given UUID real    0.860165179s RC 0  22:26:08
+ls: -rw-r--r-- 1 root root 67108864 Dec  8 23:26 /root/card.img  22:26:10
+serial: panic 0, UNHANDLED 0, RELIBC 0 22:26:13
+found after 0 s
+stable up build_id = "v0.9.0-dev-14-gac2ac5da+x6d71" 22:26:55
