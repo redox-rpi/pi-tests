@@ -1,0 +1,36 @@
+### s1
+cat /etc/redox-rpi-release
+NAME="redox-rpi, for the Redox OS operating system"
+VERSION="v0.8.0-1-g14b73d79"
+BUILD_ID="v0.8.0-1-g14b73d79+x6849"
+IMAGE="direct"
+BUILD="2026-12-08T20:12:11Z"
+COMMIT="14b73d79"
+EXPERIMENTS="hello netstack-watch oom-test"
+URL="https://github.com/redox-rpi/redox-rpi"
+ls /usr/lib/redox-rpi/experiments 2>/dev/null; cat /etc/redox-rpi-experi
+ls /usr/lib/redox-rpi/experiments 2>/dev/null; cat /etc/redox-rpi-experiments 2>/dev/null
+ls: cannot access '/usr/lib/redox-rpi/experiments': No such file or directory
+ls: cannot access '2': No such file or directory
+cat: /etc/redox-rpi-experiments: No such file or directory
+cat: 2: No such file or directory
+### s2
+hello one two; echo rc $?
+Hello from my own Rust program on Redox!
+rc 0
+### s3
+df -h
+Path            Size      Used      Free Use%
+/             229.0M    100.3M    128.7M  43%
+mount
+ion: command not found: mount
+ls /scheme/data | head -5
+README.txt
+timesync.last
+### s3b
+df -h /scheme/data
+Path            Size      Used      Free Use%
+/scheme/data     29.5G      1.0M     29.5G   0%
+df
+Path            Size      Used      Free Use%
+/             234496    102704    131792  43%
