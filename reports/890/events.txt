@@ -1,0 +1,18 @@
+start 21:12:00
+staged /home/zehrer/zrtl-q/keep/p575-pi400-266f1929 (build_id = "v0.9.0-dev-41-g266f1929+xe2a0") 21:12:00
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-41-g266f1929+xe2a0 (netboot, 2026-12-08T20:53:04Z) 21:12:38
+B devsh up 21:12:39
+devsh netdiag1 rc=0: netdiag 21:12:40
+devsh ifconfig rc=0: ifconfig 21:12:41
+devsh savea rc=0: netdiag save /tmp/a 21:12:42
+nc1: real    10.537122726s host sendall of 100 MiB took 9.01 s  21:12:54
+nc2: real    10.555850029s host sendall of 100 MiB took 9.03 s  21:13:06
+nc3: real    10.332993507s host sendall of 100 MiB took 8.80 s  21:13:17
+devsh diffa rc=0: netdiag diff /tmp/a 21:13:18
+devsh saveb rc=0: netdiag save /tmp/b 21:13:19
+regr rc=0 21:13:34
+PASS tcp: 100 MiB from the build host in 12.9 s, 7.7 MiB/s, SHA-256 matches
+devsh diffb rc=0: netdiag diff /tmp/b 21:13:36
+devsh alive rc=0: echo still-alive; uptime 21:13:37
+staged /home/zehrer/redox-rpi-pitest-p400/keep/m904-pi400 (build_id = "v0.8.0-dev-116-g06eb66ab+x5d1b") 21:13:37
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-116-g06eb66ab+x5d1b (netboot, 2026-12-05T10:58:11Z) 21:14:24
