@@ -1,0 +1,19 @@
+start 05:18:46
+staged build_id = "v0.9.0-dev-31-g4c139728+x9cc2-dirty.de4c8a92ad2e" efi 5081dd454dd2 05:18:46
+(1) login: found after 20 s 05:19:17
+(1) pitest rc=0: PASS ps: 51 processes (piped) PASS ps-tty: 51 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed  05:20:52
+(2) boot0: 100 sessions, silent 0 05:22:50
+(3) serial logins: echo seen 5 of 5 05:23:58
+(4) reboot 1: found after 20 s 05:24:42
+(4) boot1: 20 sessions, silent 0 05:25:45
+(4) reboot 2: found after 20 s 05:26:22
+(4) boot2: 20 sessions, silent 0 05:27:26
+(4) reboot 3: found after 20 s 05:28:04
+(4) boot3: 20 sessions, silent 0 05:29:07
+(4) reboot 4: found after 20 s 05:29:44
+(4) boot4: 20 sessions, silent 0 05:30:48
+(4) reboot 5: found after 20 s 05:31:31
+(4) boot5: 20 sessions, silent 0 05:32:35
+serial: UNHANDLED 0, in login 0, Not an SVC 0, stale thread pointer 0, panic 0, RELIBC PANIC 0, fork child 0, boots 16 05:32:35
+stable back build_id = "v0.9.0-dev-30-gfeb6668a+x6d71" 05:33:18
+stable slice: Not an SVC 0 05:33:48
