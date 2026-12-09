@@ -1,0 +1,6 @@
+rpi-fbd: EDID 256 bytes, monitor NanoKVM
+rpi-fbd: boot framebuffer 1824x984 stride 1824 at 0x3e914000
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+vc4d: not chosen (DISPLAY_DRIVER is not vc4d), display left as it is
+ddcd: BCM283x BSC2, the bus opens at the first use of /scheme/ddc
+ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
