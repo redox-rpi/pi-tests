@@ -1,0 +1,17 @@
+start 16:22:30
+staged build_id = "v0.9.0-dev-31-g4c139728+x3439-dirty.f4ea2ef601b2" img 3c62034515507788 16:22:30
+(2) login: found after 20 s 16:23:01
+(2) pitest rc=0: PASS ps: 50 processes (piped) PASS ps-tty: 50 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed  16:24:36
+(3.1) ### echo flat https://github.com/redox-rpi/pkg/releases/download/test-flat-1 > /etc/pkg.d/30_flat  (0.2 s)  16:24:38
+(3.2) ### ls /etc/pkg.d  (0.4 s) 30_flat	 40_redox-rpi  50_redox  16:24:39
+(3.3) ### pkg info spi  (0.7 s) name:          spi remote:        github.com remote_path:   https://github.com/redox-rpi/pkg/releases/download/test-flat-1  16:24:41
+(3.4) ### pkg --yes remove spi  (1.8 s) - spi Checking spi [  0%] [00:00:00] [                                                      ] 0/1 (0s) Checking spi [100%] [00:00:00] [======================================================] 1/1 (0s)  16:24:43
+(3.5) ### pkg --yes install spi  (0.9 s) + spi Download size:  194 KB  16:24:45
+(3.6) ### pkg info spi  (0.4 s) name:          spi remote:        github.com remote_path:   https://github.com/redox-rpi/pkg/releases/download/test-flat-1  16:24:47
+(3.7) ### ls -l /usr/bin/spi  (0.4 s) -rwxr-xr-x 1 root root 198680 Dec  9 17:24 /usr/bin/spi  16:24:48
+(3.8) ### pkg --yes install ripgrep  (1.8 s) Download size:  3.06 MB  16:24:51
+(3.9) ### rg --version  (0.3 s) ripgrep 0.10.0 (rev 174c570dfb)  16:24:52
+(3.10) ### echo hello-flat | rg flat  (0.3 s) hello-flat  16:24:53
+(4) nano: Commit complete. ### nano --version  (0.3 s) GNU nano, version 9.2 (C) 2026 the Free Software Foundation and various contributors Compiled options: --disable-libmagic --disable-nls --enable-utf8  16:25:11
+serial: panic 0 panicked 0 UNHANDLED 0 RELIBC PANIC 0 16:25:11
+stable back build_id = "v0.9.0-dev-30-gfeb6668a+x6d71" 16:25:53
