@@ -1,0 +1,15 @@
+staged build_id = "v0.9.0-dev-43-gf4147bd4+x83a9" 17:51:17
+found after 20 s
+up 17:52:05
+gateway found 17:52:27
+wifi-config rc=0 17:52:27
+pkg files: 3, 43430 files: brcmfmac43430-sdio.bin brcmfmac43430-sdio.clm_blob brcmfmac43430-sdio.txt , registered 1, boot log Wi-Fi off: 1 17:52:45
+j1 board: bcm2835-sdiod: CMD52 chipid 0x15264345: chip 0x4345 rev 6 cores 5|bcm2835-sdiod: CMD53 chipid 0x15264345: chip 0x4345 rev 6 cores 5|bcm2835-sdiod: Pi 3B+, EMMC at 0x3f300000|bcm2835-sdiod: chip ID OK (0x4345 rev 6)|bcm2835-sdiod: firmware /usr/lib/firmware/brcm/cyfmac43455-sdio-minimal.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt|bcm2835-sdiod: firmware supplicant: sup_wpa answers 0|bcm2835-sdiod: firmware version: wl0: Nov  1 2021 00:37:12 version 7.45.241 17:53:56
+j1: joined 1, lease 1, bound 1 17:53:56
+j1 ping: 10 packets transmitted, 10 packets received 17:54:11
+j2: joined 1, lease 1, state state=joined link=up, bound 1 17:55:25
+j3: joined 1, lease 1, state state=joined link=up, bound 1 17:56:40
+eth0 ping: 3 packets transmitted, 3 packets received 17:56:48
+serial: panic 0, UNHANDLED 0, FAILED 0, leak check: no values in 1 files (2 values checked) 17:57:05
+found after 29 s
+stable up build_id = "v0.9.0-dev-30-gfeb6668a+x6d71" 17:57:44
