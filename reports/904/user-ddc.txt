@@ -1,0 +1,13 @@
+### serial login done
+### whoami  (typing 0.9 s, total 1.2 s)
+user
+### id  (typing 0.3 s, total 0.6 s)
+uid=1000(user) gid=1000(user)
+### ls /scheme | grep ddc  (typing 3.2 s, total 3.5 s)
+ddc
+### ddc detect  (typing 1.5 s, total 1.8 s)
+DDC/CI: yes
+VCP 0x10 (brightness): 90, max 100
+MCCS version 2.2
+### ddc get brightness  (typing 2.7 s, total 3.0 s)
+VCP 0x10 (brightness): 90, max 100

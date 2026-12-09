@@ -1,0 +1,15 @@
+start 11:42:48
+harddrive.img.gz: OK
+manifest.toml: OK
+config: 20d19 < total_mem=1024 24a24,27 > hdmi_force_hotplug=1 > hdmi_drive=2 > hdmi_group=1 > hdmi_mode=16  11:42:48
+staged /home/zehrer/redox-rpi-graphics/keep/p1001-edid-netboot (build_id = "v0.9.0-dev-29-g775b88eb+x7928") 11:42:48
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-29-g775b88eb+x7928 (netboot, 2026-12-08T21:41:00Z) 11:43:50
+boot login; edid: vc4d: edid: CEA detailed 1920x1080@74.972 Hz, pixel clock 174.500 MHz, h 1920 fp 48 sync 32 bp 80 (total 2080), v 1080 f; vc4d: taking over channel 1 at 1920x1080 11:44:15
+try 1: whoami=user 11:44:35
+user ddc: DDC/CI: yes;MCCS version 2.2;VCP 0x10 (brightness): 90, max 100;ddc;uid=1000(user) gid=1000(user);; vc4d ddc lines 0 11:44:35
+monitor not on the Pi (input): 15) 11:44:41
+reboots after login: 0; panic/UNHANDLED: 0; page fault 0 11:44:41
+config restored: same 11:44:41
+staged /home/zehrer/redox-rpi-pitest-p400/keep/m904-pi400 (build_id = "v0.8.0-dev-116-g06eb66ab+x5d1b") 11:44:41
+boot: login, U-Boot retries 0, banner: redox-rpi v0.8.0-dev-116-g06eb66ab+x5d1b (netboot, 2026-12-05T10:58:11Z) 11:45:28
+restore: login 11:45:28
