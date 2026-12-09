@@ -1,0 +1,76 @@
+### echo flat https://github.com/redox-rpi/pkg/releases/download/test-flat-1 > /etc/pkg.d/30_flat  (0.2 s)
+### ls /etc/pkg.d  (0.4 s)
+30_flat	 40_redox-rpi  50_redox
+### pkg info spi  (0.7 s)
+status:        installed
+name:          spi
+version:       0.1.0
+remote:        github.com
+remote_path:   https://github.com/redox-rpi/pkg/releases/download/test-flat-1
+target:        aarch64-unknown-redox
+storage_size:  199124 bytes
+network_size:  199124 bytes
+blake3:        cf249999b0377bc326b7951703229706b17937d513029eb91eba42d5525506bd
+source_id:     local_source
+build_id:      e079d707b82e3581ad910843c26d5b2d595f2de8
+build_time:    2026-12-09T12:02:12Z
+depends:       [none]
+### pkg --yes remove spi  (1.8 s)
+Packages to uninstall:
+- spi
+Uninstall size: 194 KB
+Commit complete.
+### pkg --yes install spi  (0.9 s)
+Fetch complete.
+Packages to install:
++ spi
+Download size:  194 KB
+Install size:   194 KB
+Download complete.
+Commit complete.
+### pkg info spi  (0.4 s)
+status:        installed
+name:          spi
+version:       0.1.0
+remote:        github.com
+remote_path:   https://github.com/redox-rpi/pkg/releases/download/test-flat-1
+target:        aarch64-unknown-redox
+storage_size:  199124 bytes
+network_size:  199124 bytes
+blake3:        cf249999b0377bc326b7951703229706b17937d513029eb91eba42d5525506bd
+source_id:     local_source
+build_id:      e079d707b82e3581ad910843c26d5b2d595f2de8
+build_time:    2026-12-09T12:02:12Z
+depends:       [none]
+### ls -l /usr/bin/spi  (0.4 s)
+-rwxr-xr-x 1 root root 198680 Dec  9 17:24 /usr/bin/spi
+### pkg --yes install ripgrep  (1.8 s)
+Fetch complete.
+Packages to install:
++ ripgrep
+Download size:  3.06 MB
+Install size:   3.06 MB
+Download complete.
+Commit complete.
+### rg --version  (0.3 s)
+ripgrep 0.10.0 (rev 174c570dfb)
+-SIMD -AVX (compiled)
+### echo hello-flat | rg flat  (0.3 s)
+hello-flat
+### pkg --yes install nano  (16.4 s)
+Fetch complete.
+Packages to install:
++ nano
++ ncursesw
++ terminfo
+Download size:  877 KB
+Install size:   2.14 MB
+Some transactions are ignored:
+-> usr/bin/clear by "/tmp/pkg_download/static.redox-os.org_ncursesw.pkgar" (already exists)
+-> usr/bin/reset by "/tmp/pkg_download/static.redox-os.org_ncursesw.pkgar" (already exists)
+Download complete.
+Commit complete.
+### nano --version  (0.3 s)
+GNU nano, version 9.2
+(C) 2026 the Free Software Foundation and various contributors
+Compiled options: --disable-libmagic --disable-nls --enable-utf8
