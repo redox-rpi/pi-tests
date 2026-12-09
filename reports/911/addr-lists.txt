@@ -1,0 +1,79 @@
+=== step 1
+### cat /scheme/netcfg/ifaces/eth0/ipv6  (0.4 s)
+slaac
+### cat /scheme/netcfg/ifaces/eth0/addr/list  (0.3 s)
+<lan>/24
+<addr>
+<addr>
+<addr>
+### cat /scheme/netcfg/route/list  (0.3 s)
+default via <lan> dev eth0 src <lan>
+default via <addr> dev eth0 src <addr>
+<v4>/4  dev eth0 src <lan>
+<addr>  dev eth0 src <addr>
+<v4>/8  dev loopback src <v4>
+<lan>/24  dev eth0 src <lan>
+<addr>  dev eth0 src <addr>
+<addr>  dev eth0 src <addr>
+<addr>  dev eth0 src <addr>
+::1/128  dev loopback src ::1
+=== step 3off
+### cat /scheme/netcfg/ifaces/eth0/ipv6  (0.3 s)
+off
+### cat /scheme/netcfg/ifaces/eth0/addr/list  (0.3 s)
+<lan>/24
+### cat /scheme/netcfg/route/list  (0.3 s)
+default via <lan> dev eth0 src <lan>
+<v4>/4  dev eth0 src <lan>
+<v4>/8  dev loopback src <v4>
+<lan>/24  dev eth0 src <lan>
+::1/128  dev loopback src ::1
+=== step 3on
+### cat /scheme/netcfg/ifaces/eth0/ipv6  (0.4 s)
+slaac
+### cat /scheme/netcfg/ifaces/eth0/addr/list  (0.3 s)
+<lan>/24
+<addr>
+<addr>
+<addr>
+### cat /scheme/netcfg/route/list  (0.3 s)
+default via <addr> dev eth0 src <addr>
+default via <lan> dev eth0 src <lan>
+<v4>/4  dev eth0 src <lan>
+<addr>  dev eth0 src <addr>
+<v4>/8  dev loopback src <v4>
+<lan>/24  dev eth0 src <lan>
+<addr>  dev eth0 src <addr>
+<addr>  dev eth0 src <addr>
+<addr>  dev eth0 src <addr>
+::1/128  dev loopback src ::1
+=== step 4
+### cat /scheme/netcfg/ifaces/eth0/ipv6  (0.4 s)
+off
+### cat /scheme/netcfg/ifaces/eth0/addr/list  (0.3 s)
+<lan>/24
+### cat /scheme/netcfg/route/list  (0.3 s)
+default via <lan> dev eth0 src <lan>
+<v4>/4  dev eth0 src <lan>
+<v4>/8  dev loopback src <v4>
+<lan>/24  dev eth0 src <lan>
+::1/128  dev loopback src ::1
+=== step 5
+### cat /scheme/netcfg/ifaces/eth0/ipv6  (0.4 s)
+slaac
+### cat /scheme/netcfg/ifaces/eth0/addr/list  (0.3 s)
+<lan>/24
+<addr>
+<addr>
+<addr>
+### cat /scheme/netcfg/route/list  (0.3 s)
+default via <addr> dev eth0 src <addr>
+default via <lan> dev eth0 src <lan>
+<v4>/4  dev eth0 src <lan>
+<addr>  dev eth0 src <addr>
+<v4>/8  dev loopback src <v4>
+<lan>/24  dev eth0 src <lan>
+<addr>  dev eth0 src <addr>
+<addr>  dev eth0 src <addr>
+<addr>  dev eth0 src <addr>
+::1/128  dev loopback src ::1
