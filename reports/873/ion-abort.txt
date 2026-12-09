@@ -1,0 +1,7 @@
+ELR_EL1: 00000000005DC0B0
+ESR_EL1: 00000000F2000001
+FAR_EL1: 0x7fffffffefbc
+kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=111100)
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #2, PID 133, NAME /usr/bin/ion, CONTEXT 0xfffffe800016f570
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #3, PID 135, NAME /usr/bin/ion, CONTEXT 0xfffffe800016fbf0
+kernel::context::signal:INFO -- UNHANDLED EXCEPTION, CPU #3, PID 68, NAME /usr/bin/ion, CONTEXT 0xfffffe8000149bd0

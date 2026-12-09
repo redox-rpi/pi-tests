@@ -1,0 +1,13 @@
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+vesad: 1920x1080 stride 1920 at 0x1F203000
+fbbootlogd: mapped display
+rpi-fbd: EDID 256 bytes, monitor HP 27 FHD
+rpi-fbd: boot framebuffer 1920x1080 stride 1920 at 0x1f203000
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+vc4d: not chosen (DISPLAY_DRIVER is not vc4d), display left as it is
+fbbootlogd: another VT is active, display released
+⏎                                                                                redox login: redox login: ddcd: BCM283x BSC2, the bus opens at the first use of /scheme/ddc
+ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
+kernel::syscall::fs:WARN -- funmap passed length 0x12c00 instead of 0x13000
