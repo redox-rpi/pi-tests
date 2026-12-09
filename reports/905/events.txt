@@ -1,0 +1,13 @@
+start 11:51:26
+ghsim pid 2305273: 302 11:51:27
+staged build_id = "v0.9.0-dev-31-g4c139728+x3439-dirty.f4ea2ef601b2" 11:51:27
+(2) login: found after 20 s 11:51:59
+(2) pitest rc=0: PASS ps: 50 processes (piped) PASS ps-tty: 50 lines straight to the terminal, rc=0 PASS sdcard: write, read back, delete on /scheme/data PASS starts: 0 of 300 failed  11:53:38
+(3) before: ion: command not found: rg 40_redox-rpi  50_redox  11:53:41
+(3) pkg install ripgrep: Committing  [  0%] [00:00:00] [                                                         ] 0/1 (0s) Committing changes [  0%] [00:00:00] [                                                  ] 0/1 (0s) Committing changes [100%] [00:00:00] [==================================================] 1/1 (0s) Com 11:53:45
+(3) rg: ripgrep 0.10.0 (rev 174c570dfb) -SIMD -AVX (compiled) hello-flat  11:53:47
+(3) ghsim:  11:53:47
+(4) nano: Committing changes [ 96%] [00:00:00] [============================================> ] 199/207 (0s) Commit complete. GNU nano, version 9.2 (C) 2026 the Free Software Foundation and various contributors Compiled options: --disable-libmagic --disable-nls --enable-utf8  11:54:02
+ghsim stopped 11:54:02
+serial: panic 0 panicked 0 UNHANDLED 0 RELIBC PANIC 0 11:54:02
+stable back build_id = "v0.9.0-dev-30-gfeb6668a+x6d71" 11:54:46
