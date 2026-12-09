@@ -1,0 +1,11 @@
+start 17:09:41
+staged build_id = "v0.9.0-dev-43-g1d03000e+x83a9" 17:09:41
+(1) login: found after 20 s 17:10:12
+(1) out: state=off|link=down| || log: 0 lines:  17:11:34
+(2) out: reload| || log: 1 lines: DHCP: reload, no change| 17:11:43
+(3) out: -r-------- 0 root root 7 Jan  1  1970 /scheme/dhcpd/reload|ls: general io error: Not a directory (os error 20)| || log: 0 lines:  17:11:53
+(4) out: reload|state=off|link=down| || log: 1 lines: bcm2835-sdiod: reload: Wi-Fi stays off| 17:12:03
+(5) out: net-setup: /etc/net/config.toml applied|Setup (/etc/net/config.toml):|eth0   IPv4 DHCP|wlan0  IPv4 DHCP, Wi-Fi off, no network name|Now:|wlan0  not present|eth0   link up, <lan>/24, <addr>, <addr> || log: 2 lines: bcm2835-sdiod: reload: Wi-Fi stays off|DHCP: reload, no change| 17:12:12
+(6) out: eth0: bound <lan>/24 via <lan>| || log: 0 lines:  17:12:21
+serial: panic 0 UNHANDLED 0 RELIBC 0; 'DHCP: reload' total 2 17:12:21
+stable back build_id = "v0.9.0-dev-30-gfeb6668a+x6d71" 17:13:10

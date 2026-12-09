@@ -1,0 +1,41 @@
+=== step 1 (devsh)
+### cat /scheme/wifi.wlan0/status  (0.4 s)
+state=off
+link=down
+=== step 1 (serial lines)
+=== step 2 (devsh)
+### cat /scheme/dhcpd/reload  (0.4 s)
+reload
+=== step 2 (serial lines)
+DHCP: reload, no change
+=== step 3 (devsh)
+### ls -l /scheme/dhcpd/reload  (0.4 s)
+-r-------- 0 root root 7 Jan  1  1970 /scheme/dhcpd/reload
+### ls /scheme/dhcpd  (0.4 s)
+ls: general io error: Not a directory (os error 20)
+=== step 3 (serial lines)
+=== step 4 (devsh)
+### cat /scheme/wifi.wlan0/reload  (0.3 s)
+reload
+### cat /scheme/wifi.wlan0/status  (0.3 s)
+state=off
+link=down
+=== step 4 (serial lines)
+bcm2835-sdiod: reload: Wi-Fi stays off
+=== step 5 (devsh)
+### net-setup apply  (0.3 s)
+net-setup: /etc/net/config.toml applied
+Setup (/etc/net/config.toml):
+eth0   IPv4 DHCP
+wlan0  IPv4 DHCP, Wi-Fi off, no network name
+Now:
+wlan0  not present
+eth0   link up, <lan>/24, <addr>, <addr>, <addr>
+Wi-Fi  off
+=== step 5 (serial lines)
+bcm2835-sdiod: reload: Wi-Fi stays off
+DHCP: reload, no change
+=== step 6 (devsh)
+### cat /scheme/dhcpd/status  (0.4 s)
+eth0: bound <lan>/24 via <lan>
+=== step 6 (serial lines)
