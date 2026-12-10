@@ -1,0 +1,14 @@
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: starting the kernel at 0xffffff00000a3938
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+growfs: partition 3 from 64 MiB to 30065 MiB (the whole card), then restart
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: starting the kernel at 0xffffff00000a3938
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+growfs: RedoxFS on /scheme/disk.mmc/0p2 from 64 MiB to 30065 MiB
+redoxfs-resize: resized filesystem on /scheme/disk.mmc/0p2
+⏎                                                                                redox login: redox login: dwc2d:   hub 2 port 1: device connected
+redox login: 
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox lo
