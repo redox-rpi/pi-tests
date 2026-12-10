@@ -1,0 +1,10 @@
+net-setup: network now "<network>"
+net-setup: number or network name (Enter keeps it): 
+net-setup: passphrase (not shown, Enter keeps it): 
+net-setup: passphrase kept
+bcm2835-sdiod: reload: no change
+net-setup: /etc/net/config.toml unchanged; asking the running setup to follow it
+  wlan0  IPv4 DHCP, Wi-Fi on, network "<network>", passphrase set
+DHCP: reload, no change
+  Wi-Fi  joined "<network>", link up
+  wlan0  bound <ip>/24 via <ip>
