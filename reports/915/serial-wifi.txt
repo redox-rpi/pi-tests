@@ -1,0 +1,129 @@
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+growfs: partition 3 from 64 MiB to 29279 MiB (the whole card), then restart
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+growfs: RedoxFS on /scheme/disk.mmc/0p2 from 64 MiB to 29279 MiB
+redox-rpi v0.9.0-dev-44-g4196b1d1+xca68 (direct, 2026-12-09T13:42:35Z)
+timesync: clock set to 2026-12-09 13:42:35 UTC from the build time
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+growfs: partition 3 from 64 MiB to 30191 MiB (the whole card), then restart
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+growfs: RedoxFS on /scheme/disk.mmc/0p2 from 64 MiB to 30191 MiB
+bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+redox-rpi v0.9.0-dev-50-ge62efcf1+x83a9 (direct, 2026-12-10T20:08:40Z)
+timesync: clock set to 2026-12-10 20:08:40 UTC from the build time
+bcm2835-sdiod: Pi Zero 2 W, EMMC at 0x3f300000
+bcm2835-sdiod: chip ID OK (0xa9a6 rev 1)
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/brcmfmac43436s-sdio.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43436s-sdio.txt
+bcm2835-sdiod: brcmfmac43436s-sdio, 442211 bytes; NVRAM 704 bytes
+bcm2835-sdiod: firmware written (442212 bytes in 232 ms) and read back
+bcm2835-sdiod: firmware version: wl0: Jun 14 2023 07:27:45 version 7.45.96.s1 (gf031a129) FWID 01-70bd2af7 es7
+bcm2835-sdiod: no /usr/lib/firmware/brcm/brcmfmac43436s-sdio.clm_blob, using the firmware's own regulatory data
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+bcm2835-sdiod: reload: Wi-Fi on
+DHCP: reload, no change
+net-setup: no network set
+net-setup: passphrase (not shown, empty for an open network): 
+net-setup: /etc/net/config.toml written
+  wlan0  IPv4 DHCP, Wi-Fi on, network "<network>", passphrase set
+bcm2835-sdiod: reload: joining with the new settings
+bcm2835-sdiod: joining <ssid>
+DHCP: reload, no change
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <ssid>
+bcm2835-sdiod: OK
+DHCP: wlan0 got <ip>/24
+DHCP: default route via <ip> (wlan0)
+  Wi-Fi  joined "<network>", link up
+  wlan0  bound <ip>/24 via <ip>
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# timesync: clock set to 2026-12-10 20:42:03 UTC, offset +1862.
+10 packets transmitted, 10 packets received, 0.00% packet loss
+rtt min/avg/max = 10.477/21.633/56.873 ms
+net-setup: network now "<network>"
+net-setup: passphrase (not shown, empty for an open network): 
+net-setup: /etc/net/config.toml written
+  wlan0  IPv4 DHCP, Wi-Fi on, network "<network>"
+bcm2835-sdiod: left the network
+bcm2835-sdiod: reload: joining with the new settings
+bcm2835-sdiod: joining <ssid>
+DHCP: wlan0 link down, <ip>/24 and its routes removed
+DHCP: reload, no change
+bcm2835-sdiod: join failed (join failed: SET_SSID status 1), try 1; again in 5 s
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: join failed (join failed: SET_SSID status 1), try 2; again in 10 s
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: join failed (join failed: SET_SSID status 1), try 3; again in 20 s
+net-setup: network now "<network>"
+net-setup: number or network name (Enter keeps it): bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: join failed (join failed: SET_SSID status 1), try 4; again in 40 s
+net-setup: passphrase (not shown, empty for an open network): 
+net-setup: /etc/net/config.toml written
+  wlan0  IPv4 DHCP, Wi-Fi on, network "<network>", passphrase set
+bcm2835-sdiod: reload: joining with the new settings
+bcm2835-sdiod: joining <ssid>
+DHCP: reload, no change
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <ssid>
+DHCP: wlan0 got <ip>/24
+DHCP: default route via <ip> (wlan0)
+  Wi-Fi  joined "<network>", link up
+  wlan0  bound <ip>/24 via <ip>
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+bcm2835-sdiod: Pi Zero 2 W, EMMC at 0x3f300000
+bcm2835-sdiod: chip ID OK (0xa9a6 rev 1)
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/brcmfmac43436s-sdio.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43436s-sdio.txt
+bcm2835-sdiod: brcmfmac43436s-sdio, 442211 bytes; NVRAM 704 bytes
+redox-rpi v0.9.0-dev-50-ge62efcf1+x83a9 (direct, 2026-12-10T20:08:40Z)
+⏎                                                                                redox login: redox login: bcm2835-sdiod: firmware written (442212 bytes in 256 ms) and read back
+bcm2835-sdiod: firmware version: wl0: Jun 14 2023 07:27:45 version 7.45.96.s1 (gf031a129) FWID 01-70bd2af7 es7
+bcm2835-sdiod: no /usr/lib/firmware/brcm/brcmfmac43436s-sdio.clm_blob, using the firmware's own regulatory data
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+timesync: clock set to 2026-12-10 20:42:03 UTC from the saved time
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <ssid>
+bcm2835-sdiod: OK
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+bcm2835-sdiod: Pi Zero 2 W, EMMC at 0x3f300000
+bcm2835-sdiod: chip ID OK (0xa9a6 rev 1)
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/brcmfmac43436s-sdio.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43436s-sdio.txt
+redox-rpi v0.9.0-dev-50-ge62efcf1+x83a9 (direct, 2026-12-10T20:08:40Z)
+⏎                                                                                redox login: redox login: bcm2835-sdiod: brcmfmac43436s-sdio, 442211 bytes; NVRAM 704 bytes
+bcm2835-sdiod: firmware written (442212 bytes in 401 ms) and read back
+timesync: clock set to 2026-12-10 20:42:03 UTC from the saved time
+bcm2835-sdiod: firmware version: wl0: Jun 14 2023 07:27:45 version 7.45.96.s1 (gf031a129) FWID 01-70bd2af7 es7
+bcm2835-sdiod: no /usr/lib/firmware/brcm/brcmfmac43436s-sdio.clm_blob, using the firmware's own regulatory data
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <ssid>
+bcm2835-sdiod: OK
+DHCP: wlan0 got <ip>/24
+DHCP: default route via <ip> (wlan0)
+timesync: pool.ntp.org (<ip>:123): Connection timed out (os error 110)
+timesync: clock set to 2026-12-10 20:49:00 UTC, offset +412.720 s (pool.ntp.org (<ip>) +412.711 s, pool.ntp.org (<ip>) +412.722 s, pool.ntp.org (<ip>) +412.720 s)
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+bcm2835-sdiod: Pi Zero 2 W, EMMC at 0x3f300000
+bcm2835-sdiod: chip ID OK (0xa9a6 rev 1)
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/brcmfmac43436s-sdio.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43436s-sdio.txt
+redox-rpi v0.9.0-dev-50-ge62efcf1+x83a9 (direct, 2026-12-10T20:08:40Z)
+bcm2835-sdiod: brcmfmac43436s-sdio, 442211 bytes; NVRAM 704 bytes
+⏎                                                                                redox login: redox login: bcm2835-sdiod: firmware written (442212 bytes in 236 ms) and read back
+bcm2835-sdiod: firmware version: wl0: Jun 14 2023 07:27:45 version 7.45.96.s1 (gf031a129) FWID 01-70bd2af7 es7
+bcm2835-sdiod: no /usr/lib/firmware/brcm/brcmfmac43436s-sdio.clm_blob, using the firmware's own regulatory data
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <ssid>
+bcm2835-sdiod: OK
+timesync: clock set to 2026-12-10 20:49:00 UTC from the saved time
+DHCP: wlan0 got <ip>/24
+DHCP: default route via <ip> (wlan0)
+timesync: clock set to 2026-12-10 20:50:14 UTC, offset +72.877 s (pool.ntp.org (<ip>) +72.878 s, pool.ntp.org (<ip>) +72.877 s, pool.ntp.org (<ip>) +72.865 s)
+net-setup: network "<network>", passphrase set
+net-setup: network "<network>", passphrase 0 bytes
+net-setup: network "<network>", passphrase set
