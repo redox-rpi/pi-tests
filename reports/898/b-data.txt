@@ -1,0 +1,8 @@
+root:~# ls /scheme/data
+timesync.last
+root:~# df -h
+Path            Size      Used      Free Use%
+/             346.0M    216.6M    129.4M  62%
+root:~# df -h /scheme/data
+Path            Size      Used      Free Use%
+/scheme/data     29.4G      1.0M     29.4G   0%
