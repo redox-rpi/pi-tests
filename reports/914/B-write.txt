@@ -1,0 +1,33 @@
+### fatls mmc 2:1
+fatls mmc 2:1
+   956952   u-boot.bin
+### fatload mmc 2:1 0x10000000 u-boot.bin
+fatload mmc 2:1 0x10000000 u-boot.bin
+### crc32 0x10000000 ${filesize}
+crc32 0x10000000 ${filesize}
+crc32 for 10000000 ... 100e9a17 ==> 72130076
+### fatwrite mmc 2:1 0x10000000 u-boot.bin.orig ${filesize}
+fatwrite mmc 2:1 0x10000000 u-boot.bin.orig ${filesize}
+956952 bytes written in 295 ms (3.1 MiB/s)
+### fatload mmc 2:1 0x10000000 u-boot.bin.orig
+fatload mmc 2:1 0x10000000 u-boot.bin.orig
+### crc32 0x10000000 ${filesize}
+crc32 0x10000000 ${filesize}
+crc32 for 10000000 ... 100e9a17 ==> 72130076
+### wget 0x10000000 http://<lan>:8080/u914/u-boot.bin
+wget 0x10000000 http://<lan>:8080/u914/u-boot.bin
+### crc32 0x10000000 ${filesize}
+crc32 0x10000000 ${filesize}
+crc32 for 10000000 ... 100ea1f7 ==> 2cddb350
+### fatwrite mmc 2:1 0x10000000 u-boot.bin ${filesize}
+fatwrite mmc 2:1 0x10000000 u-boot.bin ${filesize}
+958968 bytes written in 150 ms (6.1 MiB/s)
+### fatload mmc 2:1 0x10000000 u-boot.bin
+fatload mmc 2:1 0x10000000 u-boot.bin
+### crc32 0x10000000 ${filesize}
+crc32 0x10000000 ${filesize}
+crc32 for 10000000 ... 100ea1f7 ==> 2cddb350
+### fatls mmc 2:1
+fatls mmc 2:1
+   958968   u-boot.bin
+   956952   u-boot.bin.orig
