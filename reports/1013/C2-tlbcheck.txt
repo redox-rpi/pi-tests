@@ -1,0 +1,92 @@
+### cd /tmp; for i in 1..=20; tcc -o r2 /usr/share/sched-trace/repro1116.c && echo TCC-OK-$i; end  (4.5 s)
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-1
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-2
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-3
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-4
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-5
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-6
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-7
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-8
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-9
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-10
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-11
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-12
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-13
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-14
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-15
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-16
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-17
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-18
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-19
+In file included from /usr/share/sched-trace/repro1116.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+TCC-OK-20
+### cd /tmp; ./r 4 1000 10 1000000; echo RC-$?; ./r 4 1000 10 1000000; echo RC-$?  (21.0 s)
+H1116 4 threads x 1000 us:  1000- 1099 us 39384
+H1116 4 threads x 1000 us:  1100- 1199 us 23
+H1116 4 threads x 1000 us:  1200- 1299 us 16
+H1116 4 threads x 1000 us:  1300- 1399 us 20
+H1116 4 threads x 1000 us:  1400- 1499 us 4
+H1116 4 threads x 1000 us:  1600- 1699 us 5
+H1116 4 threads x 1000 us:  2200- 2299 us 4
+H1116 4 threads x 1000 us:  2600- 2699 us 3
+R1116 RESULT 4 threads x 1000 us, 10 s: 39459 sleeps, mean 1013 us, worst 2628 us, 0 over 1000000 us
+RC-0
+H1116 4 threads x 1000 us:  1000- 1099 us 39156
+H1116 4 threads x 1000 us:  1100- 1199 us 12
+H1116 4 threads x 1000 us:  1200- 1299 us 3
+H1116 4 threads x 1000 us:  1300- 1399 us 28
+H1116 4 threads x 1000 us:  1400- 1499 us 37
+H1116 4 threads x 1000 us:  1500- 1599 us 2
+H1116 4 threads x 1000 us:  1600- 1699 us 4
+H1116 4 threads x 1000 us:  1700- 1799 us 1
+H1116 4 threads x 1000 us:  1900- 1999 us 3
+H1116 4 threads x 1000 us:  2000- 2099 us 4
+H1116 4 threads x 1000 us:  2100- 2199 us 4
+H1116 4 threads x 1000 us:  2200- 2299 us 4
+H1116 4 threads x 1000 us:  2300- 2399 us 4
+H1116 4 threads x 1000 us:  2400- 2499 us 4
+H1116 4 threads x 1000 us:  2600- 2699 us 2
+H1116 4 threads x 1000 us:  2700- 2799 us 8
+H1116 4 threads x 1000 us:  2800- 2899 us 7
+H1116 4 threads x 1000 us:  2900- 2999 us 4
+R1116 RESULT 4 threads x 1000 us, 10 s: 39287 sleeps, mean 1016 us, worst 2951 us, 0 over 1000000 us
+RC-0

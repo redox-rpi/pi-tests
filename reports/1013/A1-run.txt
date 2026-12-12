@@ -1,0 +1,55 @@
+### cd /tmp; ./r 8 1000 60 1000000; echo RC-$?  (60.6 s)
+H1116 8 threads x 1000 us:  1000- 1099 us 469708
+H1116 8 threads x 1000 us:  1100- 1199 us 266
+H1116 8 threads x 1000 us:  1200- 1299 us 318
+H1116 8 threads x 1000 us:  1300- 1399 us 309
+H1116 8 threads x 1000 us:  1400- 1499 us 135
+H1116 8 threads x 1000 us:  1500- 1599 us 62
+H1116 8 threads x 1000 us:  1600- 1699 us 37
+H1116 8 threads x 1000 us:  1700- 1799 us 15
+H1116 8 threads x 1000 us:  1800- 1899 us 32
+H1116 8 threads x 1000 us:  1900- 1999 us 38
+H1116 8 threads x 1000 us:  2000- 2099 us 19
+H1116 8 threads x 1000 us:  2100- 2199 us 15
+H1116 8 threads x 1000 us:  2200- 2299 us 25
+H1116 8 threads x 1000 us:  2300- 2399 us 14
+H1116 8 threads x 1000 us:  2400- 2499 us 28
+H1116 8 threads x 1000 us:  2500- 2599 us 22
+H1116 8 threads x 1000 us:  2600- 2699 us 15
+H1116 8 threads x 1000 us:  2700- 2799 us 20
+H1116 8 threads x 1000 us:  2800- 2899 us 6
+H1116 8 threads x 1000 us:  2900- 2999 us 7
+H1116 8 threads x 1000 us:  3000- 3099 us 6
+H1116 8 threads x 1000 us:  3500- 3599 us 6
+H1116 8 threads x 1000 us:  3700- 3799 us 2
+H1116 8 threads x 1000 us:  3800- 3899 us 5
+H1116 8 threads x 1000 us:  3900- 3999 us 2
+H1116 8 threads x 1000 us:  4200- 4299 us 6
+H1116 8 threads x 1000 us:  4400- 4499 us 4
+H1116 8 threads x 1000 us:  4600- 4699 us 1
+H1116 8 threads x 1000 us:  4700- 4799 us 1
+H1116 8 threads x 1000 us:  4800- 4899 us 6
+H1116 8 threads x 1000 us:  4900- 4999 us 1
+H1116 8 threads x 1000 us:  5000- 5099 us 2
+H1116 8 threads x 1000 us:  5100- 5199 us 2
+H1116 8 threads x 1000 us:  5800- 5899 us 2
+H1116 8 threads x 1000 us:  6400- 6499 us 4
+H1116 8 threads x 1000 us:  6600- 6699 us 3
+H1116 8 threads x 1000 us:  6800- 6899 us 1
+H1116 8 threads x 1000 us:  7700- 7799 us 2
+H1116 8 threads x 1000 us:  7800- 7899 us 1
+H1116 8 threads x 1000 us:  7900- 7999 us 1
+H1116 8 threads x 1000 us:  8400- 8499 us 4
+H1116 8 threads x 1000 us: 10300-10399 us 1
+H1116 8 threads x 1000 us: 11000-11099 us 1
+H1116 8 threads x 1000 us: 11600-11699 us 1
+H1116 8 threads x 1000 us: 14300-14399 us 1
+H1116 8 threads x 1000 us: 16100-16199 us 1
+H1116 8 threads x 1000 us: 17200-17299 us 2
+H1116 8 threads x 1000 us: 17300-17399 us 1
+H1116 8 threads x 1000 us: 17800-17899 us 4
+H1116 8 threads x 1000 us: 18300-18399 us 1
+H1116 8 threads x 1000 us: 19300-19399 us 1
+H1116 8 threads x 1000 us: 20000-999999 us 59
+R1116 RESULT 8 threads x 1000 us, 60 s: 471226 sleeps, mean 1017 us, worst 45248 us, 0 over 1000000 us
+RC-0
