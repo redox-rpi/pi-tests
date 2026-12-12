@@ -1,0 +1,42 @@
+### cd /tmp; tcc -o r /usr/share/repro-372/repro372.c; echo RC-$?  (0.4 s)
+In file included from /usr/share/repro-372/repro372.c:11:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+RC-0
+
+### cd /tmp; ./r 1 1000 30; echo RC-$?  (30.6 s)
+R372 RESULT 1 threads x 1000 us, 30 s: 29718 sleeps, 0 stuck, worst returned sleep 1692 us, disk 0 MiB
+RC-0
+
+### cd /tmp; ./r 4 1000 30; echo RC-$?  (30.6 s)
+R372 RESULT 4 threads x 1000 us, 30 s: 118399 sleeps, 0 stuck, worst returned sleep 8414 us, disk 0 MiB
+RC-0
+
+### cd /tmp; tcc -o kt /usr/share/kill-time/killtime.c && ./kt; echo RC-$?  (5.7 s)
+In file included from /usr/share/kill-time/killtime.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+KILLTIME TERM sleep       kill()    0 ms, ended after     5 ms  ok
+KILLTIME TERM sleeploop   kill()    0 ms, ended after     5 ms  ok
+KILLTIME TERM spin        kill()    0 ms, ended after     5 ms  ok
+KILLTIME TERM read        kill()    0 ms, ended after     5 ms  ok
+open /scheme/audio: No such device
+KILLTIME TERM audio       kill()    0 ms, ended after     5 ms  ok
+KILLTIME TERM thr-read    kill()    0 ms, ended after     5 ms  ok
+open /scheme/audio: No such device
+KILLTIME TERM thr-audio   kill()    0 ms, ended after     5 ms  ok
+KILLTIME TERM main-masked kill()    0 ms, ended after     5 ms  ok
+open /scheme/audio: No such device
+KILLTIME TERM handler     kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL sleep       kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL sleeploop   kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL spin        kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL read        kill()    0 ms, ended after     5 ms  ok
+open /scheme/audio: No such device
+KILLTIME KILL audio       kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL thr-read    kill()    0 ms, ended after     5 ms  ok
+open /scheme/audio: No such device
+KILLTIME KILL thr-audio   kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL main-masked kill()    1 ms, ended after     6 ms  ok
+KILLTIME: pass, 0 too slow
+KILLTIME done
+RC-0
+
