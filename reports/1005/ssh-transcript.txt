@@ -1,0 +1,118 @@
+### transcript:
+Welcome to Redox OS!
+tty
+ps
+sleep 30
+⏎                                                                               
+root:~# 
+root:~# 
+root:~# t
+root:~# tt
+root:~# tty
+root:~# tty
+ion: command not found: tty
+⏎                                                                               
+root:~# 
+root:~# 
+root:~# p
+root:~# ps
+root:~# ps
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #0    F          00:00:00.03 00:00:00.00 85.0 KB 380 KB  1.32 MB initfs
+0     0     0     UB    #2    F          00:00:00.15 00:00:00.01 145 KB  672 KB  1.67 MB procmgr
+0     0     0     UB    #3    F          00:00:00.08 00:00:00.00 101 KB  404 KB  1.36 MB initnsmgr
+1     0     0     UB    #0    F          00:00:00.13 00:00:00.25 857 KB  76.0 KB 1.86 MB /scheme/initfs/bin/init
+2     0     0     UB    #0    F          00:00:00.00 00:00:00.00 573 KB  180 KB  3.58 MB /scheme/initfs/bin/logd
+2     0     0     UB    #3    F          00:00:00.36 00:00:00.00 573 KB  180 KB  3.58 MB /scheme/initfs/bin/logd
+3     0     0     UB    #3    F          00:00:00.00 00:00:00.01 593 KB  236 KB  1.75 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.00 529 KB  124 KB  1.55 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 453 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #3    F          00:00:00.00 00:00:00.00 565 KB  132 KB  1.63 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #0    F          00:00:00.00 00:00:00.00 453 KB  296 KB  1.66 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.75 MB 120 KB  2.76 MB /scheme/initfs/bin/ramfs
+9     0     0     UB    #0    F          00:00:00.00 00:00:00.01 629 KB  216 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #2    F          00:00:00.37 00:00:00.37 629 KB  216 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #0    F          00:00:00.00 00:00:00.00 629 KB  216 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #1    F          00:00:00.00 00:00:00.00 641 KB  116 KB  1.67 MB /scheme/initfs/bin/inputd
+11    0     0     UB    #2    F          00:00:00.30 00:00:00.01 553 KB  132 KB  1.61 MB /scheme/initfs/bin/lived
+12    0     0     UB    #1    F          00:00:00.34 00:00:00.10 7.45 MB 6.96 MB 15.4 MB /scheme/initfs/bin/vesad
+13    0     0     UB    #1    F          00:00:00.57 00:00:00.79 8.59 MB 148 KB  11.6 MB /scheme/initfs/bin/fbbootlogd
+14    0     0     UB    #1    F          00:00:00.48 00:00:00.10 605 KB  92.0 KB 1.61 MB /scheme/initfs/bin/bcm2835-sdhos
+17    0     0     UB    #0    F          00:00:04.82 00:00:02.46 34.3 MB 120 KB  36.4 MB /scheme/initfs/bin/redoxfs
+18    0     0     UB    #2    F          00:00:00.20 00:00:00.10 537 KB  120 KB  1.57 MB /usr/bin/ptyd
+21    0     0     UB    #2    F          00:00:00.00 00:00:00.00 629 KB  128 KB  1.67 MB /usr/bin/sudo
+23    0     0     UR+   #1    F          00:02:48.77 00:00:12.28 873 KB  188 KB  1.91 MB /usr/bin/dwc2d
+23    0     0     US    #1    F          00:00:00.05 00:00:00.34 873 KB  188 KB  1.91 MB /usr/bin/dwc2d
+24    0     0     UB    #3    F          00:00:00.07 00:00:00.07 3.64 MB 7.03 MB 13.5 MB /usr/bin/fbcond
+25    0     0     UB    #2    F          00:00:00.54 00:00:00.55 789 KB  124 KB  1.80 MB /usr/bin/getty
+26    0     0     UB    #0    F          00:00:00.00 00:00:00.01 545 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+27    0     0     UB    #0    F          00:00:00.00 00:00:00.01 541 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+28    0     0     UB    #0    F          00:00:00.00 00:00:00.01 545 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-spid
+29    0     0     UB    #3    F          00:00:00.00 00:00:00.02 797 KB  84.0 KB 1.79 MB /usr/lib/drivers/bcm2835-sdiod
+30    0     0     US    #1    F          00:00:00.07 00:00:00.18 773 KB  128 KB  2.81 MB /usr/bin/logsink
+31    0     0     UB    #1    F          00:00:00.73 00:00:16.63 4.50 MB 248 KB  9.72 MB /usr/bin/netstack
+31    0     0     US    #3    F          00:00:00.02 00:00:00.02 4.50 MB 248 KB  9.72 MB /usr/bin/netstack
+31    0     0     US    #1    F          00:00:00.02 00:00:00.02 4.50 MB 248 KB  9.72 MB /usr/bin/netstack
+33    0     0     UB    #3    F          00:00:00.00 00:00:00.06 789 KB  124 KB  1.80 MB /usr/bin/getty
+35    0     0     UB    #1    F          00:00:00.29 00:00:00.27 3.98 MB 200 KB  34.4 MB /usr/bin/redoxfs
+36    0     0     UB    #3    F          00:00:00.00 00:00:00.01 1.19 MB 184 KB  2.35 MB /usr/bin/login
+37    0     0     US    #1    F          00:00:00.00 00:00:00.05 753 KB  120 KB  1.87 MB /usr/bin/timesync
+39    0     0     UB    #2    F          00:00:00.00 00:00:00.01 1.19 MB 184 KB  2.35 MB /usr/bin/login
+50    0     0     UB    #2    F          00:00:00.00 00:00:00.02 961 KB  84.0 KB 1.92 MB /usr/bin/dhcpd
+51    0     0     UB    #2    F          00:00:00.00 00:00:00.01 865 KB  120 KB  1.92 MB /usr/bin/devshd
+53    0     0     UB    #3    F          00:00:00.30 00:00:00.37 12.6 MB 104 KB  13.7 MB /usr/bin/sshd
+113   0     0     UB    #3    F          00:00:00.21 00:00:00.32 457 KB  13.1 MB 15.4 MB /usr/libexec/sshd-session
+113   0     0     UB    #1    F          00:00:00.00 00:00:00.00 457 KB  13.1 MB 15.4 MB /usr/libexec/sshd-session
+115   0     0     US    #1    F          00:00:00.01 00:00:00.06 749 KB  13.1 MB 15.7 MB /usr/libexec/sshd-session
+116   0     0     UB    #2    F          00:00:00.02 00:00:00.10 3.06 MB 132 KB  4.12 MB /usr/bin/ion
+121   0     0     UR+   #3    F          00:00:00.00 00:00:00.05 3.77 MB 124 KB  5.00 MB /usr/bin/ps
+⏎                                                                               
+root:~# 
+root:~# 
+root:~# s
+root:~# sl
+root:~# sle
+root:~# slee
+root:~# sleep
+root:~# sleep 
+root:~# sleep 3
+root:~# sleep 30
+root:~# sleep 30
+echo back-$(echo 42)
+exi⏎                                                                               
+root:~# 
+root:~# 
+root:~# echo PITEST-BEGIN; nc <ip>:39229 > /tmp/pi-test-tcp.bin; sha256sum /tmp/pi-test-tcp.bin; rm /tmp/pi-test-tcp.bin; echo PITEST-END
+root:~# echo PITEST-BEGIN; nc <ip>:39229 > /tmp/pi-test-tcp.bin; sha256sum /tmp/pi-test-tcp.bin; rm /tmp/pi-test-tcp.bin; echo PITEST-END
+root:~# echo PITEST-BEGIN; nc <ip>:39229 > /tmp/pi-test-tcp.bin; sha256sum /tmp/pi-test-tcp.bin; rm /tmp/pi-test-tcp.bin; echo PITEST-END
+root:~# echo PITEST-BEGIN; nc <ip>:39229 > /tmp/pi-test-tcp.bin; sha256sum /tmp/pi-test-tcp.bin; rm /tmp/pi-test-tcp.bin; echo PITEST-END
+root:~# echo PITEST-BEGIN; nc <ip>:39229 > /tmp/pi-test-tcp.bin; sha256sum /tmp/pi-test-tcp.bin; rm /tmp/pi-test-tcp.bin; echo PITEST-END
+root:~# echo b
+root:~# echo ba
+root:~# echo bac
+root:~# echo back
+root:~# echo back-
+root:~# echo back-$
+root:~# echo back-$(
+root:~# echo back-$(e
+root:~# echo back-$(ec
+root:~# echo back-$(ech
+root:~# echo back-$(echo
+root:~# echo back-$(echo 
+root:~# echo back-$(echo 4
+root:~# echo back-$(echo 42
+root:~# echo back-$(echo 42)
+root:~# echo back-$(echo 42)
+back-42
+⏎                                                                               
+root:~# 
+root:~# 
+root:~# echo back-$(echo 42)
+root:~# ex
+root:~# exi
+root:~# exit
+root:~# exit

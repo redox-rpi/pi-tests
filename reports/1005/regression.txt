@@ -1,0 +1,17 @@
+PASS basics: 7 of 7 pass in 23 s
+PASS signals-stop: inputd 10, logd 2; after STOP/CONT: {'logd': '2', 'inputd': '10'}; /scheme/log line on the serial console
+PASS waitpid: WAITPID-OK status=7
+PASS unix-socket: UNIX-OK; passes now: drop the known-failure mark (#1110)
+SKIP sig-pipe: no /usr/share/sig-pipe/check.ion or no tcc (experiments sig-pipe, tcc)
+SKIP scanf-pipe: no /usr/share/scanf-pipe/check.ion or no tcc (experiments scanf-pipe, tcc)
+PASS kill-time: 5.5 s: KILLTIME: pass, 0 too slow
+PASS tcc: 55.1 s; all 5 steps and TCC-TEST done; bench total 1472.8 ms; tcc.c built in 1210 ms
+FAIL dns: name server <ip>; unknown names: nosuch-628fc9.invalid 1.11 s FAIL: Error: failed to lookup address information: Name does not resolve; real    1.11; nosuch-628fc9 1.09 s FAIL: Error: failed to lookup address information: Name does not resolve; real    1.09 (limit 1 s)
+SKIP launcher-sopwith: no /usr/share/ui/apps/70_sopwith (experiment orbital-apps)
+PASS ifconfig-mac: ifconfig shows <mac>, as netstack has it
+SKIP gamepad-console: no gamepad-test (experiment gamepad-test)
+SKIP bugreport: no /usr/bin/bugreport (experiment bugreport)
+PASS oom: oomtest touch: SIGKILL after 608 MiB; oomtest -t 4: SIGKILL after 608 MiB; oomtest pipe: SIGKILL after 608 MiB; no oomtest context left; used memory +188 KB
+PASS tcp: 4 MiB from the build host in 32.1 s, 0.1 MiB/s, SHA-256 matches
+PASS end: devsh answers; used 119324 KB at the start, 123500 KB now
+FAIL serial: 1 bad lines: Unhandled exception; no pcid, no rtcd
