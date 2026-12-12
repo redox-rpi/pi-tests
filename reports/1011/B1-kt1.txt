@@ -1,0 +1,28 @@
+### ion /usr/share/kill-time/check.ion; echo RC-$?  (5.9 s)
+In file included from /usr/share/kill-time/killtime.c:14:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+KILLTIME TERM sleep       kill()    1 ms, ended after     6 ms  ok
+KILLTIME TERM sleeploop   kill()    0 ms, ended after     5 ms  ok
+KILLTIME TERM spin        kill()    0 ms, ended after     5 ms  ok
+KILLTIME TERM read        kill()    0 ms, ended after     5 ms  ok
+open /scheme/audio: No such device
+KILLTIME TERM audio       kill()    0 ms, ended after     5 ms  ok
+KILLTIME TERM thr-read    kill()    0 ms, ended after     6 ms  ok
+open /scheme/audio: No such device
+KILLTIME TERM thr-audio   kill()    0 ms, ended after     5 ms  ok
+KILLTIME TERM main-masked kill()    0 ms, ended after     5 ms  ok
+open /scheme/audio: No such device
+KILLTIME TERM handler     kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL sleep       kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL sleeploop   kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL spin        kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL read        kill()    0 ms, ended after     5 ms  ok
+open /scheme/audio: No such device
+KILLTIME KILL audio       kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL thr-read    kill()    0 ms, ended after     5 ms  ok
+open /scheme/audio: No such device
+KILLTIME KILL thr-audio   kill()    0 ms, ended after     5 ms  ok
+KILLTIME KILL main-masked kill()    0 ms, ended after     5 ms  ok
+KILLTIME: pass, 0 too slow
+KILLTIME done
+RC-0
