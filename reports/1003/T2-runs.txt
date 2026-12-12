@@ -1,0 +1,46 @@
+### cd /tmp; ./r 4 1000 30 3000; echo RC-$?  (30.6 s)
+H1116 4 threads x 1000 us:  1000- 1099 us 118523
+H1116 4 threads x 1000 us:  1100- 1199 us 32
+H1116 4 threads x 1000 us:  1200- 1299 us 7
+H1116 4 threads x 1000 us:  1300- 1399 us 10
+H1116 4 threads x 1000 us:  1400- 1499 us 7
+H1116 4 threads x 1000 us:  1600- 1699 us 1
+H1116 4 threads x 1000 us:  1900- 1999 us 1
+R1116 RESULT 4 threads x 1000 us, 30 s: 118581 sleeps, mean 1010 us, worst 1990 us, 0 over 3000 us
+RC-0
+### cd /tmp; ./r 8 1000 30 3000; echo RC-$?  (30.6 s)
+H1116 8 threads x 1000 us:  1000- 1099 us 236218
+H1116 8 threads x 1000 us:  1100- 1199 us 21
+H1116 8 threads x 1000 us:  1200- 1299 us 7
+H1116 8 threads x 1000 us:  1300- 1399 us 35
+H1116 8 threads x 1000 us:  1400- 1499 us 16
+H1116 8 threads x 1000 us:  1500- 1599 us 5
+H1116 8 threads x 1000 us:  1600- 1699 us 7
+H1116 8 threads x 1000 us:  1700- 1799 us 3
+H1116 8 threads x 1000 us:  1800- 1899 us 6
+H1116 8 threads x 1000 us:  1900- 1999 us 1
+H1116 8 threads x 1000 us:  2000- 2099 us 7
+H1116 8 threads x 1000 us:  2100- 2199 us 7
+H1116 8 threads x 1000 us:  2200- 2299 us 1
+H1116 8 threads x 1000 us:  2300- 2399 us 4
+H1116 8 threads x 1000 us:  2400- 2499 us 6
+H1116 8 threads x 1000 us:  2500- 2599 us 1
+H1116 8 threads x 1000 us:  2800- 2899 us 1
+H1116 8 threads x 1000 us:  2900- 2999 us 1
+R1116 RESULT 8 threads x 1000 us, 30 s: 236347 sleeps, mean 1014 us, worst 2943 us, 0 over 3000 us
+RC-0
+### cd /tmp; ./r 1 1000 30 3000; echo RC-$?  (30.6 s)
+H1116 1 threads x 1000 us:  1000- 1099 us 29486
+H1116 1 threads x 1000 us:  1100- 1199 us 23
+H1116 1 threads x 1000 us:  1200- 1299 us 14
+H1116 1 threads x 1000 us:  1300- 1399 us 10
+H1116 1 threads x 1000 us:  1400- 1499 us 6
+H1116 1 threads x 1000 us:  1500- 1599 us 7
+H1116 1 threads x 1000 us:  1600- 1699 us 4
+H1116 1 threads x 1000 us:  1700- 1799 us 3
+H1116 1 threads x 1000 us:  1800- 1899 us 1
+H1116 1 threads x 1000 us:  1900- 1999 us 2
+H1116 1 threads x 1000 us:  2200- 2299 us 4
+H1116 1 threads x 1000 us:  2300- 2399 us 1
+R1116 RESULT 1 threads x 1000 us, 30 s: 29561 sleeps, mean 1013 us, worst 2371 us, 0 over 3000 us
+RC-0
