@@ -1,0 +1,26 @@
+### prime-probe --size 1024x768 --frames 60; echo RC-$?  (typing 7.7 s, total 8.6 s)
+root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --frames 60; echo RC-$?root:~# prime-probe --sroot:~# prime-probe --siroot:~# prime-probe --sizroot:~# prime-probe --sizeroot:~# prime-probe --size root:~# prime-probe --size 1root:~# prime-probe --size 10root:~# prime-probe --size 102root:~# prime-probe --size 1024root:~# prime-probe --size 1024xroot:~# prime-probe --size 1024x7root:~# prime-probe --size 1024x76root:~# prime-probe --size 1024x768root:~# prime-probe --size 1024x768 root:~# prime-probe --size 1024x768 -root:~# prime-probe --size 1024x768 --root:~# prime-probe --size 1024x768 --froot:~# prime-probe --size 1024x768 --frroot:~# prime-probe --size 1024x768 --fraroot:~# prime-probe --size 1024x768 --framroot:~# prime-probe --size 1024x768 --frameroot:~# prime-probe --size 1024x768 --framesroot:~# prime-probe --size 1024x768 --frames root:~# prime-probe --size 1024x768 --frames 6root:~# prime-probe --size 1024x768 --frames 60root:~# prime-probe --size 1024x768 --frames 60;root:~# prime-probe --size 1024x768 --frames 60; root:~# prime-probe --size 1024x768 --frames 60; eroot:~# prime-probe --size 1024x768 --frames 60; ecroot:~# prime-probe --size 1024x768 --frames 60; echroot:~# prime-probe --size 1024x768 --frames 60; echoroot:~# prime-probe --size 1024x768 --frames 60; echo root:~# prime-probe --size 1024x768 --frames 60; echo Rroot:~# prime-probe --size 1024x768 --frames 60; echo RCroot:~# prime-probe --size 1024x768 --frames 60; echo RC-root:~# prime-probe --size 1024x768 --frames 60; echo RC-$root:~# prime-probe --size 1024x768 --frames 60; echo RC-$?root:~# prime-probe --size 1024x768 --frames 60; echo RC-$?
+prime-probe: VT 3
+prime-probe: connector v3d21d: /etc/v3d21d.debug gone: debug logging off
+27, CRTC 22, mode 1920v3d21d: client 10: closed; 0 BO(s) freed
+x1080
+prime-probe: buffers of 1024x768 (--size), not shown
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:200] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7fffffffec40, 16))
+prime-probe: EGL_EXT_image_dma_buf_import yes, _modifiers yes
+prime-probe: GL_RENDERER VC4 V3D 2.1
+prime-probe: direct import: vc4d's buffer is BO v3d21d: client 12: closed; 0 BO(s) freed
+1 on the render node
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:200] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7ffffffff460, 16))
+prime-probe: buffer 0: handle 1, pitch 4096, 3145728 bytes, fb 32, dma-buf fd 9, imported
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:200] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7ffffffff460, 16))
+prime-probe: buffer 1: handle 2, pitch 4096, 3145728 bytes, fb 33, dma-buf fd 10, imported
+Draw call returned Invalid argument.  Expect corruption.
+prime-probe: frame 0: 0 pattern pixels left, 786432 pixels differ from glReadPixels, cube 156816 of 786432 pixels, hash 2f0a8149
+prime-probe: FAIL: the display buffer does not hold what the GPU drew (errno 22, EGL error 0x3000, GL error 0x0)
+v3d21d: client 11: closed; 2 job(s) run: bin 61/71/71 us, render 2502/3610/3610 us (min/median/max); wakeups 4 interrupt, 0 timer, 2 stale, 0 spin looks; 2 with a phase of 2 ms or more; slowest job 4: bin 71 us (1 interrupt, 0 timer, 1 stale wakeups), render 3610 us (1 interrupt, 0 timer, 0 stale wakeups), clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000; ERRSTAT after render: 0x1000 (VCDI); 1 call(s) refused (1 EINVAL); 13 BRC-1
+O(s) freed
+⏎                                                                                root:~# root:~# 
