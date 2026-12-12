@@ -1,0 +1,10 @@
+### cat /etc/pkg.d/40_redox-rpi  (typing 4.1 s, total 4.4 s)
+flat https://github.com/redox-rpi/pkg/releases/download/v0.9.0
+### cat /etc/pkg/hold  (typing 2.6 s, total 2.9 s)
+# Packages pkg takes only from the redox-rpi repository (patches/experiments/pkg-repo).
+base github.com
+base-initfs github.com
+bootloader github.com
+kernel github.com
+relibc github.com
+pkgutils github.com

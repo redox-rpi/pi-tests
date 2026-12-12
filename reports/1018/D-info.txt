@@ -1,0 +1,30 @@
+### pkg info timesync  (typing 2.6 s, total 3.5 s)
+status:        installed
+name:          timesync
+version:       0.1.0
+remote:        github.com
+remote_path:   https://github.com/redox-rpi/pkg/releases/download/v0.9.0
+target:        aarch64-unknown-redox
+storage_size:  596412 bytes
+network_size:  596412 bytes
+blake3:        ab8ef61e7b959c3b5c9eed41d5de969cd70ceca5673046681393d48b6a9c8ebf
+source_id:     local_source
+build_id:      e079d707b82e3581ad910843c26d5b2d595f2de8
+build_time:    2026-12-12T19:58:35Z
+depends:       [none]
+
+### pkg info kernel  (typing 2.3 s, total 3.2 s)
+status:        installed
+name:          kernel
+version:       0.5.12
+remote:        github.com
+remote_path:   https://github.com/redox-rpi/pkg/releases/download/v0.9.0
+target:        aarch64-unknown-redox
+storage_size:  3329588 bytes
+network_size:  3329588 bytes
+blake3:        5c28bb72a41d90ffbdd7fb854fca506ccf1caf66f9fe3dde6b215db47482456d
+source_id:     c951af42c02ba6b7e6355923d46650ea4eadb367
+build_id:      e079d707b82e3581ad910843c26d5b2d595f2de8
+build_time:    2026-12-12T19:58:35Z
+depends:       [none]
+
