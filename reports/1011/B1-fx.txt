@@ -1,0 +1,3 @@
+### cd /tmp; ./fx 4 300; echo RC-$?  (299.5 s)
+FXR ok: 4 of 4 workers reported, 3055 loops (fork+exec+munmap of 4 MiB), 0 errors, 300 s
+RC-0
