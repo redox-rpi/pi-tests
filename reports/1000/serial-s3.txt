@@ -1,0 +1,19 @@
+### prime-probe --frames 1; echo RC-$?  (typing 5.1 s, total 5.7 s)
+root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --froot:~# prime-probe --frroot:~# prime-probe --fraroot:~# prime-probe --framroot:~# prime-probe --frameroot:~# prime-probe --framesroot:~# prime-probe --frames root:~# prime-probe --frames 1root:~# prime-probe --frames 1;root:~# prime-probe --frames 1; root:~# prime-probe --frames 1; eroot:~# prime-probe --frames 1; ecroot:~# prime-probe --frames 1; echroot:~# prime-probe --frames 1; echoroot:~# prime-probe --frames 1; echo root:~# prime-probe --frames 1; echo Rroot:~# prime-probe --frames 1; echo RCroot:~# prime-probe --frames 1; echo RC-root:~# prime-probe --frames 1; echo RC-$root:~# prime-probe --frames 1; echo RC-$?root:~# prime-probe --frames 1; echo RC-$?
+prime-probe: VT 3
+prime-probe: connector 27, CRTC 22, mode 1920v3d21d: client 5: closed; 0 BO(s) freed
+x1080
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:200] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7fffffffec50, 16))
+prime-probe: EGL_EXT_image_dma_buf_import yes, _modifiers yes
+prime-probe: GL_RENDERER VC4 V3D 2.1
+v3d21d: client 7: PRIME import refused: page 2 at 0x1714000, not contiguous after 0x2ac4000: V3D 2.1 has no MMU
+v3d21d: client 7: PRIME import refused: page 2 at 0x1714000, not contiguous after 0x2ac4000: V3D 2.1 has no MMU
+prime-probe: FAIL: PRIME_FD_TO_HANDLE of vc4d's buffer on the render node (errno 22, EGL error 0x3000, GL error 0x0)
+v3d21d: client 6: closed; 0 BO(s) freed
+v3d21d: client 7: closed; 1 call(s) refused (1 EINVAL); 0 BO(s) freed
+RC-1
+⏎                                                                                root:~# root:~# 

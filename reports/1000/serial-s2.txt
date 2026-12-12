@@ -1,0 +1,47 @@
+### prime-probe --size 1024x768 --frames 1; echo RC-$?  (typing 7.5 s, total 8.7 s)
+root:~# proot:~# prroot:~# priroot:~# primroot:~# primeroot:~# prime-root:~# prime-proot:~# prime-prroot:~# prime-proroot:~# prime-probroot:~# prime-proberoot:~# prime-probe root:~# prime-probe -root:~# prime-probe --root:~# prime-probe --sroot:~# prime-probe --siroot:~# prime-probe --sizroot:~# prime-probe --sizeroot:~# prime-probe --size root:~# prime-probe --size 1root:~# prime-probe --size 10root:~# prime-probe --size 102root:~# prime-probe --size 1024root:~# prime-probe --size 1024xroot:~# prime-probe --size 1024x7root:~# prime-probe --size 1024x76root:~# prime-probe --size 1024x768root:~# prime-probe --size 1024x768 root:~# prime-probe --size 1024x768 -root:~# prime-probe --size 1024x768 --root:~# prime-probe --size 1024x768 --froot:~# prime-probe --size 1024x768 --frroot:~# prime-probe --size 1024x768 --fraroot:~# prime-probe --size 1024x768 --framroot:~# prime-probe --size 1024x768 --frameroot:~# prime-probe --size 1024x768 --framesroot:~# prime-probe --size 1024x768 --frames root:~# prime-probe --size 1024x768 --frames 1root:~# prime-probe --size 1024x768 --frames 1;root:~# prime-probe --size 1024x768 --frames 1; root:~# prime-probe --size 1024x768 --frames 1; eroot:~# prime-probe --size 1024x768 --frames 1; ecroot:~# prime-probe --size 1024x768 --frames 1; echroot:~# prime-probe --size 1024x768 --frames 1; echoroot:~# prime-probe --size 1024x768 --frames 1; echo root:~# prime-probe --size 1024x768 --frames 1; echo Rroot:~# prime-probe --size 1024x768 --frames 1; echo RCroot:~# prime-probe --size 1024x768 --frames 1; echo RC-root:~# prime-probe --size 1024x768 --frames 1; echo RC-$root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?root:~# prime-probe --size 1024x768 --frames 1; echo RC-$?
+prime-probe: VT 3
+prime-probe: connector 27, CRTC 22, mode 1920x1080
+prime-probe: buffers of 1024x768 (--size), not shown
+v3d21d: /etc/v3d21d.debug found: debug logging on
+v3d21d: client 2: closed; 0 BO(s) freed
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:200] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7fffffffec40, 16))
+vc4d: dumb buffer 1024x768 in contiguous memory at 0x6c00000
+prime-probe: EGL_EXT_image_dma_buf_import yes, _modifiers v3d21d: client 4: PRIME import: BO 1, 3145728 bytes at 0x6c00000
+yes
+prime-probe: GL_RENDERER v3d21d: client 4: closed; 0 BO(s) freed
+VC4 V3D 2.1
+prime-probe: direct import: vc4d's buffer is BO v3d21d: client 3: PRIME import: BO 1, 3145728 bytes at 0x6c00000
+1 on the render node
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:200] TODO: unimplemented DRM ioctl(8, 0x49, ReadWritevc4d: dumb buffer 1024x768 in contiguous memory at 0x9000000
+(0x7ffffffff460, 16))
+prime-probe: buffer v3d21d: client 3: PRIME import: BO 3, 3145728 bytes at 0x9000000
+0: handle 1, pitch 4096, 3145728 bytes, fb 30, dma-buf fd 9, imported
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:200] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7ffffffff460, 16))
+prime-probe: buffer 1: handle 2, pitch 4096, 3145728 bytes, fb 31, dma-buf fd 10, imported
+v3d21d: client 3: shader BO 6: 13 instructions, 0 uniform(s), fragment shader yes, vertex shader no
+v3d21d: client 3: shader BO 7: 60 instructions, 29 uniform(s), fragment shader no, vertex shader yes
+v3d21d: client 3: shader BO 8: 38 instructions, 20 uniform(s), fragment shader no, vertex shader yes
+v3d21d: client 3: job 1: 1024x768, 6 BOs, bin list 92 -> 91 bytes, 1 GL record(s), 1 primitive(s)
+v3d21d: job 1: bin 68 us (1 interrupt, 0 timer, 0 stale wakeups), render 2500 us (1 interrupt, 0 timer, 0 stale wakeups); ERRSTAT before 0x1000 (VCDI), after bin 0x1000 (VCDI), after render 0x1000 (VCDI); clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000
+v3d21d: client 3: SUBMIT_CL refused: no START_TILE_BINNING
+v3d21d: dump client 3 SUBMIT_CL 152 bytes
+v3d21d: dump 00000 00000000000000000000000000000000020000000004000300000f0b000000000000000001000000010000000000000044000000ffffffff0000000000000000
+v3d21d: dump 00040 ffffffff0000000000000000ffffffff0000000000000000ffffffff000000000000000000000000000000000000000000000000000000000000000000000000
+v3d21d: dump 00080 00000000000000000000000000000000010000000a000000
+v3d21d: dump end client 3 SUBMIT_CL
+Draw call returned Invalid argument.  Expect corruption.
+v3d21d: client 3: shader BO 11: 15 instructions, 2 uniform(s), fragment shader yes, vertex shader no
+v3d21d: client 3: shader BO 12: 23 instructions, 4 uniform(s), fragment shader no, vertex shader yes
+v3d21d: client 3: shader BO 13: 23 instructions, 4 uniform(s), fragment shader no, vertex shader yes
+v3d21d: client 3: job 2: 1024x768, 6 BOs, bin list 92 -> 91 bytes, 1 GL record(s), 1 primitive(s)
+v3d21d: job 2: bin 50 us (1 interrupt, 0 timer, 1 stale wakeups), render 3538 us (1 interrupt, 0 timer, 0 stale wakeups); ERRSTAT before 0x1000 (VCDI), after bin 0x1000 (VCDI), after render 0x1000 (VCDI); clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000
+prime-probe: frame 0: 0 pattern pixels left, 786432 pixels differ from glReadPixels, cube 156816 of 786432 pixels, hash 2f0a8149
+prime-probe: FAIL: the display buffer does not hold what the GPU drew (errno 22, EGL error 0x3000, GL error 0x0)
+v3d21d: client 3: closed; 2 job(s) run: bin 50/68/68 us, render 2500/3538/3538 us (min/median/max); wakeups 4 interrupt, 0 timer, 1 stale, 0 spin looks; 2 with a phase of 2 ms or more; slowest job 2: bin 50 us (1 interrupt, 0 timer, 1 stale wakeups), render 3538 us (1 interrupt, 0 timer, 0 stale wakeups), clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000; ERRSTAT after render: 0x1000 (VCDI); 1 call(s) refused (1 EINVAL); 13 BO(s) freed
+RC-1
+⏎                                                                                root:~# root:~# 
