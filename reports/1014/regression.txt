@@ -1,0 +1,16 @@
+PASS basics: 6 of 6 pass in 11 s
+PASS signals-stop: inputd 10, logd 2; after STOP/CONT: {'logd': '2', 'inputd': '10'}
+PASS waitpid: WAITPID-OK status=7
+PASS unix-socket: UNIX-OK; passes now: drop the known-failure mark (#1110)
+SKIP sig-pipe: no /usr/share/sig-pipe/check.ion or no tcc (experiments sig-pipe, tcc)
+SKIP scanf-pipe: no /usr/share/scanf-pipe/check.ion or no tcc (experiments scanf-pipe, tcc)
+PASS kill-time: 5.8 s: KILLTIME: pass, 0 too slow
+PASS tcc: 54.7 s; all 5 steps and TCC-TEST done; bench total 1462.1 ms; tcc.c built in 1041 ms
+PASS dns: name server <ip>; unknown names: nosuch-ddbddd.invalid 0.07 s; nosuch-ddbddd 0.08 s (limit 1 s)
+SKIP launcher-sopwith: no /usr/share/ui/apps/70_sopwith (experiment orbital-apps)
+PASS ifconfig-mac: ifconfig shows <mac>, as netstack has it
+SKIP gamepad-console: no gamepad-test (experiment gamepad-test)
+SKIP bugreport: no /usr/bin/bugreport (experiment bugreport)
+PASS oom: oomtest touch: SIGKILL after 576 MiB; oomtest -t 4: SIGKILL after 576 MiB; oomtest pipe: SIGKILL after 576 MiB; no oomtest context left; used memory +128 KB
+PASS tcp: 4 MiB from the build host in 2.4 s, 1.7 MiB/s, SHA-256 matches
+PASS end: devsh answers; used 119236 KB at the start, 124036 KB now
