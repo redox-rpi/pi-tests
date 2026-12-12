@@ -1,0 +1,17 @@
+PASS basics: 6 of 6 pass in 10 s
+PASS signals-stop: inputd 9, logd 2; after STOP/CONT: {'logd': '2', 'inputd': '9'}
+PASS waitpid: WAITPID-OK status=7
+PASS fs-heap: 20000 opens and closes on /tmp: kernel heap in use 1523 -> 1523 KB (+0 KB, limit 256; #1121)
+PASS fs-wake: 40 opens while a second process writes every 0.3 s: mean 1 ms, worst 2 ms (limit 500 ms; #1123)
+PASS sig-pipe: 7.2 s: SIGREPRO: pass, 0 of 8 receivers got no signal
+PASS scanf-pipe: 1.5 s: own-pipe: pass; / pass; shell-pipe: pass
+PASS kill-time: 5.9 s: KILLTIME: pass, 0 too slow
+PASS tcc: 47.8 s; all 5 steps and TCC-TEST done; bench total 1459.4 ms; tcc.c built in 822 ms
+PASS dns: name server <ip>; unknown names: nosuch-1e927a.invalid 0.07 s; nosuch-1e927a 0.07 s (limit 1 s)
+SKIP launcher-sopwith: no /usr/share/ui/apps/70_sopwith (experiment orbital-apps)
+SKIP ifconfig-mac: ifconfig without netutils 0002 (#446) or experiment ifconfig-mac
+SKIP gamepad-console: no gamepad-test (experiment gamepad-test)
+SKIP bugreport: no /usr/bin/bugreport (experiment bugreport)
+PASS oom: oomtest touch: SIGKILL after 640 MiB; oomtest -t 4: SIGKILL after 640 MiB; oomtest pipe: SIGKILL after 640 MiB; no oomtest context left; used memory +256 KB
+PASS tcp: 4 MiB from the build host in 2.3 s, 1.7 MiB/s, SHA-256 matches
+PASS end: devsh answers; used 98472 KB at the start, 102352 KB now
