@@ -76,3 +76,10 @@ rule.
    for the issue. A person's own observations are quoted as theirs.
 6. **Commits** end with the `Co-Authored-By` line that the session's rules
    ask for.
+7. **Never while the nightly runs.** Before a row stages anything in
+   `/srv/tftp/redox` or power-cycles the Pi 3B+, check on the build host
+   that `systemctl --user is-active redox-stable` does not say `active` or
+   `activating`. The nightly starts at 03:30 UTC and can run until after
+   04:00. If it is still running, wait until it ends. Otherwise its soak
+   is disturbed, and its promotion copies the row's image as "stable"
+   (this happened on 2026-12-13, Test 1021).
