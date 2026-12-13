@@ -1,0 +1,7 @@
+### pkg info nano | grep -a remote; ls -l /usr/bin/nano; nano --version | head -2; echo RC $?  (typing 13.4 s, total 14.6 s)
+remote:        static.redox-os.org
+remote_path:   https://static.redox-os.org/pkg/aarch64-unknown-redox
+-rwxr-xr-x 1 root root 402072 Dec 13 15:19 /usr/bin/nano
+ GNU nano, version 9.2
+ (C) 2026 the Free Software Foundation and various contributors
+RC 0
