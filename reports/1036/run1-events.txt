@@ -1,0 +1,38 @@
+start 20:24:39
+staged build_id = "v0.10.0-dev-51-g5889c816+x5b0b-dirty.170af66647b5" 20:24:39
+power cycle 20:24:51
+found after 28 s
+B1: redox-rpi v0.10.0-dev-51-g5889c816+x5b0b-dirty.170af66647b5 (netboot, 2026-12-13T19:40:34Z | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 20:25:39
+B1-date60: pi 'Sun Dec 13 20:26:20 UTC 2026' epoch 1797193580, host 20:26:19 .. 20:26:20 | diff -0.0 s (host call 1.8 s) 20:26:20
+B1 timesync lines: 2: timesync: clock set to 2026-12-13 20:24:09 UTC from the saved time;timesync: clock set to 2026-12-13 20:25:25 UTC, offset +69.650 s (pool.ntp.org (188.68.54.217) +69.650 s, pool.ntp.org (185.248.189.10) +69.650 s, pool.ntp.org (116.202.118.202) +69.649 s); 20:26:20
+B1-date-after-settime: pi 'Sun Dec 13 20:26:32 UTC 2026' epoch 1797193593, host 20:26:31 .. 20:26:33 | diff 0.4 s (host call 1.4 s) 20:26:33
+B1 page:  20:26:33
+B1 rate:  20:26:33
+B1 agree:  20:26:33
+B1 mono:  20:26:33
+B1 settime:  20:26:33
+B1-fw-before: 47236 1400000000 0x00000000  20:26:34
+B1 timebench:  20:26:55
+B1 timebench-1140:  20:27:16
+B1-fw-after: 47774 1400000000 0x00000000  20:27:17
+B1 serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 20:27:17
+power cycle 20:27:29
+found after 28 s
+B2: redox-rpi v0.10.0-dev-51-g5889c816+x5b0b-dirty.170af66647b5 (netboot, 2026-12-13T19:40:34Z | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 20:28:17
+B2-date60: pi 'Sun Dec 13 20:28:58 UTC 2026' epoch 1797193738, host 20:28:57 .. 20:28:58 | diff -0.0 s (host call 1.9 s) 20:28:59
+B2 timesync lines: 2: timesync: clock set to 2026-12-13 20:25:25 UTC from the saved time;timesync: clock set to 2026-12-13 20:28:02 UTC, offset +151.327 s (pool.ntp.org (131.234.220.231) +151.327 s, pool.ntp.org (5.189.151.39) +151.327 s, pool.ntp.org (78.47.56.71) +151.325 s); 20:28:59
+B2-date-after-settime: pi 'Sun Dec 13 20:29:11 UTC 2026' epoch 1797193751, host 20:29:10 .. 20:29:11 | diff 0.2 s (host call 1.5 s) 20:29:11
+B2 page:  20:29:11
+B2 rate:  20:29:11
+B2 agree:  20:29:11
+B2 mono:  20:29:11
+B2 settime:  20:29:11
+B2-fw-before: 48312 1400000000 0x00000000  20:29:12
+B2 timebench:  20:29:34
+B2 timebench-1140:  20:29:55
+B2-fw-after: 47236 1400000000 0x00000000  20:29:56
+B2 serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 20:29:56
+power cycle 20:30:08
+found after 28 s
+stable up build_id = "v0.9.0-dev-54-g63b539b2+x6d71" 20:30:43
+stable-date: pi 'Sun Dec 13 20:30:44 UTC 2026' epoch 1797193844, host 20:30:43 .. 20:30:44 | diff -0.0 s (host call 1.4 s) 20:30:44
