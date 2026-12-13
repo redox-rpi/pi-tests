@@ -1,0 +1,188 @@
+### serial login done
+### cat /scheme/sys/log  (typing 2.9 s, total 5.0 s)
+root:~# croot:~# caroot:~# catroot:~# cat root:~# cat /root:~# cat /sroot:~# cat /scroot:~# cat /schroot:~# cat /scheroot:~# cat /schemroot:~# cat /schemeroot:~# cat /scheme/root:~# cat /scheme/sroot:~# cat /scheme/syroot:~# cat /scheme/sysroot:~# cat /scheme/sys/root:~# cat /scheme/sys/lroot:~# cat /scheme/sys/loroot:~# cat /scheme/sys/logroot:~# cat /scheme/sys/log
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI 1.0 using smc conduit from device tree
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #0: MPIDR=0x0 boot=true enable-method=spin-table
+kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #1: MPIDR=0x1 boot=false enable-method=spin-table
+kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #2: MPIDR=0x2 boot=false enable-method=spin-table
+kernel::arch::aarch64::device::cpu::topology:DEBUG -- CPU topology logical #3: MPIDR=0x3 boot=false enable-method=spin-table
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x2d08000, idmap=0x2d09000
+kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #1: MPIDR=0x1 stack_phys=0x2d10000..0x2d20000 percpu_phys=0x2d0d000 args_phys=0x2d0e000
+kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #2: MPIDR=0x2 stack_phys=0x2d20000..0x2d30000 percpu_phys=0x2d0f000 args_phys=0x2d30000
+kernel::arch::aarch64::device::cpu::boot:DEBUG -- CPU boot slot logical #3: MPIDR=0x3 stack_phys=0x2d40000..0x2d50000 percpu_phys=0x2d31000 args_phys=0x2d32000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::dtb:DEBUG -- root parent = 0x00000001
+kernel::dtb:DEBUG -- gpio@7e200000, compatible = brcm,bcm2835-gpio, #interrupt-cells = 0x00000002, phandle = 0x00000007
+kernel::dtb:DEBUG -- interrupt-parent = 0x00000001
+kernel::dtb:DEBUG -- interrupts begin:
+kernel::dtb:DEBUG -- 0x00000002, 
+kernel::dtb:DEBUG -- 0x00000011, 
+kernel::dtb:DEBUG -- 0x00000002, 
+kernel::dtb:DEBUG -- 0x00000012, 
+kernel::dtb:DEBUG -- interrupts end
+kernel::dtb:DEBUG -- interrupt-controller@7e00b200, compatible = brcm,bcm2836-armctrl-ic, #interrupt-cells = 0x00000002, phandle = 0x00000001
+kernel::dtb:DEBUG -- interrupt-parent = 0x00000019
+kernel::dtb:DEBUG -- interrupts begin:
+kernel::dtb:DEBUG -- 0x00000008, 
+kernel::dtb:DEBUG -- 0x00000004, 
+kernel::dtb:DEBUG -- interrupts end
+kernel::dtb:DEBUG -- interrupt-controller@40000000, compatible = brcm,bcm2836-l1-intc, #interrupt-cells = 0x00000002, phandle = 0x00000019
+kernel::dtb:DEBUG -- interrupts end
+kernel::dtb::irqchip:DEBUG -- gpio@7e200000, compatible = brcm,bcm2835-gpio, #interrupt-cells = 0x00000002, phandle = 0x00000007
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::dtb::irqchip:DEBUG -- interrupt-parent = 0x00000001
+kernel::dtb::irqchip:DEBUG -- interrupts begin:
+kernel::dtb::irqchip:DEBUG -- L2(2, 17), 
+kernel::dtb::irqchip:DEBUG -- L2(2, 18), 
+kernel::dtb::irqchip:DEBUG -- interrupts end
+kernel::dtb::irqchip:DEBUG -- interrupt-controller@7e00b200, compatible = brcm,bcm2836-armctrl-ic, #interrupt-cells = 0x00000002, phandle = 0x00000001
+kernel::dtb::irqchip:DEBUG -- interrupt-parent = 0x00000019
+kernel::dtb::irqchip:DEBUG -- interrupts begin:
+kernel::dtb::irqchip:DEBUG -- L2(8, 4), 
+kernel::dtb::irqchip:DEBUG -- interrupts end
+kernel::dtb::irqchip:DEBUG -- interrupt-controller@40000000, compatible = brcm,bcm2836-l1-intc, #interrupt-cells = 0x00000002, phandle = 0x00000019
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- IRQ BCM2836 INIT
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- routing all irq to core 0
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- IRQ BCM2836 END
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:DEBUG -- IRQ BCM2835 INIT
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:DEBUG -- IRQ BCM2835 END
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:DEBUG -- generic_timer use_virtual_timer = true
+kernel::arch::aarch64::device::generic_timer:DEBUG -- architected timer irq = L2(3, 4)
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:DEBUG -- bcm2836 enable 3
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::startup:DEBUG -- AP #1
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::startup:DEBUG -- AP #2
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+kernel::scheme::acpi:DEBUG -- no ACPI tables, /scheme/kernel.acpi is empty
+kernel::startup:DEBUG -- AP #3
+kernel::startup:DEBUG -- BSP: 4 CPUs
+kernel::startup:DEBUG -- Env: Ok("DTB_ADDR=000000000022e000\nDTB_SIZE=0000000000008b68\nFRAMEBUFFER_ADDR=000000003e400000\nFRAMEBUFFER_VIRT=ffff80003e400000\nFRAMEBUFFER_WIDTH=0000000000000500\nFRAMEBUFFER_HEIGHT=00000000000002d0\nFRAMEBUFFER_STRIDE=0000000000000500\nQUIET=1\nSILENT=1\nDISPLAY_DRIVER=rpi-fb\nRPI_FB=1280x720\nREDOXFS_UUID=e38994c9-242c-4abc-a494-7f18fa72a74a\nREDOXFS_BLOCK=0000000000000000\nKEYMAP=de\n")
+kernel::syscall::process:DEBUG -- Bootstrap entry point: 3000
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+randd: seeded from the hardware RNG at 0x3f104000 (9 ms)
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+rpi-firmwared: mailbox at 0x3f00b880, revision 0x00a020d3, model Raspberry Pi 3 Model B+
+rpi-firmwared: ARM clock 1200 -> 1200 MHz
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+vesad: 1280x720 stride 1280 at 0x3E400000
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+fbbootlogd: mapped display
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+bcm2835-sdhostd: controller at 0x3f202000
+bcm2835-sdhostd: GPFSEL2 0x00000000 GPFSEL4 0x24000900 GPFSEL5 0x00000924
+bcm2835-sdhostd: core clock 249 MHz, up to 249 MHz
+rpi-fbd: no EDID (no monitor, or the firmware does not read it)
+rpi-fbd: 1280x720 stride 1280 at 0x3e400000, double buffered
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+rpi-fbd: quiet boot: the firmware's picture stays until the first frame
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+bcm2835-sdhostd: SDHC/SDXC card, 30436 MiB, 4-bit bus, high speed, up to 49 MHz
+bcm2835-sdhostd: serving /scheme/disk.mmc
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+init: [0.26 s] 40_bcm2835-sdhostd.service ready after 149 ms
+init: [0.26 s] 40_rpi-fbd.service ready after 142 ms
+removing handle: id: 2, Some(Disk(0))
+init: [0.47 s] 45_growfs.service ready after 212 ms
+removing handle: id: 4, Some(Disk(0))
+removing handle: id: 5, Some(Partition(0, 0))
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+removing handle: id: 3, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10, 48, 112, 50, 10]))
+init: [0.77 s] 50_rootfs.service ready after 196 ms
+init: switchroot to /usr /etc
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+inputd: keyboard layout de from the command line
+vc4d: not chosen (DISPLAY_DRIVER is not vc4d), display left as it is
+init: [1.10 s] 15_vc4d.service ready after 138 ms
+dwc2d: controller at 0x3f980000, core id 0x4f54280a
+dwc2d: at start HPRT0 0x400 PCGCCTL 0x0
+dwc2d: host mode, 8 channels
+init: [1.17 s] 40_dwc2d.service ready after 112 ms
+dwc2d: device on root port, High speed
+Finished graphical debug
+dwc2d: address 1: 0424:2514, USB 2.00, class 0x09, High speed
+fbbootlogd: another VT is active, display released
+dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d: hub at address 1: 4 ports, power switching per port
+1970-01-01T01-00-01.616+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+init: [1.44 s] fbcond@2.service ready after 229 ms
+bootstrap: initfs released, 11000 KiB back to the kernel
+init: initfs released
+dwc2d: hub 1 port 1: device connected
+dwc2d:   address 2: 0424:2514, USB 2.00, class 0x09, High speed
+dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:   hub at address 2: 3 ports, power switching per port
+dwc2d: 2 device(s) enumerated
+dwc2d:   hub 2 port 1: device connected
+dwc2d:     address 3: 0424:7800, USB 2.10, class 0xff, High speed
+dwc2d:       interface 0 alt 0: class 0xff subclass 0x00 protocol 0xff
+dwc2d:         endpoint 0x81: bulk max packet 512
+dwc2d:         endpoint 0x02: bulk max packet 512
+dwc2d:         endpoint 0x83: interrupt max packet 16
+dwc2d: LAN7800 at address 3
+dwc2d: LAN78xx chip 7800 rev 0002
+dwc2d: devices ready after 1356 ms
+dwc2d: network on the adapter at address 3
+dwc2d: network address 02:52:65:64:6f:78
+kernel::scheme::irq:DEBUG -- open_phandle_irq  virq=50
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+kernel::scheme::user:DEBUG -- call_fdread: payload: 8 metadata: 2
+dwc2d: link up on the LAN7800 at address 3, flow control on
+⏎                                                                                root:~# root:~# 
+### uname -a  (typing 1.2 s, total 1.5 s)
+root:~# uroot:~# unroot:~# unaroot:~# unamroot:~# unameroot:~# uname root:~# uname -root:~# uname -aroot:~# uname -a
+Redox redox 0.5.12 c951af42c02ba6b7e6355923d46650ea4eadb367 aarch64 Redox
+⏎                                                                                root:~# root:~# 
+### ls /scheme/data  (typing 2.3 s, total 2.6 s)
+root:~# lroot:~# lsroot:~# ls root:~# ls /root:~# ls /sroot:~# ls /scroot:~# ls /schroot:~# ls /scheroot:~# ls /schemroot:~# ls /schemeroot:~# ls /scheme/root:~# ls /scheme/droot:~# ls /scheme/daroot:~# ls /scheme/datroot:~# ls /scheme/dataroot:~# ls /scheme/data
+README.txt  t1015
+⏎                                                                                root:~# root:~# 
+### echo t > /scheme/data/t1015 && cat /scheme/data/t1015  (typing 8.0 s, total 8.3 s)
+root:~# eroot:~# ecroot:~# echroot:~# echoroot:~# echo root:~# echo troot:~# echo t root:~# echo t >root:~# echo t > root:~# echo t > /root:~# echo t > /sroot:~# echo t > /scroot:~# echo t > /schroot:~# echo t > /scheroot:~# echo t > /schemroot:~# echo t > /schemeroot:~# echo t > /scheme/root:~# echo t > /scheme/droot:~# echo t > /scheme/daroot:~# echo t > /scheme/datroot:~# echo t > /scheme/dataroot:~# echo t > /scheme/data/root:~# echo t > /scheme/data/troot:~# echo t > /scheme/data/t1root:~# echo t > /scheme/data/t10root:~# echo t > /scheme/data/t101root:~# echo t > /scheme/data/t1015root:~# echo t > /scheme/data/t1015 root:~# echo t > /scheme/data/t1015 &root:~# echo t > /scheme/data/t1015 &&root:~# echo t > /scheme/data/t1015 && root:~# echo t > /scheme/data/t1015 && croot:~# echo t > /scheme/data/t1015 && caroot:~# echo t > /scheme/data/t1015 && catroot:~# echo t > /scheme/data/t1015 && cat root:~# echo t > /scheme/data/t1015 && cat /root:~# echo t > /scheme/data/t1015 && cat /sroot:~# echo t > /scheme/data/t1015 && cat /scroot:~# echo t > /scheme/data/t1015 && cat /schroot:~# echo t > /scheme/data/t1015 && cat /scheroot:~# echo t > /scheme/data/t1015 && cat /schemroot:~# echo t > /scheme/data/t1015 && cat /schemeroot:~# echo t > /scheme/data/t1015 && cat /scheme/root:~# echo t > /scheme/data/t1015 && cat /scheme/droot:~# echo t > /scheme/data/t1015 && cat /scheme/daroot:~# echo t > /scheme/data/t1015 && cat /scheme/datroot:~# echo t > /scheme/data/t1015 && cat /scheme/dataroot:~# echo t > /scheme/data/t1015 && cat /scheme/data/root:~# echo t > /scheme/data/t1015 && cat /scheme/data/troot:~# echo t > /scheme/data/t1015 && cat /scheme/data/t1root:~# echo t > /scheme/data/t1015 && cat /scheme/data/t10root:~# echo t > /scheme/data/t1015 && cat /scheme/data/t101root:~# echo t > /scheme/data/t1015 && cat /scheme/data/t1015root:~# echo t > /scheme/data/t1015 && cat /scheme/data/t1015
+t
+⏎                                                                                root:~# root:~# 
