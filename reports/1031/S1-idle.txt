@@ -1,0 +1,6 @@
+### cd /tmp; ./i 60; echo RC-$?  (60.4 s)
+IDLE1116 cpu 0 over 27.3 s (the ring's last events only): wakeup IPIs 51 (1.9/s), other IRQs 3222 (118.2/s), switches 822 (30.1/s)
+IDLE1116 cpu 1 over 31.2 s (the ring's last events only): wakeup IPIs 639 (20.5/s), other IRQs 3147 (101.0/s), switches 308 (9.9/s)
+IDLE1116 cpu 2 over 24.9 s (the ring's last events only): wakeup IPIs 519 (20.9/s), other IRQs 2533 (101.8/s), switches 1042 (41.9/s)
+IDLE1116 cpu 3 over 25.3 s (the ring's last events only): wakeup IPIs 545 (21.5/s), other IRQs 2535 (100.1/s), switches 1014 (40.0/s)
+RC-0
