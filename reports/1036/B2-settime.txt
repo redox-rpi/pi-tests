@@ -1,0 +1,4 @@
+### /tmp/t1140 settime; echo RC-$?  (0.2 s)
+T1140 SETTIME +3600 s: realtime moved 3599.999997 s beyond monotonic, syscall - libc 729 ns
+T1140 SETTIME pass (clock set back)
+RC-0

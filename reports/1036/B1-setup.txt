@@ -1,0 +1,5 @@
+### cp /usr/bin/t1140 /tmp/t1140; cp /usr/bin/timebench /tmp/timebench; cp /usr/bin/timebench-1140 /tmp/timebench-1140; chmod 755 /tmp/t1140 /tmp/timebench /tmp/timebench-1140; ls -l /tmp/t1140 /tmp/timebench /tmp/timebench-1140; echo RC-$?  (1.6 s)
+-rwxr-xr-x 1 root root 4184448 Dec 13 21:35 /tmp/t1140
+-rwxr-xr-x 1 root root  726792 Dec 13 21:35 /tmp/timebench
+-rwxr-xr-x 1 root root  706112 Dec 13 21:35 /tmp/timebench-1140
+RC-0
