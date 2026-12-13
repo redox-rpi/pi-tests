@@ -1,0 +1,29 @@
+### serial login done
+### cat /etc/redox-rpi-release  (typing 3.9 s, total 4.8 s)
+NAME="redox-rpi, for the Redox OS operating system"
+VERSION="v0.9.0-rc2"
+BUILD_ID="v0.9.0-dev-96-g00bca1dc+xeed1"
+RELEASE="v0.9.0-rc2"
+IMAGE="direct"
+BUILD="2026-12-12T19:57:26Z"
+COMMIT="00bca1dc"
+EXPERIMENTS="cosmic-apps-source desktop hdmi-audio orbital orbital-apps pkg-hold pkg-repo rpi-fb sound tcc timesync wifi"
+URL="https://github.com/redox-rpi/redox-rpi"
+### df -h /scheme/data  (typing 2.7 s, total 3.0 s)
+Path            Size      Used      Free Use%
+/scheme/data     29.3G      1.0M     29.3G   0%
+### ls /etc/logsink.conf; echo RC $?  (typing 4.8 s, total 5.1 s)
+ls: cannot access '/etc/logsink.conf': No such file or directory
+RC 2
+### ps | grep -c devshd  (typing 2.9 s, total 3.2 s)
+[src/procmgr.rs:380 WARN] Cancellation for unknown id Id(30)
+0
+### date  (typing 0.6 s, total 0.9 s)
+Sun Dec 13 14:13:32 CET 2026
+### cat /etc/pkg.d/40_redox-rpi  (typing 4.1 s, total 4.4 s)
+flat https://github.com/redox-rpi/pkg/releases/download/v0.9.0
+### echo t943 > /scheme/data/t943.txt; echo t943 > /home/root/t943.txt; echo RC $?  (typing 11.7 s, total 12.0 s)
+RC 0
+### free  (typing 0.6 s, total 0.9 s)
+             total      used      free
+Mem:       1006284    104620    901664
