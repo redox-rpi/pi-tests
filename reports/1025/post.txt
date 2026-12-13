@@ -1,0 +1,11 @@
+### pkg info netutils | grep -a "remote\|blake3\|build_time"; ifconfig | head -4; echo RC $?  (typing 13.2 s, total 13.8 s)
+[src/procmgr.rs:380 WARN] Cancellation for unknown id Id(25)
+remote:        github.com
+remote_path:   https://github.com/redox-rpi/pkg/releases/download/v0.9.0
+blake3:        c3890b34c0a46079bdcfb7829d1bdb4d049961decacd9a7b0b299651ea6c850c
+build_time:    2026-12-13T13:51:17Z
+eth0:
+    MAC Address: <mac>
+    IP Address: <ip>
+    Netmask: <ip>
+RC 0
