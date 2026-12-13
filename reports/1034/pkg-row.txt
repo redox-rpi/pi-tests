@@ -1,0 +1,31 @@
+start: 37 packages; remotes ['local']
+  zlib: ('local', '1158e9c0b3e28b09390e3b5b96ff505b96e91e0ee554abc52beed8d2b485ab4d'); v0.9.0 1158e9c0b3e2; upstream d9f8ff7b7515
+  xz: ('local', 'cd88ca1caa7a06370557c68153d66edb7bff2a248e465c2ba6b482e3ed1add2b'); v0.9.0 2eb934727c09; upstream 21ec100f56b5
+(a) pkg --yes update zlib xz: exit 0
+    Download size:  1.45 MB
+    Install size:   6.86 MB
+    Uninstall size: 6.86 MB
+    Download complete.
+    Commit complete.
+    PKG-RC=0
+  after (a) zlib: ('static.redox-os.org', 'd9f8ff7b75155427fe510279b82b5f8c47a44c11d8571611954d9087b7221411')
+  after (a) xz: ('static.redox-os.org', '21ec100f56b5d3a23e88047cb0419de317aa46521de59cf142bb1f50d0a277e8')
+(b) pkg --yes update: exit 0
+    Download size:  28.5 MB
+    Install size:   28.5 MB
+    Uninstall size: 29.2 MB
+    Download complete.
+    Commit complete.
+    PKG-RC=0
+(c) pkg --yes install nano: exit 0
+    Some transactions are ignored:
+    -> usr/bin/clear by "/tmp/pkg_download/static.redox-os.org_ncursesw.pkgar" (already exists)
+    -> usr/bin/reset by "/tmp/pkg_download/static.redox-os.org_ncursesw.pkgar" (already exists)
+    Download complete.
+    Commit complete.
+    PKG-RC=0
+end: 40 packages; per remote {'local': 28, 'github.com': 9, 'static.redox-os.org': 3}
+  zlib: ('github.com', '1158e9c0b3e28b09390e3b5b96ff505b96e91e0ee554abc52beed8d2b485ab4d')
+  xz: ('github.com', '2eb934727c092a8f210abdb598aa867fcc91606430ce0322ca71cbcf27cedbb9')
+  nano: ('static.redox-os.org', '627871e1d3ab0c123f39d4b38315451d3d59024dfa471696d5bfdb714cdf553e')
+PKG-ROW PASS
