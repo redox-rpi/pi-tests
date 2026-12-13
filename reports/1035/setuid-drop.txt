@@ -1,0 +1,6 @@
+### cd /usr/share/relibc-tests && ./bins_dynamic/unistd/setuid-drop; echo rc=$?  (0.3 s)
+after setgid(1000), setuid(1000): uid 1000 1000 1000, gid 1000 1000 1000
+after the failed attempts: uid 1000 1000 1000, gid 1000 1000 1000
+euid 1000 with saved 0, then setgid(0), setuid(0): uid 1000 0 0, gid 1000 0 0
+setuid-drop: ok
+rc=0

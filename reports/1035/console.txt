@@ -1,0 +1,58 @@
+### enter
+redox login: 
+
+⏎                                                                                redox login: redox login:
+
+### login user  (NO MATCH)
+redox login: uredox login: usredox login: useredox login: userredox login: user
+Welcome to Redox OS!
+ 
+[src/initnsmgr.rs:47 WARN] Scheme audio not found in namespace
+[src/initnsmgr.rs:47 WARN] Scheme orbital not found in namespace
+ion: creating history file at "/home/user/.local/share/ion/history"
+⏎                                                                                user:~$ user:~$
+
+### empty password
+user:~$ 
+⏎                                                                                user:~$ user:~$
+
+### id
+user:~$ iuser:~$ iduser:~$ id
+uid=1001(user) gid=1001(user)
+⏎                                                                                user:~$ user:~$
+
+### sudo id
+user:~$ suser:~$ suuser:~$ suduser:~$ sudouser:~$ sudo user:~$ sudo iuser:~$ sudo iduser:~$ sudo id
+[sudo] password for user:
+
+### sudo empty password
+uid=0(root) gid=0(root)
+⏎                                                                                user:~$ user:~$
+
+### su
+user:~$ sudo iduser:~$ sudo iduser:~$ su
+password:
+
+### su password
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                root:~# root:~#
+
+### id as root
+root:~# iroot:~# idroot:~# id
+uid=0(root) gid=0(root)
+⏎                                                                                root:~# root:~#
+
+### exit
+root:~# eroot:~# exroot:~# exiroot:~# exitroot:~# exit
+⏎                                                                                user:~$ user:~$
+
+### id after exit
+user:~$ iduser:~$ iduser:~$ id
+uid=1001(user) gid=1001(user)
+⏎                                                                                user:~$ user:~$
+
+### logout  (NO MATCH)
+user:~$ luser:~$ louser:~$ loguser:~$ logouser:~$ logouuser:~$ logoutuser:~$ logout
+ion: command not found: logout
+⏎                                                                                user:~$ user:~$ netstack-watch: alive at 60 s, idle for 0 s, 1340 events (372 network), 378 frames in
+
