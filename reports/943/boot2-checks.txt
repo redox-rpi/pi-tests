@@ -1,0 +1,15 @@
+### serial login done
+### cat /scheme/data/t943.txt /home/root/t943.txt  (typing 6.8 s, total 7.7 s)
+t943
+t943
+### ping -c 3 <ip>; echo RC $?  (typing 5.3 s, total 7.7 s)
+PING <ip> (<ip>) 40(68) bytes of data.
+From <ip> icmp_seq=0 time=3.959ms
+From <ip> icmp_seq=1 time=11.692ms
+From <ip> icmp_seq=2 time=10.384ms
+--- <ip> ping statistics ---
+3 packets transmitted, 3 packets received, 0.00% packet loss
+rtt min/avg/max = 3.959/8.678/11.692 ms
+RC 0
+### date  (typing 0.6 s, total 0.9 s)
+Sun Dec 13 14:24:02 CET 2026
