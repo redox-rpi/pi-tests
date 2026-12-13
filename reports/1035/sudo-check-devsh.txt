@@ -1,0 +1,5 @@
+  id: uid=1001(user) gid=1001(user)
+  sudo id: uid=0(root) gid=0(root)
+  su; id: uid=0(root) gid=0(root)
+  after exit: uid=1001(user) gid=1001(user)
+SUDO-CHECK PASS

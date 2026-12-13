@@ -1,0 +1,4 @@
+### mkdir -p /home/user/.ssh && echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILuOIXPj5zCxS8AQNjfa9tTDioUoou6QG5h7TonWzWaa row811' > /home/user/.ssh/authorized_keys && chown -R user:user /home/user/.ssh && chmod 700 /home/user/.ssh && chmod 600 /home/user/.ssh/authorized_keys && ls -ln /home/user/.ssh; echo RC-$?  (0.9 s)
+total 4
+-rw------- 1 1001 1001 88 Dec 13 20:32 authorized_keys
+RC-0

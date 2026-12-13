@@ -1,0 +1,4 @@
+  ssh id: rc 0, 'uid=1001(user) gid=1001(user)'
+  ssh sudo id: KNOWN #1147 (sshd sets no TTY, /dev/tty cannot open)
+  ssh su; id; exit; id: ['uid=0(root) gid=0(root)', 'uid=1001(user) gid=1001(user)']
+SUDO-CHECK PASS
