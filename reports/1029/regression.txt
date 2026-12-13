@@ -1,0 +1,4 @@
+PASS basics: 6 of 6 pass in 10 s
+PASS fs-heap: 20000 opens and closes on /tmp: kernel heap in use 1506 -> 1516 KB (+10 KB, limit 256; #1121)
+PASS fs-wake: 40 opens while a second process writes every 0.3 s: mean 1 ms, worst 3 ms (limit 500 ms; #1123)
+3 pass, 0 fail, 0 skip in 33 s
