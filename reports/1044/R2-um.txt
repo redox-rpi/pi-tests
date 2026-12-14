@@ -1,0 +1,8 @@
+### cd /tmp; ./um 3; echo RC-$?  (0.9 s)
+UM1158 alone 1 MiB: munmap mean 87 us, best 75, worst 103
+UM1158 alone 4 MiB: munmap mean 271 us, best 262, worst 285
+UM1158 alone 16 MiB: munmap mean 955 us, best 950, worst 979
+UM1158 with spinners 1 MiB: munmap mean 93 us, best 88, worst 108
+UM1158 with spinners 4 MiB: munmap mean 270 us, best 265, worst 285
+UM1158 with spinners 16 MiB: munmap mean 1039 us, best 960, worst 1265
+RC-0

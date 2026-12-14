@@ -1,0 +1,4 @@
+### cd /tmp; tcc -o um /usr/share/munmap-time/um1158.c -lpthread; echo RC-$?  (0.5 s)
+In file included from /usr/share/munmap-time/um1158.c:10:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+RC-0
