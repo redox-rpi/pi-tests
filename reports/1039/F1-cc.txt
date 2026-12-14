@@ -1,0 +1,11 @@
+### cd /tmp; tcc -o s /usr/share/sched-trace/repro1116s.c -lpthread; echo RC-$?; tcc -o i /usr/share/sched-trace/idle1116.c; echo RC-$?; tcc -o um /usr/share/munmap-time/um1158.c -lpthread; echo RC-$?  (1.1 s)
+In file included from /usr/share/sched-trace/repro1116s.c:20:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+RC-0
+In file included from /usr/share/sched-trace/idle1116.c:11:
+In file included from /usr/include/time.h:5:
+/usr/include/bits/null.h:14: warning: NULL redefined
+RC-0
+In file included from /usr/share/munmap-time/um1158.c:10:
+/usr/include/unistd.h:18: warning: _POSIX_THREADS redefined
+RC-0

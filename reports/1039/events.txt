@@ -1,0 +1,56 @@
+start 09:14:13
+staged build_id = "v0.10.0-dev-73-g33055524+xf27b-dirty.170af66647b5" 09:14:13
+power cycle 09:14:25
+M1: redox-rpi v0.10.0-dev-73-g33055524+xf27b-dirty.170af66647b5 (netboot, 2026-12-14T08:56:18Z | login at 38.671 s, kernel->login 1880 ms | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 09:15:12
+M1 cc: RC-0 RC-0 RC-0  09:15:15
+M1 idle start (120 s after login) 09:16:52
+M1 idle: IDLE1116 cpu 0 over 25.2 s (the ring's last events only): wakeup IPIs 7 (0.3/s), other IRQs 3006 (119.3/s), switches 1081 (42.9/s);IDLE1116 cpu 1 over 19.5 s (the ring's last events only): wakeup IPIs 224 (11.5/s), other IRQs 2017 (103.7/s), switches 1818 (93.5/s);IDLE1116 cpu 2 over 36.7 s (the ring's last events only): wakeup IPIs 396 (10.8/s), other IRQs 3673 (100.0/s), switches 0 (0.0/s);IDLE1116 cpu 3 over 36.6 s (the ring's last events only): wakeup IPIs 394 (10.8/s), other IRQs 3659 (100.0/s), switches 36 (1.0/s); 09:17:54
+M1 um: UM1158 alone 1 MiB: munmap mean 297 us, best 292, worst 310;UM1158 alone 4 MiB: munmap mean 1052 us, best 1048, worst 1066;UM1158 alone 16 MiB: munmap mean 4206 us, best 4184, worst 4254;UM1158 with spinners 1 MiB: munmap mean 305 us, best 296, worst 320;UM1158 with spinners 4 MiB: munmap mean 1137 us, best 1103, worst 1162;UM1158 with spinners 16 MiB: munmap mean 4303 us, best 4260, worst 4335; 09:17:56
+M1 a (no load): R1116 RESULT 8 threads x 1000 us, 60 s: 472659 sleeps, mean 1014 us, worst 1664 us, 0 over 10000 us 09:18:58
+M1 b1 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 475134 sleeps, mean 1009 us, worst 6070 us, 0 over 10000 us 09:20:01
+M1 b2 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 475297 sleeps, mean 1009 us, worst 5571 us, 0 over 10000 us 09:21:04
+M1 b3 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474886 sleeps, mean 1009 us, worst 5922 us, 0 over 10000 us 09:22:08
+M1 b4 (load, 19 sessions, 18 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474900 sleeps, mean 1009 us, worst 26928 us, 1 over 10000 us 09:23:17
+M1 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 | munmap-time lines 351, 0x538000: 82 09:23:19
+staged build_id = "v0.10.0-dev-75-g9ca87143+xf27b-dirty.170af66647b5" 09:23:19
+power cycle 09:23:31
+F1: redox-rpi v0.10.0-dev-75-g9ca87143+xf27b-dirty.170af66647b5 (netboot, 2026-12-14T09:06:29Z | login at 38.856 s, kernel->login 1889 ms | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 09:24:18
+F1 cc: RC-0 RC-0 RC-0  09:24:21
+F1 idle start (120 s after login) 09:25:58
+F1 idle: IDLE1116 cpu 0 over 24.1 s (the ring's last events only): wakeup IPIs 72 (3.0/s), other IRQs 2810 (116.7/s), switches 1213 (50.4/s);IDLE1116 cpu 1 over 23.4 s (the ring's last events only): wakeup IPIs 384 (16.4/s), other IRQs 2367 (101.0/s), switches 1343 (57.3/s);IDLE1116 cpu 2 over 32.4 s (the ring's last events only): wakeup IPIs 525 (16.2/s), other IRQs 3271 (101.0/s), switches 297 (9.2/s);IDLE1116 cpu 3 over 33.1 s (the ring's last events only): wakeup IPIs 560 (16.9/s), other IRQs 3364 (101.5/s), switches 168 (5.1/s); 09:27:00
+F1 um: UM1158 alone 1 MiB: munmap mean 154 us, best 150, worst 167;UM1158 alone 4 MiB: munmap mean 520 us, best 514, worst 526;UM1158 alone 16 MiB: munmap mean 1943 us, best 1938, worst 1952;UM1158 with spinners 1 MiB: munmap mean 160 us, best 156, worst 169;UM1158 with spinners 4 MiB: munmap mean 523 us, best 513, worst 535;UM1158 with spinners 16 MiB: munmap mean 1963 us, best 1942, worst 1984; 09:27:02
+F1 a (no load): R1116 RESULT 8 threads x 1000 us, 60 s: 472669 sleeps, mean 1013 us, worst 1911 us, 0 over 10000 us 09:28:03
+F1 b1 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 475055 sleeps, mean 1009 us, worst 5954 us, 0 over 10000 us 09:29:07
+F1 b2 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 475060 sleeps, mean 1009 us, worst 3942 us, 0 over 10000 us 09:30:11
+F1 b3 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 475059 sleeps, mean 1009 us, worst 5773 us, 0 over 10000 us 09:31:15
+F1 b4 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474888 sleeps, mean 1009 us, worst 6379 us, 0 over 10000 us 09:32:20
+F1 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 | munmap-time lines 327, 0x538000: 81 09:32:22
+staged build_id = "v0.10.0-dev-73-g33055524+xf27b-dirty.170af66647b5" 09:32:22
+power cycle 09:32:34
+M2: redox-rpi v0.10.0-dev-73-g33055524+xf27b-dirty.170af66647b5 (netboot, 2026-12-14T08:56:18Z | login at 39.018 s, kernel->login 1870 ms | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 09:33:21
+M2 cc: RC-0 RC-0 RC-0  09:33:24
+M2 idle start (120 s after login) 09:35:01
+M2 idle: IDLE1116 cpu 0 over 30.0 s (the ring's last events only): wakeup IPIs 76 (2.5/s), other IRQs 3221 (107.5/s), switches 797 (26.6/s);IDLE1116 cpu 1 over 20.4 s (the ring's last events only): wakeup IPIs 321 (15.7/s), other IRQs 2268 (111.1/s), switches 1506 (73.8/s);IDLE1116 cpu 2 over 31.7 s (the ring's last events only): wakeup IPIs 546 (17.2/s), other IRQs 3233 (102.1/s), switches 315 (9.9/s);IDLE1116 cpu 3 over 34.7 s (the ring's last events only): wakeup IPIs 620 (17.9/s), other IRQs 3472 (100.0/s), switches 0 (0.0/s); 09:36:03
+M2 um: UM1158 alone 1 MiB: munmap mean 262 us, best 259, worst 274;UM1158 alone 4 MiB: munmap mean 1131 us, best 1126, worst 1144;UM1158 alone 16 MiB: munmap mean 4268 us, best 4259, worst 4282;UM1158 with spinners 1 MiB: munmap mean 299 us, best 293, worst 312;UM1158 with spinners 4 MiB: munmap mean 1160 us, best 1105, worst 1425;UM1158 with spinners 16 MiB: munmap mean 4289 us, best 4232, worst 4362; 09:36:05
+M2 a (no load): R1116 RESULT 8 threads x 1000 us, 60 s: 472613 sleeps, mean 1014 us, worst 2020 us, 0 over 10000 us 09:37:06
+M2 b1 (load, 8 sessions, 7 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 163484 sleeps, mean 1010 us, worst 13031 us, 1 over 10000 us 09:37:35
+M2 b2 (load, 7 sessions, 6 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 158248 sleeps, mean 1009 us, worst 12605 us, 1 over 10000 us 09:38:00
+M2 b3 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 475013 sleeps, mean 1009 us, worst 6139 us, 0 over 10000 us 09:39:04
+M2 b4 (load, 7 sessions, 6 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 132163 sleeps, mean 1009 us, worst 13969 us, 4 over 10000 us 09:39:29
+M2 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 | munmap-time lines 219, 0x538000: 49 09:39:31
+staged build_id = "v0.10.0-dev-75-g9ca87143+xf27b-dirty.170af66647b5" 09:39:31
+power cycle 09:39:43
+F2: redox-rpi v0.10.0-dev-75-g9ca87143+xf27b-dirty.170af66647b5 (netboot, 2026-12-14T09:06:29Z | login at 38.781 s, kernel->login 1892 ms | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 09:40:30
+F2 cc: RC-0 RC-0 RC-0  09:40:33
+F2 idle start (120 s after login) 09:42:10
+F2 idle: IDLE1116 cpu 0 over 33.0 s (the ring's last events only): wakeup IPIs 77 (2.3/s), other IRQs 3559 (107.9/s), switches 458 (13.9/s);IDLE1116 cpu 1 over 19.7 s (the ring's last events only): wakeup IPIs 371 (18.8/s), other IRQs 2186 (110.9/s), switches 1534 (77.8/s);IDLE1116 cpu 2 over 27.3 s (the ring's last events only): wakeup IPIs 522 (19.1/s), other IRQs 2782 (102.0/s), switches 785 (28.8/s);IDLE1116 cpu 3 over 34.1 s (the ring's last events only): wakeup IPIs 685 (20.1/s), other IRQs 3408 (100.0/s), switches 0 (0.0/s); 09:43:12
+F2 um: UM1158 alone 1 MiB: munmap mean 152 us, best 149, worst 163;UM1158 alone 4 MiB: munmap mean 516 us, best 511, worst 532;UM1158 alone 16 MiB: munmap mean 1944 us, best 1937, worst 1954;UM1158 with spinners 1 MiB: munmap mean 158 us, best 154, worst 169;UM1158 with spinners 4 MiB: munmap mean 516 us, best 509, worst 525;UM1158 with spinners 16 MiB: munmap mean 2001 us, best 1933, worst 2457; 09:43:13
+F2 a (no load): R1116 RESULT 8 threads x 1000 us, 60 s: 472608 sleeps, mean 1014 us, worst 2006 us, 0 over 10000 us 09:44:15
+F2 b1 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474872 sleeps, mean 1009 us, worst 4702 us, 0 over 10000 us 09:45:20
+F2 b2 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474960 sleeps, mean 1009 us, worst 6071 us, 0 over 10000 us 09:46:24
+F2 b3 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474985 sleeps, mean 1009 us, worst 4334 us, 0 over 10000 us 09:47:28
+F2 b4 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474717 sleeps, mean 1010 us, worst 5152 us, 0 over 10000 us 09:48:34
+F2 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 | munmap-time lines 327, 0x538000: 81 09:48:36
+power cycle 09:48:48
+found after 28 s
+stable up build_id = "v0.10.0-dev-65-gf7ffed3b+x6d71" 09:49:22

@@ -1,0 +1,26 @@
+### cd /tmp; ./s 8 1000 60 10000; echo RC-$?  (60.6 s)
+H1116 8 threads x 1000 us:  1000- 1099 us 474774
+H1116 8 threads x 1000 us:  1100- 1199 us 132
+H1116 8 threads x 1000 us:  1200- 1299 us 35
+H1116 8 threads x 1000 us:  1300- 1399 us 37
+H1116 8 threads x 1000 us:  1400- 1499 us 11
+H1116 8 threads x 1000 us:  1500- 1599 us 10
+H1116 8 threads x 1000 us:  1600- 1699 us 4
+H1116 8 threads x 1000 us:  1700- 1799 us 3
+H1116 8 threads x 1000 us:  1800- 1899 us 6
+H1116 8 threads x 1000 us:  1900- 1999 us 8
+H1116 8 threads x 1000 us:  2000- 2099 us 8
+H1116 8 threads x 1000 us:  2100- 2199 us 4
+H1116 8 threads x 1000 us:  2200- 2299 us 4
+H1116 8 threads x 1000 us:  2400- 2499 us 2
+H1116 8 threads x 1000 us:  2500- 2599 us 1
+H1116 8 threads x 1000 us:  2600- 2699 us 1
+H1116 8 threads x 1000 us:  2700- 2799 us 1
+H1116 8 threads x 1000 us:  2900- 2999 us 1
+H1116 8 threads x 1000 us:  3000- 3099 us 5
+H1116 8 threads x 1000 us:  3100- 3199 us 2
+H1116 8 threads x 1000 us:  3200- 3299 us 3
+H1116 8 threads x 1000 us:  3400- 3499 us 1
+H1116 8 threads x 1000 us:  5900- 5999 us 2
+R1116 RESULT 8 threads x 1000 us, 60 s: 475055 sleeps, mean 1009 us, worst 5954 us, 0 over 10000 us
+RC-0

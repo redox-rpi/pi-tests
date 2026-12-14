@@ -1,0 +1,12 @@
+### cd /tmp; ./s 8 1000 60 10000; echo RC-$?  (60.6 s)
+H1116 8 threads x 1000 us:  1000- 1099 us 472516
+H1116 8 threads x 1000 us:  1100- 1199 us 63
+H1116 8 threads x 1000 us:  1200- 1299 us 24
+H1116 8 threads x 1000 us:  1300- 1399 us 1
+H1116 8 threads x 1000 us:  1400- 1499 us 2
+H1116 8 threads x 1000 us:  1500- 1599 us 2
+H1116 8 threads x 1000 us:  1800- 1899 us 3
+H1116 8 threads x 1000 us:  1900- 1999 us 1
+H1116 8 threads x 1000 us:  2000- 2099 us 1
+R1116 RESULT 8 threads x 1000 us, 60 s: 472613 sleeps, mean 1014 us, worst 2020 us, 0 over 10000 us
+RC-0
