@@ -1,0 +1,13 @@
+### ls -l /usr/bin | head; echo RC-$?  (0.8 s)
+total 56900
+lrwxrwxrwx 1 root root        9 Dec 14 11:52 [ -> coreutils
+-rwxrwxr-x 1 root root   464928 Dec 14 11:52 audiod
+lrwxrwxrwx 1 root root        9 Dec 14 11:52 b2sum -> coreutils
+lrwxrwxrwx 1 root root        9 Dec 14 11:52 b3sum -> coreutils
+lrwxrwxrwx 1 root root        9 Dec 14 11:52 base32 -> coreutils
+lrwxrwxrwx 1 root root        9 Dec 14 11:52 base64 -> coreutils
+lrwxrwxrwx 1 root root        9 Dec 14 11:52 basename -> coreutils
+lrwxrwxrwx 1 root root        9 Dec 14 11:52 basenc -> coreutils
+-rwxrwxr-x 1 root root   596000 Dec 14 11:52 bcm2835-audiohwd
+ls: write error: Broken pipe
+RC-2
