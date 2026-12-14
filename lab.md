@@ -89,7 +89,7 @@ is done.
 | Board | Fallback | Restore |
 |---|---|---|
 | Pi 3B+ | the stable image above (nightly promotion) | `cp -p /srv/tftp/stable/* /srv/tftp/redox/`, reset |
-| Pi 400 | main `06eb66ab`, `v0.8.0-dev-116-g06eb66ab+x5d1b` (Test 843 part A), until the nightly Pi 400 promotion (#939) takes over | copy `harddrive.img.gz` and `manifest.toml` into `/srv/tftp/pi400/` (the `*.325` files stay), reboot over serial |
+| Pi 400 | the nightly Pi 400 stable image in `/srv/tftp/stable-pi400` (see the Pi 400 stable block above; first promoted after Test 1037, `v0.9.0-dev-176-g573a4fa5+x5d1b`) | copy `harddrive.img.gz` and `manifest.toml` from `/srv/tftp/stable-pi400/` into `/srv/tftp/pi400/` (the `*.325` files stay), reboot over serial |
 | Zero 2 W (lab) | its SD card; it gets the next release card in a person test (card writes need the maintainer's OK) | – |
 
 ### Nightly update
