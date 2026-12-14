@@ -1,0 +1,13 @@
+start 22:45:46
+staged build_id = "v0.10.0-dev-105-g08fb275a+x9cc2" 22:45:46
+power cycle 22:45:58
+found after 26 s
+boot: redox-rpi v0.10.0-dev-105-g08fb275a+x9cc2 (netboot, 2026-12-14T22:29:36Z) | panic=0 assertion=0 relibc=0 unhandled=0 starts=1 22:46:49
+pitest rc=0: PASS 7 FAIL 0 SKIP 0 22:47:17
+gpio: 54 0 in 1 1 in 1 2 alt0 1 3 alt0 1 4 in 1 MODE in VALUE 0 PULL unknown RC-0  22:47:19
+regression rc=0: PASS 8 FAIL 0 | PASS serial: 0 bad lines; no pcid, no rtcd 8 pass, 0 fail, 14 skip in 40 s  22:47:59
+ps: dwc2d 2 bcm2835-gpiod 1 22:48:02
+all serial: panic=0 assertion=0 relibc=0 unhandled=0 starts=1 22:48:04
+power cycle 22:48:16
+found after 28 s
+stable up build_id = "v0.10.0-dev-65-gf7ffed3b+x6d71" 22:48:50
