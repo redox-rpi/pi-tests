@@ -1,0 +1,2 @@
+### mkdir -p /home/user/.ssh && echo '<test public key, key deleted after the run>' > /home/user/.ssh/authorized_keys && chown -R user:user /home/user/.ssh && chmod 700 /home/user/.ssh && chmod 600 /home/user/.ssh/authorized_keys; echo RC-$?  (0.8 s)
+RC-0

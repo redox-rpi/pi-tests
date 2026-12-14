@@ -1,0 +1,46 @@
+start 11:12:14
+harddrive-A.img.gz: OK
+harddrive-B.img.gz: OK
+manifest-A.toml: OK
+manifest-B.toml: OK
+A staged build_id = "v0.10.0-dev-68-gf28b4116+x230e-dirty.170af66647b5" 11:12:15
+power cycle 11:12:27
+found after 28 s
+A banner: redox-rpi v0.10.0-dev-68-gf28b4116+x230e-dirty.170af66647b5 (netboot, 2026-12-14T10:52:51Z) 11:12:55
+A ls --version: ls (uutils coreutils) 0.13.0 RC-0 11:13:03
+A free at login+60 s: Mem: 735896 99836 636060 RC-0 11:13:56
+A cmd 1 'ls -l /usr/bin | head': RC-2 11:13:58
+A cmd 2 'cat /etc/hostname':  11:13:59
+A cmd 3 'sort /etc/passwd | head -3': RC-0 11:14:01
+A cmd 4 'date': RC-0 11:14:02
+A cmd 5 'sha256sum /usr/bin/coreutils': RC-0 11:14:03
+A cmd 6 'seq 3 | tac': RC-0 11:14:05
+A cmd 7 'du -s /etc': RC-0 11:14:07
+A ssh setup: RC-0 11:14:09
+A sshd: Server listening on 0.0.0.0 port 22. (74 s after login) 11:14:09
+A ssh session rc 0: bin dev etc filesystem.toml home include lib share ssl tmp usr var Mon Dec 14 12:14:10 CET 2026  11:14:10
+A free with sleep: Mem: 735896 119404 616492 RC-0 11:14:16
+A ps sleep: 123 0 0 US #0 F 00:00:00.03 00:00:00.10 14.0 MB 116 KB 15.2 MB /usr/bin/sleep; 11:14:17
+A serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 11:14:21
+B staged build_id = "v0.10.0-dev-70-g00fb4555+x230e-dirty.170af66647b5" 11:14:21
+power cycle 11:14:33
+found after 28 s
+B banner: redox-rpi v0.10.0-dev-70-g00fb4555+x230e-dirty.170af66647b5 (netboot, 2026-12-14T10:42:40Z) 11:15:01
+B ls --version: ls (uutils coreutils) 0.13.0 RC-0 11:15:09
+B free at login+60 s: Mem: 735896 100020 635876 RC-0 11:16:02
+B cmd 1 'ls -l /usr/bin | head': RC-2 11:16:04
+B cmd 2 'cat /etc/hostname':  11:16:05
+B cmd 3 'sort /etc/passwd | head -3': RC-0 11:16:07
+B cmd 4 'date': RC-0 11:16:08
+B cmd 5 'sha256sum /usr/bin/coreutils': RC-0 11:16:09
+B cmd 6 'seq 3 | tac': RC-0 11:16:11
+B cmd 7 'du -s /etc': RC-0 11:16:13
+B ssh setup: RC-0 11:16:14
+B sshd: Server listening on 0.0.0.0 port 22. (73 s after login) 11:16:14
+B ssh session rc 0: bin dev etc filesystem.toml home include lib share ssl tmp usr var Mon Dec 14 12:16:15 CET 2026  11:16:15
+B free with sleep: Mem: 735896 116040 619856 RC-0 11:16:21
+B ps sleep: 123 0 0 US #0 F 00:00:00.00 00:00:00.04 10.4 MB 120 KB 11.4 MB /usr/bin/sleep; 11:16:22
+B serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 11:16:26
+power cycle 11:16:38
+found after 28 s
+stable up build_id = "v0.10.0-dev-65-gf7ffed3b+x6d71" 11:17:06

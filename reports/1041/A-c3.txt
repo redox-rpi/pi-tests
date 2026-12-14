@@ -1,0 +1,5 @@
+### sort /etc/passwd | head -3; echo RC-$?  (0.4 s)
+root;0;0;root;/home/root;/usr/bin/ion
+sshd;1000;1000;sshd;/home/sshd;/usr/bin/false
+user;1001;1001;user;/home/user;/usr/bin/ion
+RC-0
