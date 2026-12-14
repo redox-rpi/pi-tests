@@ -1,0 +1,27 @@
+start 11:08:30
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.9.0-dev-175-g6618db02+x2150" 11:08:30
+power cycle 11:08:42
+found after 28 s
+banner: redox-rpi v0.9.0-dev-175-g6618db02+x2150 (netboot, 2026-12-14T11:05:25Z) 11:09:10
+s1-desktop: desktop --yes -> RC-0 11:09:30
+s1-type: pointer-bench --type user -> RC-0 11:09:37
+s1-enter1: pointer-bench --keys enter -> RC-0 11:09:38
+s1-enter2: pointer-bench --keys enter -> RC-0 11:09:42
+s1-enter3: pointer-bench --keys enter -> RC-0 11:09:47
+s1 ps: 61 0 0 UB #1 F 00:00:00.07 00:00:00.10 7.04 MB 1.36 MB 11.5 MB /usr/bin/orbital;61 0 0 UB #3 F 00:00:00.00 00:00:00.00 7.04 MB 1.36 MB 11.5 MB /usr/bin/orbital;66 0 0 UB #2 F 00:00:00.01 00:00:00.02 4.79 MB 120 KB 6.00 MB /usr/bin/oomnotice;68 0 0 UB #1 F 00:00:00.06 00:00:00.19 7.88 MB 260 KB 9.29 MB /usr/bin/launcher; 11:10:01
+s2-term: pointer-bench --super t -> RC-0 11:10:03
+s2-oomtype: pointer-bench --type oomtest -> RC-0 11:10:10
+s2-oomenter: pointer-bench --keys enter -> RC-0 11:10:11
+found after 2 s
+kill 1: kernel::memory:ERROR -- OUT OF MEMORY: killing PID 126 NAME /usr/bin/oomtest on CPU ##0;[src/procmgr.rs:200 WARN] out of memory: ended PID 126 (/usr/bin/oomtest); | screenshot: no screenshot (NanoKVM needs the person's sign-in) 11:10:16
+s3-oomtype: pointer-bench --type oomtest -> RC-0 11:10:34
+s3-oomenter: pointer-bench --keys enter -> RC-0 11:10:35
+found after 2 s
+kill 2: kernel::memory:ERROR -- OUT OF MEMORY: killing PID 138 NAME /usr/bin/oomtest on CPU ##2;[src/procmgr.rs:200 WARN] out of memory: ended PID 138 (/usr/bin/oomtest); | screenshot: no screenshot (NanoKVM needs the person's sign-in) 11:10:40
+s5 done 11:11:16
+serial: panic=0 unhandled=0 relibc=0 starts=1 11:11:19
+power cycle 11:11:32
+found after 28 s
+stable up build_id = "v0.10.0-dev-65-gf7ffed3b+x6d71" 11:12:00

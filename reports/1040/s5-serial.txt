@@ -1,0 +1,91 @@
+### serial login done
+### grep oomnotice /tmp/desktop.log; echo RC-$?  (typing 6.5 s, total 6.8 s)
+root:~# groot:~# grroot:~# greroot:~# greproot:~# grep root:~# grep oroot:~# grep ooroot:~# grep oomroot:~# grep oomnroot:~# grep oomnoroot:~# grep oomnotroot:~# grep oomnotiroot:~# grep oomnoticroot:~# grep oomnoticeroot:~# grep oomnotice root:~# grep oomnotice /root:~# grep oomnotice /troot:~# grep oomnotice /tmroot:~# grep oomnotice /tmproot:~# grep oomnotice /tmp/root:~# grep oomnotice /tmp/droot:~# grep oomnotice /tmp/deroot:~# grep oomnotice /tmp/desroot:~# grep oomnotice /tmp/deskroot:~# grep oomnotice /tmp/desktroot:~# grep oomnotice /tmp/desktoroot:~# grep oomnotice /tmp/desktoproot:~# grep oomnotice /tmp/desktop.root:~# grep oomnotice /tmp/desktop.lroot:~# grep oomnotice /tmp/desktop.loroot:~# grep oomnotice /tmp/desktop.logroot:~# grep oomnotice /tmp/desktop.log;root:~# grep oomnotice /tmp/desktop.log; root:~# grep oomnotice /tmp/desktop.log; eroot:~# grep oomnotice /tmp/desktop.log; ecroot:~# grep oomnotice /tmp/desktop.log; echroot:~# grep oomnotice /tmp/desktop.log; echoroot:~# grep oomnotice /tmp/desktop.log; echo root:~# grep oomnotice /tmp/desktop.log; echo Rroot:~# grep oomnotice /tmp/desktop.log; echo RCroot:~# grep oomnotice /tmp/desktop.log; echo RC-root:~# grep oomnotice /tmp/desktop.log; echo RC-$root:~# grep oomnotice /tmp/desktop.log; echo RC-$?root:~# grep oomnotice /tmp/desktop.log; echo RC-$?
+oomnotice: waiting on /scheme/proc/oom
+oomnotice: oomtest was closed: not enough memory (PID 126)
+oomnotice: oomtest was closed: not enough memory (PID 138)
+RC-0
+⏎                                                                                root:~# root:~# 
+### cat /scheme/proc/oom; echo RC-$?  (typing 4.8 s, total 5.1 s)
+root:~# croot:~# caroot:~# catroot:~# cat root:~# cat /root:~# cat /sroot:~# cat /scroot:~# cat /schroot:~# cat /scheroot:~# cat /schemroot:~# cat /schemeroot:~# cat /scheme/root:~# cat /scheme/proot:~# cat /scheme/prroot:~# cat /scheme/proroot:~# cat /scheme/procroot:~# cat /scheme/proc/root:~# cat /scheme/proc/oroot:~# cat /scheme/proc/ooroot:~# cat /scheme/proc/oomroot:~# cat /scheme/proc/oom;root:~# cat /scheme/proc/oom; root:~# cat /scheme/proc/oom; enetstack-watch: alive at 120 s, idle for 0 s, 3645 events (1332 network), 1737 frames in
+root:~# cat /scheme/proc/oom; ecroot:~# cat /scheme/proc/oom; echroot:~# cat /scheme/proc/oom; echoroot:~# cat /scheme/proc/oom; echo root:~# cat /scheme/proc/oom; echo Rroot:~# cat /scheme/proc/oom; echo RCroot:~# cat /scheme/proc/oom; echo RC-root:~# cat /scheme/proc/oom; echo RC-$root:~# cat /scheme/proc/oom; echo RC-$?root:~# cat /scheme/proc/oom; echo RC-$?
+1 126 0 /usr/bin/oomtest
+2 138 0 /usr/bin/oomtest
+RC-0
+⏎                                                                                root:~# root:~# 
+### ps  (typing 0.3 s, total 1.2 s)
+root:~# proot:~# psroot:~# ps
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #1    F          00:00:00.03 00:00:00.00 85.0 KB 380 KB  1.32 MB initfs
+0     0     0     UB    #3    F          00:00:00.32 00:00:00.02 201 KB  748 KB  1.80 MB procmgr
+0     0     0     UB    #1    F          00:00:00.09 00:00:00.00 101 KB  372 KB  1.33 MB initnsmgr
+1     0     0     UB    #0    F          00:00:00.10 00:00:00.20 861 KB  72.0 KB 1.86 MB /scheme/initfs/bin/init
+2     0     0     UB    #0    F          00:00:00.00 00:00:00.00 573 KB  176 KB  3.58 MB /scheme/initfs/bin/logd
+2     0     0     UB    #3    F          00:00:00.00 00:00:00.00 573 KB  176 KB  3.58 MB /scheme/initfs/bin/logd
+3     0     0     UB    #1    F          00:00:00.00 00:00:00.00 617 KB  236 KB  1.78 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.00 529 KB  124 KB  1.55 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 453 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #0    F          00:00:00.00 00:00:00.00 557 KB  124 KB  1.61 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #0    F          00:00:00.00 00:00:00.00 457 KB  300 KB  1.66 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.75 MB 120 KB  2.76 MB /scheme/initfs/bin/ramfs
+9     0     0     US    #0    F          00:00:00.00 00:00:00.00 633 KB  216 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #1    F          00:00:01.75 00:00:00.07 633 KB  216 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #2    F          00:00:00.43 00:00:00.43 633 KB  216 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #3    F          00:00:00.00 00:00:00.00 641 KB  116 KB  1.67 MB /scheme/initfs/bin/inputd
+11    0     0     UB    #1    F          00:00:00.15 00:00:00.00 557 KB  132 KB  1.61 MB /scheme/initfs/bin/lived
+12    0     0     UB    #3    F          00:00:00.01 00:00:00.00 1.64 MB 116 KB  2.73 MB /scheme/initfs/bin/vesad
+13    0     0     UB    #1    F          00:00:00.06 00:00:00.15 4.70 MB 160 KB  7.73 MB /scheme/initfs/bin/fbbootlogd
+14    0     0     UB    #0    F          00:00:00.38 00:00:00.07 605 KB  92.0 KB 1.61 MB /scheme/initfs/bin/bcm2835-sdhos
+15    0     0     UB    #1    F          00:00:00.40 00:00:00.89 873 KB  2.19 MB 3.97 MB /scheme/initfs/bin/rpi-fbd
+18    0     0     UB    #0    F          00:00:03.89 00:00:01.44 33.0 MB 76.0 KB 34.7 MB /scheme/initfs/bin/redoxfs
+19    0     0     UB    #3    F          00:00:00.26 00:00:00.07 537 KB  132 KB  1.58 MB /usr/bin/ptyd
+22    0     0     UB    #1    F          00:00:00.00 00:00:00.00 629 KB  128 KB  1.67 MB /usr/bin/sudo
+24    0     0     UB    #3    F          00:00:01.50 00:00:00.50 845 KB  156 KB  1.85 MB /usr/bin/dwc2d
+24    0     0     US    #0    F          00:00:00.04 00:00:00.23 845 KB  156 KB  1.85 MB /usr/bin/dwc2d
+26    0     0     UB    #2    F          00:00:00.01 00:00:00.02 3.10 MB 1.18 MB 7.20 MB /usr/bin/fbcond
+27    0     0     UB    #1    F          00:00:00.64 00:00:00.63 789 KB  124 KB  1.80 MB /usr/bin/getty
+29    0     0     UB    #1    F          00:00:00.00 00:00:00.00 545 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+30    0     0     UB    #2    F          00:00:00.00 00:00:00.00 545 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+31    0     0     UB    #1    F          00:00:00.00 00:00:00.00 545 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-spid
+32    0     0     US    #1    F          00:00:00.06 00:00:00.07 781 KB  128 KB  2.81 MB /usr/bin/logsink
+33    0     0     UB    #3    F          00:00:00.43 00:00:00.56 2.55 MB 312 KB  7.76 MB /usr/bin/netstack
+33    0     0     US    #3    F          00:00:00.00 00:00:00.00 2.55 MB 312 KB  7.76 MB /usr/bin/netstack
+33    0     0     US    #0    F          00:00:00.01 00:00:00.01 2.55 MB 312 KB  7.76 MB /usr/bin/netstack
+35    0     0     UB    #1    F          00:00:00.00 00:00:00.00 545 KB  92.0 KB 1.55 MB /usr/bin/ddcd
+36    0     0     UB    #2    F          00:00:00.00 00:00:00.13 789 KB  124 KB  1.80 MB /usr/bin/getty
+38    0     0     UB    #0    F          00:00:00.10 00:00:00.23 3.90 MB 160 KB  34.4 MB /usr/bin/redoxfs
+39    0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.19 MB 184 KB  2.35 MB /usr/bin/login
+40    0     0     US    #0    F          00:00:00.00 00:00:00.03 753 KB  120 KB  1.87 MB /usr/bin/timesync
+41    0     0     UB    #2    F          00:00:00.00 00:00:00.02 957 KB  88.0 KB 1.92 MB /usr/bin/dhcpd
+42    0     0     UB    #0    F          00:00:00.01 00:00:00.01 1009 KB 248 KB  6.05 MB /usr/bin/devshd
+42    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1009 KB 248 KB  6.05 MB /usr/bin/devshd
+42    0     0     UB    #1    F          00:00:00.00 00:00:00.01 1009 KB 248 KB  6.05 MB /usr/bin/devshd
+43    0     0     UB    #0    F          00:00:00.52 00:00:00.10 1.25 MB 120 KB  2.29 MB /usr/bin/login
+59    0     0     UB    #0    F          00:00:00.00 00:00:00.00 3.01 MB 72.0 KB 4.00 MB /usr/bin/desktop
+61    0     0     UB    #1    F          00:00:00.44 00:00:00.86 7.34 MB 2.02 MB 12.4 MB /usr/bin/orbital
+61    0     0     UB    #3    F          00:00:00.00 00:00:00.00 7.34 MB 2.02 MB 12.4 MB /usr/bin/orbital
+64    0     0     US    #0    F          00:00:00.05 00:00:00.09 185 KB  3.04 MB 8.02 MB /usr/bin/desktop-session
+64    0     0     US    #3    F          00:00:00.07 00:00:00.10 185 KB  3.04 MB 8.02 MB /usr/bin/desktop-session
+64    0     0     US    #3    F          00:00:00.06 00:00:00.09 185 KB  3.04 MB 8.02 MB /usr/bin/desktop-session
+65    0     0     UB    #1    F          00:00:00.00 00:00:00.00 169 KB  2.90 MB 4.00 MB /usr/bin/desktop-session
+66    0     0     UB    #0    F          00:00:00.28 00:00:00.38 4.79 MB 120 KB  6.00 MB /usr/bin/oomnotice
+67    0     0     UB    #1    F          00:00:00.00 00:00:00.00 177 KB  2.97 MB 6.01 MB /usr/bin/desktop-session
+68    0     0     UB    #1    F          00:00:00.13 00:00:00.47 7.88 MB 260 KB  9.29 MB /usr/bin/launcher
+112   0     0     UB    #2    F          00:00:00.20 00:00:00.86 4.55 MB 728 KB  6.44 MB /usr/bin/cosmic-term
+113   0     0     UB    #0    F          00:00:00.02 00:00:00.06 3.00 MB 136 KB  4.12 MB /usr/bin/ion
+141   0     0     UB    #3    F          00:00:00.06 00:00:00.13 3.01 MB 132 KB  4.12 MB /usr/bin/ion
+147   0     0     UR+   #1    F          00:00:00.00 00:00:00.03 3.77 MB 120 KB  5.00 MB /usr/bin/ps
+⏎                                                                                root:~# root:~# 
+### free  (typing 0.6 s, total 0.9 s)
+root:~# froot:~# frroot:~# freroot:~# freeroot:~# free
+             total      used      free
+Mem:        734308    123992    610316
+⏎                                                                                root:~# root:~# 
+### ls -l /scheme/proc/oom  (typing 3.3 s, total 3.6 s)
+root:~# lroot:~# lsroot:~# ls root:~# ls -root:~# ls -lroot:~# ls -l root:~# ls -l /root:~# ls -l /sroot:~# ls -l /scroot:~# ls -l /schroot:~# ls -l /scheroot:~# ls -l /schemroot:~# ls -l /schemeroot:~# ls -l /scheme/root:~# ls -l /scheme/proot:~# ls -l /scheme/prroot:~# ls -l /scheme/proroot:~# ls -l /scheme/procroot:~# ls -l /scheme/proc/root:~# ls -l /scheme/proc/oroot:~# ls -l /scheme/proc/ooroot:~# ls -l /scheme/proc/oomroot:~# ls -l /scheme/proc/oom
+-r--r--r-- 0 root root 0 Jan  1  1970 /scheme/proc/oom
+⏎                                                                                root:~# root:~# 
