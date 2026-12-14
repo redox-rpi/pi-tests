@@ -1,0 +1,14 @@
+### cat /scheme/gpio/pins | wc -l; cat /scheme/gpio/pins | head -5; echo MODE; cat /scheme/gpio/17/mode; echo VALUE; cat /scheme/gpio/17/value; echo PULL; cat /scheme/gpio/17/pull; echo RC-$?  (0.8 s)
+54
+0 in 1
+1 in 1
+2 alt0 1
+3 alt0 1
+4 in 1
+MODE
+in
+VALUE
+0
+PULL
+unknown
+RC-0
