@@ -1,0 +1,52 @@
+start 07:32:42
+staged build_id = "v0.10.0-dev-68-g59d1cbcf+x17cc-dirty.170af66647b5" 07:32:42
+power cycle 07:32:54
+S1: redox-rpi v0.10.0-dev-68-g59d1cbcf+x17cc-dirty.170af66647b5 (netboot, 2026-12-14T06:38:28Z | login at 39.171 s, kernel->login 1892 ms | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 07:33:41
+S1 cc: RC-0 RC-0  07:33:44
+S1 idle start (120 s after login) 07:35:21
+S1 idle: IDLE1116 cpu 0 over 0.0 s: wakeup IPIs 0 (0.0/s), other IRQs 0 (0.0/s), switches 3 (27777.8/s);IDLE1116 cpu 1 over 0.0 s: wakeup IPIs 2 (18518.5/s), other IRQs 0 (0.0/s), switches 2 (18518.5/s);IDLE1116 cpu 2 over 0.0 s: wakeup IPIs 2 (18518.5/s), other IRQs 0 (0.0/s), switches 0 (0.0/s);IDLE1116 cpu 3 over 0.0 s: wakeup IPIs 2 (18518.5/s), other IRQs 0 (0.0/s), switches 0 (0.0/s); 07:35:23
+S1 a (no load): R1116 RESULT 8 threads x 1000 us, 60 s: 472364 sleeps, mean 1014 us, worst 3528 us, 0 over 10000 us 07:36:24
+S1 b1 (load, 3 sessions, 2 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 17794 sleeps, mean 1010 us, worst 20869 us, 3 over 10000 us 07:36:35
+S1 b2 (load, 3 sessions, 2 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 20910 sleeps, mean 1012 us, worst 21233 us, 4 over 10000 us 07:36:46
+S1 b3 (load, 2 sessions, 1 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 17284 sleeps, mean 1017 us, worst 20869 us, 9 over 10000 us 07:36:53
+S1 b4 (load, 5 sessions, 4 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 52821 sleeps, mean 1010 us, worst 21129 us, 1 over 10000 us 07:37:11
+S1 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 07:37:13
+staged build_id = "v0.10.0-dev-72-g293cbca9+x17cc-dirty.170af66647b5" 07:37:13
+power cycle 07:37:26
+D1: redox-rpi v0.10.0-dev-72-g293cbca9+x17cc-dirty.170af66647b5 (netboot, 2026-12-14T07:16:42Z | login at 38.669 s, kernel->login 1890 ms | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 07:38:12
+D1 cc: RC-0 RC-0  07:38:15
+D1 idle start (120 s after login) 07:39:52
+D1 idle: IDLE1116 cpu 0 over 25.4 s (the ring's last events only): wakeup IPIs 62 (2.4/s), other IRQs 2970 (116.8/s), switches 1062 (41.8/s);IDLE1116 cpu 1 over 24.8 s (the ring's last events only): wakeup IPIs 267 (10.8/s), other IRQs 2478 (100.0/s), switches 1349 (54.4/s);IDLE1116 cpu 2 over 33.6 s (the ring's last events only): wakeup IPIs 327 (9.7/s), other IRQs 3390 (101.0/s), switches 376 (11.2/s);IDLE1116 cpu 3 over 32.8 s (the ring's last events only): wakeup IPIs 324 (9.9/s), other IRQs 3363 (102.5/s), switches 405 (12.3/s); 07:40:54
+D1 a (no load): R1116 RESULT 8 threads x 1000 us, 60 s: 472559 sleeps, mean 1014 us, worst 3168 us, 0 over 10000 us 07:41:55
+D1 b1 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474968 sleeps, mean 1009 us, worst 5842 us, 0 over 10000 us 07:43:00
+D1 b2 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474950 sleeps, mean 1009 us, worst 4741 us, 0 over 10000 us 07:44:04
+D1 b3 (load, 19 sessions, 18 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 472583 sleeps, mean 1009 us, worst 14329 us, 5 over 10000 us 07:45:12
+D1 b4 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474881 sleeps, mean 1009 us, worst 5784 us, 0 over 10000 us 07:46:17
+D1 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 07:46:19
+staged build_id = "v0.10.0-dev-68-g59d1cbcf+x17cc-dirty.170af66647b5" 07:46:19
+power cycle 07:46:31
+S2: redox-rpi v0.10.0-dev-68-g59d1cbcf+x17cc-dirty.170af66647b5 (netboot, 2026-12-14T06:38:28Z | login at 38.740 s, kernel->login 1888 ms | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 07:47:18
+S2 cc: RC-0 RC-0  07:47:21
+S2 idle start (120 s after login) 07:48:58
+S2 idle: IDLE1116 cpu 0 over 0.0 s: wakeup IPIs 2 (19047.6/s), other IRQs 0 (0.0/s), switches 0 (0.0/s);IDLE1116 cpu 1 over 0.0 s: wakeup IPIs 2 (19047.6/s), other IRQs 0 (0.0/s), switches 2 (19047.6/s);IDLE1116 cpu 2 over 0.0 s: wakeup IPIs 2 (19047.6/s), other IRQs 0 (0.0/s), switches 0 (0.0/s);IDLE1116 cpu 3 over 0.0 s: wakeup IPIs 0 (0.0/s), other IRQs 0 (0.0/s), switches 3 (28571.4/s); 07:49:00
+S2 a (no load): R1116 RESULT 8 threads x 1000 us, 60 s: 472383 sleeps, mean 1014 us, worst 3536 us, 0 over 10000 us 07:50:01
+S2 b1 (load, 2 sessions, 1 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 21574 sleeps, mean 1015 us, worst 22000 us, 2 over 10000 us 07:50:09
+S2 b2 (load, 3 sessions, 2 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 19409 sleeps, mean 1011 us, worst 20613 us, 3 over 10000 us 07:50:19
+S2 b3 (load, 3 sessions, 2 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 20256 sleeps, mean 1011 us, worst 21106 us, 3 over 10000 us 07:50:30
+S2 b4 (load, 3 sessions, 2 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 19474 sleeps, mean 1011 us, worst 17597 us, 2 over 10000 us 07:50:41
+S2 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 07:50:43
+staged build_id = "v0.10.0-dev-72-g293cbca9+x17cc-dirty.170af66647b5" 07:50:43
+power cycle 07:50:55
+D2: redox-rpi v0.10.0-dev-72-g293cbca9+x17cc-dirty.170af66647b5 (netboot, 2026-12-14T07:16:42Z | login at 38.657 s, kernel->login 1877 ms | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 07:51:42
+D2 cc: RC-0 RC-0  07:51:45
+D2 idle start (120 s after login) 07:53:22
+D2 idle: IDLE1116 cpu 0 over 24.6 s (the ring's last events only): wakeup IPIs 50 (2.0/s), other IRQs 2917 (118.4/s), switches 1127 (45.8/s);IDLE1116 cpu 1 over 22.9 s (the ring's last events only): wakeup IPIs 380 (16.6/s), other IRQs 2296 (100.1/s), switches 1418 (61.8/s);IDLE1116 cpu 2 over 33.1 s (the ring's last events only): wakeup IPIs 571 (17.2/s), other IRQs 3360 (101.5/s), switches 162 (4.9/s);IDLE1116 cpu 3 over 32.3 s (the ring's last events only): wakeup IPIs 535 (16.6/s), other IRQs 3263 (101.0/s), switches 295 (9.1/s); 07:54:23
+D2 a (no load): R1116 RESULT 8 threads x 1000 us, 60 s: 472635 sleeps, mean 1014 us, worst 2398 us, 0 over 10000 us 07:55:25
+D2 b1 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 475043 sleeps, mean 1009 us, worst 6020 us, 0 over 10000 us 07:56:29
+D2 b2 (load, 18 sessions, 17 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 474974 sleeps, mean 1009 us, worst 4213 us, 0 over 10000 us 07:57:33
+D2 b3 (load, 13 sessions, 12 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 296973 sleeps, mean 1009 us, worst 12359 us, 1 over 10000 us 07:58:19
+D2 b4 (load, 9 sessions, 8 opened during the run): R1116 RESULT 8 threads x 1000 us, 60 s: 188699 sleeps, mean 1009 us, worst 14035 us, 5 over 10000 us 07:58:51
+D2 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 07:58:53
+power cycle 07:59:05
+found after 28 s
+stable up build_id = "v0.10.0-dev-65-gf7ffed3b+x6d71" 07:59:38
