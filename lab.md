@@ -54,11 +54,10 @@ The systemd user service `redox-serial.service` records everything to
 ## Stable image
 
 <!-- stable-image: written by scripts/update-stable.sh -->
-Staged on the TFTP server whenever no test runs: `v0.9.0-dev-54-g63b539b2+x6d71`, tested
-2026-12-11 with `scripts/pi-test.py` ([report](reports/stable-2026-12-11.md), starts:
-0 of 300 failed). A copy is in `/srv/tftp/backup-v0.9.0-dev-54-g63b539b2+x6d71/`, and
-`/srv/tftp/stable` points to it. (Corrected by hand on 2026-12-13: the nightly's dev-98 was
-not promoted, see [reports/stable-2026-12-13.md](reports/stable-2026-12-13.md#correction).)
+Staged on the TFTP server whenever no test runs: `v0.10.0-dev-65-gf7ffed3b+x6d71`, tested
+2026-12-14 with `scripts/pi-test.py` ([report](reports/stable-2026-12-14.md), starts:
+0 of 300 failed). A copy is in `/srv/tftp/backup-v0.10.0-dev-65-gf7ffed3b+x6d71/`, and
+`/srv/tftp/stable` points to it.
 <!-- /stable-image -->
 
 The stable image is the newest build of redox-rpi main that passed
