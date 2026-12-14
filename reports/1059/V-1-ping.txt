@@ -1,0 +1,15 @@
+### serial login done
+### ping -c 3 <lan-ip>; echo RC-$?  (typing 5.6 s, total 8.0 s)
+root:~# proot:~# piroot:~# pinroot:~# pingroot:~# ping root:~# ping -root:~# ping -croot:~# ping -c root:~# ping -c 3root:~# ping -c 3 root:~# ping -c 3 1root:~# ping -c 3 19[ 57255 ms] arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 40 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+root:~# ping -c 3 192root:~# ping -c 3 192.root:~# ping -c 3 192.1root:~# ping -c 3 192.16root:~# ping -c 3 192.168root:~# ping -c 3 192.168.root:~# ping -c 3 192.168.1root:~# ping -c 3 192.168.17root:~# ping -c 3 192.168.178root:~# ping -c 3 192.168.178.root:~# ping -c 3 <lan-ip>root:~# ping -c 3 <lan-ip>root:~# ping -c 3 <lan-ip>root:~# ping -c 3 <lan-ip>;root:~# ping -c 3 <lan-ip>; root:~# ping -c 3 <lan-ip>; eroot:~# ping -c 3 <lan-ip>; ecroot:~# ping -c 3 <lan-ip>; echroot:~# ping -c 3 <lan-ip>; echoroot:~# ping -c 3 <lan-ip>; echo root:~# ping -c 3 <lan-ip>; echo Rroot:~# ping -c 3 <lan-ip>; echo RCroot:~# ping -c 3 <lan-ip>; echo RC-root:~# ping -c 3 <lan-ip>; echo RC-$root:~# ping -c 3 <lan-ip>; echo RC-$?root:~# ping -c 3 <lan-ip>; echo RC-$?
+[ 61185 ms] arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 60 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+PING <lan-ip> (<lan-ip>) 40(68) bytes of data.
+From <lan-ip> icmp_seq=0 time=0.632ms
+From <lan-ip> icmp_seq=1 time=0.529ms
+[ 63204 ms] arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 47 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+From <lan-ip> icmp_seq=2 time=0.849ms
+--- <lan-ip> ping statistics ---
+3 packets transmitted, 3 packets received, 0.00% packet loss
+rtt min/avg/max = 0.529/0.670/0.849 ms
+RC-0
+⏎                                                                                root:~# root:~# 

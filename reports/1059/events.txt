@@ -1,0 +1,20 @@
+start 22:31:24
+power on 22:31:38.181
+V rbc-load: ok chain 65480 bytes, start 0x80000200, SDRAM running 22:31:51.455
+found after 24 s
+V: login 1 | serial-console line 0 | bad 0 | stub 12 | milestones 0 22:32:20.564
+V inputd:  22:32:20.571
+V dwc2d stuck/restart/reset:  22:32:20.577
+V step1 ping: 3 packets transmitted, 3 packets received, 0.00% packet loss RC-0  22:32:41.904
+V step2: root:~# croot:~# caroot:~# catroot:~# cat root:~# cat /root:~# cat /sroot:~# cat /scroot:~# cat /schroot:~# cat /scheroot:~# cat /schemroot:~# cat /schemeroot:~# cat /scheme/root:~# cat /scheme/sroot:~# cat /scheme/syroot:~# cat /scheme/sysroot:~# cat /scheme/sys/root:~# cat /scheme/sys/lroot:~# cat /scheme/sys/loroot:~# cat /scheme/sys/logroot:~# cat /scheme/sys/log root:~# cat /scheme/sys/log |root:~# cat /scheme/sys/log | root:~# cat /scheme/sys/log | groot:~# cat /scheme/sys/log | grroot:~#  22:33:21.777
+V step3: root:~# cat /scheme/sys/log | grep -a "dwc2d: controller" | tail -3root:~# cat /scheme/sys/log | grep -a "dwc2d: controller" | tail -3root:~# cat /scheme/sys/log | grep -a "dwc2d: controller" | tail -3root:~# cat /scheme/sys/log | grep -a "dwc2d: controller" | tail -3root:~# cat /scheme/sys/log | grep -a "dwc2d: controller" | tail -3root:~# cat /scheme/sys/log | grep -a "dwc2d: controller" | tail -3root:~# cat /scheme/sys/log | grep -a "dwc2d: controller" | tail -3root:~# cat /scheme/sys/log | grep -a "dwc2d: controller" | tail -3root:~# cat /scheme/sys/log | grep -a "dwc2d: controller" | tail 22:35:17.265
+V step4: root:~# lroot:~# lsroot:~# ls root:~# ls /root:~# ls /troot:~# ls /tmroot:~# ls /tmproot:~# ls /tmp/root:~# ls /tmp/droot:~# ls /tmp/dwroot:~# ls /tmp/dwcroot:~# ls /tmp/dwc2root:~# ls /tmp/dwc2droot:~# ls /tmp/dwc2d-root:~# ls /tmp/dwc2d-croot:~# ls /tmp/dwc2d-cyroot:~# ls /tmp/dwc2d-cycroot:~# ls  22:35:33.362
+power on 22:35:46.472
+K rbc-load: ok chain 65480 bytes, start 0x80000200, SDRAM running 22:35:59.498
+found after 26 s
+K: login 1 | serial-console line 0 | bad 0 | stub 13 | milestones 0 22:36:30.594
+K inputd: inputd: keyboard layout de from the command line  22:36:30.600
+K dwc2d stuck/restart/reset:  22:36:30.605
+power on 22:36:42.722
+found after 28 s
+stable up 22:37:22.970
