@@ -1,0 +1,32 @@
+start 14:59:16
+staged build_id = "v0.10.0-dev-79-g3f5b08a9+xe151-dirty.170af66647b5" 14:59:16
+power cycle 14:59:28
+O1: redox-rpi v0.10.0-dev-79-g3f5b08a9+xe151-dirty.170af66647b5 (netboot, 2026-12-14T14:46:06Z | login at 38.948 s | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 15:00:15
+O1 cc: RC-0  15:00:17
+O1 um: UM1158 alone 1 MiB: munmap mean 149 us, best 146, worst 161;UM1158 alone 4 MiB: munmap mean 513 us, best 508, worst 523;UM1158 alone 16 MiB: munmap mean 1952 us, best 1939, worst 1978;UM1158 with spinners 1 MiB: munmap mean 155 us, best 150, worst 165;UM1158 with spinners 4 MiB: munmap mean 511 us, best 503, worst 523;UM1158 with spinners 16 MiB: munmap mean 2060 us, best 1974, worst 2443; 15:00:19
+O1 sessions: 20/20 rc 0 15:01:31
+O1 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 | munmap-time lines 113, 0x538000: 23 15:01:33
+staged build_id = "v0.10.0-dev-81-g3462fb28+xe151-dirty.170af66647b5" 15:01:33
+power cycle 15:01:45
+R1: redox-rpi v0.10.0-dev-81-g3462fb28+xe151-dirty.170af66647b5 (netboot, 2026-12-14T14:43:47Z | login at 38.680 s | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 15:02:31
+R1 cc: RC-0  15:02:34
+R1 um: UM1158 alone 1 MiB: munmap mean 88 us, best 83, worst 98;UM1158 alone 4 MiB: munmap mean 272 us, best 264, worst 283;UM1158 alone 16 MiB: munmap mean 975 us, best 954, worst 1034;UM1158 with spinners 1 MiB: munmap mean 93 us, best 89, worst 106;UM1158 with spinners 4 MiB: munmap mean 274 us, best 266, worst 283;UM1158 with spinners 16 MiB: munmap mean 1059 us, best 960, worst 1257; 15:02:36
+R1 sessions: 20/20 rc 0 15:03:47
+R1 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 | munmap-time lines 49, 0x538000: 23 15:03:49
+staged build_id = "v0.10.0-dev-79-g3f5b08a9+xe151-dirty.170af66647b5" 15:03:49
+power cycle 15:04:01
+O2: redox-rpi v0.10.0-dev-79-g3f5b08a9+xe151-dirty.170af66647b5 (netboot, 2026-12-14T14:46:06Z | login at 38.706 s | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 15:04:48
+O2 cc: RC-0  15:04:50
+O2 um: UM1158 alone 1 MiB: munmap mean 149 us, best 146, worst 160;UM1158 alone 4 MiB: munmap mean 513 us, best 506, worst 529;UM1158 alone 16 MiB: munmap mean 1936 us, best 1931, worst 1946;UM1158 with spinners 1 MiB: munmap mean 154 us, best 152, worst 166;UM1158 with spinners 4 MiB: munmap mean 510 us, best 504, worst 523;UM1158 with spinners 16 MiB: munmap mean 2022 us, best 1973, worst 2285; 15:04:52
+O2 sessions: 20/20 rc 0 15:06:04
+O2 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 | munmap-time lines 113, 0x538000: 23 15:06:06
+staged build_id = "v0.10.0-dev-81-g3462fb28+xe151-dirty.170af66647b5" 15:06:06
+power cycle 15:06:18
+R2: redox-rpi v0.10.0-dev-81-g3462fb28+xe151-dirty.170af66647b5 (netboot, 2026-12-14T14:43:47Z | login at 38.645 s | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 15:07:04
+R2 cc: RC-0  15:07:07
+R2 um: UM1158 alone 1 MiB: munmap mean 87 us, best 75, worst 103;UM1158 alone 4 MiB: munmap mean 271 us, best 262, worst 285;UM1158 alone 16 MiB: munmap mean 955 us, best 950, worst 979;UM1158 with spinners 1 MiB: munmap mean 93 us, best 88, worst 108;UM1158 with spinners 4 MiB: munmap mean 270 us, best 265, worst 285;UM1158 with spinners 16 MiB: munmap mean 1039 us, best 960, worst 1265; 15:07:09
+R2 sessions: 20/20 rc 0 15:08:21
+R2 serial end: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 | munmap-time lines 45, 0x538000: 23 15:08:23
+power cycle 15:08:35
+found after 28 s
+stable up build_id = "v0.10.0-dev-65-gf7ffed3b+x6d71" 15:09:09
