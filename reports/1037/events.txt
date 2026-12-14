@@ -1,0 +1,14 @@
+start 10:05:17
+harddrive.img.gz: OK
+manifest.toml: OK
+saved current Pi 400 files: build_id = "v0.8.0-dev-116-g06eb66ab+x5d1b" 10:05:18
+staged build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 10:05:18
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 10:05:56
+boot1: login | banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) | panic 0 unhandled 0 relibc 0 10:06:06
+serial boot1-ps done 10:06:11
+boot1 usbhidd lines: 2 10:06:11
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 10:06:47
+boot2: login | banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) | panic 0 unhandled 0 relibc 0 10:06:57
+serial boot2-ps done 10:07:02
+boot2 usbhidd lines: 2 10:07:02
+PASS: image stays staged 10:07:04
