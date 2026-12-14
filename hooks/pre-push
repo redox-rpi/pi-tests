@@ -14,4 +14,7 @@ while read -r local_ref local_sha remote_ref remote_sha; do
     fi
     python3 "$top/scripts/check-private.py" --range "$base..$local_sha" || status=1
 done
+# Refuse a row number used twice in queue.md (scripts/check-numbers.py). After a
+# rejected push or a rebase, re-read "Next number" and renumber your row.
+python3 "$top/scripts/check-numbers.py" >/dev/null || { python3 "$top/scripts/check-numbers.py" | grep -a "^error"; echo "pre-push: row number clash in queue.md: take the Next number again and renumber your row"; status=1; }
 exit $status
