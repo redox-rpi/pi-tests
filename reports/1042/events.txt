@@ -1,0 +1,20 @@
+start 12:20:31
+harddrive-TL.img.gz: OK
+manifest-T.toml: OK
+staged build_id = "v0.10.0-dev-69-gb90b82fe+x9cc2-dirty.170af66647b5" 12:20:31
+power cycle 12:20:43
+found after 28 s
+boot1 banner: redox-rpi v0.10.0-dev-69-gb90b82fe+x9cc2-dirty.170af66647b5 (netboot, 2026-12-14T11:10:00Z) 12:21:31
+s1 done 12:21:39
+s2 done 12:21:47
+s3 done 12:21:51
+s4 done 12:22:07
+boot1: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 12:22:07
+found after 22 s
+boot2: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 | tz line: tz: time zone Europe/London (from /scheme/data/timezone) 12:22:55
+s5 done 12:23:03
+s6 done 12:23:20
+all: panic=0 fatal=0 relibc=0 unhandled=0 starts=2 12:23:22
+power cycle 12:23:35
+found after 28 s
+stable up build_id = "v0.10.0-dev-65-gf7ffed3b+x6d71" 12:24:03
