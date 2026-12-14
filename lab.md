@@ -60,6 +60,14 @@ Staged on the TFTP server whenever no test runs: `v0.10.0-dev-65-gf7ffed3b+x6d71
 `/srv/tftp/stable` points to it.
 <!-- /stable-image -->
 
+<!-- stable-image-pi400: written by scripts/update-stable-pi400.sh -->
+**Pi 400:** `v0.9.0-dev-176-g573a4fa5+x5d1b`, tested 2026-12-14 in QEMU and on the Pi 400 by Test 1037
+([report](reports/stable-pi400-2026-12-14.md)). The files are in
+`/srv/tftp/backup-pi400-v0.9.0-dev-176-g573a4fa5+x5d1b/`, and `/srv/tftp/stable-pi400` points
+to them. To restore: copy `harddrive.img.gz` and `manifest.toml` from
+there into `/srv/tftp/pi400/`, then reboot the Pi 400.
+<!-- /stable-image-pi400 -->
+
 The stable image is the newest build of redox-rpi main that passed
 `pi-test.py` in the nightly run. Restore it after a test:
 
