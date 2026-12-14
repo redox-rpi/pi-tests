@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T03:30+00:00",
+ "generated": "2026-12-14T03:30+00:00",
  "days": 30,
  "rev": "HEAD",
  "tests_repo": "redox-rpi/pi-tests",
@@ -20,9 +20,9 @@
    "none": 1
   },
   "redox-rpi": {
-   "none": 105,
-   "Bug": 20,
+   "none": 109,
    "Feature": 82,
+   "Bug": 20,
    "Task": 36,
    "Epic": 11
   },
@@ -46,16 +46,20 @@
  },
  "no_type": [
   "apps#3",
+  "#1133",
+  "#1150",
+  "#1147",
+  "#1140",
+  "#1149",
+  "#1142",
+  "#1134",
   "#1129",
-  "#1131",
   "#790",
   "#1116",
   "#1126",
   "#673",
-  "#1121",
   "#1113",
   "#664",
-  "#1110",
   "#1114",
   "#1104",
   "#660",
@@ -253,9 +257,15 @@
   1063,
   1086,
   1089,
-  1110,
   1116,
-  1126
+  1126,
+  1133,
+  1134,
+  1140,
+  1142,
+  1147,
+  1149,
+  1150
  ],
  "stale_in_progress": [
   40,
@@ -288,10 +298,10 @@
   207,
   217
  ],
- "prs_merged": 305,
+ "prs_merged": 316,
  "lead_time_h": {
-  "median": 18.7,
-  "p90": 219.5
+  "median": 18.6,
+  "p90": 214.4
  },
  "prs_without_issue": [
   429,
@@ -383,7 +393,12 @@
   1090,
   1062,
   893,
-  1125
+  1125,
+  1132,
+  1130,
+  1123,
+  1144,
+  1145
  ],
  "stale_ci_merges": [
   172,
@@ -525,19 +540,16 @@
   1071,
   1095,
   1023,
-  893
+  893,
+  1130,
+  1083
  ],
- "main_red_hours": 26.6,
+ "main_red_hours": 13.7,
  "main_red_streaks": [
   {
-   "from": "88cfa36f",
-   "start": "2026-11-12T20:10+00:00",
-   "hours": 4.5
-  },
-  {
-   "from": "f7763abc",
-   "start": "2026-11-13T19:04+00:00",
-   "hours": 17.6
+   "from": "8cb5b17f",
+   "start": "2026-11-13T19:40+00:00",
+   "hours": 9.2
   },
   {
    "from": "10b2e119",
@@ -561,9 +573,9 @@
  },
  "direct_patch_commits": [],
  "pi_rows": {
-  "pass": 371,
-  "fail": 96,
-  "other": 79
+  "pass": 370,
+  "fail": 92,
+  "other": 75
  },
  "sightings": {
   "28": [],
@@ -575,12 +587,14 @@
   "79": [],
   "129": [],
   "205": [],
-  "207": [
-   "#384"
-  ]
+  "207": []
  },
- "flaky_rows": 2,
+ "flaky_rows": 1,
  "dirty_rows": [
+  "#1036",
+  "#1026",
+  "#1027",
+  "#1023",
   "#1020",
   "#1017",
   "#1011",
@@ -598,23 +612,23 @@
  ],
  "pi_rows_per_topic": {
   "assistant": 1,
-  "audio": 17,
-  "boards": 17,
-  "boot": 21,
-  "ci": 14,
+  "audio": 16,
+  "boards": 15,
+  "boot": 20,
+  "ci": 13,
   "firmware": 6,
   "gpio": 0,
   "graphics": 66,
-  "network": 55,
+  "network": 53,
   "process": 0,
-  "quality": 6,
-  "relibc": 18,
+  "quality": 2,
+  "relibc": 17,
   "sdcard": 13,
   "smarthome": 5,
-  "stability": 24,
-  "tcc": 1,
+  "stability": 23,
+  "tcc": 0,
   "time": 7,
-  "usb": 33,
+  "usb": 32,
   "verification": 1,
   "zero2w": 13
  },
@@ -660,8 +674,8 @@
  },
  "req_rev": "HEAD",
  "patches_with_issue": {
-  "named": 120,
-  "total": 232
+  "named": 125,
+  "total": 237
  },
  "boot_time": {
   "3B+": [
@@ -702,13 +716,13 @@
  "panic": {
   "patches": {
    "kernel": {
-    "todo": 0,
+    "todo": 1,
     "unimplemented": 0,
     "expect_todo": 1,
     "panic": 0,
     "unreachable": 0,
     "unwrap": 2,
-    "expect": 4
+    "expect": 6
    },
    "base": {
     "todo": 0,
@@ -717,7 +731,7 @@
     "panic": 1,
     "unreachable": 6,
     "unwrap": 112,
-    "expect": 99
+    "expect": 107
    }
   },
   "kernel": {
@@ -726,8 +740,8 @@
    "expect_todo": 0,
    "panic": 30,
    "unreachable": 16,
-   "unwrap": 122,
-   "expect": 112
+   "unwrap": 123,
+   "expect": 113
   },
   "runtime": {
    "panics": [
@@ -745,11 +759,12 @@
    "logs_read": {
     "3b+": 17,
     "pi400": 17,
-    "zero2w": 15
+    "zero2w": 14
    },
-   "since": "2026-11-13"
+   "since": "2026-11-14"
   },
   "over_limits": [
+   "kernel patches todo 1 > 0",
    "kernel patches expect_todo 1 > 0"
   ]
  },
@@ -810,33 +825,33 @@
    "issue_refs": 90
   },
   "scripts": {
-   "code": 10979,
+   "code": 11196,
    "by_language": {
     "python": {
-     "files": 30,
-     "code": 6184,
-     "comment": 235,
-     "functions": 295,
+     "files": 31,
+     "code": 6401,
+     "comment": 236,
+     "functions": 302,
      "long_functions": 15
     },
     "shell": {
      "files": 40,
      "code": 4795,
-     "comment": 1670,
+     "comment": 1674,
      "functions": 0,
      "long_functions": 0
     }
    },
    "duplicated": 475,
-   "duplicated_pct": 4.3,
+   "duplicated_pct": 4.2,
    "over_limit": [
+    [
+     "regression-set.py",
+     862
+    ],
     [
      "build-image.sh",
      829
-    ],
-    [
-     "regression-set.py",
-     729
     ],
     [
      "quality-kpis.py",
@@ -859,21 +874,21 @@
    "tests": 1,
    "unsafe": 0,
    "req_refs": 13,
-   "issue_refs": 229
+   "issue_refs": 240
   }
  },
  "kpis": [
   {
    "key": "open_by_repo_type",
    "name": "Open issues by repo and type",
-   "value": "apps: none 1; redox-rpi: Bug 20, Epic 11, Feature 82, Task 36, none 105; rpi-open-firmware: Bug 4, Epic 9, Feature 33, Task 2, none 12; tinycc: Bug 2, Feature 5, Task 2; vc4d: Bug 1, Feature 1, none 6",
+   "value": "apps: none 1; redox-rpi: Bug 20, Epic 11, Feature 82, Task 36, none 109; rpi-open-firmware: Bug 4, Epic 9, Feature 33, Task 2, none 12; tinycc: Bug 2, Feature 5, Task 2; vc4d: Bug 1, Feature 1, none 6",
    "ok": true,
    "details": "types in use: Bug, Epic, Feature, Task, none; repos read: .github, apps, drivers, pi-tests, pkg, redox-rpi, rpi-open-firmware, tinycc, vc4-toolchain, vc4d"
   },
   {
    "key": "no_type",
    "name": "Open issues without a type",
-   "value": "124",
+   "value": "128",
    "ok": false,
    "details": "Task/Bug/Feature not set yet"
   },
@@ -887,9 +902,9 @@
   {
    "key": "no_topic",
    "name": "Unlabelled open issues",
-   "value": "49",
+   "value": "55",
    "ok": false,
-   "details": "[#433](https://github.com/redox-rpi/redox-rpi/issues/433), [#435](https://github.com/redox-rpi/redox-rpi/issues/435), [#439](https://github.com/redox-rpi/redox-rpi/issues/439), [#566](https://github.com/redox-rpi/redox-rpi/issues/566), [#577](https://github.com/redox-rpi/redox-rpi/issues/577), [#579](https://github.com/redox-rpi/redox-rpi/issues/579), [#601](https://github.com/redox-rpi/redox-rpi/issues/601), [#610](https://github.com/redox-rpi/redox-rpi/issues/610), [#615](https://github.com/redox-rpi/redox-rpi/issues/615), [#619](https://github.com/redox-rpi/redox-rpi/issues/619), [#624](https://github.com/redox-rpi/redox-rpi/issues/624), [#631](https://github.com/redox-rpi/redox-rpi/issues/631) and 37 more"
+   "details": "[#433](https://github.com/redox-rpi/redox-rpi/issues/433), [#435](https://github.com/redox-rpi/redox-rpi/issues/435), [#439](https://github.com/redox-rpi/redox-rpi/issues/439), [#566](https://github.com/redox-rpi/redox-rpi/issues/566), [#577](https://github.com/redox-rpi/redox-rpi/issues/577), [#579](https://github.com/redox-rpi/redox-rpi/issues/579), [#601](https://github.com/redox-rpi/redox-rpi/issues/601), [#610](https://github.com/redox-rpi/redox-rpi/issues/610), [#615](https://github.com/redox-rpi/redox-rpi/issues/615), [#619](https://github.com/redox-rpi/redox-rpi/issues/619), [#624](https://github.com/redox-rpi/redox-rpi/issues/624), [#631](https://github.com/redox-rpi/redox-rpi/issues/631) and 43 more"
   },
   {
    "key": "stale_in_progress",
@@ -915,7 +930,7 @@
   {
    "key": "pr_lead_time",
    "name": "PR lead time (median / p90)",
-   "value": "18.7 h / 219.5 h over 305 PRs",
+   "value": "18.6 h / 214.4 h over 316 PRs",
    "ok": true,
    "details": ""
   },
@@ -929,16 +944,16 @@
   {
    "key": "code_prs_without_pi_test",
    "name": "Code PRs without a Pi test named (P2)",
-   "value": "78",
+   "value": "83",
    "ok": false,
-   "details": "[#417](https://github.com/redox-rpi/redox-rpi/pull/417), [#402](https://github.com/redox-rpi/redox-rpi/pull/402), [#437](https://github.com/redox-rpi/redox-rpi/pull/437), [#164](https://github.com/redox-rpi/redox-rpi/pull/164), [#457](https://github.com/redox-rpi/redox-rpi/pull/457), [#559](https://github.com/redox-rpi/redox-rpi/pull/559), [#590](https://github.com/redox-rpi/redox-rpi/pull/590), [#585](https://github.com/redox-rpi/redox-rpi/pull/585), [#613](https://github.com/redox-rpi/redox-rpi/pull/613), [#594](https://github.com/redox-rpi/redox-rpi/pull/594), [#614](https://github.com/redox-rpi/redox-rpi/pull/614), [#620](https://github.com/redox-rpi/redox-rpi/pull/620) and 66 more"
+   "details": "[#417](https://github.com/redox-rpi/redox-rpi/pull/417), [#402](https://github.com/redox-rpi/redox-rpi/pull/402), [#437](https://github.com/redox-rpi/redox-rpi/pull/437), [#164](https://github.com/redox-rpi/redox-rpi/pull/164), [#457](https://github.com/redox-rpi/redox-rpi/pull/457), [#559](https://github.com/redox-rpi/redox-rpi/pull/559), [#590](https://github.com/redox-rpi/redox-rpi/pull/590), [#585](https://github.com/redox-rpi/redox-rpi/pull/585), [#613](https://github.com/redox-rpi/redox-rpi/pull/613), [#594](https://github.com/redox-rpi/redox-rpi/pull/594), [#614](https://github.com/redox-rpi/redox-rpi/pull/614), [#620](https://github.com/redox-rpi/redox-rpi/pull/620) and 71 more"
   },
   {
    "key": "stale_ci_merges",
    "name": "Stale-CI merges (P3)",
-   "value": "140",
+   "value": "142",
    "ok": false,
-   "details": "last commit older than an earlier merge in the same patch directory: [#172](https://github.com/redox-rpi/redox-rpi/pull/172), [#310](https://github.com/redox-rpi/redox-rpi/pull/310), [#403](https://github.com/redox-rpi/redox-rpi/pull/403), [#402](https://github.com/redox-rpi/redox-rpi/pull/402), [#425](https://github.com/redox-rpi/redox-rpi/pull/425), [#437](https://github.com/redox-rpi/redox-rpi/pull/437), [#438](https://github.com/redox-rpi/redox-rpi/pull/438), [#356](https://github.com/redox-rpi/redox-rpi/pull/356) and 132 more"
+   "details": "last commit older than an earlier merge in the same patch directory: [#172](https://github.com/redox-rpi/redox-rpi/pull/172), [#310](https://github.com/redox-rpi/redox-rpi/pull/310), [#403](https://github.com/redox-rpi/redox-rpi/pull/403), [#402](https://github.com/redox-rpi/redox-rpi/pull/402), [#425](https://github.com/redox-rpi/redox-rpi/pull/425), [#437](https://github.com/redox-rpi/redox-rpi/pull/437), [#438](https://github.com/redox-rpi/redox-rpi/pull/438), [#356](https://github.com/redox-rpi/redox-rpi/pull/356) and 134 more"
   },
   {
    "key": "direct_patch_commits",
@@ -950,9 +965,9 @@
   {
    "key": "main_red_hours",
    "name": "Main red hours",
-   "value": "26.6 h in 5 streaks",
+   "value": "13.7 h in 4 streaks",
    "ok": false,
-   "details": "from 88cfa36f 4.5 h; from f7763abc 17.6 h; from 10b2e119 0.4 h; from b20a9cca 3.7 h; from be999498 0.4 h"
+   "details": "from 8cb5b17f 9.2 h; from 10b2e119 0.4 h; from b20a9cca 3.7 h; from be999498 0.4 h"
   },
   {
    "key": "nightly_pass_rate",
@@ -964,30 +979,30 @@
   {
    "key": "pi_pass_rate",
    "name": "Pi pass rate",
-   "value": "68 % (371 pass, 96 fail, 79 other)",
+   "value": "69 % (370 pass, 92 fail, 75 other)",
    "ok": true,
    "details": "\"other\": partly, finding, diagnosis"
   },
   {
    "key": "flaky_rate",
    "name": "Flaky rate",
-   "value": "0 % (2 of 546 rows)",
+   "value": "0 % (1 of 537 rows)",
    "ok": true,
    "details": "rows that name a tracked bug"
   },
   {
    "key": "patches_with_issue",
    "name": "Patches with an issue (P8)",
-   "value": "52 % (120 of 232)",
+   "value": "53 % (125 of 237)",
    "ok": true,
    "details": ""
   },
   {
    "key": "dirty_results",
    "name": "Dirty results (P9)",
-   "value": "14",
+   "value": "18",
    "ok": true,
-   "details": "#1020, #1017, #1011, #1009, #990, #986, #908, #906, #905, #903"
+   "details": "#1036, #1026, #1027, #1023, #1020, #1017, #1011, #1009, #990, #986"
   },
   {
    "key": "host_tests",
@@ -999,9 +1014,9 @@
   {
    "key": "pi_rows_per_topic",
    "name": "Pi rows per topic",
-   "value": "graphics 66, network 55, usb 33, stability 24, boot 21, relibc 18, audio 17, boards 17, ci 14, sdcard 13, zero2w 13, time 7, firmware 6, quality 6, smarthome 5, assistant 1, tcc 1, verification 1",
+   "value": "graphics 66, network 53, usb 32, stability 23, boot 20, relibc 17, audio 16, boards 15, ci 13, sdcard 13, zero2w 13, time 7, firmware 6, smarthome 5, quality 2, assistant 1, verification 1",
    "ok": true,
-   "details": "rows naming an issue of the topic (heuristic); no rows: gpio, process"
+   "details": "rows naming an issue of the topic (heuristic); no rows: gpio, process, tcc"
   },
   {
    "key": "checklist_completion",
@@ -1027,28 +1042,28 @@
   {
    "key": "panic_static",
    "name": "Panic paths in the kernel (aarch64 and generic)",
-   "value": "unimplemented! 1, panic! 30, unreachable! 16, unwrap 122, expect 112",
+   "value": "unimplemented! 1, panic! 30, unreachable! 16, unwrap 123, expect 113",
    "ok": false,
-   "details": "lines our kernel patches add: expect(\"TODO 1, unwrap 2, expect 4; lines our base patches add: panic! 1, unreachable! 6, unwrap 112, expect 99; **over the limit:** kernel patches expect_todo 1 > 0"
+   "details": "lines our kernel patches add: todo! 1, expect(\"TODO 1, unwrap 2, expect 6; lines our base patches add: panic! 1, unreachable! 6, unwrap 112, expect 107; **over the limit:** kernel patches todo 1 > 0, kernel patches expect_todo 1 > 0"
   },
   {
    "key": "panic_runtime",
    "name": "Kernel panics in the serial logs",
    "value": "2",
    "ok": false,
-   "details": "3b+ 2026-12-13: 2 (v0.9.0-dev-75-g63a61b30+x4310-dirty.170af66647b5, v0.9.0-dev-76-g4cf63893+x4310-dirty.170af66647b5); since 2026-11-13, logs read: 3b+ 17, pi400 17, zero2w 15; check: any panic, each needs an issue"
+   "details": "3b+ 2026-12-13: 2 (v0.9.0-dev-75-g63a61b30+x4310-dirty.170af66647b5, v0.9.0-dev-76-g4cf63893+x4310-dirty.170af66647b5); since 2026-11-14, logs read: 3b+ 17, pi400 17, zero2w 14; check: any panic, each needs an issue"
   },
   {
    "key": "code_lines",
    "name": "Code lines (no blank or comment lines)",
-   "value": "scripts: 10979; tools: 16370",
+   "value": "scripts: 11196; tools: 16370",
    "ok": true,
    "details": "growth shows here; [rules](https://github.com/redox-rpi/redox-rpi/blob/main/docs/process/coding-standards.md#code-rules)"
   },
   {
    "key": "code_duplicated",
    "name": "Duplicated code (6-line blocks)",
-   "value": "scripts: 4.3 %; tools: 3.3 %",
+   "value": "scripts: 4.2 %; tools: 3.3 %",
    "ok": false,
    "details": "check above 3 % in an area"
   },
@@ -1057,7 +1072,7 @@
    "name": "Files over the size limit (600 Rust/C, 400 script)",
    "value": "11",
    "ok": false,
-   "details": "scripts/build-image.sh 829, scripts/regression-set.py 729, scripts/quality-kpis.py 616, scripts/pi-test.py 568, scripts/chaos-host.py 463, scripts/update-stable.sh 427, tools/chaos/chaos.c 1001, tools/serverfs/src/main.rs 797 \u2026"
+   "details": "scripts/regression-set.py 862, scripts/build-image.sh 829, scripts/quality-kpis.py 616, scripts/pi-test.py 568, scripts/chaos-host.py 463, scripts/update-stable.sh 427, tools/chaos/chaos.c 1001, tools/serverfs/src/main.rs 797 \u2026"
   },
   {
    "key": "code_long_functions",
