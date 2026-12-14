@@ -1,0 +1,20 @@
+start 23:54:02
+power on 23:54:15.960
+Q1 rbc-load: ok chain 65480 bytes, start 0x80000200, SDRAM running 23:54:29.449
+found after 24 s
+Q1: login 1 | serial-console line 0 | bad 0 | stub 0 | milestones 5 23:54:58.149
+Q1 milestone lines: [ 35314 ms] redox: kernel ready, starting init|[ 35751 ms] redox: initfs ready|[ 35917 ms] redox: root mounted|[ 36136 ms] redox: login ready| 23:54:58.155
+power on 23:55:11.274
+Q2 rbc-load: ok chain 65480 bytes, start 0x80000200, SDRAM running 23:55:24.565
+found after 24 s
+Q2: login 1 | serial-console line 0 | bad 0 | stub 0 | milestones 5 23:55:53.664
+Q2 milestone lines: [ 35388 ms] redox: kernel ready, starting init|[ 35825 ms] redox: initfs ready|[ 35991 ms] redox: root mounted|[ 36209 ms] redox: login ready| 23:55:53.671
+power on 23:56:06.787
+V rbc-load: ok chain 65480 bytes, start 0x80000200, SDRAM running 23:56:20.770
+found after 24 s
+V: login 1 | serial-console line 0 | bad 0 | stub 12 | milestones 0 23:56:49.177
+V milestone lines:  23:56:49.184
+V sys/log: root:~# grep -a "initroot:~# grep -a "initfroot:~# grep -a "initfsroot:~# grep -a "initfs root:~# grep -a "initfs rroot:~# grep -a "initfs reroot:~# grep -a "initfs rearoot:~# grep -a "initfs readroot:~# grep -a "initfs readyroot:~# grep -a "initfs ready"root:~# grep -a "initfs ready" root:~# grep - 23:57:10.436
+power on 23:57:22.172
+found after 28 s
+stable up 23:57:56.592
