@@ -1,0 +1,44 @@
+### serial login done
+### ls -ld /tmp  (typing 1.7 s, total 2.3 s)
+root:~# lroot:~# lsroot:~# ls root:~# ls -root:~# ls -lroot:~# ls -ldroot:~# ls -ld root:~# ls -ld /root:~# ls -ld /troot:~# ls -ld /tmroot:~# ls -ld /tmproot:~# ls -ld /tmp
+[ 57368 ms] arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 65 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+drwxrwxrwt 1 root root 4096 Jan  1  1970 /tmp
+⏎                                                                                root:~# root:~# 
+### touch /tmp/x; echo RC-$?  (typing 3.6 s, total 3.9 s)
+root:~# troot:~# toroot:~# touroot:~# toucroot:~# touchroot:~# touch root:~# touch /root:~# touch /troot:~# touch /tmroot:~# touch /tmproot:~# touch /tmp/root:~# touch /tmp/x[ 59588 ms] arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 45 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+root:~# touch /tmp/x;root:~# touch /tmp/x; root:~# touch /tmp/x; eroot:~# touch /tmp/x; ecroot:~# touch /tmp/x; echroot:~# touch /tmp/x; echoroot:~# touch /tmp/x; echo root:~# touch /tmp/x; echo Rroot:~# touch /tmp/x; echo RCroot:~# touch /tmp/x; echo RC-root:~# touch /tmp/x; echo RC-$root:~# touch /tmp/x; echo RC-$?root:~# touch /tmp/x; echo RC-$?
+[ 61527 ms] arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 61 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+RC-0
+⏎                                                                                root:~# root:~# 
+### ls -l /tmp/x; rm /tmp/x; echo RC-$?  (typing 5.3 s, total 5.9 s)
+root:~# ls -ld /tmproot:~# ls -ld /tmproot:~# ls -ld /tmproot:~# ls -ld /tmproot:~# ls -ld /tmproot:~# ls -l root:~# ls -l /root:~# ls -l /troot:~# ls -l /tmroot:~# ls -l /tmproot:~# ls -l /tmp/root:~# ls -l /tmp/xroot:~# ls -l /tmp/x;[ 63646 ms] arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 40 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+root:~# ls -l /tmp/x; root:~# ls -l /tmp/x; rroot:~# ls -l /tmp/x; rmroot:~# ls -l /tmp/x; rm root:~# ls -l /tmp/x; rm /root:~# ls -l /tmp/x; rm /troot:~# ls -l /tmp/x; rm /tmroot:~# ls -l /tmp/x; rm /tmproot:~# ls -l /tmp/x; rm /tmp/root:~# ls -l /tmp/x; rm /tmp/xroot:~# ls -l /tmp/x; rm /tmp/x;root:~# ls -l /tmp/x; rm /tmp/x; root:~# ls -l /tmp/x; rm /tmp/x; eroot:~# ls -l /tmp/x; rm /tmp/x; ecroot:~# ls -l /tmp/x; rm /tmp/x; echroot:~# ls -l /tmp/x; rm /tmp/x; echoroot:~# ls -l /tmp/x; rm /tmp/x; echo root:~# ls -l /tmp/x; rm /tmp/x; echo Rroot:~# ls -l /tmp/x; rm /tmp/x; echo RCroot:~# ls -l /tmp/x; rm /tmp/x; echo RC-root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?
+[ 67087 ms] arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 63 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+-rw-r--r-- 1 root root 0 Dec 14 20:50 /tmp/x
+RC-0
+⏎                                                                                root:~# root:~# 
+### ls /tmp/x; echo RC-$?  (typing 3.2 s, total 3.5 s)
+root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls /root:~# ls /troot:~# ls /tmroot:~# ls /tmproot:~# ls /tmp/root:~# ls /tmp/xroot:~# ls /tmp/x;root:~# ls /tmp/x; root:~# ls /tmp/x; e[1;38;5;85[ 69407 ms] arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 49 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+mroot:~# ls /tmp/x; ecroot:~# ls /tmp/x; echroot:~# ls /tmp/x; echoroot:~# ls /tmp/x; echo root:~# ls /tmp/x; echo Rroot:~# ls /tmp/x; echo RCroot:~# ls /tmp/x; echo RC-root:~# ls /tmp/x; echo RC-$root:~# ls /tmp/x; echo RC-$?root:~# ls /tmp/x; echo RC-$?
+[ 70828 ms] arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 62 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+ls: cannot access '/tmp/x': No such file or directory
+RC-2
+⏎                                                                                root:~# root:~# 
+### which sudo; echo RC-$?  (typing 3.3 s, total 3.6 s)
+root:~# wroot:~# whroot:~# whiroot:~# whicroot:~# whichroot:~# which root:~# which sroot:~# which suroot:~# which sudroot:~# which sudoroot:~# which sudo;root:~# which sudo; root:~# which sudo; e[ 72947 ms] arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 47 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+root:~# which sudo; ecroot:~# which sudo; echroot:~# which sudo; echoroot:~# which sudo; echo root:~# which sudo; echo Rroot:~# which sudo; echo RCroot:~# which sudo; echo RC-root:~# which sudo; echo RC-$root:~# which sudo; echo RC-$?root:~# which sudo; echo RC-$?
+/usr/bin/sudo
+RC-0
+⏎                                                                                root:~# root:~# 
+### sudo -u user touch /tmp/y; echo RC-$?  (typing 5.6 s, total 5.9 s)
+root:~# sroot:~# suroot:~# sudroot:~# sudoroot:~# sudo root:~# sudo -root:~# sudo -uroot:~# sudo -u root:~# sudo -u uroot:~# sudo -u usroot:~# sudo -u useroot:~# sudo -u userroot:~# sudo -u user root:~# sudo -u user troot:~# sudo -u user toroot:~# sudo -u user touroot:~# sudo -u user toucroot:~# sudo -u user touchroot:~# sudo -u user touch root:~# sudo -u user touch /root:~# sudo -u user touch /troot:~# sudo -u user touch /tmroot:~# sudo -u user touch /tmproot:~# sudo -u user touch /tmp/root:~# sudo -u user touch /tmp/yroot:~# sudo -u user touch /tmp/y;root:~# sudo -u user touch /tmp/y; root:~# sudo -u user touch /tmp/y; eroot:~# sudo -u user touch /tmp/y; ecroot:~# sudo -u user touch /tmp/y; echroot:~# sudo -u user touch /tmp/y; echoroot:~# sudo -u user touch /tmp/y; echo root:~# sudo -u user touch /tmp/y; echo Rroot:~# sudo -u user touch /tmp/y; echo RCroot:~# sudo -u user touch /tmp/y; echo RC-root:~# sudo -u user touch /tmp/y; echo RC-$root:~# sudo -u user touch /tmp/y; echo RC-$?root:~# sudo -u user touch /tmp/y; echo RC-$?
+sudo: failed to execute -u: No such file or directory (os error 2)
+RC-1
+⏎                                                                                root:~# root:~# 
+### ls -l /tmp/y; rm /tmp/y; echo RC-$?  (typing 5.3 s, total 5.9 s)
+root:~# ls /tmp/x; echo RC-$?root:~# ls /tmp/x; echo RC-$?root:~# ls /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/x; rm /tmp/x; echo RC-$?root:~# ls -l /tmp/yroot:~# ls -l /tmp/y;root:~# ls -l /tmp/y; root:~# ls -l /tmp/y; rroot:~# ls -l /tmp/y; rmroot:~# ls -l /tmp/y; rm root:~# ls -l /tmp/y; rm /root:~# ls -l /tmp/y; rm /troot:~# ls -l /tmp/y; rm /tmroot:~# ls -l /tmp/y; rm /tmproot:~# ls -l /tmp/y; rm /tmp/root:~# ls -l /tmp/y; rm /tmp/yroot:~# ls -l /tmp/y; rm /tmp/y;root:~# ls -l /tmp/y; rm /tmp/y; root:~# ls -l /tmp/y; rm /tmp/y; eroot:~# ls -l /tmp/y; rm /tmp/y; ecroot:~# ls -l /tmp/y; rm /tmp/y; echroot:~# ls -l /tmp/y; rm /tmp/y; echoroot:~# ls -l /tmp/y; rm /tmp/y; echo root:~# ls -l /tmp/y; rm /tmp/y; echo Rroot:~# ls -l /tmp/y; rm /tmp/y; echo RCroot:~# ls -l /tmp/y; rm /tmp/y; echo RC-root:~# ls -l /tmp/y; rm /tmp/y; echo RC-$root:~# ls -l /tmp/y; rm /tmp/y; echo RC-$?root:~# ls -l /tmp/y; rm /tmp/y; echo RC-$?
+[ 86014 ms] arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 60 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+ls: cannot access '/tmp/y': No such file or directory
+rm: cannot remove '/tmp/y': No such file or directory
+RC-1
+⏎                                                                                root:~# root:~# 
