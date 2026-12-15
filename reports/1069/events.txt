@@ -1,0 +1,41 @@
+start 05:57:35
+efi kept 11fb36ed2fc37888 05:57:35
+A staged build_id = "v0.9.0-dev-199-g85353dd7+x83a9" 05:57:36
+power cycle 05:57:48
+found after 28 s
+A banner: redox-rpi v0.9.0-dev-199-g85353dd7+x83a9 (netboot, 2026-12-15T05:47:11Z) 05:58:36
+A wifi-config rc=0: net-setup apply: applied 05:58:48
+A lease wait: found after 4 s 05:58:52
+A (3) ifaces: eth0  wlan0  | wlan0 routes: 2  | wlan0 bound yes 05:59:00
+A (3) host ping wlan0: no () 05:59:00
+A (4) kill: ### kill $(ps | grep /usr/lib/drivers/bcm2835-sdiod | head -n 1 | cut -d" " -f1); echo RC-$?  (0.6 s) | sdiod in ps after: 0 05:59:02
+A (5) ifaces: eth0  wlan0  | wlan0 routes: 2  | wlan0 status lines: 1 | eth0 addr: 1 | devsh: yes 05:59:23
+A (5) serial: failed-read 788 dropping 0 went-away 0 dhcpd-dropped 0 05:59:23
+A (6) restart wait: timeout waiting for: DHCP: wlan0 got
+none within 90 s 06:01:04
+A (6) ifaces: eth0  wlan0  | wlan0 routes: 2  | wlan0 bound yes | 'DHCP: wlan0 got' since boot: 1 06:01:15
+A (6) host ping wlan0: no () 06:01:15
+A (6) driver log: joined 4 | FAILED lines 1 | rm ### rm /tmp/sdiod2.log; echo RC-$?  (2.4 s)
+RC-0 06:01:24
+A serial: panicked=0 fatal=0 relibc=0 unhandled=0 06:01:24
+B staged build_id = "v0.9.0-dev-205-ge7872a16+x83a9" 06:01:24
+power cycle 06:01:36
+found after 28 s
+B banner: redox-rpi v0.9.0-dev-205-ge7872a16+x83a9 (netboot, 2026-12-15T05:43:12Z) 06:02:24
+B wifi-config rc=0: net-setup apply: applied 06:02:36
+B lease wait: found after 4 s 06:02:40
+B (3) ifaces: eth0  wlan0  | wlan0 routes: 2  | wlan0 bound yes 06:02:48
+B (3) host ping wlan0: no () 06:02:48
+B (4) kill: ### kill $(ps | grep /usr/lib/drivers/bcm2835-sdiod | head -n 1 | cut -d" " -f1); echo RC-$?  (0.6 s) | sdiod in ps after: 0 06:02:50
+B (5) ifaces: eth0  | wlan0 routes: 0  | wlan0 status lines: 0 | eth0 addr: 1 | devsh: yes 06:03:08
+B (5) serial: failed-read 1 dropping 1 went-away 0 dhcpd-dropped 1 06:03:08
+B (6) restart wait: found after 8 s 06:03:18
+B (6) ifaces: eth0  wlan0  | wlan0 routes: 2  | wlan0 bound yes | 'DHCP: wlan0 got' since boot: 2 06:03:26
+B (6) host ping wlan0: no () 06:03:26
+B (6) driver log: joined 1 | FAILED lines 1 | rm ### rm /tmp/sdiod2.log; echo RC-$?  (0.3 s)
+RC-0 06:03:28
+B serial: panicked=0 fatal=0 relibc=0 unhandled=0 06:03:28
+leak check: no values in 26 files (2 values checked) 06:03:28
+power cycle 06:03:40
+found after 26 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 06:04:18

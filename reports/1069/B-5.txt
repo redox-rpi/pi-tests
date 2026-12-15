@@ -1,0 +1,8 @@
+### ls /scheme/netcfg/ifaces  (0.3 s)
+eth0
+### grep -c wlan0 /scheme/netcfg/route/list  (0.3 s)
+0
+### cat /tmp/dhcpd.status  (0.3 s)
+eth0: bound 192.0.2.x/24 via 192.0.2.x
+### cat /scheme/netcfg/ifaces/eth0/addr/list  (0.3 s)
+192.0.2.x/24
