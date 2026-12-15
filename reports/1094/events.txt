@@ -1,0 +1,15 @@
+start 19:15:45
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 19:15:45
+staged build_id = "v0.10.0-dev-143-g40aa1d75+x0cdf" 19:15:45
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-143-g40aa1d75+x0cdf (netboot, 2026-12-15T17:19:34Z) 19:16:26
+(1) kernel-to-login 2.0 s | sd lines:       1 SD card slot power cycled, on at 3.3 V|      1 SD card: no card answers; no disk|      1 sdhcid: EMMC2 clock 100 MHz|      1 sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz|      1 sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100|      1 sdhostd: BCM2711, the card is on EMMC2; not starting| 19:16:29
+(2) removing handle: id: 2, Some(List([]))|removing handle: id: 4, Some(List([]))|removing handle: id: 3, Some(List([]))|RC=0| 19:16:37
+(3) sleeptest: 5000 reads, mean 1.0 ms, worst 1.2 ms|RC 0| 19:16:46
+(4) gateway found yes | 5 packets transmitted, 5 packets received, 0.00% packet loss | ifconfig lines 0 19:16:57
+(5) pitest rc=1: PASS version: v0.10.0-dev-143-g40aa1d75+x0cdf|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to fil|PASS starts: 0 of 100 failed|PASS serial: 335 lines of this boot: no panic, out of memory or program crash| 19:17:11
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-143-g40aa1d75+x0cdf (netboot, 2026-12-15T17:19:34Z) 19:17:56
+(6) kernel-to-login 2.0 s | sd lines:       1 SD card slot power cycled, on at 3.3 V|      1 SD card: no card answers; no disk|      1 sdhcid: EMMC2 clock 100 MHz|      1 sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz|      1 sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100|      1 sdhostd: BCM2711, the card is on EMMC2; not starting| 19:17:59
+(6) removing handle: id: 2, Some(List([]))|removing handle: id: 4, Some(List([]))|removing handle: id: 3, Some(List([]))|RC=0| 19:18:06
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 | no usable SD card lines 2 | write refused 0 19:18:06
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 19:18:42
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 19:18:42
