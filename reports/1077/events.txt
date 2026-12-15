@@ -1,0 +1,15 @@
+start 11:14:25
+power on 11:14:39.160
+rbc-load: ok chain 65480 bytes, start 0x80000200, SDRAM running 11:14:52.261
+found after 26 s
+banner: redox-rpi v0.10.0-dev-97-g9bfdfa64+x9cc2 (direct, 2026-12-15T11:06:55Z) 11:15:28.394
+(1) prompt back after 199 s: calls kind 0: sent 2000 handled 2000 lost 0 wrong results 0 in 14642010 calls, worst delivery 799878 us  11:18:47.198
+(2) prompt back: cont: 30 exited 0, 0 not, worst 148 ms  11:18:52.496
+(3) prompt back: waitro: waitpid ok, status 0x300  11:18:54.377
+(4) prompt back: OLD-CALL plain ok=1 status=300 OLD-CALL rodata ok=1 OLD-CALL write ok=1 status=55 OLD-CALL big r=-22 OLD-CALL done ok=1 status=300  11:19:10.456
+(5) prompt back: waitro: waitpid ok, status 0x300  11:19:12.447
+(6) prompt back: ps lines 45 11:19:13.318
+serial: login 3 | cancellation 0 | unhandled 0 | panic 0 | starts 1 11:19:15.350
+power on 11:19:27.600
+found after 28 s
+stable up 11:20:02.109
