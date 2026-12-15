@@ -1,0 +1,54 @@
+start 20:01:55
+A staged build_id = "v0.10.0-dev-122-g84dd9259+xf783-dirty.0710d2f72cf8" 20:01:56
+power cycle 20:02:08
+found after 26 s
+A devsh answers 20:02:46
+A banner: redox-rpi v0.10.0-dev-122-g84dd9259+xf783-dirty.0710d2f72cf8 (netboot, 2026-12-15T16:33:54Z) 20:02:46
+A kill-heap 1 rc=0: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1567 -> 1567 -> 1575 -> 1581 KB (+14 KB after the first round, limit 200; #1129)|  20:03:17
+A kill-heap 2 rc=0: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1547 -> 1551 -> 1558 -> 1561 KB (+14 KB after the first round, limit 200; #1129)|  20:03:49
+A serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 20:03:49
+B staged build_id = "v0.10.0-dev-122-g84dd9259+xf783" 20:03:49
+power cycle 20:04:02
+found after 26 s
+B devsh answers 20:04:40
+B banner: redox-rpi v0.10.0-dev-122-g84dd9259+xf783 (netboot, 2026-12-15T16:37:42Z) 20:04:40
+B kill-heap 1 rc=0: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1551 -> 1544 -> 1537 -> 1544 KB (-7 KB after the first round, limit 200; #1129)|  20:05:10
+B kill-heap 2 rc=0: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1544 -> 1544 -> 1586 -> 1544 KB (+0 KB after the first round, limit 200; #1129)|  20:05:48
+B flat in both runs: whole set on B, then kill-heap again, and the same on A 20:05:48
+B set: FAIL lines 0 | PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1649 -> 1649 -> 1649 -> 1649 KB (+0 KB after the first round, limit 200; #1129)| 20:08:50
+B kill-heap after set: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1738 -> 1734 -> 1773 -> 1772 KB (+34 KB after the first round, limit 200; #1129)| 20:09:22
+B serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 20:09:22
+A2 staged build_id = "v0.10.0-dev-122-g84dd9259+xf783-dirty.0710d2f72cf8" 20:09:22
+power cycle 20:09:34
+found after 27 s
+A2 devsh answers 20:10:13
+A2 banner: redox-rpi v0.10.0-dev-122-g84dd9259+xf783-dirty.0710d2f72cf8 (netboot, 2026-12-15T16:33:54Z) 20:10:13
+A2 kill-heap 1 rc=0: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1558 -> 1598 -> 1549 -> 1542 KB (-16 KB after the first round, limit 200; #1129)|  20:10:43
+A2 kill-heap 2 rc=0: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1585 -> 1584 -> 1580 -> 1580 KB (-5 KB after the first round, limit 200; #1129)|  20:11:16
+A2 set: FAIL lines 1 | PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1657 -> 1663 -> 1666 -> 1668 KB (+11 KB after the first round, limit 200; #1129)|FAIL service-sleep: sleeptest: read 1 got no answer in 5 s| 20:14:29
+A2 kill-heap after set: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1806 -> 1807 -> 1772 -> 1814 KB (+8 KB after the first round, limit 200; #1129)| 20:15:02
+A2 serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 20:15:02
+D staged build_id = "v0.10.0-dev-124-gfdb78e42+xf783" 20:15:02
+power cycle 20:15:14
+found after 28 s
+D devsh answers 20:15:47
+D banner: redox-rpi v0.10.0-dev-124-gfdb78e42+xf783 (netboot, 2026-12-15T19:52:30Z) 20:15:47
+D kill-heap 1 rc=0: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1556 -> 1559 -> 1556 -> 1592 KB (+36 KB after the first round, limit 200; #1129)| Timers0: sched 46 cur 0 back 0 prunes 0 entries 5|Timers1: sched 7 cur 0 back 0 prunes 0 entries 1|Timers2: sched 178 cur 0 back 0 prunes 0 entries 2|Timers3: sched 0 cur 0 back 0 prunes 0 entries 0|Timers0: sched 514 cur 0 back 0 prunes 0 entries 55|Timers1: sched 601 cur 0 back 0 prunes 3 entries 11|Timers2: sched 3101 cur 0 back 0 prunes 15 entries 43|Timers3: sched 0 cur 0 back 0 prunes 0 entries 0| 20:16:23
+D kill-heap 2 rc=0: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1608 -> 1616 -> 1621 -> 1617 KB (+9 KB after the first round, limit 200; #1129)| Timers0: sched 540 cur 0 back 0 prunes 0 entries 55|Timers1: sched 607 cur 0 back 0 prunes 3 entries 11|Timers2: sched 3104 cur 0 back 0 prunes 15 entries 44|Timers3: sched 0 cur 0 back 0 prunes 0 entries 0|Timers0: sched 2064 cur 0 back 0 prunes 9 entries 10|Timers1: sched 1988 cur 0 back 0 prunes 9 entries 17|Timers2: sched 3104 cur 0 back 0 prunes 15 entries 44|Timers3: sched 1108 cur 0 back 0 prunes 5 entries 54| 20:17:00
+D serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 20:17:00
+C staged build_id = "v0.10.0-dev-124-gcf2c30d5+xf783" 20:17:00
+power cycle 20:17:12
+found after 28 s
+C devsh answers 20:17:46
+C banner: redox-rpi v0.10.0-dev-124-gcf2c30d5+xf783 (netboot, 2026-12-15T19:34:29Z) 20:17:46
+C kill-heap 1 rc=0: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1542 -> 1545 -> 1541 -> 1540 KB (-2 KB after the first round, limit 200; #1129)|  20:18:21
+C kill-heap 2 rc=0: PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1538 -> 1576 -> 1577 -> 1570 KB (+32 KB after the first round, limit 200; #1129)|  20:18:54
+C (1) service-sleep 1 rc=0: PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.1 ms| 20:19:06
+C (1) service-sleep 2 rc=0: PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.0 ms| 20:19:09
+C (1) service-sleep 3 rc=0: PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.1 ms| 20:19:16
+C (2) ### sleeptest 5000; echo RC $?  (5.6 s)|sleeptest: 5000 reads, mean 1.0 ms, worst 1.3 ms|RC 0| 20:19:22
+C (3) set rc=0: FAIL lines 0 | PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1823 -> 1766 -> 1804 -> 1801 KB (-22 KB after the first round, limit 200; #1129)|PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.0 ms| 20:22:36
+C serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 20:22:36
+power cycle 20:22:48
+found after 28 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 20:23:21
