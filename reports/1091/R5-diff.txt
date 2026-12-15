@@ -1,0 +1,31 @@
+### netdiag diff /tmp/a  (typing 2.9 s, total 3.2 s)
+root:~# net-setup dhcp eth0; echo RC=$?root:~# net-setup dhcp eth0; echo RC=$?root:~# net-setup dhcp eth0; echo RC=$?root:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/a
+88.5 s since the snapshot
+cpu/bcm2835-sdiod +0.50 s
+cpu/bcmgenetd +0.13 s
+cpu/dhcpd +1.51 s
+cpu/getty +0.06 s
+cpu/initnsmgr +0.11 s
+cpu/ion +0.04 s
+cpu/logsink +0.04 s
+cpu/netstack +0.93 s
+cpu/procmgr +0.03 s
+cpu/ptyd +0.03 s
+cpu/redoxfs +0.21 s
+cpu/rpi-firmwared +0.15 s
+cpu/usbhubd +0.04 s
+cpu/xhcid +0.50 s
+irq/153 10133 -> 10855 (+722)
+irq/189 112484 -> 113723 (+1239)
+irq/27 809210 -> 818058 (+8848)
+netstack/frames_in 114173 -> 115360 (+1187)
+netstack/frames_in_arp 9891 -> 10015 (+124)
+netstack/frames_in_ipv4 61181 -> 61799 (+618)
+netstack/frames_in_not_ours 4082 -> 4126 (+44)
+netstack/frames_in_other 8453 -> 8544 (+91)
+netstack/frames_out 8746 -> 8753 (+7)
+network.genet/hw_rx_good 106037 -> 107224 (+1187)
+network.genet/hw_rx_pkts 106037 -> 107224 (+1187)
+network.genet/irqs 112483 -> 113723 (+1240)
+network.genet/rx_frames 106034 -> 107221 (+1187)
+⏎                                                                                root:~# root:~# 

@@ -1,0 +1,35 @@
+start 16:48:28
+staged build_id = "v0.10.0-dev-111-g00355c2d+x83a9", efi kept 11fb36ed2fc37888 16:48:28
+power cycle 16:48:40
+found after 28 s
+(1) randd: randd: seeded from the hardware RNG at 0x3f104000 (1 ms)  | NOT SECURE 0 16:49:28
+(1) banner: redox-rpi v0.10.0-dev-111-g00355c2d+x83a9 (netboot, 2026-12-15T13:56:43Z) | panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 16:49:28
+(2) wifi-config rc=0 16:49:39
+(2) lease wait: found after 4 s | joined <name>
+(2) joining-to-lease 3.2 s | WPA2 keys in place 1 | driver does the WPA2 handshake 0 16:49:43
+(2) wlan0 router found: yes 16:49:52
+S3: bound (status 'eth0: bound 192.0.2.x/24 via 192.0.2.x'), lease line after 0 s 16:50:12
+(4) eth0 off, ping -c 7200 starts 16:50:17
+(4) 7200 packets transmitted, 7200 packets received, 0.00% packet loss 18:51:38
+S4: NOT bound after 60 s (status 'eth0: no answer') 18:53:03
+(4f) +30 s: 'eth0: no answer' 18:53:37
+(4f) +60 s: 'eth0: no answer' 18:54:12
+(4f) +90 s: 'eth0: no answer' 18:54:47
+(4f) +120 s: 'eth0: no answer' 18:55:21
+(4f) +150 s: 'eth0: no answer' 18:55:56
+(4f) +180 s: 'eth0: no answer' 18:56:31
+(4f) +210 s: 'eth0: no answer' 18:57:06
+(4f) +240 s: 'eth0: no answer' 18:57:40
+(4f) +270 s: 'eth0: no answer' 18:58:15
+(4f) +300 s: 'eth0: no answer' 18:58:50
+(4f) dhcpd try 1: discover 0 offer 0 request 0 | last error: dhcpd: failed to bind udp: Address already in use (os error 98) 18:58:53
+(4f) dhcpd try 2: discover 0 offer 0 request 0 | last error: dhcpd: failed to bind udp: Address already in use (os error 98) 18:59:06
+(4f) dhcpd try 3: discover 0 offer 0 request 0 | last error: dhcpd: failed to bind udp: Address already in use (os error 98) 18:59:19
+(4f) dhcpd try 4: discover 0 offer 0 request 0 | last error: dhcpd: failed to bind udp: Address already in use (os error 98) 18:59:32
+(4f) dhcpd try 5: discover 0 offer 0 request 0 | last error: dhcpd: failed to bind udp: Address already in use (os error 98) 18:59:45
+no devsh, serial reset 1 19:02:08
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=2 19:02:46
+leak check: no values in 29 files (2 values checked) 19:02:46
+power cycle 19:02:58
+found after 29 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 19:03:32
