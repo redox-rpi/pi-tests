@@ -1,0 +1,153 @@
+### pi3b-test  (typing 1.4 s, total 331.4 s)
+root:~# proot:~# piroot:~# pi3root:~# pi3broot:~# pi3b-root:~# pi3b-troot:~# pi3b-teroot:~# pi3b-tesroot:~# pi3b-testroot:~# pi3b-test
+Raspberry Pi 3 Model B test, about 5 minutes. Please leave the cable and
+the keyboard alone until it asks.
+
+removing handle: id: 3, Some(Partition(0, 0))
+      board ...FAIL  board           Raspberry Pi 3 Model B Plus Rev 1.3, build v0.9.0-dev-205
+removing handle: id: 4, Some(Partition(0, 0))
+      cpu-memory ...PASS  cpu-memory      4 CPUs, 718 MiB memory
+removing handle: id: 5, Some(Partition(0, 0))
+      temperature ...PASS  temperature     46.6 C, throttled 0x0
+removing handle: id: 6, Some(Partition(0, 0))
+      sd-card ...PASS  sd-card         32 MiB same, write 95.8 MiB/s, read 148.4 MiB/s
+removing handle: id: 7, Some(Partition(0, 0))
+      usb ...PASS  usb             2 hubs, 0 keyboards, Ethernet LAN7800
+removing handle: id: 8, Some(Partition(0, 0))
+      eth0-link ...PASS  eth0-link       up
+removing handle: id: 9, Some(Partition(0, 0))
+      eth0-address ...PASS  eth0-address    192.0.2.x/24
+removing handle: id: 10, Some(Partition(0, 0))
+      eth0-ping ...PASS  eth0-ping       router and 192.0.2.x answer
+removing handle: id: 11, Some(Partition(0, 0))
+      dns ...PASS  dns             redox-os.org found
+removing handle: id: 12, Some(Partition(0, 0))
+      starts ...bcm2835-sdiod: 2 frames in, 2 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+PASS  starts          300 programs in 27 s
+removing handle: id: 13, Some(Partition(0, 0))
+      wifi-chip ...PASS  wifi-chip       chip (0x4345 rev 6), cyfmac43455-sdio-minimal.bin runs
+removing handle: id: 14, Some(Partition(0, 0))
+      wifi-join ...PASS  wifi-join       joined
+removing handle: id: 15, Some(Partition(0, 0))
+      wlan0-address ...PASS  wlan0-address   192.0.2.x/24
+removing handle: id: 16, Some(Partition(0, 0))
+      cable-out ...
+>>> Now unplug the Ethernet cable from the Pi (you have 2 minutes). <<<
+DHCP: eth0 setting changed, 192.0.2.x/24 and its routes removed
+DHCP: reload, new setting for eth0
+DHCP: default route via 192.0.2.x (wlan0)
+PASS  cable-out       cable left in, eth0 switched off instead
+removing handle: id: 17, Some(Partition(0, 0))
+      wlan0-ping ...FAIL  wlan0-ping      router answers, 192.0.2.x does not
+removing handle: id: 18, Some(Partition(0, 0))
+      wlan0-download ...bcm2835-sdiod: 12 frames in, 15 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+bcm2835-sdiod: event PSK_SUP (46), status 6, reason 0, flags 0x0
+FAIL  wlan0-download  curl: (28) Connection timed out after 150001 milliseconds
+removing handle: id: 19, Some(Partition(0, 0))
+      wifi-rejoin ...bcm2835-sdiod: left the network
+rpi-firmwared: Wi-Fi power 0, tag not marked answered
+bcm2835-sdiod: chip powered down
+bcm2835-sdiod: reload: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+DHCP: wlan0 link down, 192.0.2.x/24 and its routes removed
+DHCP: reload, no change
+bcm2835-sdiod: Pi 3B+, EMMC at 0x3f300000
+bcm2835-sdiod: wifi_power was 0
+rpi-firmwared: Wi-Fi power 0, tag not marked answered
+rpi-firmwared: Wi-Fi power 1, tag not marked answered
+bcm2835-sdiod: GPFSEL3 0x3ffff000 GPFSEL4 0x24200924 GPFSEL5 0x00000924
+bcm2835-sdiod: base clock 200000000 Hz, SLOTISR_VER 0x99020000
+bcm2835-sdiod: CMD5 R4 0x30ffff00, 3 functions
+bcm2835-sdiod: card selected, RCA 0x0001
+bcm2835-sdiod: CCCR revision 0x32, capability 0x02
+bcm2835-sdiod: CIS vendor 0x02d0 device 0xa9a6
+bcm2835-sdiod: function 1 ready
+bcm2835-sdiod: ALP clock on (CHIPCLKCSR 0x68)
+bcm2835-sdiod: CMD52 chipid 0x15264345: chip 0x4345 rev 6 cores 5
+bcm2835-sdiod: CMD53 chipid 0x15264345: chip 0x4345 rev 6 cores 5
+bcm2835-sdiod: at 25000000 Hz, 4 bits:
+bcm2835-sdiod: CMD53 chipid 0x15264345: chip 0x4345 rev 6 cores 5
+bcm2835-sdiod: chip ID OK (0x4345 rev 6)
+bcm2835-sdiod: core 0x800 rev 51 at 0x18000000, wrapper 0x18100000
+bcm2835-sdiod: core 0x812 rev 54 at 0x18001000, wrapper 0x18101000
+bcm2835-sdiod: core 0x83e rev 9 at 0x18002000, wrapper 0x18102000
+bcm2835-sdiod: core 0x83c rev 14 at 0x18003000, wrapper 0x18103000
+bcm2835-sdiod: core 0x829 rev 21 at 0x18004000, wrapper 0x18104000
+bcm2835-sdiod: ARM CR4, RAM 0x00198000, 800 KiB
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/cyfmac43455-sdio-minimal.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt
+bcm2835-sdiod: minimal firmware, 548728 bytes; NVRAM 1748 bytes
+bcm2835-sdiod: firmware written (548728 bytes in 208 ms) and read back
+bcm2835-sdiod: NVRAM written at 0x0025f92c (1748 bytes)
+bcm2835-sdiod: ARM started, reset vector 0xb83ef198
+bcm2835-sdiod: HT clock on (CHIPCLKCSR 0xd0)
+bcm2835-sdiod: function 2 ready, firmware running
+bcm2835-sdiod: mailbox from the firmware 0x00040008
+bcm2835-sdiod: mailbox from the firmware 0x00040002
+bcm2835-sdiod: firmware version: wl0: Nov  1 2021 00:37:12 version 7.45.241 (1a2f2fa CY) FWID 01-5209c09
+bcm2835-sdiod: MAC address <mac>
+bcm2835-sdiod: CLM loaded (2676 bytes, 2 chunks)
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+bcm2835-sdiod: radio up
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: 13 networks
+bcm2835-sdiod:   ch   6  -52 dBm
+bcm2835-sdiod:   ch   6  -52 dBm
+bcm2835-sdiod:   ch 100  -61 dBm
+bcm2835-sdiod:   ch 100  -61 dBm
+bcm2835-sdiod:   ch  11  -71 dBm
+bcm2835-sdiod:   ch  11  -76 dBm
+bcm2835-sdiod:   ch  11  -76 dBm
+bcm2835-sdiod:   ch 108  -79 dBm
+bcm2835-sdiod:   ch 108  -80 dBm
+bcm2835-sdiod:   ch   1  -83 dBm
+bcm2835-sdiod:   ch   1  -83 dBm
+bcm2835-sdiod:   ch   6  -83 dBm
+bcm2835-sdiod:   ch   1  -87 dBm
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+DHCP: reload, no change
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: event LINK (16), status 0, reason 0, flags 0x1
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <ssid>
+bcm2835-sdiod: 12 frames in, 16 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+bcm2835-sdiod: event JOIN (1), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event SET_SSID (0), status 0, reason 0, flags 0x0
+DHCP: wlan0 got 192.0.2.x/24
+DHCP: default route via 192.0.2.x (wlan0)
+FAIL  wifi-rejoin     joined again after 6 s, router answers, 192.0.2.x does not
+bcm2835-sdiod: reload: no change
+DHCP: reload, new setting for eth0
+DHCP: eth0 got 192.0.2.x/24
+DHCP: default route via 192.0.2.x (eth0)
+removing handle: id: 20, Some(Partition(0, 0))
+      log ...PASS  log             348 lines, no panic or crash, 0 error lines
+
+Collecting the system state ...
+removing handle: id: 21, Some(Partition(0, 0))
+
+FAIL  board           Raspberry Pi 3 Model B Plus Rev 1.3, build v0.9.0-dev-205
+PASS  cpu-memory      4 CPUs, 718 MiB memory
+PASS  temperature     46.6 C, throttled 0x0
+PASS  sd-card         32 MiB same, write 95.8 MiB/s, read 148.4 MiB/s
+PASS  usb             2 hubs, 0 keyboards, Ethernet LAN7800
+PASS  eth0-link       up
+PASS  eth0-address    192.0.2.x/24
+PASS  eth0-ping       router and 192.0.2.x answer
+PASS  dns             redox-os.org found
+PASS  starts          300 programs in 27 s
+PASS  wifi-chip       chip (0x4345 rev 6), cyfmac43455-sdio-minimal.bin runs
+PASS  wifi-join       joined
+PASS  wlan0-address   192.0.2.x/24
+PASS  cable-out       cable left in, eth0 switched off instead
+FAIL  wlan0-ping      router answers, 192.0.2.x does not
+FAIL  wlan0-download  curl: (28) Connection timed out after 150001 milliseconds
+FAIL  wifi-rejoin     joined again after 6 s, router answers, 192.0.2.x does not
+PASS  log             348 lines, no panic or crash, 0 error lines
+14 passed, 4 failed, 0 skipped
+
+The report could not be put on the boot partition: the report file is not on the boot partition.
+Please send a photo of this screen. The report is also in /home/root/pi3b-test.txt.
+⏎                                                                                root:~# root:~# 
