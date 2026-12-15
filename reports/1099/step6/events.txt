@@ -1,0 +1,14 @@
+start 20:11:05
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 20:11:05
+staged build_id = "v0.10.0-dev-122-g1af6e575+xad9e" 20:11:05
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-122-g1af6e575+xad9e (netboot, 2026-12-15T19:32:33Z) 20:11:52
+eth0 at start: eth0: bound 192.0.2.x/24 via 192.0.2.x 20:11:59
+(6) prep + testnetd: RC=0|testnetd: network.test0 registered, counters in /tmp/testnetd.log|RC=0| 20:12:29
+(6) reload: RC=0|reload|DHCP: reload, new setting for eth1|DHCP: eth1 got 192.0.2.x/24|RC=0| 20:12:43
+(6) status 1: [src/procmgr.rs:377 WARN] Cancellation for unknown id Id(32)|eth0: bound 192.0.2.x/24 via 192.0.2.x|eth1: bound 192.0.2.x/24 via 192.0.2.x| 20:12:57
+(6) 200 UDP sockets: RC=0 errors 0 20:13:08
+(6) status 2 (after 100 s): eth0: bound 192.0.2.x/24 via 192.0.2.x|eth1: bound 192.0.2.x/24 via 192.0.2.x| 20:14:51
+(6) serial since step 6: eth1 got 1, 'lease ended' 0, 'renewal' 0, 'in use' 0 | eth1 lines: ⏎                                                                                ]0;root:|⏎                                                                                ]0;root:|DHCP: reload, new setting for eth1|DHCP: eth1 got 192.0.2.x/24|eth1: bound 192.0.2.x/24 via 192.0.2.x|eth1: bound 192.0.2.x/24 via 192.0.2.x| 20:14:51
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 in-use=0 20:14:51
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 20:15:27
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 20:15:27
