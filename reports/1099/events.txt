@@ -1,0 +1,18 @@
+start 20:05:02
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 20:05:02
+staged build_id = "v0.10.0-dev-122-g1af6e575+xad9e" 20:05:02
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-122-g1af6e575+xad9e (netboot, 2026-12-15T19:32:33Z) 20:05:40
+(1) eth0 at start: 'eth0: bound 192.0.2.x/24 via 192.0.2.x' 20:05:47
+prep: RC=0|[interface.eth0]|ipv4 = "off"| 20:06:09
+(3) 200 UDP sockets: RC=0 errors 0 20:06:20
+(3) off: RC=0|reload|DHCP: eth0 setting changed, 192.0.2.x/24 and its routes removed|DHCP: reload, new setting for eth0|DHCP: reload, IPv6 off on eth0|RC=0|2026-12-15T20-06-34.035Z [smolnetd@netstack::router:6 20:07:03
+(3) off check: 0|Not configured| 20:07:20
+S3: bound (status 'eth0: bound 192.0.2.x/24 via 192.0.2.x'), lease line after 0 s 20:07:38
+(4) 200 UDP sockets: RC=0 errors 0 20:07:49
+(4) off: [src/procmgr.rs:377 WARN] Cancellation for unknown id Id(49)|RC=0|reload|DHCP: eth0 setting changed, 192.0.2.x/24 and its routes removed|DHCP: reload, new setting for eth0|DHCP: reload, IPv6 off on et 20:08:02
+(4) off check: 0|Not configured| 20:08:19
+S4: bound (status 'eth0: bound 192.0.2.x/24 via 192.0.2.x'), lease line after 0 s 20:08:37
+(5) pitest rc=1: PASS version: v0.10.0-dev-122-g1af6e575+xad9e|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 59 processes (piped)|PASS ps-tty: 59 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to re|PASS starts: 0 of 100 failed|PASS serial: 1184 lines of this boot: no panic, out of memor| 20:08:51
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 in-use=0 20:08:51
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 20:09:27
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 20:09:27
