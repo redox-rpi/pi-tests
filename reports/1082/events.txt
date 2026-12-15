@@ -1,0 +1,18 @@
+start 12:56:40
+staged build_id = "v0.9.0-dev-204-g7998e41c+x5b0b", efi kept 11fb36ed2fc37888 12:56:40
+power cycle 12:56:52
+found after 28 s
+devsh answers 12:57:25
+(0) banner: redox-rpi v0.9.0-dev-204-g7998e41c+x5b0b (netboot, 2026-12-15T10:04:56Z) 12:57:26
+(1) futex-fork 1 rc=0: PASS futex-fork: waiters woken in time, of 5: no fork 5, fork 5, fork and exec 5, in the child too 5, shared memory 5, shm_open 5 (#1196)| 12:57:55
+(1) futex-fork 2 rc=0: PASS futex-fork: waiters woken in time, of 5: no fork 5, fork 5, fork and exec 5, in the child too 5, shared memory 5, shm_open 5 (#1196)| 12:58:30
+(1) futex-fork 3 rc=0: PASS futex-fork: waiters woken in time, of 5: no fork 5, fork 5, fork and exec 5, in the child too 5, shared memory 5, shm_open 5 (#1196)| 12:59:01
+(2) set rc=0: FAIL lines 0 | PASS kill-heap: 300 children killed in pause(): kernel heap in use 1709 -> 1755 KB (+46 KB, limit 64; #1129)|PASS futex-fork: waiters woken in time, of 5: no fork 5, fork 5, fork and exec 5, in the child too 5, shared memory 5, shm_open 5 (#1196)| 13:02:06
+(3) 3-1 rc=0: PASS kill-heap: 300 children killed in pause(): kernel heap in use 1860 -> 1865 KB (+5 KB, limit 64; #1129)| 13:03:36
+(3) 3-2 rc=0: PASS kill-heap: 300 children killed in pause(): kernel heap in use 1879 -> 1844 KB (+-35 KB, limit 64; #1129)| 13:05:06
+(3) 3-3 rc=0: PASS kill-heap: 300 children killed in pause(): kernel heap in use 1857 -> 1850 KB (+-7 KB, limit 64; #1129)| 13:06:36
+(4) killrace rc=0: KR lost at 1, delay 50 us|KR lost at 2, delay 100 us|KR lost at 3, delay 150 us|KR lost at 4, delay 200 us|KR lost at 5, delay 250 us|KR lost at 6, delay 300 us|KR lost at 61, delay 50 us|KR lost at 62, delay 100 us|KR lost at 63, delay 150 us|KR lost at 64, delay 200 us|KR kills=65 lost=10 still there after a second kill=0| | UNHANDLED in serial during (4): 0 13:07:45
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 13:07:45
+power cycle 13:07:58
+found after 28 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 13:08:31
