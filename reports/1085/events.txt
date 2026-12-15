@@ -1,0 +1,19 @@
+start 13:24:19
+staged build_id = "v0.10.0-dev-107-gf4e521e2+x83a9", efi kept 11fb36ed2fc37888 13:24:19
+power cycle 13:24:31
+found after 28 s
+(1) randd: randd: seeded from the hardware RNG at 0x3f104000 (1 ms)  | NOT SECURE 0 13:25:19
+(1) banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x83a9 (netboot, 2026-12-15T13:16:48Z) | panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 13:25:19
+(2) RC RC=0  13:25:33
+(3) rand: 32|head: cannot open '/scheme/rand/nothere' for reading: No such file or directory|⏎                                                                                root:~# root:~# | | controller busy in (2): 0 13:25:45
+(3) wifi-config rc=0 13:25:53
+(3) lease wait: found after 6 s | joined <name>
+(4) wlan0 router found: yes 13:26:08
+(4) RC=0 10 packets transmitted, 10 packets received, 0.00% packet loss RC=0 RC=0  13:26:39
+(5) rejoin: found after 0 s | joined <name>
+(6) pitest rc=0: PASS version: v0.10.0-dev-107-gf4e521e2+x83a9|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 59 processes (piped)|PASS ps-tty: 59 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 1027 lines of this boot: no panic, out of memor| 13:27:33
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 13:27:33
+leak check: no values in 6 files (2 values checked) 13:27:33
+power cycle 13:27:45
+found after 28 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 13:28:19

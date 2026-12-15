@@ -1,0 +1,30 @@
+start 13:24:19
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 13:24:19
+staged build_id = "v0.10.0-dev-107-gf4e521e2+x9ffc" 13:24:19
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x9ffc (netboot, 2026-12-15T13:09:25Z) 13:24:57
+N1: login | RC 0 | busy - | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 14 networks OK 1 | hash  | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 13:25:12
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x9ffc (netboot, 2026-12-15T13:09:25Z) 13:25:48
+N2: login | RC 0 | busy - | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 15 networks OK 1 | hash  | kernel-to-login 1.4 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 13:26:03
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x9ffc (netboot, 2026-12-15T13:09:25Z) 13:26:38
+N3: login | RC 0 | busy - | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 13 networks OK 1 | hash  | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 13:26:53
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x9ffc (netboot, 2026-12-15T13:09:25Z) 13:27:38
+N4: login | RC 0 | busy - | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 16 networks OK 1 | hash  | kernel-to-login 1.4 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 13:27:53
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x9ffc (netboot, 2026-12-15T13:09:25Z) 13:28:28
+N5: login | RC 0 | busy - | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 14 networks OK 1 | hash  | kernel-to-login 1.4 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 13:28:43
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x9ffc (netboot, 2026-12-15T13:09:25Z) 13:29:18
+N6: login | RC 0 | busy - | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 16 networks OK 1 | hash  | kernel-to-login 1.4 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 13:29:33
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x9ffc (netboot, 2026-12-15T13:09:25Z) 13:30:12
+N7: login | RC 0 | busy - | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 16 networks OK 1 | hash  | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 13:30:27
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x9ffc (netboot, 2026-12-15T13:09:25Z) 13:31:03
+N8: login | RC 0 | busy - | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 16 networks OK 1 | hash  | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 13:31:18
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x9ffc (netboot, 2026-12-15T13:09:25Z) 13:32:02
+N9: login | RC 0 | busy - | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 16 networks OK 1 | hash  | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 13:32:17
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-107-gf4e521e2+x9ffc (netboot, 2026-12-15T13:09:25Z) 13:32:56
+N10: login | RC 0 | busy - | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 13 networks OK 1 | hash  | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 13:33:11
+controller busy anywhere: 0 13:33:11
+(2) 32|head: cannot open '/scheme/rand/nothere' for reading: No such file or directory|⏎                                                                                root:~# root:~# | 13:33:22
+(3) states: state=waiting state=off  FAILED 0 13:34:09
+ip found: yes 13:34:16
+(4) pitest rc=1: PASS version: v0.10.0-dev-107-gf4e521e2+x9ffc|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to re|PASS starts: 0 of 100 failed|PASS serial: 622 lines of this boot: no panic, out of memory| 13:34:24
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 13:35:08
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 13:35:08

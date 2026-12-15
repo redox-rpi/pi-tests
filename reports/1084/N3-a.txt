@@ -1,0 +1,61 @@
+### serial login done
+### /usr/lib/drivers/bcm2835-sdiod once; echo RC=$?  (typing 7.1 s, total 10.1 s)
+root:~# /root:~# /uroot:~# /usroot:~# /usrroot:~# /usr/root:~# /usr/lroot:~# /usr/liroot:~# /usr/libroot:~# /usr/lib/root:~# /usr/lib/droot:~# /usr/lib/drroot:~# /usr/lib/driroot:~# /usr/lib/drivroot:~# /usr/lib/driveroot:~# /usr/lib/driverroot:~# /usr/lib/driversroot:~# /usr/lib/drivers/root:~# /usr/lib/drivers/broot:~# /usr/lib/drivers/bcroot:~# /usr/lib/drivers/bcmroot:~# /usr/lib/drivers/bcm2root:~# /usr/lib/drivers/bcm28root:~# /usr/lib/drivers/bcm283root:~# /usr/lib/drivers/bcm2835root:~# /usr/lib/drivers/bcm2835-root:~# /usr/lib/drivers/bcm2835-sroot:~# /usr/lib/drivers/bcm2835-sdroot:~# /usr/lib/drivers/bcm2835-sdiroot:~# /usr/lib/drivers/bcm2835-sdioroot:~# /usr/lib/drivers/bcm2835-sdiodroot:~# /usr/lib/drivers/bcm2835-sdiod root:~# /usr/lib/drivers/bcm2835-sdiod oroot:~# /usr/lib/drivers/bcm2835-sdiod onroot:~# /usr/lib/drivers/bcm2835-sdiod oncroot:~# /usr/lib/drivers/bcm2835-sdiod onceroot:~# /usr/lib/drivers/bcm2835-sdiod once;root:~# /usr/lib/drivers/bcm2835-sdiod once; root:~# /usr/lib/drivers/bcm2835-sdiod once; eroot:~# /usr/lib/drivers/bcm2835-sdiod once; ecroot:~# /usr/lib/drivers/bcm2835-sdiod once; echroot:~# /usr/lib/drivers/bcm2835-sdiod once; echoroot:~# /usr/lib/drivers/bcm2835-sdiod once; echo root:~# /usr/lib/drivers/bcm2835-sdiod once; echo Rroot:~# /usr/lib/drivers/bcm2835-sdiod once; echo RCroot:~# /usr/lib/drivers/bcm2835-sdiod once; echo RC=root:~# /usr/lib/drivers/bcm2835-sdiod once; echo RC=$root:~# /usr/lib/drivers/bcm2835-sdiod once; echo RC=$?root:~# /usr/lib/drivers/bcm2835-sdiod once; echo RC=$?
+bcm2835-sdiod: Pi 400, EMMC at 0xfe300000
+bcm2835-sdiod: wifi_power was 1
+rpi-firmwared: Wi-Fi power 0, tag not marked answered
+rpi-firmwared: Wi-Fi power 1, tag not marked answered
+bcm2835-sdiod: GPFSEL3 0x3ffff000 GPFSEL4 0x00000040 GPFSEL5 0x00000000
+bcm2835-sdiod: base clock 250000000 Hz, SLOTISR_VER 0x99020000
+bcm2835-sdiod: CMD5 R4 0x30ffff00, 3 functions
+bcm2835-sdiod: card selected, RCA 0x0001
+bcm2835-sdiod: CCCR revision 0x32, capability 0x02
+bcm2835-sdiod: CIS vendor 0x02d0 device 0xa9a6
+bcm2835-sdiod: function 1 ready
+bcm2835-sdiod: ALP clock on (CHIPCLKCSR 0x68)
+bcm2835-sdiod: CMD52 chipid 0x15294345: chip 0x4345 rev 9 cores 5
+bcm2835-sdiod: CMD53 chipid 0x15294345: chip 0x4345 rev 9 cores 5
+bcm2835-sdiod: at 25000000 Hz, 4 bits:
+bcm2835-sdiod: CMD53 chipid 0x15294345: chip 0x4345 rev 9 cores 5
+bcm2835-sdiod: chip ID OK (0x4345 rev 9)
+bcm2835-sdiod: core 0x800 rev 51 at 0x18000000, wrapper 0x18100000
+bcm2835-sdiod: core 0x812 rev 54 at 0x18001000, wrapper 0x18101000
+bcm2835-sdiod: core 0x83e rev 9 at 0x18002000, wrapper 0x18102000
+bcm2835-sdiod: core 0x83c rev 14 at 0x18003000, wrapper 0x18103000
+bcm2835-sdiod: core 0x829 rev 21 at 0x18004000, wrapper 0x18104000
+bcm2835-sdiod: ARM CR4, RAM 0x00198000, 800 KiB
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/brcmfmac43456-sdio.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43456-sdio.txt
+bcm2835-sdiod: brcmfmac43456-sdio, 495898 bytes; NVRAM 1728 bytes
+bcm2835-sdiod: firmware written (495900 bytes in 176 ms) and read back
+bcm2835-sdiod: NVRAM written at 0x0025f940 (1728 bytes)
+bcm2835-sdiod: ARM started, reset vector 0xb83ef198
+bcm2835-sdiod: HT clock on (CHIPCLKCSR 0xd0)
+bcm2835-sdiod: function 2 ready, firmware running
+bcm2835-sdiod: mailbox from the firmware 0x00040008
+bcm2835-sdiod: mailbox from the firmware 0x00040002
+bcm2835-sdiod: firmware version: wl0: May 14 2020 17:26:08 version 192.0.2.x (r871554) FWID 01-3d9e1d87
+bcm2835-sdiod: MAC address d8:3a:dd:xx:xx:xx
+bcm2835-sdiod: CLM loaded (7163 bytes, 6 chunks)
+bcm2835-sdiod: firmware capabilities: ap sta wme 802.11d 802.11h rm cqa ccx cac dualband ampdu ampdu_tx ampdu_rx amsdurx tdls radio_pwrsave btamp p2p proptxstatus mchan p2po anqpo vht-prop-rates dfrts txpwrcache stbc-tx stbc-rx-1ss epno pfnx wnm bsstrans mfp pf2
+bcm2835-sdiod: firmware supplicant: sup_wpa not available (firmware error -23)
+bcm2835-sdiod: firmware supplicant: setting sup_wpa fails (firmware error -23)
+bcm2835-sdiod: radio up
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: 13 networks
+bcm2835-sdiod:   ch   6  -55 dBm
+bcm2835-sdiod:   ch   6  -55 dBm
+bcm2835-sdiod:   ch  13  -72 dBm
+bcm2835-sdiod:   ch  11  -73 dBm
+bcm2835-sdiod:   ch  13  -73 dBm
+bcm2835-sdiod:   ch  60  -73 dBm
+bcm2835-sdiod:   ch  60  -74 dBm
+bcm2835-sdiod:   ch 108  -74 dBm
+bcm2835-sdiod:   ch 108  -74 dBm
+bcm2835-sdiod:   ch   6  -79 dBm
+bcm2835-sdiod:   ch   6  -79 dBm
+bcm2835-sdiod:   ch  11  -80 dBm
+bcm2835-sdiod:   ch 124  -82 dBm
+bcm2835-sdiod: no network name, not joining <name>
+bcm2835-sdiod: OK
+RC=0
+⏎                                                                                root:~# root:~# 
