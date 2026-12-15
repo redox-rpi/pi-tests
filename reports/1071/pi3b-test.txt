@@ -1,0 +1,63 @@
+### pi3b-test  (typing 1.4 s, total 35.0 s)
+root:~# proot:~# piroot:~# pi3root:~# pi3broot:~# pi3b-root:~# pi3b-troot:~# pi3b-teroot:~# pi3b-tesroot:~# pi3b-testroot:~# pi3b-test
+Raspberry Pi 3 Model B test, about 5 minutes. Please leave the cable and
+the keyboard alone until it asks.
+
+removing handle: id: 3, Some(Partition(0, 0))
+      board ...FAIL  board           Raspberry Pi 3 Model B Plus Rev 1.3, build v0.9.0-dev-204
+removing handle: id: 4, Some(Partition(0, 0))
+      cpu-memory ...PASS  cpu-memory      4 CPUs, 718 MiB memory
+removing handle: id: 5, Some(Partition(0, 0))
+      temperature ...PASS  temperature     46.6 C, throttled 0x0
+removing handle: id: 6, Some(Partition(0, 0))
+      sd-card ...PASS  sd-card         32 MiB same, write 95.5 MiB/s, read 157.8 MiB/s
+removing handle: id: 7, Some(Partition(0, 0))
+      usb ...FAIL  usb             0 hubs, 0 keyboards, Ethernet none
+removing handle: id: 8, Some(Partition(0, 0))
+      eth0-link ...PASS  eth0-link       up
+removing handle: id: 9, Some(Partition(0, 0))
+      eth0-address ...PASS  eth0-address    192.0.2.x/24
+removing handle: id: 10, Some(Partition(0, 0))
+      eth0-ping ...PASS  eth0-ping       router and 192.0.2.x answer
+removing handle: id: 11, Some(Partition(0, 0))
+      dns ...PASS  dns             redox-os.org found
+removing handle: id: 12, Some(Partition(0, 0))
+      starts ...bcm2835-sdiod: 2 frames in, 2 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+PASS  starts          300 programs in 27 s
+removing handle: id: 13, Some(Partition(0, 0))
+      wifi-chip ...FAIL  wifi-chip       no firmware version in the log
+SKIP  wifi-join       an earlier test it needs did not pass
+SKIP  wlan0-address   an earlier test it needs did not pass
+SKIP  cable-out       an earlier test it needs did not pass
+SKIP  wlan0-ping      an earlier test it needs did not pass
+SKIP  wlan0-download  an earlier test it needs did not pass
+SKIP  wifi-rejoin     an earlier test it needs did not pass
+removing handle: id: 14, Some(Partition(0, 0))
+      log ...FAIL  log             no /var/log/boot.log
+
+Collecting the system state ...
+removing handle: id: 15, Some(Partition(0, 0))
+
+FAIL  board           Raspberry Pi 3 Model B Plus Rev 1.3, build v0.9.0-dev-204
+PASS  cpu-memory      4 CPUs, 718 MiB memory
+PASS  temperature     46.6 C, throttled 0x0
+PASS  sd-card         32 MiB same, write 95.5 MiB/s, read 157.8 MiB/s
+FAIL  usb             0 hubs, 0 keyboards, Ethernet none
+PASS  eth0-link       up
+PASS  eth0-address    192.0.2.x/24
+PASS  eth0-ping       router and 192.0.2.x answer
+PASS  dns             redox-os.org found
+PASS  starts          300 programs in 27 s
+FAIL  wifi-chip       no firmware version in the log
+SKIP  wifi-join       an earlier test it needs did not pass
+SKIP  wlan0-address   an earlier test it needs did not pass
+SKIP  cable-out       an earlier test it needs did not pass
+SKIP  wlan0-ping      an earlier test it needs did not pass
+SKIP  wlan0-download  an earlier test it needs did not pass
+SKIP  wifi-rejoin     an earlier test it needs did not pass
+FAIL  log             no /var/log/boot.log
+8 passed, 4 failed, 6 skipped
+
+The report could not be put on the boot partition: the report file is not on the boot partition.
+Please send a photo of this screen. The report is also in /home/root/pi3b-test.txt.
+⏎                                                                                root:~# root:~# 

@@ -1,0 +1,16 @@
+start 08:54:13
+staged build_id = "v0.9.0-dev-204-gf808e14d+x08fc", efi kept 11fb36ed2fc37888 08:54:13
+power cycle 08:54:27
+found after 26 s
+(1) banner: redox-rpi v0.9.0-dev-204-gf808e14d+x08fc (release-netboot, 2026-12-15T08:43:48Z) | eth0 lease lines 1 08:55:13
+(2) wifi-config rc=0: net-setup apply: applied 08:55:25
+(2) lease wait: found after 6 s 08:55:31
+(3) pi3b-test done after 35 s: ### pi3b-test  (typing 1.4 s, total 35.0 s) 08:56:11
+(4) net-setup eth0 lines:   eth0   IPv4 DHCP   eth0   link up, <ip>/24  08:56:24
+(4) eth0 addr at end: 1 08:56:38
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 08:56:38
+private counts: report.txt: name 0 passphrase 0 mac 0 serial 0 ipv6 0 pi3b-test.txt: name 0 passphrase 0 mac 0 serial 0 ipv6 0  08:56:38
+leak check: VALUES FOUND in 3 file(s): netsetup-serial.log netsetup.txt serial.log 08:56:38
+power cycle 08:56:50
+found after 27 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 08:57:29
