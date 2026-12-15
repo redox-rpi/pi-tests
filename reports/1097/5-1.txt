@@ -1,0 +1,36 @@
+### wgpu-probe; echo RC $?  (typing 3.3 s, total 3.9 s)
+root:~# wc -l /tmp/wgpu-log.txtroot:~# wgpu-probe -v > /tmp/wgpu.txt ^> /tmp/wgpu-log.txt; echo RC $?root:~# wgpu-probe -v > /tmp/wgpu.txt ^> /tmp/wgpu-log.txt; echo RC $?root:~# wgpu-probe -v > /tmp/wgpu.txt ^> /tmp/wgpu-log.txt; echo RC $?root:~# wgpu-probe -v > /tmp/wgpu.txt ^> /tmp/wgpu-log.txt; echo RC $?root:~# wgpu-probe -v > /tmp/wgpu.txt ^> /tmp/wgpu-log.txt; echo RC $?root:~# wgpu-probe -v > /tmp/wgpu.txt ^> /tmp/wgpu-log.txt; echo RC $?root:~# wgpu-probe -v > /tmp/wgpu.txt ^> /tmp/wgpu-log.txt; echo RC $?root:~# wgpu-probe -v > /tmp/wgpu.txt ^> /tmp/wgpu-log.txt; echo RC $?root:~# wgpu-probe -v > /tmp/wgpu.txt ^> /tmp/wgpu-log.txt; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?root:~# wgpu-probe; echo RC $?
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+wgpu-probe: 1 adapter(s) in 178 ms
+  name     V3D 4.2.14
+  backend  Gl, IntegratedGpu
+  driver    OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)
+  max_texture_dimension_2d 4096
+  max_texture_array_layers 2048
+  max_bind_groups 8
+  max_sampled_textures_per_shader_stage 16
+  max_samplers_per_shader_stage 16
+  max_uniform_buffers_per_shader_stage 15
+  max_uniform_buffer_binding_size 65536
+  max_storage_buffers_per_shader_stage 0
+  max_vertex_buffers 16
+  max_vertex_attributes 16
+  max_vertex_buffer_array_stride 4294967295
+  max_color_attachments 4
+  max_buffer_size 2147483647
+  max_compute_workgroups_per_dimension 0
+  WebGL 2 limits: all met
+  features Features { features_wgpu: FeaturesWGPU(TEXTURE_ADAPTER_SPECIFIC_FORMAT_FEATURES | ADDRESS_MODE_CLAMP_TO_ZERO | ADDRESS_MODE_CLAMP_TO_BORDER | CLEAR_TEXTURE), features_webgpu: FeaturesWebGPU(DEPTH32FLOAT_STENCIL8 | TEXTURE_COMPRESSION_ETC2 | TEXTURE_COMPRESSION_ASTC | TEXTURE_COMPRESSION_ASTC_SLICED_3D | FLOAT32_FILTERABLE | IMMEDIATES) }
+  downlevel DownlevelFlags(NON_POWER_OF_TWO_MIPMAPPED_TEXTURES | CUBE_ARRAY_TEXTURES | COMPARISON_SAMPLERS | INDEPENDENT_BLEND | ANISOTROPIC_FILTERING | BUFFER_BINDINGS_NOT_16_BYTE_ALIGNED | UNRESTRICTED_INDEX_BUFFER | UNRESTRICTED_EXTERNAL_TEXTURE_COPIES | SHADER_F16_IN_F32)
+  Rgba8Unorm: TextureUsages(COPY_SRC | COPY_DST | TEXTURE_BINDING | STORAGE_BINDING | RENDER_ATTACHMENT | TRANSIENT)
+  Rgba8UnormSrgb: TextureUsages(COPY_SRC | COPY_DST | TEXTURE_BINDING | RENDER_ATTACHMENT | TRANSIENT)
+  Bgra8Unorm: TextureUsages(COPY_SRC | COPY_DST | TEXTURE_BINDING | RENDER_ATTACHMENT | TRANSIENT)
+[INFO wgpu-probe@src/header/sys_ioctl/redox/drm.rs:183] TODO: unimplemented DRM ioctl(6, 0xc1, ReadWrite(0x7fffffffdbd8, 24))
+[ERROR wgpu_hal::gles::adapter] Fake map
+wgpu-probe: device, shader, triangle and read back in 36 ms
+wgpu-probe: PASS: V3D 4.2.14, triangle as expected
+RC 0
+⏎                                                                                root:~# root:~# 

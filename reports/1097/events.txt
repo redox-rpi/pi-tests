@@ -1,0 +1,23 @@
+start 19:22:22
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 19:22:22
+staged build_id = "v0.10.0-dev-123-gcabc963d+x464a" 19:22:22
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-123-gcabc963d+x464a (netboot, 2026-12-15T18:01:53Z) 19:23:00
+(1) RC 0 | gles-probe: GL_RENDERER V3D 4.2.14, GL_VERSION OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)|gles-probe: PASS: V3D 4.2.14, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 0.66 ms per frame| 19:23:08
+(2) RC 0 |   name     softpipe|  features Features { features_wgpu: FeaturesWGPU(TEXTURE_ADAPTER_SPECIFIC_FORMAT_FEATURES | TIMESTAMP_QUERY_INSIDE_ENCODERS | TIMESTAMP_QUERY_INSIDE_PASSES | ADDRESS_MODE_CLAMP_TO_ZERO | ADDRESS_MODE_CLAMP_TO_BORDER | POLYGON_MODE_LINE | POLYGON_MODE_POINT | CLEAR_TEXTURE | SHADER_PRIMITIVE_INDEX | SHADER_EARLY_DEPTH_TEST), features_webgpu: FeaturesWebGPU(DEPTH_CLIP_CONTROL | DEPTH32FLOAT_STENCIL8 | TEXTURE_COMPRESSION_BC | TEXTURE_COMPRESSION_BC_SLICED_3D | TEXTURE_COMPRESSION_ETC2 | TEXTURE_COMPRESSION_ASTC | TEXTURE_COMPRESSION_ASTC_SLICED_3D | TIMESTAMP_QUERY | FLOAT32_FILTERABLE | DUAL_SOURCE_BLENDING | CLIP_DISTANCES | IMMEDIATES) }|wgpu-probe: PASS: softpipe, triangle as expected| 19:23:16
+(3) RC 0 | libEGL warning: MESA-LOADER: failed to retrieve device information|MESA-LOADER: failed to retrieve device information|MESA-LOADER: failed to retrieve device information|  name     V3D 4.2.14|  driver    OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)| 19:23:20
+(4) RC 0 19:23:41
+(5) run 1: RC 0 0 PASS lines 19:23:54
+(5) run 2: RC 0 0 PASS lines 19:23:58
+(5) run 3: RC 0 0 PASS lines 19:24:02
+(5) run 4: RC 0 0 PASS lines 19:24:06
+(5) run 5: RC 0 0 PASS lines 19:24:11
+(5) run 6: RC 0 0 PASS lines 19:24:15
+(5) run 7: RC 0 0 PASS lines 19:24:19
+(5) run 8: RC 0 0 PASS lines 19:24:23
+(5) run 9: RC 0 0 PASS lines 19:24:28
+(5) run 10: RC 0 0 PASS lines 19:24:32
+(5) RC 0 in 10 of 10 19:24:32
+(6) RC 0 | gles-probe: GL_RENDERER V3D 4.2.14, GL_VERSION OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)|gles-probe: PASS: V3D 4.2.14, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 0.70 ms per frame| 19:24:37
+serial: panicked=0 kernel-panic=0 unhandled=0 v3dd reset=0 starts=1 19:24:37
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 19:25:12
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 19:25:12
