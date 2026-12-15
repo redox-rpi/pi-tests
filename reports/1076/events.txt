@@ -1,0 +1,18 @@
+start 10:01:50
+staged build_id = "v0.9.0-dev-208-g2aa1b5b0+x08fc", efi kept 11fb36ed2fc37888 10:01:50
+power cycle 10:02:03
+found after 26 s
+(1) banner: redox-rpi v0.9.0-dev-208-g2aa1b5b0+x08fc (release-netboot, 2026-12-15T09:54:47Z) | eth0 lease lines 1 10:02:49
+(2) wifi-config rc=0: net-setup apply: applied 10:03:00
+(2) lease wait: found after 6 s 10:03:06
+(3) wlan0 mac wc -c: 6 10:03:17
+(3) pi3b-test done after 206 s: ### pi3b-test  (typing 1.4 s, total 205.5 s) 10:06:43
+(4) net-setup eth0 lines:   eth0   IPv4 DHCP   eth0   link up, <ip>/24  10:06:56
+(4) eth0 addr at end: 1 10:07:11
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 10:07:11
+MAC lines in serial: ]0;root: /home/rootroot:~# net-setup apply > /tmp/wifi-apply.out ^> /tmp/wifi-apply.out;|bcm2835-sdiod: network.wlan0 registered, MAC b8:27:eb:xx:xx:xx|bcm2835-sdiod: MAC address b8:27:eb:xx:xx:xx|bcm2835-sdiod: MAC address b8:27:eb:xx:xx:xx|bcm2835-sdiod: network.wlan0 registered, MAC b8:27:eb:xx:xx:xx|bcm2835-sdiod: MAC address b8:27:eb:xx:xx:xx|bcm2835-sdiod: MAC address b8:27:eb:xx:xx:xx|bcm2835-sdiod: network.wlan0 registered, MAC b8:27:eb:xx:xx:xx|bcm2835-sdiod: MAC address b8:27:eb:xx:xx:xx| | full wlan0 MAC in serial: mac 0 10:07:11
+private counts: report.txt: name 0 passphrase 0 mac 0 serial 0 ipv6 0 pi3b-test.txt: name 0 passphrase 0 mac 0 serial 0 ipv6 0  10:07:11
+leak check: VALUES FOUND in 3 file(s): netsetup-serial.log netsetup.txt serial.log 10:07:11
+power cycle 10:07:23
+found after 26 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 10:08:01
