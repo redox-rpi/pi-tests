@@ -1,0 +1,18 @@
+start 07:39:59
+staged build_id = "v0.10.0-dev-110-gc0aa4b29+x9cc2" 07:39:59
+power cycle 07:40:11
+found after 27 s
+(1) boot: redox-rpi v0.10.0-dev-110-gc0aa4b29+x9cc2 (netboot, 2026-12-15T07:18:05Z) | panicked=0 assertion=0 relibc=0 unhandled=0 stuck=0 starts=1 07:41:03
+(2) pitest rc=0: PASS 7 FAIL 0 SKIP 0 07:41:30
+(3) regression rc=0: PASS 8 FAIL 0 | PASS serial: 0 bad lines; no pcid, no rtcd 8 pass, 0 fail, 14 skip in 45 s  07:42:16
+(4) ping before: 3 packets transmitted, 3 packets received, 0.00% packet loss RC-0  07:42:28
+(4) restart requested: RC-0 07:42:35
+(4) dwc2d lines: dwc2d: LAN7800 at address 3 dwc2d: LAN78xx chip 7800 rev 0002 dwc2d: network on the adapter at address 3 dwc2d: LAN7800 multicast filter: 3 groups dwc2d: link up on the LAN7800 at address 3, flow control on  07:42:57
+(4) ping after: 3 packets transmitted, 3 packets received, 0.00% packet loss RC-0  07:43:05
+(4) devsh answers after restart 07:43:07
+(4) after 1 min: dwc2d: controller stuck (restart requested), restart 1 (channels and root port): timeouts 0 halt-failures 0 restarts 0 device-resets 0 suppressed 0; GINTSTS 0x5500880d HPRT0 0x100d HFNUM 0xc9a2d74 GRSTCTL 0x80000000 GNPTXSTS 0x8000400 HPTXSTS 0x80400 HAINT 0x0; ch0 HCCHAR 0xd00040 HCINT 0x0 HCTSIZ 0x0; ch1 HCCHAR 0x80d88a00 HCINT 0x10 HCTSIZ 0x41004000; ch2 HCCHAR 0xd81200 HCINT 0x0 HCTSIZ 0x70 dwc2d: USB works again after 1 restart(s); timeouts 0 halt-failures 0 restarts 1 device-resets 0 suppr 07:44:10
+(5) ps: dwc2d 2 bcm2835-gpiod 1 07:44:12
+(5) all serial: panicked=0 assertion=0 relibc=0 unhandled=0 stuck=2 starts=1 | restart lines in serial: 2 07:44:14
+power cycle 07:44:26
+found after 29 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 07:45:00
