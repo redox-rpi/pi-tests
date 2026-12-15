@@ -1,0 +1,511 @@
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Welcome to Redox OS!
+ 
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# r]0;root: /home/rootroot:~# re]0;root: /home/rootroot:~# reb]0;root: /home/rootroot:~# rebo]0;root: /home/rootroot:~# reboo]0;root: /home/rootroot:~# reboot]0;root: /home/rootroot:~# reboot
+kreset�
+
+U-Boot 2026.10 (Nov 24 2026 - 19:42:15 +0000)
+
+DRAM:  3.9 GiB
+RPI 400 (0xc03131)
+Core:  213 devices, 17 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Loading Environment from FAT...Card did not respond to voltage select! : -110
+** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+USB XHCI 1.00
+Bus xhci_pci: 3 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot: 2Hit any key to stop autoboot: 1Hit any key to stop autoboot: 0
+ethernet@7d580000 Waiting for PHY auto negotiation to complete. done
+DHCP client bound to address 192.0.2.x (8 ms)
+##################################################
+5146 bytes transferred in 3 ms (1.6 MiB/s)
+Bytes transferred = 5146 (141a hex)
+## Executing script at 05400000
+*** U-Boot Boot Menu ***Press UP/DOWN to move, ENTER to select, ESC to quit1. Network: pi400/2. Network: stable/0. ExitHit any key to stop autoboot: 3 Hit any key to stop autoboot: 2 Hit any key to stop autoboot: 1 redox-rpi: boot net pi400/
+redox-rpi: network boot from 192.0.2.x
+##################################################
+54153587 bytes transferred in 1007 ms (51.3 MiB/s)
+Bytes transferred = 54153587 (33a5173 hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 268435456 = 0x10000000
+Created "redox"
+Block 0x0+0x80000 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000022	0x000007ff	"BIOS"
+	attrs:	0x0000000000000000
+	type:	21686148-6449-6e6f-744e-656564454649
+	guid:	267d1349-a491-4aa8-b0d9-2431cd1d5f3a
+  2	0x00000800	0x00000fff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	9ca979ce-a28c-4b83-aa38-f8b62fecdac3
+  3	0x00001000	0x0007f7ff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	e1a7b7ee-6085-43ce-828a-b173a6c53f4c
+##################################################
+166400 bytes transferred in 2 ms (79.3 MiB/s)
+Bytes transferred = 166400 (28a00 hex)
+78Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+mmc1 busy timeout increasing to: 200 ms
+mmc1 busy timeout increasing to: 400 ms
+mmc1 busy timeout increasing to: 800 ms
+mmc1 busy timeout increasing to: 1600 ms
+mmc1 busy timeout increasing to: 3200 ms
+mmc1 busy timeout
+Card did not respond to voltage select! : -110
+No EFI variables loaded
+Booting /\pi400\bootloader-live.efi
+WARN - Failed to locate Outputs: Status(0x800000000000000E) "not found"
+INFO - Currently in EL2
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Hardware descriptor: DeviceTree(39b58000, f000)
+Looking for RedoxFS:
+WARN - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+RedoxFS 648f91c3-3911-47cf-90f0-0abff7a60367: 253 MiB
+
+live: 0/253 MiBlive: 0/253 MiBlive: 1/253 MiBlive: 2/253 MiBlive: 3/253 MiBlive: 4/253 MiBlive: 5/253 MiBlive: 6/253 MiBlive: 7/253 MiBlive: 8/253 MiBlive: 9/253 MiBlive: 10/253 MiBlive: 11/253 MiBlive: 12/253 MiBlive: 13/253 MiBlive: 14/253 MiBlive: 15/253 MiBlive: 16/253 MiBlive: 17/253 MiBlive: 18/253 MiBlive: 19/253 MiBlive: 20/253 MiBlive: 21/253 MiBlive: 22/253 MiBlive: 23/253 MiBlive: 24/253 MiBlive: 25/253 MiBlive: 26/253 MiBlive: 27/253 MiBlive: 28/253 MiBlive: 29/253 MiBlive: 30/253 MiBlive: 31/253 MiBlive: 32/253 MiBlive: 33/253 MiBlive: 34/253 MiBlive: 35/253 MiBlive: 36/253 MiBlive: 37/253 MiBlive: 38/253 MiBlive: 39/253 MiBlive: 40/253 MiBlive: 41/253 MiBlive: 42/253 MiBlive: 43/253 MiBlive: 44/253 MiBlive: 45/253 MiBlive: 46/253 MiBlive: 47/253 MiBlive: 48/253 MiBlive: 49/253 MiBlive: 50/253 MiBlive: 51/253 MiBlive: 52/253 MiBlive: 53/253 MiBlive: 54/253 MiBlive: 55/253 MiBlive: 56/253 MiBlive: 57/253 MiBlive: 58/253 MiBlive: 59/253 MiBlive: 60/253 MiBlive: 61/253 MiBlive: 62/253 MiBlive: 63/253 MiBlive: 64/253 MiBlive: 65/253 MiBlive: 66/253 MiBlive: 67/253 MiBlive: 68/253 MiBlive: 69/253 MiBlive: 70/253 MiBlive: 71/253 MiBlive: 72/253 MiBlive: 73/253 MiBlive: 74/253 MiBlive: 75/253 MiBlive: 76/253 MiBlive: 77/253 MiBlive: 78/253 MiBlive: 79/253 MiBlive: 80/253 MiBlive: 81/253 MiBlive: 82/253 MiBlive: 83/253 MiBlive: 84/253 MiBlive: 85/253 MiBlive: 86/253 MiBlive: 87/253 MiBlive: 88/253 MiBlive: 89/253 MiBlive: 90/253 MiBlive: 91/253 MiBlive: 92/253 MiBlive: 93/253 MiBlive: 94/253 MiBlive: 95/253 MiBlive: 96/253 MiBlive: 97/253 MiBlive: 98/253 MiBlive: 99/253 MiBlive: 100/253 MiBlive: 101/253 MiBlive: 102/253 MiBlive: 103/253 MiBlive: 104/253 MiBlive: 105/253 MiBlive: 106/253 MiBlive: 107/253 MiBlive: 108/253 MiBlive: 109/253 MiBlive: 110/253 MiBlive: 111/253 MiBlive: 112/253 MiBlive: 113/253 MiBlive: 114/253 MiBlive: 115/253 MiBlive: 116/253 MiBlive: 117/253 MiBlive: 118/253 MiBlive: 119/253 MiBlive: 120/253 MiBlive: 121/253 MiBlive: 122/253 MiBlive: 123/253 MiBlive: 124/253 MiBlive: 125/253 MiBlive: 126/253 MiBlive: 127/253 MiBlive: 128/253 MiBlive: 129/253 MiBlive: 130/253 MiBlive: 131/253 MiBlive: 132/253 MiBlive: 133/253 MiBlive: 134/253 MiBlive: 135/253 MiBlive: 136/253 MiBlive: 137/253 MiBlive: 138/253 MiBlive: 139/253 MiBlive: 140/253 MiBlive: 141/253 MiBlive: 142/253 MiBlive: 143/253 MiBlive: 144/253 MiBlive: 145/253 MiBlive: 146/253 MiBlive: 147/253 MiBlive: 148/253 MiBlive: 149/253 MiBlive: 150/253 MiBlive: 151/253 MiBlive: 152/253 MiBlive: 153/253 MiBlive: 154/253 MiBlive: 155/253 MiBlive: 156/253 MiBlive: 157/253 MiBlive: 158/253 MiBlive: 159/253 MiBlive: 160/253 MiBlive: 161/253 MiBlive: 162/253 MiBlive: 163/253 MiBlive: 164/253 MiBlive: 165/253 MiBlive: 166/253 MiBlive: 167/253 MiBlive: 168/253 MiBlive: 169/253 MiBlive: 170/253 MiBlive: 171/253 MiBlive: 172/253 MiBlive: 173/253 MiBlive: 174/253 MiBlive: 175/253 MiBlive: 176/253 MiBlive: 177/253 MiBlive: 178/253 MiBlive: 179/253 MiBlive: 180/253 MiBlive: 181/253 MiBlive: 182/253 MiBlive: 183/253 MiBlive: 184/253 MiBlive: 185/253 MiBlive: 186/253 MiBlive: 187/253 MiBlive: 188/253 MiBlive: 189/253 MiBlive: 190/253 MiBlive: 191/253 MiBlive: 192/253 MiBlive: 193/253 MiBlive: 194/253 MiBlive: 195/253 MiBlive: 196/253 MiBlive: 197/253 MiBlive: 198/253 MiBlive: 199/253 MiBlive: 200/253 MiBlive: 201/253 MiBlive: 202/253 MiBlive: 203/253 MiBlive: 204/253 MiBlive: 205/253 MiBlive: 206/253 MiBlive: 207/253 MiBlive: 208/253 MiBlive: 209/253 MiBlive: 210/253 MiBlive: 211/253 MiBlive: 212/253 MiBlive: 213/253 MiBlive: 214/253 MiBlive: 215/253 MiBlive: 216/253 MiBlive: 217/253 MiBlive: 218/253 MiBlive: 219/253 MiBlive: 220/253 MiBlive: 221/253 MiBlive: 222/253 MiBlive: 223/253 MiBlive: 224/253 MiBlive: 225/253 MiBlive: 226/253 MiBlive: 227/253 MiBlive: 228/253 MiBlive: 229/253 MiBlive: 230/253 MiBlive: 231/253 MiBlive: 232/253 MiBlive: 233/253 MiBlive: 234/253 MiBlive: 235/253 MiBlive: 236/253 MiBlive: 237/253 MiBlive: 238/253 MiBlive: 239/253 MiBlive: 240/253 MiBlive: 241/253 MiBlive: 242/253 MiBlive: 243/253 MiBlive: 244/253 MiBlive: 245/253 MiBlive: 246/253 MiBlive: 247/253 MiBlive: 248/253 MiBlive: 249/253 MiBlive: 250/253 MiBlive: 251/253 MiBlive: 252/253 MiBlive: 253/253 MiB
+Switching to live disk
+usr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 1/1 MiBusr/lib/boot/kernel: 1/1 MiB
+usr/lib/boot/initfs: 0/11 MiBusr/lib/boot/initfs: 0/11 MiBusr/lib/boot/initfs: 1/11 MiBusr/lib/boot/initfs: 2/11 MiBusr/lib/boot/initfs: 3/11 MiBusr/lib/boot/initfs: 4/11 MiBusr/lib/boot/initfs: 5/11 MiBusr/lib/boot/initfs: 6/11 MiBusr/lib/boot/initfs: 7/11 MiBusr/lib/boot/initfs: 8/11 MiBusr/lib/boot/initfs: 9/11 MiBusr/lib/boot/initfs: 10/11 MiBusr/lib/boot/initfs: 11/11 MiBusr/lib/boot/initfs: 11/11 MiB
+kernel_entry(0x39b76000, 0xffff800039ab4000, 0xffffff000006ab30, 0x3abfbe20)
+KernelArgs {
+    kernel_base: 0x398ff000,
+    kernel_size: 0x18c920,
+    stack_base: 0x39a94000,
+    stack_size: 0x20000,
+    env_base: 0x398ef000,
+    env_size: 0xc5,
+    acpi_rsdp_base: 0x39b58000,
+    acpi_rsdp_size: 0xf000,
+    areas_base: 0x39ba4030,
+    areas_size: 0x6000,
+    bootstrap_base: 0x2835c000,
+    bootstrap_size: 0xbd2000,
+}
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3676 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 7456 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3989c000, idmap=0x3989d000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+rpi-firmwared: SD card slot power cycled, on at 3.3 V
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC <ipv6>xx:xx:xx from the devicetree
+bcmgenetd: link up, Mbit1000
+vesad: No boot framebuffer
+fbbootlogd: No display present yet: Invalid argument (os error 22)
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+bcm2835-sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100
+bcm2835-sdhcid: EMMC2 clock 100 MHz
+bcm2835-sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz
+bcm2835-sdhcid: no usable SD card: no card answers; no disk
+removing handle: id: 2, Some(List([48, 10]))
+init: switchroot to /usr /etc
+1970-01-01T01-00-17.904+01:00 [@hwd:18 INFO] using devicetree backend
+1970-01-01T01-00-17.917+01:00 [@pcid::cfg_access::brcmstb:109 INFO] pcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)
+1970-01-01T01-00-17.918+01:00 [@pcid::cfg_access::brcmstb:160 INFO] pcid: PCIe bridge reset 0x3 (bridge in reset)
+1970-01-01T01-00-17.921+01:00 [@pcid::cfg_access::brcmstb:171 INFO] pcid: PCIe bridge out of reset, revision 0x304
+1970-01-01T01-00-17.922+01:00 [@pcid::cfg_access::brcmstb:186 INFO] pcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead
+1970-01-01T01-00-18.023+01:00 [@pcid::cfg_access::brcmstb:232 INFO] pcid: PCIe link up (status 0xb0)
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+1970-01-01T01-00-18.114+01:00 [@pcid::cfg_access::brcmstb:393 INFO] pcid: firmware loaded the VL805 firmware
+1970-01-01T01-00-18.125+01:00 [@pcid::cfg_access::brcmstb:323 INFO] pcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)
+1970-01-01T01-00-18.126+01:00 [@pcid::cfg_access::brcmstb:262 INFO] pcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)
+1970-01-01T01-00-18.127+01:00 [@pcid::cfg_access::brcmstb:267 INFO] pcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)
+1970-01-01T01-00-18.127+01:00 [@pcid:251 INFO] PCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV
+1970-01-01T01-00-18.128+01:00 [@pcid:348 INFO] PCI 0000:00:00.0 14E4:2711 192.0.2.x PciPciBridge
+1970-01-01T01-00-18.129+01:00 [@pcid:348 INFO] PCI 0000:01:00.0 1106:3483 0C.03.30.01 UsbController Xhci
+inputd: keyboard layout de from the firmware (rpi-country-code 5)
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+1970-01-01T01-00-18.204+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+1970-01-01T01-00-18.205+01:00 [@fbcond::text:45 ERROR] fbcond: No display present yet: Invalid argument (os error 22)
+bcm2835-gpiod: 54 pins at 0xfe200000
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+1970-01-01T01-00-18.268+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-18.291+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+1970-01-01T01-00-18.344+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+devshd: listening on port 2323
+DHCP: eth0 got 192.0.2.x/24
+DHCP: default route via 192.0.2.x (eth0)
+1970-01-01T01-00-18.370+01:00 [@xhcid::xhci::device::enumerator:115 INFO] Device on port 1 was attached
+1970-01-01T01-00-18.396+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-18.402+01:00 [@usbhubd:252 INFO] power on port 2
+bootstrap: initfs released, 11852 KiB back to the kernel
+init: initfs released
+timesync: clock set to 2026-12-15 17:19:34 UTC from the build time
+2026-12-15T18-19-34.002+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-15T18-19-34.008+01:00 [@usbhubd:252 INFO] power on port 4
+timesync: clock set to 2026-12-15 19:16:19 UTC, offset +7005.159 s (pool.ntp.org (192.0.2.x) +7005.162 s, pool.ntp.org (192.0.2.x) +7005.158 s, pool.ntp.org (192.0.2.x) +7005.159 s)
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.10.0-dev-143-g40aa1d75+x0cdf (netboot, 2026-12-15T17:19:34Z)
+experiments: netstack-watch oom-test pi400 service-sleep tcc
+
+⏎                                                                                redox login: redox login: 2026-12-15T20-16-20.173+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(POWER))
+2026-12-15T20-16-20.175+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-15T20-16-20.177+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-15T20-16-20.179+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-15T20-16-20.180+01:00 [@usbhubd:295 INFO] reset port 4
+logsink: sending the log to the syslog server 192.0.2.x:514 (LOG_SERVER) as rpi-netboot-<id>
+2026-12-15T20-16-21.188+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-15T20-16-21.209+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-15T20-16-21.210+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-15T20-16-21.213+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-15T20-16-21.213+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-15T20-16-21.281+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+2026-12-15T20-16-21.293+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-15T20-16-21.299+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-15T20-16-21.308+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-15T20-16-21.309+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-15T20-16-21.310+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-15T20-16-21.316+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-15T20-16-21.334+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-15T20-16-21.335+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-15T20-16-21.340+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-15T20-16-21.380+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Welcome to Redox OS!
+ 
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# l]0;root: /home/rootroot:~# ls]0;root: /home/rootroot:~# ls ]0;root: /home/rootroot:~# ls /]0;root: /home/rootroot:~# ls /s]0;root: /home/rootroot:~# ls /sc]0;root: /home/rootroot:~# ls /sch]0;root: /home/rootroot:~# ls /sche]0;root: /home/rootroot:~# ls /schem]0;root: /home/rootroot:~# ls /scheme]0;root: /home/rootroot:~# ls /scheme/]0;root: /home/rootroot:~# ls /scheme/d]0;root: /home/rootroot:~# ls /scheme/di]0;root: /home/rootroot:~# ls /scheme/dis]0;root: /home/rootroot:~# ls /scheme/disk]0;root: /home/rootroot:~# ls /scheme/disk.]0;root: /home/rootroot:~# ls /scheme/disk.m]0;root: /home/rootroot:~# ls /scheme/disk.mm]0;root: /home/rootroot:~# ls /scheme/disk.mmc]0;root: /home/rootroot:~# ls /scheme/disk.mmc;]0;root: /home/rootroot:~# ls /scheme/disk.mmc; ]0;root: /home/rootroot:~# ls /scheme/disk.mmc; e]0;root: /home/rootroot:~# ls /scheme/disk.mmc; ec]0;root: /home/rootroot:~# ls /scheme/disk.mmc; ech]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo ]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo R]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo RC]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo RC=]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo RC=$]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo RC=$?]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo RC=$?
+removing handle: id: 2, Some(List([]))
+removing handle: id: 4, Some(List([]))
+removing handle: id: 3, Some(List([]))
+RC=0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# s]0;root: /home/rootroot:~# sl]0;root: /home/rootroot:~# sle]0;root: /home/rootroot:~# slee]0;root: /home/rootroot:~# sleep]0;root: /home/rootroot:~# sleept]0;root: /home/rootroot:~# sleepte]0;root: /home/rootroot:~# sleeptes]0;root: /home/rootroot:~# sleeptest]0;root: /home/rootroot:~# sleeptest ]0;root: /home/rootroot:~# sleeptest 5]0;root: /home/rootroot:~# sleeptest 50]0;root: /home/rootroot:~# sleeptest 500]0;root: /home/rootroot:~# sleeptest 5000]0;root: /home/rootroot:~# sleeptest 5000;]0;root: /home/rootroot:~# sleeptest 5000; ]0;root: /home/rootroot:~# sleeptest 5000; e]0;root: /home/rootroot:~# sleeptest 5000; ec]0;root: /home/rootroot:~# sleeptest 5000; ech]0;root: /home/rootroot:~# sleeptest 5000; echo]0;root: /home/rootroot:~# sleeptest 5000; echo ]0;root: /home/rootroot:~# sleeptest 5000; echo R]0;root: /home/rootroot:~# sleeptest 5000; echo RC]0;root: /home/rootroot:~# sleeptest 5000; echo RC ]0;root: /home/rootroot:~# sleeptest 5000; echo RC $]0;root: /home/rootroot:~# sleeptest 5000; echo RC $?]0;root: /home/rootroot:~# sleeptest 5000; echo RC $?
+sleeptest: 5000 reads, mean 1.0 ms, worst 1.2 ms
+RC 0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# i]0;root: /home/rootroot:~# if]0;root: /home/rootroot:~# ifc]0;root: /home/rootroot:~# ifco]0;root: /home/rootroot:~# ifcon]0;root: /home/rootroot:~# ifconf]0;root: /home/rootroot:~# ifconfi]0;root: /home/rootroot:~# ifconfig]0;root: /home/rootroot:~# ifconfig ]0;root: /home/rootroot:~# ifconfig e]0;root: /home/rootroot:~# ifconfig et]0;root: /home/rootroot:~# ifconfig eth]0;root: /home/rootroot:~# ifconfig eth0]0;root: /home/rootroot:~# ifconfig eth0
+eth0:
+    MAC Address: <ipv6>xx:xx:xx
+    IP Address: 192.0.2.x
+    Netmask: 192.0.2.x
+    IPv6 Address: <ipv6>
+    IPv6 Address: <ipv6>
+    IPv6 Address: <ipv6>
+
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# p]0;root: /home/rootroot:~# pi]0;root: /home/rootroot:~# pin]0;root: /home/rootroot:~# ping]0;root: /home/rootroot:~# ping ]0;root: /home/rootroot:~# ping -]0;root: /home/rootroot:~# ping -c]0;root: /home/rootroot:~# ping -c ]0;root: /home/rootroot:~# ping -c 5]0;root: /home/rootroot:~# ping -c 5 ]0;root: /home/rootroot:~# ping -c 5 1]0;root: /home/rootroot:~# ping -c 5 19]0;root: /home/rootroot:~# ping -c 5 192]0;root: /home/rootroot:~# ping -c 5 192.]0;root: /home/rootroot:~# ping -c 5 192.1]0;root: /home/rootroot:~# ping -c 5 192.16]0;root: /home/rootroot:~# ping -c 5 192.168]0;root: /home/rootroot:~# ping -c 5 192.0.2.x]0;root: /home/rootroot:~# ping -c 5 192.0.2.x]0;root: /home/rootroot:~# ping -c 5 192.0.2.x]0;root: /home/rootroot:~# ping -c 5 192.0.2.x]0;root: /home/rootroot:~# ping -c 5 192.0.2.x]0;root: /home/rootroot:~# ping -c 5 192.0.2.x]0;root: /home/rootroot:~# ping -c 5 192.0.2.x
+PING 192.0.2.x (192.0.2.x) 40(68) bytes of data.
+From 192.0.2.x icmp_seq=0 time=0.964ms
+From 192.0.2.x icmp_seq=1 time=0.653ms
+From 192.0.2.x icmp_seq=2 time=0.622ms
+From 192.0.2.x icmp_seq=3 time=0.675ms
+From 192.0.2.x icmp_seq=4 time=0.691ms
+--- 192.0.2.x ping statistics ---
+5 packets transmitted, 5 packets received, 0.00% packet loss
+rtt min/avg/max = 0.622/0.721/0.964 ms
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# c]0;root: /home/rootroot:~# ca]0;root: /home/rootroot:~# cat]0;root: /home/rootroot:~# cat ]0;root: /home/rootroot:~# cat /]0;root: /home/rootroot:~# cat /s]0;root: /home/rootroot:~# cat /sc]0;root: /home/rootroot:~# cat /sch]0;root: /home/rootroot:~# cat /sche]0;root: /home/rootroot:~# cat /schem]0;root: /home/rootroot:~# cat /scheme]0;root: /home/rootroot:~# cat /scheme/]0;root: /home/rootroot:~# cat /scheme/n]0;root: /home/rootroot:~# cat /scheme/ne]0;root: /home/rootroot:~# cat /scheme/net]0;root: /home/rootroot:~# cat /scheme/netc]0;root: /home/rootroot:~# cat /scheme/netcf]0;root: /home/rootroot:~# cat /scheme/netcfg]0;root: /home/rootroot:~# cat /scheme/netcfg/]0;root: /home/rootroot:~# cat /scheme/netcfg/i]0;root: /home/rootroot:~# cat /scheme/netcfg/if]0;root: /home/rootroot:~# cat /scheme/netcfg/ifa]0;root: /home/rootroot:~# cat /scheme/netcfg/ifac]0;root: /home/rootroot:~# cat /scheme/netcfg/iface]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/e]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/et]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/a]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/ad]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/add]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/l]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/li]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/lis]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/list]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/list
+192.0.2.x/24
+<ipv6>
+<ipv6>
+<ipv6>
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# [src/procmgr.rs:377 WARN] Cancellation for unknown id Id(47)
+[src/procmgr.rs:372 WARN] State Id(48) was placeholder!
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(84)
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(106)
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(118)
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(125)
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(127)
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(133)
+]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# r]0;root: /home/rootroot:~# re]0;root: /home/rootroot:~# reb]0;root: /home/rootroot:~# rebo]0;root: /home/rootroot:~# reboo]0;root: /home/rootroot:~# reboot]0;root: /home/rootroot:~# reboot
+kreset�
+
+U-Boot 2026.10 (Nov 24 2026 - 19:42:15 +0000)
+
+DRAM:  3.9 GiB
+RPI 400 (0xc03131)
+Core:  213 devices, 17 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Loading Environment from FAT...Card did not respond to voltage select! : -110
+** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+USB XHCI 1.00
+Bus xhci_pci: 3 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot: 2Hit any key to stop autoboot: 1Hit any key to stop autoboot: 0
+ethernet@7d580000 Waiting for PHY auto negotiation to complete. done
+DHCP client bound to address 192.0.2.x (2 ms)
+##################################################
+5146 bytes transferred in 3 ms (1.6 MiB/s)
+Bytes transferred = 5146 (141a hex)
+## Executing script at 05400000
+*** U-Boot Boot Menu ***Press UP/DOWN to move, ENTER to select, ESC to quit1. Network: pi400/2. Network: stable/0. ExitHit any key to stop autoboot: 3 Hit any key to stop autoboot: 2 Hit any key to stop autoboot: 1 redox-rpi: boot net pi400/
+redox-rpi: network boot from 192.0.2.x
+##################################################
+54153587 bytes transferred in 926 ms (55.8 MiB/s)
+Bytes transferred = 54153587 (33a5173 hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 268435456 = 0x10000000
+Created "redox"
+Block 0x0+0x80000 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000022	0x000007ff	"BIOS"
+	attrs:	0x0000000000000000
+	type:	21686148-6449-6e6f-744e-656564454649
+	guid:	267d1349-a491-4aa8-b0d9-2431cd1d5f3a
+  2	0x00000800	0x00000fff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	9ca979ce-a28c-4b83-aa38-f8b62fecdac3
+  3	0x00001000	0x0007f7ff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	e1a7b7ee-6085-43ce-828a-b173a6c53f4c
+##################################################
+166400 bytes transferred in 2 ms (79.3 MiB/s)
+Bytes transferred = 166400 (28a00 hex)
+78Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+mmc1 busy timeout increasing to: 200 ms
+mmc1 busy timeout increasing to: 400 ms
+mmc1 busy timeout increasing to: 800 ms
+mmc1 busy timeout increasing to: 1600 ms
+mmc1 busy timeout increasing to: 3200 ms
+mmc1 busy timeout
+Card did not respond to voltage select! : -110
+No EFI variables loaded
+Booting /\pi400\bootloader-live.efi
+WARN - Failed to locate Outputs: Status(0x800000000000000E) "not found"
+INFO - Currently in EL2
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Hardware descriptor: DeviceTree(39b58000, f000)
+Looking for RedoxFS:
+WARN - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+RedoxFS 648f91c3-3911-47cf-90f0-0abff7a60367: 253 MiB
+
+live: 0/253 MiBlive: 0/253 MiBlive: 1/253 MiBlive: 2/253 MiBlive: 3/253 MiBlive: 4/253 MiBlive: 5/253 MiBlive: 6/253 MiBlive: 7/253 MiBlive: 8/253 MiBlive: 9/253 MiBlive: 10/253 MiBlive: 11/253 MiBlive: 12/253 MiBlive: 13/253 MiBlive: 14/253 MiBlive: 15/253 MiBlive: 16/253 MiBlive: 17/253 MiBlive: 18/253 MiBlive: 19/253 MiBlive: 20/253 MiBlive: 21/253 MiBlive: 22/253 MiBlive: 23/253 MiBlive: 24/253 MiBlive: 25/253 MiBlive: 26/253 MiBlive: 27/253 MiBlive: 28/253 MiBlive: 29/253 MiBlive: 30/253 MiBlive: 31/253 MiBlive: 32/253 MiBlive: 33/253 MiBlive: 34/253 MiBlive: 35/253 MiBlive: 36/253 MiBlive: 37/253 MiBlive: 38/253 MiBlive: 39/253 MiBlive: 40/253 MiBlive: 41/253 MiBlive: 42/253 MiBlive: 43/253 MiBlive: 44/253 MiBlive: 45/253 MiBlive: 46/253 MiBlive: 47/253 MiBlive: 48/253 MiBlive: 49/253 MiBlive: 50/253 MiBlive: 51/253 MiBlive: 52/253 MiBlive: 53/253 MiBlive: 54/253 MiBlive: 55/253 MiBlive: 56/253 MiBlive: 57/253 MiBlive: 58/253 MiBlive: 59/253 MiBlive: 60/253 MiBlive: 61/253 MiBlive: 62/253 MiBlive: 63/253 MiBlive: 64/253 MiBlive: 65/253 MiBlive: 66/253 MiBlive: 67/253 MiBlive: 68/253 MiBlive: 69/253 MiBlive: 70/253 MiBlive: 71/253 MiBlive: 72/253 MiBlive: 73/253 MiBlive: 74/253 MiBlive: 75/253 MiBlive: 76/253 MiBlive: 77/253 MiBlive: 78/253 MiBlive: 79/253 MiBlive: 80/253 MiBlive: 81/253 MiBlive: 82/253 MiBlive: 83/253 MiBlive: 84/253 MiBlive: 85/253 MiBlive: 86/253 MiBlive: 87/253 MiBlive: 88/253 MiBlive: 89/253 MiBlive: 90/253 MiBlive: 91/253 MiBlive: 92/253 MiBlive: 93/253 MiBlive: 94/253 MiBlive: 95/253 MiBlive: 96/253 MiBlive: 97/253 MiBlive: 98/253 MiBlive: 99/253 MiBlive: 100/253 MiBlive: 101/253 MiBlive: 102/253 MiBlive: 103/253 MiBlive: 104/253 MiBlive: 105/253 MiBlive: 106/253 MiBlive: 107/253 MiBlive: 108/253 MiBlive: 109/253 MiBlive: 110/253 MiBlive: 111/253 MiBlive: 112/253 MiBlive: 113/253 MiBlive: 114/253 MiBlive: 115/253 MiBlive: 116/253 MiBlive: 117/253 MiBlive: 118/253 MiBlive: 119/253 MiBlive: 120/253 MiBlive: 121/253 MiBlive: 122/253 MiBlive: 123/253 MiBlive: 124/253 MiBlive: 125/253 MiBlive: 126/253 MiBlive: 127/253 MiBlive: 128/253 MiBlive: 129/253 MiBlive: 130/253 MiBlive: 131/253 MiBlive: 132/253 MiBlive: 133/253 MiBlive: 134/253 MiBlive: 135/253 MiBlive: 136/253 MiBlive: 137/253 MiBlive: 138/253 MiBlive: 139/253 MiBlive: 140/253 MiBlive: 141/253 MiBlive: 142/253 MiBlive: 143/253 MiBlive: 144/253 MiBlive: 145/253 MiBlive: 146/253 MiBlive: 147/253 MiBlive: 148/253 MiBlive: 149/253 MiBlive: 150/253 MiBlive: 151/253 MiBlive: 152/253 MiBlive: 153/253 MiBlive: 154/253 MiBlive: 155/253 MiBlive: 156/253 MiBlive: 157/253 MiBlive: 158/253 MiBlive: 159/253 MiBlive: 160/253 MiBlive: 161/253 MiBlive: 162/253 MiBlive: 163/253 MiBlive: 164/253 MiBlive: 165/253 MiBlive: 166/253 MiBlive: 167/253 MiBlive: 168/253 MiBlive: 169/253 MiBlive: 170/253 MiBlive: 171/253 MiBlive: 172/253 MiBlive: 173/253 MiBlive: 174/253 MiBlive: 175/253 MiBlive: 176/253 MiBlive: 177/253 MiBlive: 178/253 MiBlive: 179/253 MiBlive: 180/253 MiBlive: 181/253 MiBlive: 182/253 MiBlive: 183/253 MiBlive: 184/253 MiBlive: 185/253 MiBlive: 186/253 MiBlive: 187/253 MiBlive: 188/253 MiBlive: 189/253 MiBlive: 190/253 MiBlive: 191/253 MiBlive: 192/253 MiBlive: 193/253 MiBlive: 194/253 MiBlive: 195/253 MiBlive: 196/253 MiBlive: 197/253 MiBlive: 198/253 MiBlive: 199/253 MiBlive: 200/253 MiBlive: 201/253 MiBlive: 202/253 MiBlive: 203/253 MiBlive: 204/253 MiBlive: 205/253 MiBlive: 206/253 MiBlive: 207/253 MiBlive: 208/253 MiBlive: 209/253 MiBlive: 210/253 MiBlive: 211/253 MiBlive: 212/253 MiBlive: 213/253 MiBlive: 214/253 MiBlive: 215/253 MiBlive: 216/253 MiBlive: 217/253 MiBlive: 218/253 MiBlive: 219/253 MiBlive: 220/253 MiBlive: 221/253 MiBlive: 222/253 MiBlive: 223/253 MiBlive: 224/253 MiBlive: 225/253 MiBlive: 226/253 MiBlive: 227/253 MiBlive: 228/253 MiBlive: 229/253 MiBlive: 230/253 MiBlive: 231/253 MiBlive: 232/253 MiBlive: 233/253 MiBlive: 234/253 MiBlive: 235/253 MiBlive: 236/253 MiBlive: 237/253 MiBlive: 238/253 MiBlive: 239/253 MiBlive: 240/253 MiBlive: 241/253 MiBlive: 242/253 MiBlive: 243/253 MiBlive: 244/253 MiBlive: 245/253 MiBlive: 246/253 MiBlive: 247/253 MiBlive: 248/253 MiBlive: 249/253 MiBlive: 250/253 MiBlive: 251/253 MiBlive: 252/253 MiBlive: 253/253 MiB
+Switching to live disk
+usr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 1/1 MiBusr/lib/boot/kernel: 1/1 MiB
+usr/lib/boot/initfs: 0/11 MiBusr/lib/boot/initfs: 0/11 MiBusr/lib/boot/initfs: 1/11 MiBusr/lib/boot/initfs: 2/11 MiBusr/lib/boot/initfs: 3/11 MiBusr/lib/boot/initfs: 4/11 MiBusr/lib/boot/initfs: 5/11 MiBusr/lib/boot/initfs: 6/11 MiBusr/lib/boot/initfs: 7/11 MiBusr/lib/boot/initfs: 8/11 MiBusr/lib/boot/initfs: 9/11 MiBusr/lib/boot/initfs: 10/11 MiBusr/lib/boot/initfs: 11/11 MiBusr/lib/boot/initfs: 11/11 MiB
+kernel_entry(0x39b76000, 0xffff800039ab4000, 0xffffff000006ab30, 0x3abfbe20)
+KernelArgs {
+    kernel_base: 0x398ff000,
+    kernel_size: 0x18c920,
+    stack_base: 0x39a94000,
+    stack_size: 0x20000,
+    env_base: 0x398ef000,
+    env_size: 0xc5,
+    acpi_rsdp_base: 0x39b58000,
+    acpi_rsdp_size: 0xf000,
+    areas_base: 0x39ba4030,
+    areas_size: 0x6000,
+    bootstrap_base: 0x2835c000,
+    bootstrap_size: 0xbd2000,
+}
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3676 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 7456 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3989c000, idmap=0x3989d000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+rpi-firmwared: SD card slot power cycled, on at 3.3 V
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC <ipv6>xx:xx:xx from the devicetree
+bcmgenetd: link up, Mbit1000
+vesad: No boot framebuffer
+fbbootlogd: No display present yet: Invalid argument (os error 22)
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+bcm2835-sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100
+bcm2835-sdhcid: EMMC2 clock 100 MHz
+bcm2835-sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz
+bcm2835-sdhcid: no usable SD card: no card answers; no disk
+removing handle: id: 2, Some(List([48, 10]))
+init: switchroot to /usr /etc
+1970-01-01T01-00-17.676+01:00 [@hwd:18 INFO] using devicetree backend
+1970-01-01T01-00-17.689+01:00 [@pcid::cfg_access::brcmstb:109 INFO] pcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)
+1970-01-01T01-00-17.690+01:00 [@pcid::cfg_access::brcmstb:160 INFO] pcid: PCIe bridge reset 0x3 (bridge in reset)
+1970-01-01T01-00-17.694+01:00 [@pcid::cfg_access::brcmstb:171 INFO] pcid: PCIe bridge out of reset, revision 0x304
+1970-01-01T01-00-17.694+01:00 [@pcid::cfg_access::brcmstb:186 INFO] pcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead
+1970-01-01T01-00-17.795+01:00 [@pcid::cfg_access::brcmstb:232 INFO] pcid: PCIe link up (status 0xb0)
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+1970-01-01T01-00-17.887+01:00 [@pcid::cfg_access::brcmstb:393 INFO] pcid: firmware loaded the VL805 firmware
+1970-01-01T01-00-17.897+01:00 [@pcid::cfg_access::brcmstb:323 INFO] pcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)
+1970-01-01T01-00-17.898+01:00 [@pcid::cfg_access::brcmstb:262 INFO] pcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)
+1970-01-01T01-00-17.899+01:00 [@pcid::cfg_access::brcmstb:267 INFO] pcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)
+1970-01-01T01-00-17.900+01:00 [@pcid:251 INFO] PCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV
+1970-01-01T01-00-17.900+01:00 [@pcid:348 INFO] PCI 0000:00:00.0 14E4:2711 192.0.2.x PciPciBridge
+1970-01-01T01-00-17.901+01:00 [@pcid:348 INFO] PCI 0000:01:00.0 1106:3483 0C.03.30.01 UsbController Xhci
+inputd: keyboard layout de from the firmware (rpi-country-code 5)
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+1970-01-01T01-00-17.976+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+1970-01-01T01-00-17.977+01:00 [@fbcond::text:45 ERROR] fbcond: No display present yet: Invalid argument (os error 22)
+bcm2835-gpiod: 54 pins at 0xfe200000
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+1970-01-01T01-00-18.039+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-18.062+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+1970-01-01T01-00-18.116+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+1970-01-01T01-00-18.132+01:00 [@xhcid::xhci::device::enumerator:115 INFO] Device on port 1 was attached
+DHCP: eth0 got 192.0.2.x/24
+devshd: listening on port 2323
+DHCP: default route via 192.0.2.x (eth0)
+1970-01-01T01-00-18.164+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-18.170+01:00 [@usbhubd:252 INFO] power on port 2
+1970-01-01T01-00-18.189+01:00 [@usbhubd:252 INFO] power on port 3
+1970-01-01T01-00-18.195+01:00 [@usbhubd:252 INFO] power on port 4
+bootstrap: initfs released, 11852 KiB back to the kernel
+init: initfs released
+timesync: clock set to 2026-12-15 17:19:34 UTC from the build time
+timesync: clock set to 2026-12-15 19:17:49 UTC, offset +7095.211 s (pool.ntp.org (192.0.2.x) +7095.211 s, pool.ntp.org (192.0.2.x) +7095.209 s, pool.ntp.org (192.0.2.x) +7095.211 s)
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.10.0-dev-143-g40aa1d75+x0cdf (netboot, 2026-12-15T17:19:34Z)
+experiments: netstack-watch oom-test pi400 service-sleep tcc
+
+⏎                                                                                redox login: redox login: 2026-12-15T20-17-50.212+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(POWER))
+2026-12-15T20-17-50.214+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-15T20-17-50.217+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-15T20-17-50.219+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-15T20-17-50.219+01:00 [@usbhubd:295 INFO] reset port 4
+logsink: sending the log to the syslog server 192.0.2.x:514 (LOG_SERVER) as rpi-netboot-<id>
+2026-12-15T20-17-51.228+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-15T20-17-51.249+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-15T20-17-51.250+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-15T20-17-51.252+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-15T20-17-51.253+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-15T20-17-51.319+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+2026-12-15T20-17-51.331+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-15T20-17-51.338+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-15T20-17-51.345+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-15T20-17-51.346+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-15T20-17-51.347+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-15T20-17-51.353+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-15T20-17-51.353+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-15T20-17-51.355+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-15T20-17-51.378+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-15T20-17-51.410+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Welcome to Redox OS!
+ 
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# l]0;root: /home/rootroot:~# ls]0;root: /home/rootroot:~# ls ]0;root: /home/rootroot:~# ls /]0;root: /home/rootroot:~# ls /s]0;root: /home/rootroot:~# ls /sc]0;root: /home/rootroot:~# ls /sch]0;root: /home/rootroot:~# ls /sche]0;root: /home/rootroot:~# ls /schem]0;root: /home/rootroot:~# ls /scheme]0;root: /home/rootroot:~# ls /scheme/]0;root: /home/rootroot:~# ls /scheme/d]0;root: /home/rootroot:~# ls /scheme/di]0;root: /home/rootroot:~# ls /scheme/dis]0;root: /home/rootroot:~# ls /scheme/disk]0;root: /home/rootroot:~# ls /scheme/disk.]0;root: /home/rootroot:~# ls /scheme/disk.m]0;root: /home/rootroot:~# ls /scheme/disk.mm]0;root: /home/rootroot:~# ls /scheme/disk.mmc]0;root: /home/rootroot:~# ls /scheme/disk.mmc;]0;root: /home/rootroot:~# ls /scheme/disk.mmc; ]0;root: /home/rootroot:~# ls /scheme/disk.mmc; e]0;root: /home/rootroot:~# ls /scheme/disk.mmc; ec]0;root: /home/rootroot:~# ls /scheme/disk.mmc; ech]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo ]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo R]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo RC]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo RC=]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo RC=$]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo RC=$?]0;root: /home/rootroot:~# ls /scheme/disk.mmc; echo RC=$?
+removing handle: id: 2, Some(List([]))
+removing handle: id: 4, Some(List([]))
+removing handle: id: 3, Some(List([]))
+RC=0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
