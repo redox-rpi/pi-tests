@@ -1,0 +1,24 @@
+start 20:54:54
+staged build_id = "v0.10.0-dev-111-g00355c2d+x83a9", efi kept 11fb36ed2fc37888 20:54:54
+power cycle 20:55:06
+found after 29 s
+(1) banner: redox-rpi v0.10.0-dev-111-g00355c2d+x83a9 (netboot, 2026-12-15T13:56:43Z) 20:55:50
+(1) eth0 bound: yes 20:55:56
+(1a) > GET / HTTP/1.1|< HTTP/1.1 200 OK|real    0.526890039s|RC=0| 20:56:08
+(1b) > GET /sdcard/redox-rpi-rof-v0.1.0-rc3.img.xz HTTP/1.1|< HTTP/1.0 200 OK|< Content-Length: 11345944|real    1.349127293s|RC=0| 20:56:27
+(1c) * ALPN: curl offers h2,http/1.1|* TLSv1.3 (OUT), TLS handshake, Client hello (1):|* SSL Trust Anchors:|* TLSv1.3 (IN), TLS handshake, Server hello (2):|* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):|* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):|* TLSv1.3 (IN), TLS handshake, Certificate (11):|* TLSv1.3 (IN), TLS handshake, CERT verify (15):|* TLSv1.3 (IN), TLS handshake, Finished (20):|* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):|* TLSv1.3 (OUT), TLS handsha 20:56:48
+(1) sizes: s) 3.9|/tmp/a 7517|/tmp/b 11345944|/tmp/c 2516828| 20:56:52
+(2) wifi-config rc=0 20:57:01
+(2) lease wait: found after 4 s 20:57:05
+(2) wlan0 router found: yes 20:57:14
+(2) routes: ### net-setup off eth0; echo RC=$?  (typing 4.5 s, total 4.8 s)|  eth0   IPv4 off|DHCP: eth0 setting changed, 192.0.2.x/24 and its routes removed|DHCP: reload, new setting for eth0|DHCP: default route | pings: 5 packets transmitted, 5 packets received, 0.00% packet loss|5 packets transmitted, 0 packets received, 100.00% packet loss| 20:57:49
+(3a) curl: (28) Connection timed out after 20000 milliseconds|real    20.285049438s|RC=28| 20:58:26
+(3b) curl: (28) Connection timed out after 60001 milliseconds|real    1m0.274948120s|RC=28| 21:00:49
+(3c) * ALPN: curl offers h2,http/1.1|* TLSv1.3 (OUT), TLS handshake, Client hello (1):|* SSL Trust Anchors:|curl: (28) Connection timed out after 60001 milliseconds|real    1m0.239875793s|RC=28| 21:03:14
+(3) sizes: s) 3.9|directory No|directory No|directory No| 21:03:18
+(4)  21:04:43
+(5) sdiod/netstack lines since (2): 80; frames lines stamped: 17 21:05:16
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 21:05:16
+power cycle 21:05:29
+found after 26 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" (Wi-Fi settings gone with the RAM root) 21:06:12

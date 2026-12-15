@@ -1,0 +1,32 @@
+### time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; echo RC=$?  (typing 10.5 s, total 11.4 s)
+root:~# troot:~# tiroot:~# timroot:~# timeroot:~# time root:~# time croot:~# time curoot:~# time curroot:~# time curlroot:~# time curl root:~# time curl -root:~# time curl -vroot:~# time curl -v root:~# time curl -v -root:~# time curl -v --root:~# time curl -v --mroot:~# time curl -v --maroot:~# time curl -v --maxroot:~# time curl -v --max-root:~# time curl -v --max-troot:~# time curl -v --max-tiroot:~# time curl -v --max-timroot:~# time curl -v --max-timeroot:~# time curl -v --max-time root:~# time curl -v --max-time 2root:~# time curl -v --max-time 20root:~# time curl -v --max-time 20 root:~# time curl -v --max-time 20 -root:~# time curl -v --max-time 20 -oroot:~# time curl -v --max-time 20 -o root:~# time curl -v --max-time 20 -o /root:~# time curl -v --max-time 20 -o /troot:~# time curl -v --max-time 20 -o /tmroot:~# time curl -v --max-time 20 -o /tmproot:~# time curl -v --max-time 20 -o /tmp/root:~# time curl -v --max-time 20 -o /tmp/aroot:~# time curl -v --max-time 20 -o /tmp/a root:~# time curl -v --max-time 20 -o /tmp/a hroot:~# time curl -v --max-time 20 -o /tmp/a htroot:~# time curl -v --max-time 20 -o /tmp/a httroot:~# time curl -v --max-time 20 -o /tmp/a httproot:~# time curl -v --max-time 20 -o /tmp/a http:root:~# time curl -v --max-time 20 -o /tmp/a http:/root:~# time curl -v --max-time 20 -o /tmp/a http://root:~# time curl -v --max-time 20 -o /tmp/a http://1root:~# time curl -v --max-time 20 -o /tmp/a http://19root:~# time curl -v --max-time 20 -o /tmp/a http://192root:~# time curl -v --max-time 20 -o /tmp/a http://192.root:~# time curl -v --max-time 20 -o /tmp/a http://192.1root:~# time curl -v --max-time 20 -o /tmp/a http://192.16root:~# time curl -v --max-time 20 -o /tmp/a http://192.168root:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.xroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.xroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.xroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.xroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.xroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.xroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/root:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/;root:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; root:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; eroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; ecroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; echroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; echoroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; echo root:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; echo Rroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; echo RCroot:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; echo RC=root:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; echo RC=$root:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; echo RC=$?root:~# time curl -v --max-time 20 -o /tmp/a http://192.0.2.x/; echo RC=$?
+*   Trying 192.0.2.x:80...
+* Established connection to 192.0.2.x (192.0.2.x port 80) from 192.0.2.x port 49152 
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: 192.0.2.x
+> User-Agent: curl/8.23.0-DEV
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+< Cache-Control: no-cache
+< Cache-Control: no-cache, no-store, must-revalidate
+< Connection: close
+< Content-Type: text/html; charset=utf-8
+< Date: Tue, 15 Dec 2026 20:56:07 GMT
+< Expires: -1
+< Pragma: no-cache
+< X-Frame-Options: SAMEORIGIN
+< X-Content-Type-Options: nosniff
+< Content-Security-Policy: default-src 'none'; connect-src 'self'; font-src 'self'; frame-src https://service.avm.de https://fritzhelp.avm.de/help/ https://www.avm.de https://avm.de https://assets.avm.de https://clickonce.avm.de http://clickonce.avm.de http://download.avm.de https://download.avm.de 'self'; img-src 'self' https://tv.avm.de https://help.avm.de/images/ http://help.avm.de/images/ data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; frame-ancestors 'self'; media-src 'self'
+< Referrer-Policy: no-referrer, same-origin
+< 
+{ [3498 bytes data]
+100   7517   0   7517   0      0  26033      0                              0100   7517   0   7517   0      0  26018      0                              0100   7517   0   7517   0      0  26007      0                              0
+* shutting down connection #0
+real    0.526890039s
+RC=0
+⏎                                                                                root:~# root:~# 
