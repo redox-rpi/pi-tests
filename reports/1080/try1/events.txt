@@ -1,0 +1,36 @@
+start 12:19:55
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 12:19:55
+staged build_id = "v0.9.0-dev-202-g73a46d2f+x9ffc" 12:19:55
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-202-g73a46d2f+x9ffc (netboot, 2026-12-15T11:15:06Z) 12:20:34
+C1: login | RC 1 | busy controller busy before clock change | randd: Seeding failed, no entropy source.  Random numbers on this platform are NOT SECURE | chipOK 0 nets  OK 0 | hash e3b0c44298fc | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:20:55
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-202-g73a46d2f+x9ffc (netboot, 2026-12-15T11:15:06Z) 12:21:31
+C2: login | RC 1 | busy controller busy before clock change | randd: Seeding failed, no entropy source.  Random numbers on this platform are NOT SECURE | chipOK 0 nets  OK 0 | hash e3b0c44298fc | kernel-to-login 1.4 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:21:52
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-202-g73a46d2f+x9ffc (netboot, 2026-12-15T11:15:06Z) 12:22:37
+C3: login | RC 1 | busy controller busy before clock change | randd: Seeding failed, no entropy source.  Random numbers on this platform are NOT SECURE | chipOK 0 nets  OK 0 | hash e3b0c44298fc | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:22:58
+staged build_id = "v0.10.0-dev-101-gc63ac919+x9ffc" 12:22:58
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-101-gc63ac919+x9ffc (netboot, 2026-12-15T12:10:38Z) 12:23:43
+N1: login | RC 0 | busy controller busy after the reset (STATUS 0x01ff0001), with the clock on 0x01ff0001 | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 16 networks OK 1 | hash e3b0c44298fc | kernel-to-login 1.4 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:24:07
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-101-gc63ac919+x9ffc (netboot, 2026-12-15T12:10:38Z) 12:24:42
+N2: login | RC 0 | busy controller busy after the reset (STATUS 0x01ff0001), with the clock on 0x01ff0001 | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 14 networks OK 1 | hash e3b0c44298fc | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:25:06
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-101-gc63ac919+x9ffc (netboot, 2026-12-15T12:10:38Z) 12:25:51
+N3: login | RC 0 | busy controller busy after the reset (STATUS 0x01ff0001), with the clock on 0x01ff0001 | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 14 networks OK 1 | hash e3b0c44298fc | kernel-to-login 1.4 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:26:15
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-101-gc63ac919+x9ffc (netboot, 2026-12-15T12:10:38Z) 12:26:50
+N4: login | RC 0 | busy controller busy after the reset (STATUS 0x01ff0001), with the clock on 0x01ff0001 | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 14 networks OK 1 | hash e3b0c44298fc | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:27:14
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-101-gc63ac919+x9ffc (netboot, 2026-12-15T12:10:38Z) 12:27:53
+N5: login | RC 0 | busy controller busy after the reset (STATUS 0x01ff0001), with the clock on 0x01ff0001 | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 14 networks OK 1 | hash e3b0c44298fc | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:28:17
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-101-gc63ac919+x9ffc (netboot, 2026-12-15T12:10:38Z) 12:28:56
+N6: login | RC 0 | busy controller busy after the reset (STATUS 0x01ff0001), with the clock on 0x01ff0001 | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 19 networks OK 1 | hash e3b0c44298fc | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:29:20
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-101-gc63ac919+x9ffc (netboot, 2026-12-15T12:10:38Z) 12:29:55
+N7: login | RC 0 | busy controller busy after the reset (STATUS 0x01ff0001), with the clock on 0x01ff0001 | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 16 networks OK 1 | hash e3b0c44298fc | kernel-to-login 1.4 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:30:20
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-101-gc63ac919+x9ffc (netboot, 2026-12-15T12:10:38Z) 12:30:55
+N8: login | RC 0 | busy controller busy after the reset (STATUS 0x01ff0001), with the clock on 0x01ff0001 | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 15 networks OK 1 | hash e3b0c44298fc | kernel-to-login 1.4 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:31:19
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-101-gc63ac919+x9ffc (netboot, 2026-12-15T12:10:38Z) 12:31:55
+N9: login | RC 0 | busy controller busy after the reset (STATUS 0x01ff0001), with the clock on 0x01ff0001 | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 12 networks OK 1 | hash e3b0c44298fc | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:32:19
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-101-gc63ac919+x9ffc (netboot, 2026-12-15T12:10:38Z) 12:32:58
+N10: login | RC 0 | busy controller busy after the reset (STATUS 0x01ff0001), with the clock on 0x01ff0001 | randd: seeded from the hardware RNG at 0xfe104000 (0 ms) | chipOK 1 nets sdiod: 13 networks OK 1 | hash e3b0c44298fc | kernel-to-login 1.2 s | panicked=0 kernel-panic=0 relibc=0 unhandled=0 12:33:22
+(3) states: state=waiting state=off  FAILED 0 12:34:09
+ip found: yes 12:34:15
+(4) pitest rc=1: PASS version: v0.10.0-dev-101-gc63ac919+x9ffc|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to re|PASS starts: 0 of 100 failed|PASS serial: 613 lines of this boot: no panic, out of memory| 12:34:23
+new hashes distinct: 1 of 10 12:34:23
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 12:34:59
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 12:34:59
