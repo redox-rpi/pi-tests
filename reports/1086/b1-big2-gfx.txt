@@ -1,0 +1,11 @@
+### big2 one gfx  (typing 1.8 s, total 2.1 s)
+root:~# big2 one netroot:~# big2 one netroot:~# big2 one netroot:~# big2 one netroot:~# big2 one netroot:~# big2 one netroot:~# big2 one netroot:~# big2 one netroot:~# big2 one netroot:~# big2 one g[542084 ms] arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 47 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+root:~# big2 one gfroot:~# big2 one gfxroot:~# big2 one gfx
+handle_getsockopt(id: 5): SO_SNDBUF value overflows the payload buffer.
+big2 gfx display /scheme/display.vesa/1
+big2 gfx uid=1000 flags READ: r=0, 16 bytes changed
+big2 gfx uid=1000 flags WRITE: r=0, 11 bytes changed
+big2 gfx uid=1000 flags none: r=-14, 11 bytes changed
+big2 gfx uid=1000 flags none, read-only memory: r=-14, 11 bytes changed
+big2 normal getsockopt afterwards: 0
+⏎                                                                                root:~# root:~# 

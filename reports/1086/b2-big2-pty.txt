@@ -1,0 +1,11 @@
+### big2 one pty  (typing 1.8 s, total 2.1 s)
+root:~# broot:~# biroot:~# bigroot:~# big2root:~# big2 root:~# big2 oroot:~# big2 onroot:~# big2 oneroot:~# big2 one root:~# big2 one p[189998 ms] arm: clock 600 MHz set (ndiv 62 frac 80000 div 2, PLLB relocked in 49 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 600000 kHz
+root:~# big2 one ptroot:~# big2 one ptyroot:~# big2 one pty
+big2 pty uid=1000 flags READ: r=4, 4 bytes changed
+big2 pty uid=1000 flags WRITE: r=4, 0 bytes changed
+big2 pty uid=1000 flags none: r=-14, 0 bytes changed
+big2 pty uid=1000 flags none, read-only memory[190513 ms] arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 66 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+: r=-14, 0 bytes changed
+handle_getsockopt(id: 1): SO_SNDBUF value overflows the payload buffer.
+big2 normal getsockopt afterwards: 0
+⏎                                                                                root:~# root:~# 

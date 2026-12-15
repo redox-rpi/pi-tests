@@ -1,0 +1,14 @@
+### big2 one uds  (typing 1.8 s, total 2.1 s)
+root:~# big2 one ptyroot:~# big2 one ptyroot:~# big2 one ptyroot:~# big2 one ptyroot:~# big2 one ptyroot:~# big2 one ptyroot:~# big2 one ptyroot:~# big2 one ptyroot:~# big2 one ptyroot:~# big2 one uroot:~# big2 one udroot:~# big2 one udsroot:~# big2 one uds
+handle_getsockopt(id: 2): SO_SNDBUF value overflows the payload buffer.
+handle_getsockopt(id: 2): SO_SNDBUF value overflows the payload buffer.
+big2 uds uid=1000 flags READ: r=0, 8192 bytes changed
+handle_getsockopt(id: 2): SO_SNDBUF value overflows the payload buffer.
+big2 uds uid=1000 flags[537632 ms] arm: clock 1200 MHz set (ndiv 62 frac 80000 x2 div 2, PLLB relocked in 66 us), CM_LOCK 00000606 -> 00000606, CTRL 0002103E FRAC 00080000 ARM 00000002, now 1200000 kHz
+ WRITE: r=0, 0 bytes changed
+handle_getsockopt(id: 2): SO_SNDBUF value overflows the payload buffer.
+big2 uds uid=1000 flags none: r=-14, 0 bytes changed
+handle_getsockopt(id: 3): SO_SNDBUF value overflows the payload buffer.
+big2 uds uid=1000 flags none, read-only memory: r=-14, 0 bytes changed
+big2 normal getsockopt afterwards: 0
+⏎                                                                                root:~# root:~# 
