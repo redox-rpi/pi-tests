@@ -1,0 +1,26 @@
+start 20:23:43
+staged build_id = "v0.10.0-dev-122-g1af6e575+x9cc2", efi kept 11fb36ed2fc37888 20:23:43
+power cycle 20:23:55
+found after 26 s
+(1) banner: redox-rpi v0.10.0-dev-122-g1af6e575+x9cc2 (netboot, 2026-12-15T19:22:54Z) 20:24:31
+(1) eth0 at start: 'eth0: bound 192.0.2.x/24 via 192.0.2.x' 20:24:38
+prep: RC=0|[interface.eth0]|ipv4 = "off"| 20:25:00
+(3) 200 UDP sockets: RC=0 errors 0 20:25:11
+(3) off: [src/procmgr.rs:377 WARN] Cancellation for unknown id Id(24)|RC=0|reload|DHCP: eth0 setting changed, 192.0.2.x/24 and its routes removed|DHCP: reload, new setting for eth0|dwc2d: LAN7800 multicast fil 20:25:54
+(3) off check: 0|Not configured| 20:26:11
+S3: bound (status 'eth0: bound 192.0.2.x/24 via 192.0.2.x'), lease line after 0 s 20:26:29
+(4) 200 UDP sockets: RC=0 errors 0 20:26:39
+(4) off: RC=0|reload|DHCP: eth0 setting changed, 192.0.2.x/24 and its routes removed|DHCP: reload, new setting for eth0|dwc2d: LAN7800 multicast filter: 1 groups|DHCP: reload, IPv6 off on eth0|RC=0| 20:26:53
+(4) off check: 0|[src/procmgr.rs:372 WARN] State Id(51) was placeholder!|Not configured| 20:27:09
+S4: bound (status 'eth0: bound 192.0.2.x/24 via 192.0.2.x'), lease line after 0 s 20:27:28
+(5) pitest rc=0: PASS version: v0.10.0-dev-122-g1af6e575+x9cc2|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 58 processes (piped)|PASS ps-tty: 58 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 1157 lines of this boot: no panic, out of memor| 20:27:45
+(6) prep + testnetd: RC=0|testnetd: network.test0 registered, counters in /tmp/testnetd.log|RC=0| 20:28:15
+(6) reload: RC=0|reload|DHCP: reload, new setting for eth1|DHCP: eth1 got 192.0.2.x/24|RC=0| 20:28:28
+(6) status 1: eth0: bound 192.0.2.x/24 via 192.0.2.x|eth1: bound 192.0.2.x/24 via 192.0.2.x| 20:28:42
+(6) 200 UDP sockets: RC=0 errors 0 20:28:53
+(6) status 2 (after 100 s): eth0: bound 192.0.2.x/24 via 192.0.2.x|eth1: bound 192.0.2.x/24 via 192.0.2.x| 20:30:37
+(6) serial since step 6: eth1 got 1, 'lease ended' 0, 'renewal' 0, 'in use' 0 | eth1 lines: ⏎                                                                                ]0;root:|⏎                                                                                ]0;root:|DHCP: reload, new setting for eth1|DHCP: eth1 got 192.0.2.x/24|eth1: bound 192.0.2.x/24 via 192.0.2.x|eth1: bound 192.0.2.x/24 via 192.0.2.x| 20:30:37
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 in-use=0 20:30:37
+power cycle 20:30:49
+found after 26 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 20:31:27
