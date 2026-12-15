@@ -1,0 +1,10 @@
+start 09:43:03
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 09:43:04
+staged build_id = "v0.10.0-dev-95-g568a43a5+x5d1b" 09:43:04
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-95-g568a43a5+x5d1b (netboot, 2026-12-15T08:52:35Z) 09:43:46
+(1) boot: login | redox-rpi v0.10.0-dev-95-g568a43a5+x5d1b (netboot, 2026-12-15T08:52:35Z) | logins 1 | kernel-panic=0 frame0=0 panicked=0 assertion=0 unhandled=0 relibc=0 starts=1 09:44:06
+ip found: yes 09:44:15
+(2) pitest rc=1: PASS version: v0.10.0-dev-95-g568a43a5+x5d1b|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to redirect std|PASS starts: 0 of 300 failed|PASS serial: 200 lines of this boot: no panic, out of memory or progra| 09:44:33
+all serial: kernel-panic=0 frame0=0 panicked=0 assertion=0 unhandled=0 relibc=0 starts=1 09:44:35
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 09:45:20
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 09:45:20

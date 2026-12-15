@@ -1,0 +1,23 @@
+PASS basics: 7 of 7 pass in 7 s
+PASS signals-stop: inputd 10, logd 2; after STOP/CONT: {'logd': '2', 'inputd': '10'}; /scheme/log line on the serial console
+SKIP waitpid: no tcc in the image (experiment tcc)
+SKIP fs-heap: no tcc in the image (experiment tcc)
+SKIP fs-wake: no tcc in the image (experiment tcc)
+SKIP unix-socket: no tcc in the image (experiment tcc)
+SKIP sig-pipe: no /usr/share/sig-pipe/check.ion or no tcc (experiments sig-pipe, tcc)
+SKIP scanf-pipe: no /usr/share/scanf-pipe/check.ion or no tcc (experiments scanf-pipe, tcc)
+SKIP kill-time: no /usr/share/kill-time/check.ion or no tcc (experiments kill-time, tcc)
+SKIP kill-heap: no tcc in the image (experiment tcc)
+SKIP tcc: no /usr/share/tcc-tests/run.ion or no tcc (experiment tcc)
+PASS dns: name server 192.0.2.x; unknown names: nosuch-f81ba2.invalid 0.08 s; nosuch-f81ba2 0.07 s (limit 1 s)
+SKIP launcher-sopwith: no /usr/share/ui/apps/70_sopwith (experiment orbital-apps)
+SKIP detach-heap: no tcc in the image (experiment tcc)
+PASS ifconfig-mac: ifconfig shows <mac>, as netstack has it
+SKIP gamepad-console: no gamepad-test (experiment gamepad-test)
+SKIP bugreport: no /usr/bin/bugreport (experiment bugreport)
+PASS oom: oomtest touch: SIGKILL after 608 MiB; oomtest -t 4: SIGKILL after 608 MiB; oomtest pipe: SIGKILL after 608 MiB; no oomtest context left; used memory +368 KB
+SKIP oom-notice: no /usr/bin/oomnotice (package oomnotice)
+PASS tcp: 4 MiB from the build host in 2.2 s, 1.8 MiB/s, SHA-256 matches
+PASS end: devsh answers; used 86396 KB at the start, 89844 KB now
+PASS serial: 0 bad lines; no pcid, no rtcd
+8 pass, 0 fail, 14 skip in 40 s

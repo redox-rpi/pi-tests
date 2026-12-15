@@ -1,0 +1,18 @@
+start 09:43:03
+staged build_id = "v0.10.0-dev-95-g568a43a5+xd9bf" 09:43:04
+power cycle 09:43:16
+found after 28 s
+B1 (1) boot: redox-rpi v0.10.0-dev-95-g568a43a5+xd9bf (netboot, 2026-12-15T08:54:50Z) | logins 1 | kernel-panic=0 frame0=0 panicked=0 assertion=0 unhandled=0 relibc=0 starts=1 09:44:09
+B1 (2) pitest rc=0: PASS 7 FAIL 0 SKIP 0 09:44:37
+B1 (3) regression rc=0: 8 pass, 0 fail, 14 skip in 40 s | FAIL lines:  09:45:18
+B1 all serial: kernel-panic=0 frame0=0 panicked=0 assertion=0 unhandled=0 relibc=0 starts=1 09:45:21
+staged build_id = "v0.10.0-dev-95-g568a43a5+x466c-dirty.4ea1929dde3b" 09:45:21
+power cycle 09:45:33
+found after 28 s
+B2 boot: redox-rpi v0.10.0-dev-95-g568a43a5+x466c-dirty.4ea1929dde3b (netboot, 2026-12-15T09:04:53Z | logins 1 | kernel-panic=0 frame0=0 panicked=0 assertion=0 unhandled=0 relibc=0 starts=1 09:46:26
+B2 hook lines (2): T1190-HOOK: 86 blocks of 8 MiB, the one at 8 MiB: true|T1190-HOOK: all freed| 09:46:26
+b1-serial netstack-watch stuck: 0  09:46:26
+b2-serial netstack-watch stuck: 0  09:46:26
+power cycle 09:46:39
+found after 26 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 09:47:17
