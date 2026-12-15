@@ -1,0 +1,20 @@
+start 09:30:47
+staged build_id = "v0.9.0-dev-205-ge1b78876+x08fc" 09:30:47
+power cycle 09:30:59
+found after 26 s
+(1) wifi-config rc=0 09:31:57
+(1) lease wait: found after 6 s 09:32:03
+(1) P found yes 09:32:08
+(2) net-setup off eth0: RC-0 | default route line: default via <ip> dev wlan0 src P  09:32:28
+(3) ### ping -c 3 R; echo RC-$? 3 packets transmitted, 3 packets received, 0.00% packet loss RC-0 ### ping -c 3 H; echo RC-$? 3 packets transmitted, 0 packets received, 100.00% packet loss RC-0 ### ping -c 3 9.9.9.9; echo RC-$? 3 packets transmitted, 0 packets received, 100.00% packet loss RC-0 ### ping -c 3 1.1.1.1; echo RC-$? 3 packets transmitted, 0 packets received, 100.00% packet loss RC-0  09:33:15
+(4) seen.py rc=0 lines 1 09:34:30
+(4) ### ping -c 3 H; echo RC-$? 3 packets transmitted, 0 packets received, 100.00% packet loss RC-0 ### echo "9.9.9.9/32 via H" > /scheme/netcfg/route/add; echo RC-$? RC-0 ### ping -c 3 9.9.9.9; echo RC-$? 3 packets transmitted, 0 packets received, 100.00% packet loss RC-0 ### curl --max-time 8 http://9.9.9.9/; echo RC-$? root:~# cat /tmp/dhcpd.statusroot:~# curoot:~# curroot:~# curlroot:~# curl root:~# curl -root:~# curl --root:~# curl --mroot:~# curl --maroot:~# curl --maxroot:~# curl --max-root:~# curl --max-troot:~# curl --max-tiroot:~# curl --max-timroot:~# curl --max-timeroot:~# curl --max-time root:~# curl --max-time 8root:~# curl --max-time 8 root:~# curl --max-time 8 hroot:~# curl --max-time 8 htroot:~# curl --max-time 8 httroot:~# curl --max-time 8 httproot:~# curl --max-time 8 http:root:~# curl --max-time 8 http:/root:~# curl --max-time 8 http://root:~# curl --max-time 8 http://9r 09:34:30
+(5) ### ping -c 3 9.9.9.9; echo RC-$? 3 packets transmitted, 0 packets received, 100.00% packet loss RC-0  09:34:43
+(5) frames lines: bcm2835-sdiod: 7 frames in, 18 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit bcm2835-sdiod: 7 frames in, 20 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit bcm2835-sdiod: 7 frames in, 23 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit  09:35:48
+(6) eth0 lease: found after 0 s 09:35:53
+(6) ### ping -c 3 9.9.9.9; echo RC-$? 3 packets transmitted, 3 packets received, 0.00% packet loss RC-0  09:36:06
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 09:36:06
+leak check: no values in 10 files (2 values checked) 09:36:06
+power cycle 09:36:18
+found after 26 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 09:36:56
