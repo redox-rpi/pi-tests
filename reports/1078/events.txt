@@ -1,0 +1,14 @@
+start 11:43:14
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 11:43:14
+staged build_id = "v0.9.0-dev-202-g73a46d2f+x9ffc" 11:43:14
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-202-g73a46d2f+x9ffc (netboot, 2026-12-15T11:15:06Z) 11:44:02
+(1) boot: login | logins 1 | wifi-off line: bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml) | panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 11:44:22
+(2) 1 RC=0 ⏎                                                                                root:~# root:~#  emmc 250000000 250000000 RC=0 ⏎                                                                 11:44:40
+(3) done:  RC RC=1 11:44:48
+(4) done:  RC RC=0 11:44:58
+(5) states: state=waiting state=off  FAILED 0 11:45:45
+ip found: yes 11:45:52
+(6) pitest rc=1: PASS version: v0.9.0-dev-202-g73a46d2f+x9ffc|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to re|PASS starts: 0 of 100 failed|PASS serial: 729 lines of this boot: no panic, out of memory| 11:46:00
+all serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 11:46:02
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 11:46:40
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 11:46:40

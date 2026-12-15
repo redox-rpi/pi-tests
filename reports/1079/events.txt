@@ -1,0 +1,17 @@
+start 11:43:14
+staged build_id = "v0.9.0-dev-202-g73a46d2f+x83a9", efi kept 11fb36ed2fc37888 11:43:14
+power cycle 11:43:26
+found after 29 s
+(1) banner: redox-rpi v0.9.0-dev-202-g73a46d2f+x83a9 (netboot, 2026-12-15T11:32:26Z) | panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 11:44:15
+(2) RC RC=1  11:44:25
+(3) wifi-config rc=0 11:44:34
+(3) lease wait: found after 6 s | joined <name>
+(4) wlan0 router found: yes 11:44:49
+(4) RC=0 10 packets transmitted, 10 packets received, 0.00% packet loss RC=0 RC=0  11:45:20
+(5) rejoin: found after 0 s | joined <name>
+(6) pitest rc=0: PASS version: v0.9.0-dev-202-g73a46d2f+x83a9|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 59 processes (piped)|PASS ps-tty: 59 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 933 lines of this boot: no panic, out of memory| 11:46:19
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 11:46:19
+leak check: no values in 6 files (2 values checked) 11:46:19
+power cycle 11:46:31
+found after 28 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 11:47:05
