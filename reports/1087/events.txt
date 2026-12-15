@@ -1,0 +1,15 @@
+start 14:14:36
+staged build_id = "v0.9.0-dev-207-g1bfd609b+x5b0b", efi kept 11fb36ed2fc37888 14:14:36
+power cycle 14:14:49
+found after 26 s
+devsh answers 14:15:27
+(0) banner: redox-rpi v0.9.0-dev-207-g1bfd609b+x5b0b (netboot, 2026-12-15T12:56:10Z) 14:15:27
+(1) kill-sleep 1 rc=0: PASS kill-sleep: 600 children killed 0-3 ms after fork, about when they block in pause(): 0 kills without effect, 0 refused (#1201)| 14:15:31
+(1) kill-sleep 2 rc=0: PASS kill-sleep: 600 children killed 0-3 ms after fork, about when they block in pause(): 0 kills without effect, 0 refused (#1201)| 14:15:35
+(1) kill-sleep 3 rc=0: PASS kill-sleep: 600 children killed 0-3 ms after fork, about when they block in pause(): 0 kills without effect, 0 refused (#1201)| 14:15:39
+(2) killrace rc=0: KR kills=4000 lost=0 still there after a second kill=0| | UNHANDLED in serial during (2): 0 14:16:27
+(3) set rc=0: FAIL lines 0 | PASS kill-heap: 300 children killed in pause(): kernel heap in use 1613 -> 1611 KB (+-2 KB, limit 64; #1129)|PASS kill-sleep: 600 children killed 0-3 ms after fork, about when they block in pause(): 0 kills without effect, 0 refused (#1201)| 14:19:21
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 14:19:21
+power cycle 14:19:33
+found after 28 s
+stable up build_id = "v0.10.0-dev-94-g85353dd7+x6d71" 14:20:07
