@@ -1,0 +1,12 @@
+start 00:37:25
+staged build_id = "v0.10.0-dev-97-ga6ad168e+x9cc2" 00:37:25
+power cycle 00:37:37
+found after 28 s
+boot: redox-rpi v0.10.0-dev-97-ga6ad168e+x9cc2 (netboot, 2026-12-14T22:47:16Z) | panic=0 assertion=0 relibc=0 unhandled=0 starts=1 00:38:30
+pitest rc=0: PASS 7 FAIL 0 SKIP 0 00:38:58
+redoxfs lines: 0 | 60_data failed: 0 | redoxfs:  00:38:58
+df: Path            Size      Used      Free Use% /scheme/data    960.0M     71.2M    888.8M   7% RC-0 README.txt  audio-output  audio-volume	etc  timerd  timesync.last RC-0  00:38:59
+all serial: panic=0 assertion=0 relibc=0 unhandled=0 starts=1 | redoxfs-err 0 00:39:01
+power cycle 00:39:13
+found after 28 s
+stable up build_id = "v0.10.0-dev-65-gf7ffed3b+x6d71" 00:39:48
