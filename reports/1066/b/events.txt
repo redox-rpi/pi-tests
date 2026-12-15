@@ -1,0 +1,10 @@
+start 00:39:56
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 00:39:56
+staged build_id = "v0.10.0-dev-97-ga6ad168e+x5d1b" 00:39:56
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-97-ga6ad168e+x5d1b (netboot, 2026-12-14T22:52:33Z) 00:40:31
+boot: login | panic 0 unhandled 0 relibc 0 00:40:51
+unit line: 1 | errors: 0 | failed:  | redoxfs: redoxfs: no RedoxFS on /scheme/disk.mmc/0p1, data not mounted| 00:40:51
+ip found: yes 00:41:00
+pitest rc=1: PASS version: v0.10.0-dev-97-ga6ad168e+x5d1b|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to re|PASS starts: 0 of 300 failed|PASS serial: 198 lines of this boot: no panic, out of memory| 00:41:18
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 00:41:55
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 00:41:55
