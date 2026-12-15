@@ -1,0 +1,247 @@
+### wc -l /tmp/wgpu-log.txt  (typing 3.5 s, total 3.8 s)
+root:~# wgpu-probe -v > /tmp/wgpu.txt ^> /tmp/wgpu-log.txt; echo RC $?root:~# wcroot:~# wc root:~# wc -root:~# wc -lroot:~# wc -l root:~# wc -l /root:~# wc -l /troot:~# wc -l /tmroot:~# wc -l /tmproot:~# wc -l /tmp/root:~# wc -l /tmp/wroot:~# wc -l /tmp/wgroot:~# wc -l /tmp/wgproot:~# wc -l /tmp/wgpuroot:~# wc -l /tmp/wgpu-root:~# wc -l /tmp/wgpu-lroot:~# wc -l /tmp/wgpu-loroot:~# wc -l /tmp/wgpu-logroot:~# wc -l /tmp/wgpu-log.root:~# wc -l /tmp/wgpu-log.troot:~# wc -l /tmp/wgpu-log.txroot:~# wc -l /tmp/wgpu-log.txtroot:~# wc -l /tmp/wgpu-log.txt
+240 /tmp/wgpu-log.txt
+⏎                                                                                root:~# root:~# 
+### cat /tmp/wgpu-log.txt  (typing 3.2 s, total 4.4 s)
+root:~# croot:~# caroot:~# catroot:~# cat root:~# cat /root:~# cat /troot:~# cat /tmroot:~# cat /tmproot:~# cat /tmp/root:~# cat /tmp/wroot:~# cat /tmp/wgroot:~# cat /tmp/wgproot:~# cat /tmp/wgpuroot:~# cat /tmp/wgpu-root:~# cat /tmp/wgpu-lroot:~# cat /tmp/wgpu-loroot:~# cat /tmp/wgpu-logroot:~# cat /tmp/wgpu-log.root:~# cat /tmp/wgpu-log.troot:~# cat /tmp/wgpu-log.txroot:~# cat /tmp/wgpu-log.txtroot:~# cat /tmp/wgpu-log.txt
+[DEBUG wgpu_hal::gles::egl] Client extensions: [
+    "EGL_EXT_client_extensions",
+    "EGL_EXT_device_base",
+    "EGL_EXT_device_enumeration",
+    "EGL_EXT_device_query",
+    "EGL_EXT_platform_base",
+    "EGL_KHR_client_get_all_proc_addresses",
+    "EGL_KHR_debug",
+    "EGL_EXT_platform_device",
+    "EGL_EXT_explicit_device",
+    "EGL_EXT_platform_redox",
+    "EGL_KHR_platform_redox",
+    "EGL_MESA_platform_gbm",
+    "EGL_KHR_platform_gbm",
+    "EGL_MESA_platform_surfaceless",
+]
+[DEBUG wgpu_hal::gles::egl] No windowing system present. Using surfaceless platform
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[DEBUG wgpu_hal::gles::egl] Display vendor "Mesa Project", version (1, 4)
+[DEBUG wgpu_hal::gles::egl] Display extensions: [
+    "EGL_ANDROID_blob_cache",
+    "EGL_ANDROID_native_fence_sync",
+    "EGL_EXT_image_dma_buf_import",
+    "EGL_EXT_image_dma_buf_import_modifiers",
+    "EGL_KHR_cl_event2",
+    "EGL_KHR_config_attribs",
+    "EGL_KHR_context_flush_control",
+    "EGL_KHR_create_context",
+    "EGL_KHR_create_context_no_error",
+    "EGL_KHR_fence_sync",
+    "EGL_KHR_get_all_proc_addresses",
+    "EGL_KHR_gl_colorspace",
+    "EGL_KHR_gl_renderbuffer_image",
+    "EGL_KHR_gl_texture_2D_image",
+    "EGL_KHR_gl_texture_3D_image",
+    "EGL_KHR_gl_texture_cubemap_image",
+    "EGL_KHR_image_base",
+    "EGL_KHR_no_config_context",
+    "EGL_KHR_reusable_sync",
+    "EGL_KHR_surfaceless_context",
+    "EGL_EXT_pixel_format_float",
+    "EGL_KHR_wait_sync",
+    "EGL_MESA_configless_context",
+    "EGL_MESA_drm_image",
+    "EGL_MESA_gl_interop",
+    "EGL_MESA_image_dma_buf_export",
+    "EGL_MESA_query_driver",
+]
+[DEBUG wgpu_hal::gles::egl] 	EGL surface: +srgb khr
+[DEBUG wgpu_hal::gles::egl] 	Trying native-render
+[DEBUG wgpu_hal::gles::egl] No config found!
+[DEBUG wgpu_hal::gles::egl] 	Trying presentation
+[DEBUG wgpu_hal::gles::egl] No config found!
+[DEBUG wgpu_hal::gles::egl] 	Trying off-screen
+[DEBUG wgpu_hal::gles::egl] 	EGL context: -robust access
+[DEBUG wgpu_hal::gles::egl] 	EGL context: +surfaceless
+[DEBUG wgpu_core::instance] Instance::new: created Gl backend
+[DEBUG wgpu_hal::gles::adapter] Vendor: Broadcom
+[DEBUG wgpu_hal::gles::adapter] Renderer: V3D 4.2.14
+[DEBUG wgpu_hal::gles::adapter] Version: OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)
+[DEBUG wgpu_hal::gles::adapter] SL version: OpenGL ES GLSL ES 3.00
+[DEBUG wgpu_hal::gles::adapter] Supported GL Extensions: {
+    "GL_ANGLE_texture_compression_dxt5",
+    "GL_ANGLE_pack_reverse_row_order",
+    "GL_NV_fbo_color_attachments",
+    "GL_EXT_texture_format_BGRA8888",
+    "GL_NV_read_stencil",
+    "GL_EXT_read_format_bgra",
+    "GL_EXT_shader_integer_mix",
+    "GL_EXT_color_buffer_float",
+    "GL_MESA_framebuffer_flip_y",
+    "GL_EXT_map_buffer_range",
+    "GL_EXT_compressed_ETC1_RGB8_sub_texture",
+    "GL_EXT_EGL_image_storage",
+    "GL_NV_read_depth",
+    "GL_OES_vertex_half_float",
+    "GL_OES_stencil8",
+    "GL_NV_read_depth_stencil",
+    "GL_EXT_separate_shader_objects",
+    "GL_KHR_no_error",
+    "GL_EXT_float_blend",
+    "GL_EXT_blend_minmax",
+    "GL_EXT_texture_compression_s3tc_srgb",
+    "GL_KHR_texture_compression_astc_ldr",
+    "GL_OES_EGL_sync",
+    "GL_EXT_color_buffer_half_float",
+    "GL_EXT_unpack_subimage",
+    "GL_OES_depth24",
+    "GL_NV_conditional_render",
+    "GL_OES_EGL_image_external_essl3",
+    "GL_OES_element_index_uint",
+    "GL_OES_rgb8_rgba8",
+    "GL_EXT_draw_buffers",
+    "GL_EXT_texture_compression_rgtc",
+    "GL_EXT_texture_query_lod",
+    "GL_EXT_copy_image",
+    "GL_EXT_frag_depth",
+    "GL_OES_depth_texture_cube_map",
+    "GL_OES_mapbuffer",
+    "GL_OES_texture_float",
+    "GL_OES_depth_texture",
+    "GL_OES_texture_npot",
+    "GL_EXT_discard_framebuffer",
+    "GL_EXT_texture_compression_s3tc",
+    "GL_ANGLE_texture_compression_dxt3",
+    "GL_NV_read_buffer",
+    "GL_OES_texture_border_clamp",
+    "GL_EXT_multi_draw_arrays",
+    "GL_OES_texture_3D",
+    "GL_OES_texture_half_float_linear",
+    "GL_OES_vertex_array_object",
+    "GL_OES_compressed_ETC1_RGB8_texture",
+    "GL_EXT_texture_mirror_clamp_to_edge",
+    "GL_EXT_texture_type_2_10_10_10_REV",
+    "GL_MESA_sampler_objects",
+    "GL_EXT_draw_instanced",
+    "GL_EXT_texture_border_clamp",
+    "GL_KHR_parallel_shader_compile",
+    "GL_OES_EGL_image_external",
+    "GL_EXT_draw_elements_base_vertex",
+    "GL_EXT_texture_rg",
+    "GL_NV_pixel_buffer_object",
+    "GL_EXT_draw_buffers_indexed",
+    "GL_APPLE_texture_max_level",
+    "GL_KHR_texture_compression_astc_sliced_3d",
+    "GL_NV_shader_noperspective_interpolation",
+    "GL_EXT_texture_filter_anisotropic",
+    "GL_OES_copy_image",
+    "GL_OES_draw_elements_base_vertex",
+    "GL_NV_pack_subimage",
+    "GL_OES_surfaceless_context",
+    "GL_KHR_debug",
+    "GL_EXT_sRGB_write_control",
+    "GL_OES_texture_half_float",
+    "GL_OES_draw_buffers_indexed",
+    "GL_OES_texture_stencil8",
+    "GL_MESA_bgra",
+    "GL_NV_draw_buffers",
+    "GL_OES_EGL_image",
+    "GL_OES_packed_depth_stencil",
+    "GL_NV_generate_mipmap_sRGB",
+    "GL_EXT_base_instance",
+    "GL_EXT_debug_label",
+    "GL_EXT_texture_sRGB_decode",
+    "GL_APPLE_sync",
+    "GL_KHR_context_flush_control",
+    "GL_MESA_shader_integer_functions",
+    "GL_EXT_texture_compression_dxt1",
+    "GL_OES_standard_derivatives",
+    "GL_EXT_polygon_offset_clamp",
+    "GL_OES_required_internalformat",
+    "GL_EXT_occlusion_query_boolean",
+    "GL_EXT_instanced_arrays",
+    "GL_OES_get_program_binary",
+    "GL_OES_fbo_render_mipmap",
+}
+[DEBUG wgpu_core::instance] Adapter AdapterInfo { name: "V3D 4.2.14", vendor: 5348, device: 0, device_type: IntegratedGpu, device_pci_bus_id: "", driver: "", driver_info: "OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)", backend: Gl, subgroup_min_size: 4, subgroup_max_size: 128, transient_saves_memory: false }
+[DEBUG naga::front] Resolving [0] = FunctionArgument(0) : Handle([0])
+[DEBUG naga::front] Resolving [1] = Literal(AbstractInt(3)) : Value(Scalar(Scalar { kind: AbstractInt, width: 8 }))
+[DEBUG naga::front] Resolving [2] = Literal(I32(3)) : Value(Scalar(Scalar { kind: Sint, width: 4 }))
+[DEBUG naga::front] Resolving [3] = Literal(AbstractFloat(1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [4] = Literal(AbstractFloat(-1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [5] = Literal(AbstractFloat(1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [6] = Literal(AbstractFloat(-1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [7] = Literal(F32(-1.0)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [8] = Literal(F32(-1.0)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [9] = Compose { ty: [3], components: [[7], [8]] } : Handle([3])
+[DEBUG naga::front] Resolving [10] = Literal(AbstractFloat(1.015625)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [11] = Literal(AbstractFloat(1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [12] = Literal(AbstractFloat(-1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [13] = Literal(F32(1.015625)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [14] = Literal(F32(-1.0)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [15] = Compose { ty: [3], components: [[13], [14]] } : Handle([3])
+[DEBUG naga::front] Resolving [16] = Literal(AbstractFloat(1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [17] = Literal(AbstractFloat(-1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [18] = Literal(AbstractFloat(1.015625)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [19] = Literal(F32(-1.0)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [20] = Literal(F32(1.015625)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [21] = Compose { ty: [3], components: [[19], [20]] } : Handle([3])
+[DEBUG naga::front] Resolving [22] = Compose { ty: [4], components: [[9], [15], [21]] } : Handle([4])
+[DEBUG naga::front] Resolving [23] = LocalVariable([0]) : Value(Pointer { base: [4], space: Function })
+[DEBUG naga::front] Resolving [24] = Access { base: [23], index: [0] } : Value(Pointer { base: [3], space: Function })
+[DEBUG naga::front] Resolving [25] = Load { pointer: [24] } : Handle([3])
+[DEBUG naga::front] Resolving [26] = Literal(AbstractFloat(0.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [27] = Literal(AbstractFloat(1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [28] = Literal(F32(0.0)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [29] = Literal(F32(1.0)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [30] = Compose { ty: [2], components: [[25], [28], [29]] } : Handle([2])
+[DEBUG naga::front] Resolving [0] = Literal(AbstractInt(0)) : Value(Scalar(Scalar { kind: AbstractInt, width: 8 }))
+[DEBUG naga::front] Resolving [0] = Literal(AbstractFloat(1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [1] = Literal(AbstractFloat(0.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [2] = Literal(AbstractFloat(0.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [3] = Literal(AbstractFloat(1.0)) : Value(Scalar(Scalar { kind: AbstractFloat, width: 8 }))
+[DEBUG naga::front] Resolving [4] = Literal(F32(1.0)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [5] = Literal(F32(0.0)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [6] = Literal(F32(0.0)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [7] = Literal(F32(1.0)) : Value(Scalar(Scalar { kind: Float, width: 4 }))
+[DEBUG naga::front] Resolving [8] = Compose { ty: [2], components: [[4], [5], [6], [7]] } : Handle([2])
+[DEBUG naga::valid::function] var LocalVariable { name: Some("p"), ty: [3], init: Some([10]) }
+[DEBUG naga::valid::function] var LocalVariable { name: Some("p"), ty: [3], init: Some([10]) }
+[DEBUG wgpu_hal::gles::device] Naga generated shader:
+#version 300 es
+
+precision highp float;
+precision highp int;
+
+
+void main() {
+    uint i = uint(gl_VertexID);
+    vec2 p[3] = vec2[3](vec2(-1.0, -1.0), vec2(1.015625, -1.0), vec2(-1.0, 1.015625));
+    vec2 _e13 = p[i];
+    gl_Position = vec4(_e13, 0.0, 1.0);
+    gl_Position.yz = vec2(-gl_Position.y, gl_Position.z * 2.0 - gl_Position.w);
+    gl_PointSize = 1.0;
+    return;
+}
+
+
+[DEBUG wgpu_hal::gles::device] 	Compiled shader NativeShader(2)
+[DEBUG wgpu_hal::gles::device] Naga generated shader:
+#version 300 es
+
+precision highp float;
+precision highp int;
+
+layout(location = 0) out vec4 _fs2p_location0;
+
+void main() {
+    _fs2p_location0 = vec4(1.0, 0.0, 0.0, 1.0);
+    return;
+}
+
+
+[DEBUG wgpu_hal::gles::device] 	Compiled shader NativeShader(3)
+[DEBUG wgpu_hal::gles::device] 	Linked program NativeProgram(1)
+[INFO wgpu-probe@src/header/sys_ioctl/redox/drm.rs:183] TODO: unimplemented DRM ioctl(6, 0xc1, ReadWrite(0x7fffffffdb58, 24))
+[ERROR wgpu_hal::gles::adapter] Fake map
+⏎                                                                                root:~# root:~# 

@@ -1,0 +1,11 @@
+### gles-probe 10; echo RC $?  (typing 3.8 s, total 4.4 s)
+root:~# grep -i "vendor\|renderer\|version\|context\|config" /tmp/wgpu-log.txtroot:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?root:~# gles-probe 10; echo RC $?
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+gles-probe: EGL 1.4, Mesa Project
+gles-probe: GL_RENDERER V3D 4.2.14, GL_VERSION OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)
+gles-probe: PASS: V3D 4.2.14, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 0.70 ms per frame
+RC 0
+⏎                                                                                root:~# root:~# 

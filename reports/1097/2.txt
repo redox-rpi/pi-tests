@@ -1,0 +1,30 @@
+### LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; echo RC $?  (typing 6.9 s, total 7.8 s)
+root:~# Lroot:~# LIroot:~# LIBroot:~# LIBGroot:~# LIBGLroot:~# LIBGL_root:~# LIBGL_Aroot:~# LIBGL_ALroot:~# LIBGL_ALWroot:~# LIBGL_ALWAroot:~# LIBGL_ALWAYroot:~# LIBGL_ALWAYSroot:~# LIBGL_ALWAYS_root:~# LIBGL_ALWAYS_Sroot:~# LIBGL_ALWAYS_SOroot:~# LIBGL_ALWAYS_SOFroot:~# LIBGL_ALWAYS_SOFTroot:~# LIBGL_ALWAYS_SOFTWroot:~# LIBGL_ALWAYS_SOFTWAroot:~# LIBGL_ALWAYS_SOFTWARroot:~# LIBGL_ALWAYS_SOFTWAREroot:~# LIBGL_ALWAYS_SOFTWARE=root:~# LIBGL_ALWAYS_SOFTWARE=1root:~# LIBGL_ALWAYS_SOFTWARE=1 root:~# LIBGL_ALWAYS_SOFTWARE=1 wroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgproot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpuroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-root:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-proot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-prroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-proroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-proberoot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe;root:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; root:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; eroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; ecroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; echroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; echoroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; echo root:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; echo Rroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; echo RCroot:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; echo RC root:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; echo RC $root:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; echo RC $?root:~# LIBGL_ALWAYS_SOFTWARE=1 wgpu-probe; echo RC $?
+wgpu-probe: 1 adapter(s) in 394 ms
+  name     softpipe
+  backend  Gl, Other
+  driver    3.3 (Core Profile) Mesa 24.0.8 (git-a88108f67a)
+  max_texture_dimension_2d 16384
+  max_texture_array_layers 256
+  max_bind_groups 8
+  max_sampled_textures_per_shader_stage 16
+  max_samplers_per_shader_stage 16
+  max_uniform_buffers_per_shader_stage 15
+  max_uniform_buffer_binding_size 65536
+  max_storage_buffers_per_shader_stage 0
+  max_vertex_buffers 16
+  max_vertex_attributes 16
+  max_vertex_buffer_array_stride 2048
+  max_color_attachments 8
+  max_buffer_size 2147483647
+  max_compute_workgroups_per_dimension 0
+  WebGL 2 limits: all met
+  features Features { features_wgpu: FeaturesWGPU(TEXTURE_ADAPTER_SPECIFIC_FORMAT_FEATURES | TIMESTAMP_QUERY_INSIDE_ENCODERS | TIMESTAMP_QUERY_INSIDE_PASSES | ADDRESS_MODE_CLAMP_TO_ZERO | ADDRESS_MODE_CLAMP_TO_BORDER | POLYGON_MODE_LINE | POLYGON_MODE_POINT | CLEAR_TEXTURE | SHADER_PRIMITIVE_INDEX | SHADER_EARLY_DEPTH_TEST), features_webgpu: FeaturesWebGPU(DEPTH_CLIP_CONTROL | DEPTH32FLOAT_STENCIL8 | TEXTURE_COMPRESSION_BC | TEXTURE_COMPRESSION_BC_SLICED_3D | TEXTURE_COMPRESSION_ETC2 | TEXTURE_COMPRESSION_ASTC | TEXTURE_COMPRESSION_ASTC_SLICED_3D | TIMESTAMP_QUERY | FLOAT32_FILTERABLE | DUAL_SOURCE_BLENDING | CLIP_DISTANCES | IMMEDIATES) }
+  downlevel DownlevelFlags(BASE_VERTEX | NON_POWER_OF_TWO_MIPMAPPED_TEXTURES | CUBE_ARRAY_TEXTURES | COMPARISON_SAMPLERS | ANISOTROPIC_FILTERING | BUFFER_BINDINGS_NOT_16_BYTE_ALIGNED | UNRESTRICTED_INDEX_BUFFER | UNRESTRICTED_EXTERNAL_TEXTURE_COPIES | SHADER_F16_IN_F32)
+  Rgba8Unorm: TextureUsages(COPY_SRC | COPY_DST | TEXTURE_BINDING | STORAGE_BINDING | RENDER_ATTACHMENT | TRANSIENT)
+  Rgba8UnormSrgb: TextureUsages(COPY_SRC | COPY_DST | TEXTURE_BINDING | RENDER_ATTACHMENT | TRANSIENT)
+  Bgra8Unorm: TextureUsages(COPY_SRC | COPY_DST | TEXTURE_BINDING | RENDER_ATTACHMENT | TRANSIENT)
+wgpu-probe: device, shader, triangle and read back in 31 ms
+wgpu-probe: PASS: softpipe, triangle as expected
+RC 0
+⏎                                                                                root:~# root:~# 
