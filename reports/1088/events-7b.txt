@@ -1,0 +1,10 @@
+start 16:34:57
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 16:34:57
+staged build_id = "v0.10.0-dev-111-g00355c2d+x9ffc" 16:34:57
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-111-g00355c2d+x9ffc (netboot, 2026-12-15T13:52:07Z) 16:35:36
+(7b) ip found: yes 16:35:55
+(7b) pitest rc=1: PASS version: v0.10.0-dev-111-g00355c2d+x9ffc|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to re|PASS starts: 0 of 100 failed|PASS serial: 188 lines of this boot: no panic, out of memory| 16:36:07
+(extra) eth0 off 5 s, then dhcp: lease after 0 s | 1 address lines 16:36:31
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 16:36:31
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 16:37:06
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 16:37:06

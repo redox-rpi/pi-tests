@@ -1,0 +1,22 @@
+start 14:26:15
+saved current Pi 400 files: build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" 14:26:15
+staged build_id = "v0.10.0-dev-111-g00355c2d+x9ffc" 14:26:15
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-111-g00355c2d+x9ffc (netboot, 2026-12-15T13:52:07Z) 14:27:03
+(2) wifi-config-wrong rc=0: /etc/net/config.toml: network name N of N bytes, passphrase 18 of 18 bytes; values in the log: no  14:27:13
+(2) status: state=joining <name>
+(3) wifi-config rc=0 14:28:34
+(3) joining-to-lease 2.0 s | no supplicant line 1 | pairwise set 1 | group set 1 | joined <name>
+(4) wlan0 router found: yes 14:28:43
+(4) RC=0 10 packets transmitted, 10 packets received, 0.00% packet loss RC=0  14:29:09
+(5) round 1: joining-to-lease 2.8 s | joined <name>
+(5) round 2: joining-to-lease 2.6 s | joined <name>
+(5) round 3: joining-to-lease 2.6 s | joined <name>
+(5) round 4: joining-to-lease 3.0 s | joined <name>
+(5) round 5: joining-to-lease 2.8 s | joined <name>
+(6) ping -c 7200 starts 14:31:27
+(6) 7200 packets transmitted, 7198 packets received, 0.03% packet loss | status state=joined <name>
+(7) dhcp eth0 RC=0, ip found: no 16:33:32
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 | debug starts 0 16:33:32
+leak check: no values in 26 files (2 values checked) 16:33:32
+boot: login, U-Boot retries 0, banner: redox-rpi v0.9.0-dev-176-g573a4fa5+x5d1b (netboot, 2026-12-13T23:22:57Z) 16:34:16
+restore: login build_id = "v0.9.0-dev-176-g573a4fa5+x5d1b" (RAM root: the Wi-Fi settings are gone with the test image) 16:34:16
