@@ -1,0 +1,32 @@
+### netdiag diff /tmp/a  (typing 2.9 s, total 3.2 s)
+root:~# net-setup dhcp eth0; echo RC=$?root:~# net-setup dhcp eth0; echo RC=$?root:~# net-setup dhcp eth0; echo RC=$?root:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag droot:~# netdiag diroot:~# netdiag difroot:~# netdiag diffroot:~# netdiag diff root:~# netdiag diff /root:~# netdiag diff /troot:~# netdiag diff /tmroot:~# netdiag diff /tmproot:~# netdiag diff /tmp/root:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/a
+13.5 s since the snapshot
+cpu/bcmgenetd +0.01 s
+cpu/dhcpd +0.01 s
+cpu/getty +0.03 s
+cpu/ion +0.02 s
+cpu/netstack +0.02 s
+cpu/procmgr +0.01 s
+cpu/ptyd +0.01 s
+cpu/redoxfs +0.09 s
+cpu/rpi-firmwared +0.02 s
+cpu/usbhubd +0.01 s
+cpu/xhcid +0.05 s
+irq/153 1335 -> 1966 (+631)
+irq/189 587 -> 778 (+191)
+irq/27 2775 -> 4121 (+1346)
+netcfg/eth0/addr/list Not configured -> 192.0.2.x/24
+netcfg/route 192.0.2.x/8  dev loopback src 192.0.2.x; ::1/128  dev loopback src ::1 -> default via 192.0.2.x dev eth0 src 192.0.2.x; 192.0.2.x/4  dev eth0 src 192.0.2.x; 192.0.2.x/8  dev loopback src 192.0.2.x; 192.0.2.x/24  dev eth0 src 192.0.2.x; ::1/128  dev loopback src ::1
+netstack/frames_in 377 -> 559 (+182)
+netstack/frames_in_arp 30 -> 39 (+9)
+netstack/frames_in_ipv4 200 -> 294 (+94)
+netstack/frames_in_not_ours 14 -> 20 (+6)
+netstack/frames_in_other 28 -> 41 (+13)
+netstack/frames_out 209 -> 214 (+5)
+network.genet/hw_rx_good 377 -> 559 (+182)
+network.genet/hw_rx_pkts 377 -> 559 (+182)
+network.genet/hw_tx_pkts 209 -> 214 (+5)
+network.genet/irqs 587 -> 778 (+191)
+network.genet/rx_frames 377 -> 559 (+182)
+network.genet/tx_frames 209 -> 214 (+5)
+⏎                                                                                root:~# root:~# 

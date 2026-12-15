@@ -1,0 +1,33 @@
+### netdiag diff /tmp/a  (typing 2.9 s, total 3.2 s)
+root:~# net-setup dhcp eth0; echo RC=$?root:~# net-setup dhcp eth0; echo RC=$?root:~# net-setup dhcp eth0; echo RC=$?root:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag save /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/a
+13.5 s since the snapshot
+cpu/bcm2835-sdiod +0.08 s
+cpu/bcmgenetd +0.02 s
+cpu/dhcpd +0.01 s
+cpu/getty +0.06 s
+cpu/ion +0.06 s
+cpu/netstack +0.06 s
+cpu/procmgr +0.02 s
+cpu/ptyd +0.03 s
+cpu/redoxfs +0.20 s
+cpu/rpi-firmwared +0.04 s
+cpu/usbhubd +0.01 s
+cpu/xhcid +0.11 s
+irq/153 4524 -> 5211 (+687)
+irq/189 1451 -> 1635 (+184)
+irq/27 9146 -> 10492 (+1346)
+netcfg/eth0/addr/list Not configured -> 192.0.2.x/24
+netcfg/route default via 192.0.2.x dev wlan0 src 192.0.2.x; 192.0.2.x/4  dev wlan0 src 192.0.2.x; 192.0.2.x/8  dev loopback src 192.0.2.x; 192.0.2.x/24  dev wlan0 src 192.0.2.x; ::1/128  dev loopback src ::1 -> default via 192.0.2.x dev eth0 src 192.0.2.x; 192.0.2.x/4  dev eth0 src 192.0.2.x; 192.0.2.x/4  dev wlan0 src 192.0.2.x; 192.0.2.x/8  dev loopback src 192.0.2.x; 192.0.2.x/24  dev eth0 src 192.0.2.x; 192.0.2.x/24  dev wlan0 src 192.0.2.x; ::1/128  dev loopback src ::1
+netstack/frames_in 1168 -> 1338 (+170)
+netstack/frames_in_arp 106 -> 124 (+18)
+netstack/frames_in_ipv4 597 -> 687 (+90)
+netstack/frames_in_not_ours 46 -> 53 (+7)
+netstack/frames_in_other 95 -> 109 (+14)
+netstack/frames_out 294 -> 299 (+5)
+network.genet/hw_rx_good 1164 -> 1334 (+170)
+network.genet/hw_rx_pkts 1164 -> 1334 (+170)
+network.genet/hw_tx_pkts 288 -> 293 (+5)
+network.genet/irqs 1451 -> 1634 (+183)
+network.genet/rx_frames 1164 -> 1334 (+170)
+network.genet/tx_frames 288 -> 293 (+5)
+⏎                                                                                root:~# root:~# 

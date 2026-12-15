@@ -1,0 +1,32 @@
+### netdiag diff /tmp/b  (typing 2.9 s, total 3.2 s)
+root:~# netdiag save /tmp/broot:~# netdiag save /tmp/broot:~# netdiag save /tmp/broot:~# netdiag save /tmp/broot:~# netdiag save /tmp/broot:~# netdiag save /tmp/broot:~# netdiag save /tmp/broot:~# netdiag save /tmp/broot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/aroot:~# netdiag diff /tmp/broot:~# netdiag diff /tmp/b
+68.7 s since the snapshot
+cpu/bcm2835-sdiod +0.44 s
+cpu/bcmgenetd +0.12 s
+cpu/dhcpd +0.18 s
+cpu/getty +0.09 s
+cpu/initnsmgr +0.02 s
+cpu/ion +0.10 s
+cpu/lived +0.01 s
+cpu/logsink +0.05 s
+cpu/netstack +0.34 s
+cpu/procmgr +0.04 s
+cpu/ptyd +0.05 s
+cpu/redoxfs +0.13 s
+cpu/rpi-firmwared +0.21 s
+cpu/usbhubd +0.04 s
+cpu/xhcid +0.65 s
+irq/153 13688 -> 14602 (+914)
+irq/189 119232 -> 120230 (+998)
+irq/27 853643 -> 860512 (+6869)
+netstack/frames_in 120626 -> 121560 (+934)
+netstack/frames_in_arp 10436 -> 10501 (+65)
+netstack/frames_in_ipv4 64428 -> 64906 (+478)
+netstack/frames_in_not_ours 4304 -> 4339 (+35)
+netstack/frames_in_other 8913 -> 8985 (+72)
+netstack/frames_out 8765 -> 8769 (+4)
+network.genet/hw_rx_good 112490 -> 113424 (+934)
+network.genet/hw_rx_pkts 112490 -> 113424 (+934)
+network.genet/irqs 119232 -> 120229 (+997)
+network.genet/rx_frames 112487 -> 113421 (+934)
+⏎                                                                                root:~# root:~# 
