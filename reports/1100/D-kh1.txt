@@ -1,0 +1,10 @@
+Timers0: sched 46 cur 0 back 0 prunes 0 entries 5
+Timers1: sched 7 cur 0 back 0 prunes 0 entries 1
+Timers2: sched 178 cur 0 back 0 prunes 0 entries 2
+Timers3: sched 0 cur 0 back 0 prunes 0 entries 0
+Timers0: sched 514 cur 0 back 0 prunes 0 entries 55
+Timers1: sched 601 cur 0 back 0 prunes 3 entries 11
+Timers2: sched 3101 cur 0 back 0 prunes 15 entries 43
+Timers3: sched 0 cur 0 back 0 prunes 0 entries 0
+PASS kill-heap: 4 rounds of 300 children killed in pause(): kernel heap in use 1556 -> 1559 -> 1556 -> 1592 KB (+36 KB after the first round, limit 200; #1129)
+1 pass, 0 fail, 0 skip in 35 s
