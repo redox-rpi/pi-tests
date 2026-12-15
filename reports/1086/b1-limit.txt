@@ -1,0 +1,13 @@
+### big2 limit  (typing 1.5 s, total 1.8 s)
+root:~# big2 one gfxroot:~# big2 one gfxroot:~# big2 one gfxroot:~# big2 one gfxroot:~# big2 one gfxroot:~# big2 lroot:~# big2 liroot:~# big2 limroot:~# big2 limiroot:~# big2 limitroot:~# big2 limit
+handle_getsockopt(id: 6): SO_SNDBUF value overflows the payload buffer.
+handle_getsockopt(id: 6): SO_SNDBUF value overflows the payload buffer.
+big2 limit 15 pages: r=0, 0 bytes changed
+big2 limit 16 pages: r=0, 0 bytes changed
+handle_getsockopt(id: 6): SO_SNDBUF value overflows the payload buffer.
+big2 limit 17 pages: r=-14, 0 bytes changed
+handle_getsockopt(id: 6): SO_SNDBUF value overflows the payload buffer.
+big2 limit 64 pages: r=-14, 0 bytes changed
+handle_getsockopt(id: 7): SO_SNDBUF value overflows the payload buffer.
+big2 normal getsockopt afterwards: 0
+⏎                                                                                root:~# root:~# 
