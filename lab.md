@@ -61,9 +61,9 @@ Staged on the TFTP server whenever no test runs: `v0.10.0-dev-132-ga0355293+xdf8
 <!-- /stable-image -->
 
 <!-- stable-image-pi400: written by scripts/update-stable-pi400.sh -->
-**Pi 400:** `v0.10.0-dev-127-g3a4f188f+x5d1b+o6da5`, tested 2026-12-16 in QEMU and with two boots over the Pi 400's serial console
-([report](reports/stable-pi400-2026-12-16.md)). The files are in
-`/srv/tftp/backup-pi400-v0.10.0-dev-127-g3a4f188f+x5d1b+o6da5/`, and `/srv/tftp/stable-pi400` points
+**Pi 400:** `v0.10.0-dev-132-ga0355293+x5d1b+o6da5`, tested 2026-12-17 in QEMU and with two boots over the Pi 400's serial console
+([report](reports/stable-pi400-2026-12-17.md)). The files are in
+`/srv/tftp/backup-pi400-v0.10.0-dev-132-ga0355293+x5d1b+o6da5/`, and `/srv/tftp/stable-pi400` points
 to them. To restore: copy `harddrive.img.gz` and `manifest.toml` from
 there into `/srv/tftp/pi400/`, then reboot the Pi 400.
 <!-- /stable-image-pi400 -->
