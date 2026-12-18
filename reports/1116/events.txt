@@ -1,0 +1,12 @@
+start 17:11:21
+continue (combined repo) 17:11:21
+(1b) rm /etc/pkg.d/35_netsurf-test|echo "flat http://192.0.2.x:8080/pkg-netsurf-rc3" > /etc/pkg.d/40_|echo "flat http://192.0.2.x:8080/pkg-netsurf-rc3" > /etc/pkg.d/40_redox-rpi|40_redox-rpi  50_redox|cat /etc/pkg.d/40_redox-rpi|flat http://192.0.2.x:8080/pkg-netsurf-rc3| 17:11:45
+(3) 38 s:  Download size: 24.0 MB| Install size: 27.9 MB|RC 0|/ 253.0M 159.0M 94.0M 62%| 17:12:23
+(5) [src/procmgr.rs:372 WARN] State Id(52) was placeholder!|desktop: starting Orbital for root, its log goes to /tmp/desktop.log|desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop| 17:12:44
+(6) local started 17:13:55
+(7) https started 17:16:09
+(8) 115 0 0 US #0 F 00:00:01.81 00:00:02.63 23.7 MB 3.05 MB 29.0 MB /usr/bin/netsurf-fb|115 0 0 US #1 F 00:00:03.77 00:00:03.77 23.7 MB 3.05 MB 29.0 MB /usr/bin/netsurf-fb|122 0 0 US #0 F 00:00:03.17 00:00:03.82 36.7 MB 3.03 MB 42.1 MB /usr/bin/netsurf-fb|122 0 0 US #1 F 00:00:02.42 00:00:02.42 36.7 MB 3.03 MB 42.1 MB /usr/bin/netsurf-fb|Mem: 734452 270064 464388| 17:16:20
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 exc-raised=0 starts=1 | netsurf exc 0 17:16:23
+power cycle 17:16:45
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 17:17:20

@@ -1,0 +1,10 @@
+start 17:08:27
+staged build_id = "v0.10.0-dev-144-g51391216+x7c81", efi kept 11fb36ed2fc37888 17:08:31
+power cycle 17:08:43
+found after 28 s
+banner: redox-rpi v0.10.0-rc3 (v0.10.0-dev-144-g51391216+x7c81) (release-netboot, 2026-12-18T07:47:48Z) 17:09:31
+(1) echo "flat http://192.0.2.x:8080/pkg-v0100-rc3" > /etc/pkg.d/40_re|echo "flat http://192.0.2.x:8080/pkg-v0100-rc3" > /etc/pkg.d/40_redox-rpi|echo "flat http://192.0.2.x:8080/pkg-netsurf-test" > /etc/pkg.d/35|echo "flat http://192.0.2.x:8080/pkg-netsurf-test" > /etc/pkg.d/35_netsurf-test|35_netsurf-test	 40_redox-rpi  50_redox|cat /etc/pkg.d/40_redox-rpi /etc/pkg.d/35_netsurf-test|flat http://192.0.2.x:8080/pkg-v0100-rc3|flat http://192.0.2.x:
+(2) Path Size Used Free Use%|/ 253.0M 113.5M 139.5M 44%| total used free|Mem: 734452 95832 638620| 17:10:13
+(3) 10 s:  Fetching [ 0%] [00:00:00] [ ] 0/2 (0s) Fetching metadata [ 0%] [00:00:00] [ ] 0/2 (0s) Fetching rpi-desktop [ 0%] [00:00:00] [ ] 0/2 (0s)error: Package PackageName("rpi-desktop") not found|RC 0|/ 253.0M 113.5M 139.5M 44%| 17:10:23
+(3) install did not give RC 0: stop here 17:10:23
+first part stopped (one repository per host); held on rc3 until the combined repo was ready
