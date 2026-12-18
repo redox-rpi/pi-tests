@@ -1,0 +1,20 @@
+]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?]0;root: /home/rootroot:~# vc4tri; echo RC $?
+vc4tri: /dev/dri/renderD128: V3D_IDENT0 0x02443356, madvise 0
+vc4tri: PASS: job 13, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other
+vc4tri: PASS: refused GEM_CLOSE of a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused MMAP_BO of a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused CREATE_BO of 0 bytes: Invalid argument (as it should)
+vc4tri: PASS: refused GET_PARAM 99: Invalid argument (as it should)
+vc4tri: PASS: refused CREATE_SHADER_BO without a program end: Invalid argument (as it should)
+vc4tri: PASS: refused SUBMIT_CL with a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused SUBMIT_CL whose bin list does not end with a flush: Invalid argument (as it should)
+vc4tri: PASS: refused SUBMIT_CL that renders into a shader BO: Invalid argument (as it should)
+[INFO vc4tri@src/header/sys_ioctl/redox/drm.rs:178] TODO: unimplemented DRM ioctl(3, 0x46, ReadWrite(0x7ffffffffa58, 16))
+vc4tri: PASS: refused GET_HANG_STATE (not passed on): Invalid argument (as it should)
+vc4tri: PASS: refused CREATE_BO with an 8-byte struct: Invalid argument (as it should)
+vc4tri: PASS: job 14, 256x256: 18308 triangle pixels (area 18432), 47228 clear, 0 other
+vc4tri: PASS: all
+v3d21d: client 6: closed; 2 job(s) run: bin 6/10/10 us, render 105/106/106 us (min/median/max); wakeups 2 interrupt, 0 timer, 4 stale, 0 spin looks; 0 with a phase of 2 ms or more; slowest job 13: bin 10 us (0 interrupt, 0 timer, 1 stale wakeups), render 105 us (1 interrupt, 0 timer, 1 stale wakeups), clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000; ERRSTAT after render: 0x1000 (VCDI); 8 call(s) refused (3 ENOENT, 5 EINVAL); 0 BO(s) freed
+RC 0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 

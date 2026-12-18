@@ -1,0 +1,14 @@
+start 06:20:17
+staged build_id = "v0.10.0-dev-136-gb9e06a60+x237c+o6da5" 06:20:17
+power cycle 06:20:29
+found after 28 s
+A login 06:20:57
+s1: vc4tri: PASS: job 1, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other vc4tri: PASS: job 2, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other vc4tri: PASS: all RC 0  06:21:11
+s2: gles-probe: GL_RENDERER softpipe, GL_VERSION OpenGL ES 3.1 Mesa 24.0.8 (git-a88108f67a) gles-probe: PASS: softpipe, 2 of 2 frames right, 2080 red pixels, hash 57aafac5, 1.00 ms per frame RC 0  06:21:28
+s3: gles-probe: GL_RENDERER VC4 V3D 2.1, GL_VERSION OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a) gles-probe: PASS: VC4 V3D 2.1, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 1.76 ms per frame RC 0  06:21:40
+s4: vc4tri: PASS: job 13, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other vc4tri: PASS: job 14, 256x256: 18308 triangle pixels (area 18432), 47228 clear, 0 other vc4tri: PASS: all RC 0  06:21:52
+all serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 v3d-reset-job 0 segv 0 (1 planned boot) 06:21:55
+closed lines: 5; refused 22 06:21:55
+power cycle 06:22:07
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 06:22:40
