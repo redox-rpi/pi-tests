@@ -1,0 +1,18 @@
+start 06:04:10
+staged build_id = "v0.10.0-dev-111-g00355c2d+x83a9", efi kept 11fb36ed2fc37888 06:04:11
+power cycle 06:04:23
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-111-g00355c2d+x83a9 (netboot, 2026-12-15T13:56:43Z) 06:05:06
+(1) eth0 bound: 1 06:05:12
+(1) s) 14.9|s) 3.9|/tmp/z1400 1400|/tmp/z300 300| 06:05:33
+(cable) 12 R lines: R-out300 0 HTTP/1.1 405 Method Not Allowed|R-out500 0 HTTP/1.1 405 Method Not Allowed|R-out700 0 HTTP/1.1 405 Method Not Allowed|R-out800 0 HTTP/1.1 405 Method Not Allowed|R-out850 0 HTTP/1.1 405 Method Not Allowed|R-out900 0 HTTP/1.1 405 Method Not Allowed|R-out950 0 HTTP/1.1 405 Method Not Allowed|R-out1000 0 HTTP/1.1 405 Method Not Allowed|R-out1100 0 HTTP/1.1 405 Method Not Allowed|R-out1200 0 HTTP/1.1 405 Method Not Allowed|R-out1300 0 HTTP/1.1 405 Method Not Allowed|R-out1400 0 HTTP/1.1 405 Method Not Allowed| 06:06:08
+(3) wifi-config rc=0 06:06:17
+(3) lease wait: found after 4 s 06:06:21
+(3) default route: dev wlan0 06:06:42
+(wifi1) 12 R lines: R-out300 0 HTTP/1.1 405 Method Not Allowed|R-out500 0 HTTP/1.1 405 Method Not Allowed|R-out700 0 HTTP/1.1 405 Method Not Allowed|R-out800 0 HTTP/1.1 405 Method Not Allowed|R-out850 0 HTTP/1.1 405 Method Not Allowed|R-out900 0 HTTP/1.1 405 Method Not Allowed|R-out950 0 HTTP/1.1 405 Method Not Allowed|R-out1000 0 HTTP/1.1 405 Method Not Allowed|R-out1100 0 HTTP/1.1 405 Method Not Allowed|R-out1200 0 HTTP/1.1 405 Method Not Allowed|R-out1300 0 HTTP/1.1 405 Method Not Allowed|R-out1400 0 HTTP/1.1 405 Method Not Allowed| 06:07:18
+(wifi2) 12 R lines: R-out300 0 HTTP/1.1 405 Method Not Allowed|R-out500 0 HTTP/1.1 405 Method Not Allowed|R-out700 0 HTTP/1.1 405 Method Not Allowed|R-out800 0 HTTP/1.1 405 Method Not Allowed|R-out850 0 HTTP/1.1 405 Method Not Allowed|R-out900 0 HTTP/1.1 405 Method Not Allowed|R-out950 0 HTTP/1.1 405 Method Not Allowed|R-out1000 0 HTTP/1.1 405 Method Not Allowed|R-out1100 0 HTTP/1.1 405 Method Not Allowed|R-out1200 0 HTTP/1.1 405 Method Not Allowed|R-out1300 0 HTTP/1.1 405 Method Not Allowed|R-out1400 0 HTTP/1.1 405 Method Not Allowed| 06:07:53
+(4) wifi lines ran from 06:06:42 06:08:58
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 06:08:58
+power cycle 06:09:11
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" (Wi-Fi settings gone with the RAM root) 06:09:44
