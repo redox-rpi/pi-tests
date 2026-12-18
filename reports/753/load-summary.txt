@@ -1,0 +1,15 @@
+# 753 load phase summary (2026-12-11 21:12 to 2026-12-12 01:20 UTC)
+60 cycles: each 2 dd on the Zero, 64 MB in, 64 MB out over SSH, 180 s pause. All cycles rc 0, 63-67 s per 64 MB out.
+usb timeouts 0 halt-failures 0 restarts 0 device-resets 0 suppressed 0 in every cycle; no stuck/panic log hits; no ping outage.
+
+Final /tmp/dwc2d-wakeups at uptime 15998 s:
+seconds 16008
+irq 1622785 101.4/s busy 65556 ms
+scheme 16586264 1036.1/s busy 390499 ms
+time 3132 0.2/s busy 250594 ms
+hotplug 443685 27.7/s busy 197198 ms
+hotplug cycle-request busy 195 ms
+hotplug scan busy 15307 ms
+hotplug links busy 165 ms
+hotplug select-tick busy 550 ms
+usb timeouts 0 halt-failures 0 restarts 0 device-resets 0 suppressed 0
