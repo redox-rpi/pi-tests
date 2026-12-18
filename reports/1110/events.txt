@@ -1,0 +1,20 @@
+start 06:58:04
+staged build_id = "v0.10.0-dev-138-g2ebbe1ca+x83a9+o6da5", efi kept 11fb36ed2fc37888 06:58:05
+power cycle 06:58:17
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-138-g2ebbe1ca+x83a9+o6da5 (netboot, 2026-12-18T06:45:36Z) 06:59:00
+(1) eth0 bound: 1 06:59:06
+(1) s) 14.4|s) 4.1|/tmp/z1037 1037|/tmp/z1337 1337| 06:59:26
+(cable) 11 R lines: R-echo1037 0 Length": "1037|R-echo1137 0 Length": "1137|R-echo1237 0 Length": "1237|R-echo1287 0 Length": "1287|R-echo1297 0 Length": "1297|R-echo1307 0 Length": "1307|R-echo1317 0 Length": "1317|R-echo1327 0 Length": "1327|R-echo1333 0 Length": "1333|R-echo1337 0 Length": "1337|R-github 0 2516828| 07:00:32
+(3) wifi-config rc=0 07:00:41
+(3) lease wait: found after 6 s 07:00:47
+(3) default route: dev wlan0 07:01:08
+(wifi1) 11 R lines: R-echo1037 0 Length": "1037|R-echo1137 0 Length": "1137|R-echo1237 0 Length": "1237|R-echo1287 0 Length": "1287|R-echo1297 0 Length": "1297|R-echo1307 0 Length": "1307|R-echo1317 0 Length": "1317|R-echo1327 0 Length": "1327|R-echo1333 0 Length": "1333|R-echo1337 0 Length": "1337|R-github 0 2516828| 07:02:14
+(wifi2) 11 R lines: R-echo1037 0 Length": "1037|R-echo1137 0 Length": "1137|R-echo1237 0 Length": "1237|R-echo1287 0 Length": "1287|R-echo1297 0 Length": "1297|R-echo1307 0 Length": "1307|R-echo1317 0 Length": "1317|R-echo1327 0 Length": "1327|R-echo1333 0 Length": "1333|R-echo1337 0 Length": "1337|R-github 0 2516828| 07:03:21
+(4) wifi lines ran from 07:01:08 07:04:26
+(5) eth0: eth0: bound 192.0.2.x/24 via 192.0.2.x 07:04:36
+(5) pitest rc=0: PASS version: v0.10.0-dev-138-g2ebbe1ca+x83a9+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 59 processes (piped)|PASS ps-tty: 59 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 2008 lines of this boot: no panic, out of memory or progr| 07:04:53
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 07:04:53
+power cycle 07:05:05
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" (Wi-Fi settings gone with the RAM root) 07:05:38

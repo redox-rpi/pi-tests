@@ -1,0 +1,4 @@
+bcm2835-sdiod: 15 frames in, 22 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+]0;root: /home/rootroot:~# for n in 1037 1137 1237 1287 1297 1307 1317 1327 1333 1337; curl -sS -m 15 -o /tmp/o -H 'Expect:' -T /tmp/z$n http://httpbin.org/anything ^> /dev/null; echo R-echo$n $? $(grep -o 'Length": "[0-9]*' /tmp/o); rm /tmp/o; end]0;root: /home/rootroot:~# for n in 1037 1137 1237 1287 1297 1307 1317 1327 1333 1337; curl -sS -m 15 -o /tmp/o -H 'Expect:' -T /tmp/z$n http://httpbin.org/anything ^> /dev/null; echo R-echo$n $? $(grep -o 'Length": "[0-9]*' /tmp/o); rm /tmp/o; endbcm2835-sdiod: 2004 frames in, 302 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+bcm2835-sdiod: 4000 frames in, 607 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+bcm2835-sdiod: 4000 frames in, 609 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit

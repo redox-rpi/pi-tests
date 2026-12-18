@@ -1,0 +1,11 @@
+### net-setup dhcp eth0; echo RC=$?  (typing 4.7 s, total 5.0 s)
+root:~# net-setup off eth0; echo RC=$?root:~# net-setup off eth0; echo RC=$?root:~# net-setup off eth0; echo RC=$?root:~# net-setup off eth0; echo RC=$?root:~# net-setup off eth0; echo RC=$?root:~# net-setup off eth0; echo RC=$?root:~# net-setup off eth0; echo RC=$?root:~# net-setup off eth0; echo RC=$?root:~# net-setup off eth0; echo RC=$?root:~# net-setup off eth0; echo RC=$?root:~# net-setup droot:~# net-setup dhroot:~# net-setup dhcroot:~# net-setup dhcproot:~# net-setup dhcp root:~# net-setup dhcp eroot:~# net-setup dhcp etroot:~# net-setup dhcp ethroot:~# net-setup dhcp eth0root:~# net-setup dhcp eth0;root:~# net-setup dhcp eth0; root:~# net-setup dhcp eth0; eroot:~# net-setup dhcp eth0; ecroot:~# net-setup dhcp eth0; echroot:~# net-setup dhcp eth0; echoroot:~# net-setup dhcp eth0; echo root:~# net-setup dhcp eth0; echo Rroot:~# net-setup dhcp eth0; echo RCroot:~# net-setup dhcp eth0; echo RC=root:~# net-setup dhcp eth0; echo RC=$root:~# net-setup dhcp eth0; echo RC=$?root:~# net-setup dhcp eth0; echo RC=$?
+net-setup: /etc/net/config.toml written
+  eth0   IPv4 DHCP
+DHCP: reload, new setting for eth0
+DHCP: eth0 got 192.0.2.x/24
+DHCP: default route via 192.0.2.x (eth0)
+Now:
+  eth0   bound 192.0.2.x/24 via 192.0.2.x
+RC=0
+⏎                                                                                root:~# root:~# 
