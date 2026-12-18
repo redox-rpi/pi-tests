@@ -1,0 +1,28 @@
+start 06:25:05
+staged build_id = "v0.10.0-dev-126-gc5785d27+x7c81", efi kept 11fb36ed2fc37888 06:25:09
+power cycle 06:25:21
+found after 28 s
+boot 1: login 40 s after power-on 06:25:49
+boot 1: redox-rpi v0.10.0-rc2 (v0.10.0-dev-126-gc5785d27+x7c81) (release-netboot, 2026-12-15T21:09:44Z) | panicked=0 kernel-panic=0 sync-exc=0 relibc=0 unhandled=0 starts=1 | lines 231, devshd lines 0 06:26:19
+power cycle 06:26:31
+found after 28 s
+boot 2: login 40 s after power-on 06:26:59
+boot 2: redox-rpi v0.10.0-rc2 (v0.10.0-dev-126-gc5785d27+x7c81) (release-netboot, 2026-12-15T21:09:44Z) | panicked=0 kernel-panic=0 sync-exc=0 relibc=0 unhandled=0 starts=1 | lines 231, devshd lines 0 06:27:29
+power cycle 06:27:41
+found after 29 s
+boot 3: login 41 s after power-on 06:28:10
+boot 3: redox-rpi v0.10.0-rc2 (v0.10.0-dev-126-gc5785d27+x7c81) (release-netboot, 2026-12-15T21:09:44Z) | panicked=0 kernel-panic=0 sync-exc=0 relibc=0 unhandled=0 starts=1 | lines 231, devshd lines 0 06:28:40
+SEC: target is the Pi's usual DHCP address 06:28:40
+SEC: Pi address confirmed over serial 06:28:46
+SEC port 22: closed 06:28:46
+SEC port 23: closed 06:28:46
+SEC port 2323: closed 06:28:46
+SEC-1 ssh root/'password': rc=255 ssh: connect to host 192.0.2.x port 22: Connection refused 06:28:46
+SEC-1 ssh root/'': rc=255 ssh: connect to host 192.0.2.x port 22: Connection refused 06:28:46
+SEC-1 ssh user/'': rc=255 ssh: connect to host 192.0.2.x port 22: Connection refused 06:28:46
+SEC-1 devshd 2323 via pirun: rc=1 ConnectionRefusedError: [Errno 111] Connection refused 06:28:46
+SEC-2 open: none|refused: 65535, no answer: 0, scanned: 65535 TCP ports| 06:28:53
+serial since boot 3 check: panicked=0 kernel-panic=0 sync-exc=0 relibc=0 unhandled=0 starts=1 06:28:53
+power cycle 06:29:05
+found after 29 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 06:29:40
