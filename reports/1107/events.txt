@@ -1,0 +1,18 @@
+start 06:10:49
+staged build_id = "v0.10.0-dev-111-g00355c2d+x83a9", efi kept 11fb36ed2fc37888 06:10:49
+power cycle 06:11:01
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-111-g00355c2d+x83a9 (netboot, 2026-12-15T13:56:43Z) 06:11:44
+(1) eth0 bound: 1 06:11:50
+(1) s) 9.6|s) 3.9|/tmp/z1400 1400|/tmp/z300 300| 06:12:05
+(cable) 6 R lines: R-echo300 0 Length": "300|R-echo900 0 Length": "900|R-echo1000 0 Length": "1000|R-echo1400 0 Length": "1400|R-tls512 0 577|R-tls1566 0 577| 06:13:13
+(3) wifi-config rc=0 06:13:21
+(3) lease wait: found after 4 s 06:13:25
+(3) default route: dev wlan0 06:13:47
+(wifi1) 6 R lines: R-echo300 0 Length": "300|R-echo900 0 Length": "900|R-echo1000 0 Length": "1000|R-echo1400 28 |R-tls512 0 577|R-tls1566 0 577| 06:15:09
+(wifi2) 6 R lines: R-echo300 0 Length": "300|R-echo900 0 Length": "900|R-echo1000 0 Length": "1000|R-echo1400 28 |R-tls512 0 577|R-tls1566 0 577| 06:16:31
+(4) wifi lines ran from 06:13:47 06:17:36
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 06:17:37
+power cycle 06:17:50
+found after 26 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" (Wi-Fi settings gone with the RAM root) 06:18:28
