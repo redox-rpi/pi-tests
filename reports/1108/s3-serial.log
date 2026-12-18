@@ -1,0 +1,14 @@
+]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# g]0;root: /home/rootroot:~# gl]0;root: /home/rootroot:~# gle]0;root: /home/rootroot:~# gles]0;root: /home/rootroot:~# gles-]0;root: /home/rootroot:~# gles-p]0;root: /home/rootroot:~# gles-pr]0;root: /home/rootroot:~# gles-pro]0;root: /home/rootroot:~# gles-prob]0;root: /home/rootroot:~# gles-probe]0;root: /home/rootroot:~# gles-probe ]0;root: /home/rootroot:~# gles-probe 1]0;root: /home/rootroot:~# gles-probe 10]0;root: /home/rootroot:~# gles-probe 10;]0;root: /home/rootroot:~# gles-probe 10; ]0;root: /home/rootroot:~# gles-probe 10; e]0;root: /home/rootroot:~# gles-probe 10; ec]0;root: /home/rootroot:~# gles-probe 10; ech]0;root: /home/rootroot:~# gles-probe 10; echo]0;root: /home/rootroot:~# gles-probe 10; echo ]0;root: /home/rootroot:~# gles-probe 10; echo R]0;root: /home/rootroot:~# gles-probe 10; echo RC]0;root: /home/rootroot:~# gles-probe 10; echo RC ]0;root: /home/rootroot:~# gles-probe 10; echo RC $]0;root: /home/rootroot:~# gles-probe 10; echo RC $?]0;root: /home/rootroot:~# gles-probe 10; echo RC $?
+v3d21d: client 4: closed; 0 BO(s) freed
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO gles-probe@src/header/sys_ioctl/redox/drm.rs:178] TODO: unimplemented DRM ioctl(6, 0x49, ReadWrite(0x7ffffffff010, 16))
+gles-probe: EGL 1.4, Mesa Project
+gles-probe: GL_RENDERER VC4 V3D 2.1, GL_VERSION OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a)
+gles-probe: PASS: VC4 V3D 2.1, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 1.76 ms per frame
+v3d21d: client 5: closed; 10 job(s) run: bin 4/25/29 us, render 12/21/34 us (min/median/max); wakeups 18 interrupt, 0 timer, 4 stale, 0 spin looks; 0 with a phase of 2 ms or more; slowest job 11: bin 29 us (1 interrupt, 0 timer, 0 stale wakeups), render 22 us (1 interrupt, 0 timer, 0 stale wakeups), clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000; ERRSTAT after render: 0x1000 (VCDI); 0 BO(s) freed
+RC 0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
