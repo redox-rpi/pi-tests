@@ -1,0 +1,31 @@
+start 05:20:52
+staged build_id = "v0.10.0-dev-111-g00355c2d+x83a9", efi kept 11fb36ed2fc37888 05:20:52
+power cycle 05:21:05
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-111-g00355c2d+x83a9 (netboot, 2026-12-15T13:56:43Z) 05:21:48
+(1) eth0 bound: 1 05:21:54
+(1)  307 /tmp/h300| 607 /tmp/h600|1307 /tmp/h1300| 05:22:16
+(cable) R-in100 0 100 HTTP/1.1 206 Partial Content  05:22:38
+(cable) R-in400 0 400 HTTP/1.1 206 Partial Content  05:22:59
+(cable) R-in900 0 900 HTTP/1.1 206 Partial Content  05:23:20
+(cable) R-in1400 0 1400 HTTP/1.1 206 Partial Content  05:23:42
+(cable) R-in10k 0 10000 HTTP/1.1 206 Partial Content  05:24:04
+(cable) R-out300 0 100 HTTP/1.1 206 Partial Content  05:24:27
+(cable) R-out600 0 100 HTTP/1.1 206 Partial Content  05:24:51
+(cable) R-out1300 0 100 HTTP/1.1 206 Partial Content  05:25:15
+(3) wifi-config rc=0 05:25:24
+(3) lease wait: found after 4 s 05:25:28
+(3) default route: dev wlan0 05:25:49
+(wifi) R-in100 0 100 HTTP/1.1 206 Partial Content  05:26:11
+(wifi) R-in400 0 400 HTTP/1.1 206 Partial Content  05:26:32
+(wifi) R-in900 0 900 HTTP/1.1 206 Partial Content  05:26:53
+(wifi) R-in1400 0 1400 HTTP/1.1 206 Partial Content  05:27:15
+(wifi) R-in10k 0 10000 HTTP/1.1 206 Partial Content  05:27:37
+(wifi) R-out300 0 100 HTTP/1.1 206 Partial Content  05:28:00
+(wifi) R-out600 0 100 HTTP/1.1 206 Partial Content  05:28:24
+(wifi) R-out1300 28 100  curl: (28) Operation timed out after 15001 milliseconds with 0 bytes received 05:29:03
+(4) wifi lines ran from 05:25:49 05:30:08
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 05:30:08
+power cycle 05:30:21
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" (Wi-Fi settings gone with the RAM root) 05:30:54
