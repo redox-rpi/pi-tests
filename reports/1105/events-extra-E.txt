@@ -1,0 +1,12 @@
+start 05:47:28
+E2 staged build_id = "v0.10.0-dev-129-g1ea02938+xf783" 05:47:28
+power cycle 05:47:41
+found after 28 s
+E2 devsh answers 05:48:14
+E2 service-sleep 1 rc=0: PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.1 ms| 05:48:16
+E2 service-sleep 2 rc=0: PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.0 ms| 05:48:23
+E2 service-sleep 3 rc=0: PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.0 ms| 05:48:35
+E2 serial: panicked=0 kernel-panic=0 unhandled=0 starts=1 05:48:35
+power cycle 05:48:48
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 05:49:21
