@@ -1,0 +1,409 @@
+### cat /tmp/ns-local.log  (typing 3.2 s, total 4.7 s)
+root:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /troot:~# cat /tmroot:~# cat /tmproot:~# cat /tmp/root:~# cat /tmp/nroot:~# cat /tmp/nsroot:~# cat /tmp/ns-root:~# cat /tmp/ns-lroot:~# cat /tmp/ns-loroot:~# cat /tmp/ns-locroot:~# cat /tmp/ns-locaroot:~# cat /tmp/ns-localroot:~# cat /tmp/ns-local.root:~# cat /tmp/ns-local.lroot:~# cat /tmp/ns-local.loroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.log
+(0.000001) [INFO netsurf] utils/log.c:269 nslog_init: NetSurf version '3.11 (28th December 2023)'
+(0.004016) [INFO netsurf] utils/log.c:274 nslog_init: NetSurf on <Redox>, node <redox>, release <0.5.12>, version <85743b656f69ced98f0236d08f284ef12f2620ab>, machine <aarch64>
+(0.010760) [INFO netsurf] utils/messages.c:183 messages_add_from_file: Loading Messages from '/usr/share/netsurf/Messages'
+(0.015331) [INFO netsurf] content/handlers/image/image_cache.c:429 image_cache_init: Image cache initialised with a limit of 3145728 hysteresis of 629145
+(0.016177) [INFO netsurf] content/handlers/html/css_fetcher.c:70 html_css_fetcher_initialise: html_css_fetcher_initialise called for x-ns-css
+(0.016869) [INFO netsurf] content/fetchers/curl.c:1982 fetch_curl_register: curl_version libcurl/8.20.0-DEV OpenSSL/3.5.3 zlib/1.3.0-zlib-rs-0.6.8 zstd/1.5.7 nghttp2/1.64.0
+(0.062976) [INFO netsurf] utils/useragent.c:73 user_agent_build_string: Built user agent "Mozilla/5.0 (Redox) NetSurf/3.11"
+(0.063759) [INFO netsurf] content/fetchers/curl.c:2095 fetch_curl_register: cURL linked against openssl
+(0.064438) [INFO netsurf] content/fetchers/curl.c:311 fetch_curl_initialise: Initialise cURL fetcher for http
+(0.065052) [INFO netsurf] content/fetchers/curl.c:311 fetch_curl_initialise: Initialise cURL fetcher for https
+(0.065658) [INFO netsurf] content/fetchers/data.c:61 fetch_data_initialise: fetch_data_initialise called for data
+(0.069940) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for adblock.css
+(0.074094) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for default.css
+(0.078250) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for internal.css
+(0.082605) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for quirks.css
+(0.089008) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for credits.html
+(0.093236) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for licence.html
+(0.097341) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for welcome.html
+(0.105159) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for netsurf.png
+(0.119094) [INFO llcache] content/llcache.c:3899 llcache_initialise: llcache initialising with a limit of 9437184 bytes
+(0.119874) [INFO netsurf] frontends/framebuffer/gui.c:486 process_cmdline: argc 2, argv 0x7ded90
+WARNING: You are using the SDL orbital video driver!
+Setting mode 800x600@32
+Orbital window 656x368 is smaller than 800x600: drawing into a buffer
+(0.171769) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.182817) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Bold.ttf
+(0.190306) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.197655) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Bold.ttf
+(0.204938) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.212296) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Bold.ttf
+(0.221695) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Mono/Fira/Regular.ttf
+(0.231599) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Mono/Fira/Bold.ttf
+(0.239307) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.246910) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.250651) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.255479) [INFO netsurf] frontends/framebuffer/gui.c:2258 main: calling browser_window_create
+(0.263471) [INFO netsurf] frontends/framebuffer/gui.c:1651 create_normal_browser_window: Normal window
+(0.264169) [INFO netsurf] frontends/framebuffer/gui.c:1254 create_toolbar: Using toolbar layout blfsrutc
+(0.264778) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding b
+(0.265389) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 26
+(0.265995) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding l
+(0.266597) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 54
+(0.267204) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding f
+(0.267807) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 78
+(0.268432) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding s
+(0.269041) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 106
+(0.269644) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding r
+(0.270246) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 132
+(0.270851) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding u
+(0.271455) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 798
+(0.272059) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding c
+(0.272661) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 770
+(0.273266) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding t
+(0.273870) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 744
+(0.274472) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding u
+(0.275074) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 744
+(0.275676) [INFO netsurf] frontends/framebuffer/fbtk/fbtk.c:129 fbtk_set_mapping: setting mapping on 0x1336530 to 1
+(0.276404) [INFO netsurf] frontends/framebuffer/gui.c:1682 create_normal_browser_window: status bar 0x1337220 at 0,582
+(0.277205) [INFO netsurf] frontends/framebuffer/fbtk/fbtk.c:129 fbtk_set_mapping: setting mapping on 0x13363c0 to 1
+(0.277927) [INFO netsurf] desktop/browser_window.c:3321 browser_window_navigate: bw 0xd75950, url file:///usr/share/netsurf/credits.html
+(0.278661) [INFO netsurf] desktop/browser_window.c:3527 navigate_internal_real: Loading 'file:///usr/share/netsurf/credits.html'
+Setting mode 656x368@32
+(0.478582) [INFO netsurf] frontends/framebuffer/fbtk/scroll.c:337 hscroll_redraw: hscroll 161
+(0.616238) [INFO netsurf] frontends/framebuffer/fetch.c:68 fetch_filetype: unix path /usr/share/netsurf/credits.html
+(0.645081) [INFO netsurf] content/content.c:201 content__init: url file:///usr/share/netsurf/credits.html -> 0x1154d30
+(0.646113) [INFO netsurf] content/handlers/html/css.c:618 html_css_new_stylesheets: 2 fetches active
+(0.646738) [INFO netsurf] content/handlers/html/css.c:645 html_css_new_stylesheets: 3 fetches active
+(0.647348) [INFO netsurf] content/content.c:664 content_add_user: content file:///usr/share/netsurf/credits.html (0x1154d30), user 0x57b830 0xb4fe70
+(0.661885) [INFO netsurf] content/handlers/html/css.c:121 html_convert_css_callback: stylesheet resource:user.css failed: UnacceptableType
+(0.662631) [INFO netsurf] content/handlers/html/css.c:128 html_convert_css_callback: 2 fetches active
+(0.663545) [INFO netsurf] content/handlers/html/css.c:451 html_css_process_link: linked stylesheet 4 'resource:internal.css'
+(0.664296) [INFO netsurf] content/handlers/html/css.c:487 html_css_process_link: 3 fetches active
+(0.665995) [INFO netsurf] content/content.c:79 content_convert: content file:///usr/share/netsurf/credits.html (0x1154d30)
+(0.666784) [INFO netsurf] content/handlers/html/html.c:794 html_convert: quirks set to 0
+(0.667389) [INFO netsurf] content/handlers/html/html.c:798 html_convert: 2 fetches active (0x1154d30)
+(0.678457) [INFO netsurf] content/handlers/html/css.c:196 html_stylesheet_from_domnode: 3 fetches active
+(0.679145) [INFO netsurf] content/handlers/html/css.c:275 html_css_process_modified_style: Updating sheet (nil) with 0x1171070
+(0.693847) [INFO netsurf] frontends/framebuffer/fetch.c:68 fetch_filetype: unix path /usr/share/netsurf/default.css
+(0.696084) [INFO netsurf] content/content.c:201 content__init: url file:///usr/share/netsurf/default.css -> 0x115ebd0
+(0.698330) [INFO netsurf] content/content.c:664 content_add_user: content file:///usr/share/netsurf/default.css (0x115ebd0), user 0x57b830 0xb43e30
+(0.701720) [INFO netsurf] content/content.c:79 content_convert: content file:///usr/share/netsurf/default.css (0x115ebd0)
+(0.702540) [INFO netsurf] content/handlers/html/css.c:114 html_convert_css_callback: done stylesheet slot 0 'file:///usr/share/netsurf/default.css'
+(0.703265) [INFO netsurf] content/handlers/html/css.c:117 html_convert_css_callback: 2 fetches active
+(0.703905) [INFO netsurf] content/content.c:201 content__init: url x-ns-css:0 -> 0x1189830
+(0.704657) [INFO netsurf] content/content.c:664 content_add_user: content x-ns-css:0 (0x1189830), user 0x57b830 0x1171070
+(0.705670) [INFO netsurf] content/content.c:79 content_convert: content x-ns-css:0 (0x1189830)
+(0.706450) [INFO netsurf] content/handlers/html/css.c:114 html_convert_css_callback: done stylesheet slot 5 'x-ns-css:0'
+(0.707174) [INFO netsurf] content/handlers/html/css.c:117 html_convert_css_callback: 1 fetches active
+(0.721510) [INFO netsurf] frontends/framebuffer/fetch.c:68 fetch_filetype: unix path /usr/share/netsurf/internal.css
+(0.726111) [INFO netsurf] content/content.c:201 content__init: url file:///usr/share/netsurf/internal.css -> 0x118b270
+(0.728155) [INFO netsurf] content/content.c:664 content_add_user: content file:///usr/share/netsurf/internal.css (0x118b270), user 0x57b830 0xc148a0
+(0.731472) [INFO netsurf] content/content.c:79 content_convert: content file:///usr/share/netsurf/internal.css (0x118b270)
+(0.742584) [INFO netsurf] content/content.c:201 content__init: url about:nscolours.css -> 0x1187fc0
+(0.743396) [INFO netsurf] content/content.c:664 content_add_user: content about:nscolours.css (0x1187fc0), user 0x57b830 0x1192070
+(0.744609) [INFO netsurf] content/content.c:79 content_convert: content about:nscolours.css (0x1187fc0)
+(0.745410) [INFO netsurf] content/handlers/html/css.c:114 html_convert_css_callback: done stylesheet slot 4 'file:///usr/share/netsurf/internal.css'
+(0.746136) [INFO netsurf] content/handlers/html/css.c:117 html_convert_css_callback: 0 fetches active
+(0.746742) [INFO netsurf] content/handlers/html/html.c:854 html_begin_conversion: Completing parse (0x1154d30)
+(0.747580) [INFO netsurf] content/handlers/html/html.c:389 html_finish_conversion: DOM to box (0x1154d30)
+(0.760380) [INFO netsurf] content/handlers/html/html.c:222 html_box_convert_done: DOM to box conversion complete (content 0x1154d30)
+(0.764262) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Bold.ttf
+(0.771234) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.774944) [INFO netsurf] frontends/framebuffer/bitmap.c:228 bitmap_render: width 108, height 93
+(0.775893) [INFO netsurf] content/content.c:605 content_scaled_redraw: Content 0x1154d30 638x549 ctx:0x7ffffffff808
+(0.780417) [INFO netsurf] content/content.c:801 content_open: content 0x1154d30 file:///usr/share/netsurf/credits.html
+(0.781653) [INFO netsurf] desktop/browser_window.c:586 browser_window_update_favicon: fetching general favicon from 'resource:favicon.ico'
+(0.782337) [INFO netsurf] desktop/browser_history.c:449 browser_window_history_update: Updating history entry for NetSurf | About Credits
+(0.782959) [INFO netsurf] frontends/framebuffer/bitmap.c:228 bitmap_render: width 108, height 93
+(0.783655) [INFO netsurf] content/content.c:605 content_scaled_redraw: Content 0x1154d30 638x549 ctx:0x7ffffffff7b8
+(0.786672) [INFO netsurf] desktop/browser_history.c:473 browser_window_history_update: Updated scroll offsets to 0 by 0
+(0.812257) [INFO netsurf] frontends/framebuffer/fbtk/scroll.c:337 hscroll_redraw: hscroll 161
+⏎                                                                                root:~# root:~# 
+### cat /tmp/ns-https.log  (typing 3.2 s, total 6.8 s)
+root:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-local.logroot:~# cat /tmp/ns-hroot:~# cat /tmp/ns-htroot:~# cat /tmp/ns-httroot:~# cat /tmp/ns-httproot:~# cat /tmp/ns-httpsroot:~# cat /tmp/ns-https.root:~# cat /tmp/ns-https.lroot:~# cat /tmp/ns-https.loroot:~# cat /tmp/ns-https.logroot:~# cat /tmp/ns-https.log
+(0.000001) [INFO netsurf] utils/log.c:269 nslog_init: NetSurf version '3.11 (28th December 2023)'
+(0.003983) [INFO netsurf] utils/log.c:274 nslog_init: NetSurf on <Redox>, node <redox>, release <0.5.12>, version <85743b656f69ced98f0236d08f284ef12f2620ab>, machine <aarch64>
+(0.010421) [INFO netsurf] utils/messages.c:183 messages_add_from_file: Loading Messages from '/usr/share/netsurf/Messages'
+(0.014855) [INFO netsurf] content/handlers/image/image_cache.c:429 image_cache_init: Image cache initialised with a limit of 3145728 hysteresis of 629145
+(0.015698) [INFO netsurf] content/handlers/html/css_fetcher.c:70 html_css_fetcher_initialise: html_css_fetcher_initialise called for x-ns-css
+(0.016394) [INFO netsurf] content/fetchers/curl.c:1982 fetch_curl_register: curl_version libcurl/8.20.0-DEV OpenSSL/3.5.3 zlib/1.3.0-zlib-rs-0.6.8 zstd/1.5.7 nghttp2/1.64.0
+(0.062937) [INFO netsurf] utils/useragent.c:73 user_agent_build_string: Built user agent "Mozilla/5.0 (Redox) NetSurf/3.11"
+(0.063712) [INFO netsurf] content/fetchers/curl.c:2095 fetch_curl_register: cURL linked against openssl
+(0.064388) [INFO netsurf] content/fetchers/curl.c:311 fetch_curl_initialise: Initialise cURL fetcher for http
+(0.065001) [INFO netsurf] content/fetchers/curl.c:311 fetch_curl_initialise: Initialise cURL fetcher for https
+(0.065608) [INFO netsurf] content/fetchers/data.c:61 fetch_data_initialise: fetch_data_initialise called for data
+(0.069658) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for adblock.css
+(0.073919) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for default.css
+(0.078125) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for internal.css
+(0.082315) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for quirks.css
+(0.088437) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for credits.html
+(0.092699) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for licence.html
+(0.096882) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for welcome.html
+(0.104830) [INFO netsurf] content/fetchers/resource.c:294 fetch_resource_initialise: redirect url for netsurf.png
+(0.119678) [INFO llcache] content/llcache.c:3899 llcache_initialise: llcache initialising with a limit of 9437184 bytes
+(0.120452) [INFO netsurf] frontends/framebuffer/gui.c:486 process_cmdline: argc 2, argv 0x7ded90
+WARNING: You are using the SDL orbital video driver!
+Setting mode 800x600@32
+Orbital window 656x368 is smaller than 800x600: drawing into a buffer
+(0.163573) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.171485) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Bold.ttf
+(0.178923) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.186340) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Bold.ttf
+(0.193837) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.201219) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Bold.ttf
+(0.209097) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Mono/Fira/Regular.ttf
+(0.216761) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Mono/Fira/Bold.ttf
+(0.224241) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.231839) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.235544) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Regular.ttf
+(0.240415) [INFO netsurf] frontends/framebuffer/gui.c:2258 main: calling browser_window_create
+(0.248450) [INFO netsurf] frontends/framebuffer/gui.c:1651 create_normal_browser_window: Normal window
+(0.249117) [INFO netsurf] frontends/framebuffer/gui.c:1254 create_toolbar: Using toolbar layout blfsrutc
+(0.249725) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding b
+(0.250331) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 26
+(0.250939) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding l
+(0.251546) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 54
+(0.252167) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding f
+(0.252774) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 78
+(0.253377) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding s
+(0.254035) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 106
+(0.254684) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding r
+(0.255310) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 132
+(0.255927) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding u
+(0.256543) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 798
+(0.257153) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding c
+(0.257769) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 770
+(0.258385) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding t
+(0.259002) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 744
+(0.259616) [INFO netsurf] frontends/framebuffer/gui.c:1288 create_toolbar: toolbar adding u
+(0.260233) [INFO netsurf] frontends/framebuffer/gui.c:1441 create_toolbar: xpos is 744
+(0.260854) [INFO netsurf] frontends/framebuffer/fbtk/fbtk.c:129 fbtk_set_mapping: setting mapping on 0x1336530 to 1
+(0.261595) [INFO netsurf] frontends/framebuffer/gui.c:1682 create_normal_browser_window: status bar 0x1337220 at 0,582
+(0.262417) [INFO netsurf] frontends/framebuffer/fbtk/fbtk.c:129 fbtk_set_mapping: setting mapping on 0x13363c0 to 1
+(0.263153) [INFO netsurf] desktop/browser_window.c:3321 browser_window_navigate: bw 0xd75a00, url https://www.redox-os.org/
+(0.263886) [INFO netsurf] desktop/browser_window.c:3527 navigate_internal_real: Loading 'https://www.redox-os.org/'
+(0.264837) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(0.265422) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x1338b30, url 'https://www.redox-os.org/'
+Setting mode 656x368@32
+(0.453014) [INFO netsurf] frontends/framebuffer/fbtk/scroll.c:337 hscroll_redraw: hscroll 161
+(1.202327) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(1.247715) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/
+(1.250244) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x1338b30, url 'https://www.redox-os.org/'
+(1.265094) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/ -> 0x1203010
+(1.266133) [INFO netsurf] content/handlers/html/css.c:618 html_css_new_stylesheets: 2 fetches active
+(1.266774) [INFO netsurf] content/handlers/html/css.c:645 html_css_new_stylesheets: 3 fetches active
+(1.267386) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/ (0x1203010), user 0x57b830 0xb4fe70
+(1.286932) [INFO netsurf] content/handlers/html/css.c:121 html_convert_css_callback: stylesheet resource:user.css failed: UnacceptableType
+(1.287683) [INFO netsurf] content/handlers/html/css.c:128 html_convert_css_callback: 2 fetches active
+(1.288904) [INFO netsurf] desktop/browser_window.c:590 browser_window_update_favicon: fetching favicon rel:icon 'https://www.redox-os.org/favicon.ico'
+(1.289649) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.290221) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x1225d20, url 'https://www.redox-os.org/favicon.ico'
+(1.291117) [INFO netsurf] content/handlers/html/css.c:451 html_css_process_link: linked stylesheet 4 'https://www.redox-os.org/css/bulma.8077855dce99199a4a0938c9cfe740c44a31d77628803d997c0b70fc74c6fd59.css'
+(1.291983) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.292622) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x11fded0, url 'https://www.redox-os.org/css/bulma.8077855dce99199a4a0938c9cfe740c44a31d77628803d997c0b70fc74c6fd59.css'
+(1.293484) [INFO netsurf] content/handlers/html/css.c:487 html_css_process_link: 3 fetches active
+(1.294226) [INFO netsurf] content/handlers/html/css.c:451 html_css_process_link: linked stylesheet 5 'https://www.redox-os.org/css/style.03515d2f65f624f8cf2583a0f0762fc7da43d71a291b3c3ec03e0c128cb611db.css'
+(1.294969) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.295539) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x12046c0, url 'https://www.redox-os.org/css/style.03515d2f65f624f8cf2583a0f0762fc7da43d71a291b3c3ec03e0c128cb611db.css'
+(1.296348) [INFO netsurf] content/handlers/html/css.c:487 html_css_process_link: 4 fetches active
+(1.297177) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.297760) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x11fbf00, url 'https://www.redox-os.org/img/logo.png'
+(1.300532) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.301132) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x1204ef0, url 'https://www.redox-os.org/img/home/programs1-opt.png'
+(1.302604) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.303190) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x11c6050, url 'https://www.redox-os.org/img/home/orbital-riscv64gc-opt.png'
+(1.304266) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.304846) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x11f9320, url 'https://www.redox-os.org/img/home/panasonic-toughbook-cf18-opt.png'
+(1.306183) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.306779) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x1204040, url 'https://www.redox-os.org/img/home/many-laptops-opt.jpg'
+(1.307938) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.308519) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x11ba600, url 'https://www.redox-os.org/img/home/cosmic-programs-opt.png'
+(1.309694) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.310274) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x11ba720, url 'https://www.redox-os.org/img/screenshot/bochs_redox_demo_1.png'
+(1.311544) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.312135) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x11ba840, url 'https://www.redox-os.org/img/home/balatro-redox-opt.png'
+(1.313415) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.313996) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x11ba960, url 'https://www.redox-os.org/img/home/jason-bowen-coffee-mug-opt.jpg'
+(1.314947) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.315527) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x11baa80, url 'https://nlnet.nl/logo/banner.svg'
+(1.317239) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(1.317823) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x11bad60, url 'https://www.redox-os.org/img/logos/copy.svg'
+(1.322531) [INFO netsurf] content/handlers/html/dom_event.c:265 dom_SCRIPT_showed_up: Encountered a script, but scripting is off, ignoring
+(1.325563) [INFO netsurf] content/handlers/html/dom_event.c:265 dom_SCRIPT_showed_up: Encountered a script, but scripting is off, ignoring
+(1.326385) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/ (0x1203010)
+(1.327165) [INFO netsurf] content/handlers/html/html.c:794 html_convert: quirks set to 0
+(1.327775) [INFO netsurf] content/handlers/html/html.c:798 html_convert: 3 fetches active (0x1203010)
+(1.330105) [INFO netsurf] content/handlers/html/css.c:196 html_stylesheet_from_domnode: 4 fetches active
+(1.330786) [INFO netsurf] content/handlers/html/css.c:275 html_css_process_modified_style: Updating sheet (nil) with 0x12baad0
+(1.352900) [INFO netsurf] frontends/framebuffer/fetch.c:68 fetch_filetype: unix path /usr/share/netsurf/default.css
+(1.355157) [INFO netsurf] content/content.c:201 content__init: url file:///usr/share/netsurf/default.css -> 0x120c840
+(1.357560) [INFO netsurf] content/content.c:664 content_add_user: content file:///usr/share/netsurf/default.css (0x120c840), user 0x57b830 0xc1f120
+(1.361085) [INFO netsurf] content/content.c:79 content_convert: content file:///usr/share/netsurf/default.css (0x120c840)
+(1.361956) [INFO netsurf] content/handlers/html/css.c:114 html_convert_css_callback: done stylesheet slot 0 'file:///usr/share/netsurf/default.css'
+(1.362688) [INFO netsurf] content/handlers/html/css.c:117 html_convert_css_callback: 3 fetches active
+(1.363335) [INFO netsurf] content/content.c:201 content__init: url x-ns-css:0 -> 0x12dcbf0
+(1.364102) [INFO netsurf] content/content.c:664 content_add_user: content x-ns-css:0 (0x12dcbf0), user 0x57b830 0x12baad0
+(1.365111) [INFO netsurf] content/content.c:79 content_convert: content x-ns-css:0 (0x12dcbf0)
+(1.365896) [INFO netsurf] content/handlers/html/css.c:114 html_convert_css_callback: done stylesheet slot 6 'x-ns-css:0'
+(1.366625) [INFO netsurf] content/handlers/html/css.c:117 html_convert_css_callback: 2 fetches active
+(1.378255) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(1.424819) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/favicon.ico
+(1.425508) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x1225d20, url 'https://www.redox-os.org/favicon.ico'
+(1.429609) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/favicon.ico -> 0x130e050
+(1.430430) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/favicon.ico (0x130e050), user 0x57b830 0x123a270
+(1.441869) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/favicon.ico (0x130e050)
+(1.889623) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(1.893074) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(1.897762) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(1.902183) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/css/bulma.8077855dce99199a4a0938c9cfe740c44a31d77628803d997c0b70fc74c6fd59.css
+(1.902850) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x11fded0, url 'https://www.redox-os.org/css/bulma.8077855dce99199a4a0938c9cfe740c44a31d77628803d997c0b70fc74c6fd59.css'
+(1.903682) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/css/style.03515d2f65f624f8cf2583a0f0762fc7da43d71a291b3c3ec03e0c128cb611db.css
+(1.904292) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x12046c0, url 'https://www.redox-os.org/css/style.03515d2f65f624f8cf2583a0f0762fc7da43d71a291b3c3ec03e0c128cb611db.css'
+(2.000017) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(2.215232) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(2.221301) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/logo.png
+(2.222011) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x11fbf00, url 'https://www.redox-os.org/img/logo.png'
+(2.237632) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/img/home/orbital-riscv64gc-opt.png -> 0x12bbfd0
+(2.238438) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/orbital-riscv64gc-opt.png (0x12bbfd0), user 0x57b830 0x1260360
+(2.239434) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/img/home/programs1-opt.png -> 0x12f10a0
+(2.240178) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/programs1-opt.png (0x12f10a0), user 0x57b830 0x1254490
+(2.241160) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/img/logo.png -> 0x1522950
+(2.241918) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/logo.png (0x1522950), user 0x57b830 0x12aac50
+(2.242953) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/logo.png (0x1522950), user 0x57b830 0x12405b0
+(2.243945) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/css/style.03515d2f65f624f8cf2583a0f0762fc7da43d71a291b3c3ec03e0c128cb611db.css -> 0x1522ca0
+(2.244713) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/css/style.03515d2f65f624f8cf2583a0f0762fc7da43d71a291b3c3ec03e0c128cb611db.css (0x1522ca0), user 0x57b830 0x123cd20
+(2.248837) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/css/style.03515d2f65f624f8cf2583a0f0762fc7da43d71a291b3c3ec03e0c128cb611db.css (0x1522ca0)
+(2.249679) [INFO netsurf] content/handlers/html/css.c:114 html_convert_css_callback: done stylesheet slot 5 'https://www.redox-os.org/css/style.03515d2f65f624f8cf2583a0f0762fc7da43d71a291b3c3ec03e0c128cb611db.css'
+(2.250415) [INFO netsurf] content/handlers/html/css.c:117 html_convert_css_callback: 1 fetches active
+(2.251054) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/css/bulma.8077855dce99199a4a0938c9cfe740c44a31d77628803d997c0b70fc74c6fd59.css -> 0x1552ac0
+(2.251813) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/css/bulma.8077855dce99199a4a0938c9cfe740c44a31d77628803d997c0b70fc74c6fd59.css (0x1552ac0), user 0x57b830 0x123b8a0
+(2.258672) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/css/bulma.8077855dce99199a4a0938c9cfe740c44a31d77628803d997c0b70fc74c6fd59.css (0x1552ac0)
+(2.259525) [INFO netsurf] content/handlers/html/css.c:114 html_convert_css_callback: done stylesheet slot 4 'https://www.redox-os.org/css/bulma.8077855dce99199a4a0938c9cfe740c44a31d77628803d997c0b70fc74c6fd59.css'
+(2.260262) [INFO netsurf] content/handlers/html/css.c:117 html_convert_css_callback: 0 fetches active
+(2.260871) [INFO netsurf] content/handlers/html/html.c:854 html_begin_conversion: Completing parse (0x1203010)
+(2.262002) [INFO netsurf] content/handlers/html/html.c:389 html_finish_conversion: DOM to box (0x1203010)
+(2.266053) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/img/logo.png (0x1522950)
+(2.266920) [INFO netsurf] content/handlers/image/image_cache.c:534 image_cache_add: centry 0x1541a70, content 0x1522950, bitmap (nil)
+(2.277647) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(2.286432) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(2.297035) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://nlnet.nl/logo/banner.svg
+(2.297729) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x11baa80, url 'https://nlnet.nl/logo/banner.svg'
+(2.326023) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(2.347097) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(2.351528) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/img/home/cosmic-programs-opt.png -> 0x157ce10
+(2.352308) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/cosmic-programs-opt.png (0x157ce10), user 0x57b830 0x1274440
+(2.353294) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/img/home/many-laptops-opt.jpg -> 0x152a380
+(2.354030) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/many-laptops-opt.jpg (0x152a380), user 0x57b830 0x126d470
+(2.355008) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/img/home/panasonic-toughbook-cf18-opt.png -> 0x154ba60
+(2.355748) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/panasonic-toughbook-cf18-opt.png (0x154ba60), user 0x57b830 0x1265d50
+(2.357015) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 1 fetches active
+(2.369338) [INFO llcache] content/llcache.c:1552 llcache_process_metadata: Retrieving metadata
+(2.370010) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x1542160, url 'https://www.redox-os.org/img/home/orbital-visual-opt.png'
+(2.370790) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 2 fetches active
+(2.371816) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/logo.png (0x1522950), user 0x57b830 0x154c360
+(2.372830) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 1 fetches active
+(2.375550) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 2 fetches active
+(2.377215) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/programs1-opt.png (0x12f10a0), user 0x57b830 0xdeac20
+(2.380043) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 3 fetches active
+(2.381830) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 4 fetches active
+(2.382567) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/panasonic-toughbook-cf18-opt.png (0x154ba60), user 0x57b830 0xe01fe0
+(2.383559) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/orbital-riscv64gc-opt.png (0x12bbfd0), user 0x57b830 0xdfc4a0
+(2.524745) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/home/orbital-riscv64gc-opt.png
+(2.525441) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x11c6050, url 'https://www.redox-os.org/img/home/orbital-riscv64gc-opt.png'
+(2.562222) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/img/home/orbital-riscv64gc-opt.png (0x12bbfd0)
+(2.563103) [INFO netsurf] content/handlers/image/image_cache.c:534 image_cache_add: centry 0x1523fc0, content 0x12bbfd0, bitmap (nil)
+(2.563976) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 3 fetches active
+(2.567936) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 4 fetches active
+(2.570165) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/many-laptops-opt.jpg (0x152a380), user 0x57b830 0xe3ae60
+(2.571428) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 5 fetches active
+(2.573491) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/cosmic-programs-opt.png (0x157ce10), user 0x57b830 0xe43690
+(2.689472) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(2.732688) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/home/programs1-opt.png
+(2.733390) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x1204ef0, url 'https://www.redox-os.org/img/home/programs1-opt.png'
+(2.734353) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/img/screenshot/bochs_redox_demo_1.png -> 0x1203e80
+(2.735106) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/screenshot/bochs_redox_demo_1.png (0x1203e80), user 0x57b830 0x127bb80
+(2.736081) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/img/home/programs1-opt.png (0x12f10a0)
+(2.736866) [INFO netsurf] content/handlers/image/image_cache.c:534 image_cache_add: centry 0x1279bb0, content 0x12f10a0, bitmap (nil)
+(2.737729) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 4 fetches active
+(2.738621) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 5 fetches active
+(2.742945) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 6 fetches active
+(2.743783) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/screenshot/bochs_redox_demo_1.png (0x1203e80), user 0x57b830 0xe4fa10
+(2.916032) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(2.928329) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/img/home/balatro-redox-opt.png -> 0xddf710
+(2.929147) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/balatro-redox-opt.png (0xddf710), user 0x57b830 0xe4f740
+(2.930127) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/balatro-redox-opt.png (0xddf710), user 0x57b830 0x1282530
+(2.933748) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 7 fetches active
+(2.937839) [INFO netsurf] content/fetchers/curl.c:501 fetch_curl_setup: fetch 0x1572230, url 'https://nlnet.nl/logo/banner.svg'
+(2.938744) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 8 fetches active
+(3.034288) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/home/panasonic-toughbook-cf18-opt.png
+(3.034967) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x11f9320, url 'https://www.redox-os.org/img/home/panasonic-toughbook-cf18-opt.png'
+(3.035805) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/home/cosmic-programs-opt.png
+(3.036418) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x11ba600, url 'https://www.redox-os.org/img/home/cosmic-programs-opt.png'
+(3.082409) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(3.083252) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/home/many-laptops-opt.jpg
+(3.083886) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x1204040, url 'https://www.redox-os.org/img/home/many-laptops-opt.jpg'
+(3.084765) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://nlnet.nl/logo/banner.svg
+(3.085382) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x1572230, url 'https://nlnet.nl/logo/banner.svg'
+(3.086350) [INFO netsurf] content/handlers/html/object.c:230 html_object_callback: 7 fetches active
+(3.087097) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/img/home/cosmic-programs-opt.png (0x157ce10)
+(3.087906) [INFO netsurf] content/handlers/image/image_cache.c:534 image_cache_add: centry 0x1524cc0, content 0x157ce10, bitmap (nil)
+(3.088776) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 6 fetches active
+(3.089407) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/img/home/many-laptops-opt.jpg (0x152a380)
+(3.090205) [INFO netsurf] content/handlers/image/image_cache.c:534 image_cache_add: centry 0x1549fc0, content 0x152a380, bitmap (nil)
+(3.091080) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 5 fetches active
+(3.091726) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/img/home/panasonic-toughbook-cf18-opt.png (0x154ba60)
+(3.092528) [INFO netsurf] content/handlers/image/image_cache.c:534 image_cache_add: centry 0x154a7c0, content 0x154ba60, bitmap (nil)
+(3.093392) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 4 fetches active
+(3.240755) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(3.261955) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(3.262939) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/logos/copy.svg
+(3.263573) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x11bad60, url 'https://www.redox-os.org/img/logos/copy.svg'
+(3.354797) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/screenshot/bochs_redox_demo_1.png
+(3.355512) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x11ba720, url 'https://www.redox-os.org/img/screenshot/bochs_redox_demo_1.png'
+(3.356341) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/home/balatro-redox-opt.png
+(3.356963) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x11ba840, url 'https://www.redox-os.org/img/home/balatro-redox-opt.png'
+(3.357760) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/home/jason-bowen-coffee-mug-opt.jpg
+(3.358373) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x11ba960, url 'https://www.redox-os.org/img/home/jason-bowen-coffee-mug-opt.jpg'
+(3.359235) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/img/home/jason-bowen-coffee-mug-opt.jpg -> 0x219bfe0
+(3.359975) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/jason-bowen-coffee-mug-opt.jpg (0x219bfe0), user 0x57b830 0x15721b0
+(3.360948) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/jason-bowen-coffee-mug-opt.jpg (0x219bfe0), user 0x57b830 0x128b690
+(3.361939) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/img/home/balatro-redox-opt.png (0xddf710)
+(3.362726) [INFO netsurf] content/handlers/image/image_cache.c:534 image_cache_add: centry 0x1289690, content 0xddf710, bitmap (nil)
+(3.363588) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 3 fetches active
+(3.364209) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/img/screenshot/bochs_redox_demo_1.png (0x1203e80)
+(3.364989) [INFO netsurf] content/handlers/image/image_cache.c:534 image_cache_add: centry 0x128f410, content 0x1203e80, bitmap (nil)
+(3.365840) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 2 fetches active
+(3.369436) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/img/home/jason-bowen-coffee-mug-opt.jpg (0x219bfe0)
+(3.370319) [INFO netsurf] content/handlers/image/image_cache.c:534 image_cache_add: centry 0x1254790, content 0x219bfe0, bitmap (nil)
+(3.371205) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 1 fetches active
+(3.374787) [INFO netsurf] content/handlers/html/object.c:767 html_fetch_object: 2 fetches active
+(3.376456) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/logo.png (0x1522950), user 0x57b830 0xe4e270
+(3.377467) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 1 fetches active
+(3.380058) [INFO netsurf] content/handlers/html/html.c:222 html_box_convert_done: DOM to box conversion complete (content 0x1203010)
+(3.385219) [INFO netsurf] frontends/framebuffer/font_freetype.c:109 ft_face_requester: Loaded face from /usr/share/fonts/Sans/Fira/Bold.ttf
+(3.399425) [INFO netsurf] frontends/framebuffer/bitmap.c:228 bitmap_render: width 108, height 93
+(3.400296) [INFO netsurf] content/content.c:605 content_scaled_redraw: Content 0x1203010 640x551 ctx:0x7ffffffff808
+(3.412735) [INFO netsurf] content/content.c:801 content_open: content 0x1203010 https://www.redox-os.org/
+(3.413820) [INFO netsurf] content/content.c:801 content_open: content 0x1522950 https://www.redox-os.org/img/logo.png
+(3.414565) [INFO netsurf] content/content.c:801 content_open: content 0x219bfe0 https://www.redox-os.org/img/home/jason-bowen-coffee-mug-opt.jpg
+(3.415290) [INFO netsurf] content/content.c:801 content_open: content 0xddf710 https://www.redox-os.org/img/home/balatro-redox-opt.png
+(3.416016) [INFO netsurf] content/content.c:801 content_open: content 0x1203e80 https://www.redox-os.org/img/screenshot/bochs_redox_demo_1.png
+(3.416744) [INFO netsurf] content/content.c:801 content_open: content 0x157ce10 https://www.redox-os.org/img/home/cosmic-programs-opt.png
+(3.417470) [INFO netsurf] content/content.c:801 content_open: content 0x152a380 https://www.redox-os.org/img/home/many-laptops-opt.jpg
+(3.418189) [INFO netsurf] content/content.c:801 content_open: content 0x154ba60 https://www.redox-os.org/img/home/panasonic-toughbook-cf18-opt.png
+(3.418913) [INFO netsurf] content/content.c:801 content_open: content 0x12bbfd0 https://www.redox-os.org/img/home/orbital-riscv64gc-opt.png
+(3.419638) [INFO netsurf] content/content.c:801 content_open: content 0x12f10a0 https://www.redox-os.org/img/home/programs1-opt.png
+(3.420363) [INFO netsurf] content/content.c:801 content_open: content 0x1522950 https://www.redox-os.org/img/logo.png
+(3.421171) [INFO netsurf] frontends/framebuffer/fbtk/scroll.c:337 hscroll_redraw: hscroll 160
+(3.488099) [INFO netsurf] content/fetchers/curl.c:1492 fetch_curl_process_headers: HTTP status code 200
+(3.557432) [INFO netsurf] content/content.c:201 content__init: url https://www.redox-os.org/img/home/orbital-visual-opt.png -> 0x122f640
+(3.558274) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/img/home/orbital-visual-opt.png (0x122f640), user 0x57b830 0x1541f70
+(3.559237) [INFO netsurf] content/content.c:801 content_open: content 0x122f640 https://www.redox-os.org/img/home/orbital-visual-opt.png
+(3.944813) [INFO netsurf] content/fetchers/curl.c:1556 fetch_curl_done: done https://www.redox-os.org/img/home/orbital-visual-opt.png
+(3.945531) [INFO netsurf] content/fetchers/curl.c:1399 fetch_curl_stop: fetch 0x1542160, url 'https://www.redox-os.org/img/home/orbital-visual-opt.png'
+(3.946390) [INFO netsurf] content/content.c:79 content_convert: content https://www.redox-os.org/img/home/orbital-visual-opt.png (0x122f640)
+(3.947188) [INFO netsurf] content/handlers/image/image_cache.c:534 image_cache_add: centry 0x157d020, content 0x122f640, bitmap (nil)
+(3.948052) [INFO netsurf] content/handlers/html/object.c:198 html_object_callback: 0 fetches active
+(3.952071) [INFO netsurf] desktop/browser_window.c:590 browser_window_update_favicon: fetching favicon rel:icon 'https://www.redox-os.org/favicon.ico'
+(3.952905) [INFO netsurf] desktop/browser_history.c:449 browser_window_history_update: Updating history entry for Redox - Your Next(Gen) OS - Redox - Your Next(Gen) OS
+(3.953533) [INFO netsurf] frontends/framebuffer/bitmap.c:228 bitmap_render: width 108, height 93
+(3.954263) [INFO netsurf] content/content.c:605 content_scaled_redraw: Content 0x1203010 640x551 ctx:0x7ffffffff818
+(4.050876) [INFO netsurf] desktop/browser_history.c:473 browser_window_history_update: Updated scroll offsets to 0 by 0
+(4.051837) [INFO netsurf] content/content.c:664 content_add_user: content https://www.redox-os.org/favicon.ico (0x130e050), user 0x57b830 0x1339980
+(4.052813) [INFO netsurf] content/content.c:829 content_close: content 0x130e050 https://www.redox-os.org/favicon.ico
+(4.053538) [INFO netsurf] content/content.c:693 content_remove_user: content https://www.redox-os.org/favicon.ico (0x130e050), user 0x57b830 0x123a270
+(4.090000) [INFO netsurf] frontends/framebuffer/fbtk/scroll.c:337 hscroll_redraw: hscroll 160
+⏎                                                                                root:~# root:~# 
