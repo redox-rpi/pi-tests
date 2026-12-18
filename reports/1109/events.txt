@@ -1,0 +1,18 @@
+start 06:32:26
+staged build_id = "v0.10.0-dev-111-g00355c2d+x83a9", efi kept 11fb36ed2fc37888 06:32:26
+power cycle 06:32:38
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-111-g00355c2d+x83a9 (netboot, 2026-12-15T13:56:43Z) 06:33:21
+(1) eth0 bound: 1 06:33:27
+(1) s) 14.4|s) 4.1|/tmp/z1037 1037|/tmp/z1337 1337| 06:33:47
+(cable) 10 R lines: R-echo1037 0 Length": "1037|R-echo1137 0 Length": "1137|R-echo1237 0 Length": "1237|R-echo1287 0 Length": "1287|R-echo1297 0 Length": "1297|R-echo1307 0 Length": "1307|R-echo1317 0 Length": "1317|R-echo1327 0 Length": "1327|R-echo1333 0 Length": "1333|R-echo1337 0 Length": "1337| 06:34:28
+(3) wifi-config rc=0 06:34:36
+(3) lease wait: found after 4 s 06:34:40
+(3) default route: dev wlan0 06:35:02
+(wifi1) 10 R lines: R-echo1037 0 Length": "1037|R-echo1137 0 Length": "1137|R-echo1237 0 Length": "1237|R-echo1287 0 Length": "1287|R-echo1297 0 Length": "1297|R-echo1307 0 Length": "1307|R-echo1317 28 |R-echo1327 28 |R-echo1333 28 |R-echo1337 28 | 06:36:41
+(wifi2) 10 R lines: R-echo1037 0 Length": "1037|R-echo1137 0 Length": "1137|R-echo1237 0 Length": "1237|R-echo1287 0 Length": "1287|R-echo1297 0 Length": "1297|R-echo1307 0 Length": "1307|R-echo1317 28 |R-echo1327 28 |R-echo1333 28 |R-echo1337 28 | 06:38:21
+(4) wifi lines ran from 06:35:02 06:39:26
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 06:39:26
+power cycle 06:39:38
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" (Wi-Fi settings gone with the RAM root) 06:40:13
