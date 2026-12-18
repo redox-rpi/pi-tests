@@ -1,0 +1,81 @@
+### ps  (0.2 s)
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR    #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #0    F          00:00:00.04 00:00:00.00 89.0 KB 368 KB  1.32 MB initfs
+0     0     0     UB    #1    F          00:00:00.04 00:00:00.00 133 KB  708 KB  1.69 MB procmgr
+0     0     0     UB    #0    F          00:00:00.01 00:00:00.00 101 KB  360 KB  1.32 MB initnsmgr
+1     0     0     UB    #0    F          00:00:00.08 00:00:00.19 849 KB  72.0 KB 1.80 MB /scheme/initfs/bin/init
+2     0     0     UB    #0    F          00:00:00.02 00:00:00.02 573 KB  168 KB  3.58 MB /scheme/initfs/bin/logd
+2     0     0     UB    #3    F          00:00:01.09 00:00:00.00 573 KB  168 KB  3.58 MB /scheme/initfs/bin/logd
+3     0     0     UB    #0    F          00:00:00.00 00:00:00.01 545 KB  156 KB  1.64 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.00 605 KB  120 KB  1.67 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #1    F          00:00:00.00 00:00:00.00 441 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #1    F          00:00:00.00 00:00:00.00 441 KB  152 KB  1.51 MB /scheme/initfs/bin/zerod
+7     0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.75 MB 84.0 KB 2.70 MB /scheme/initfs/bin/ramfs
+8     0     0     UB    #2    F          00:00:00.85 00:00:00.17 645 KB  260 KB  5.70 MB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #3    F          00:00:00.06 00:00:00.06 645 KB  260 KB  5.70 MB /scheme/initfs/bin/rpi-firmwared
+8     0     0     US    #0    F          00:00:00.00 00:00:00.00 645 KB  260 KB  5.70 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #2    F          00:00:00.00 00:00:00.00 629 KB  116 KB  1.67 MB /scheme/initfs/bin/inputd
+10    0     0     UB    #1    F          00:00:00.06 00:00:00.04 1.55 MB 80.0 KB 2.56 MB /scheme/initfs/bin/bcmgenetd
+11    0     0     UB    #1    F          00:00:00.05 00:00:00.00 545 KB  132 KB  1.61 MB /scheme/initfs/bin/lived
+12    0     0     UB    #0    F          00:00:00.04 00:00:00.01 661 KB  116 KB  1.67 MB /scheme/initfs/bin/vesad
+13    0     0     UB    #2    F          00:00:00.30 00:00:00.49 8.93 MB 148 KB  11.9 MB /scheme/initfs/bin/fbbootlogd
+15    0     0     UB    #2    F          00:00:00.19 00:00:00.59 8.62 MB 8.02 MB 17.6 MB /scheme/initfs/bin/rpi-fbd
+18    0     0     UB    #1    F          00:00:00.55 00:00:00.33 31.9 MB 72.0 KB 34.6 MB /scheme/initfs/bin/redoxfs
+20    0     0     UB    #1    F          00:00:00.01 00:00:00.27 737 KB  120 KB  1.74 MB /usr/bin/pcid
+21    0     0     UB    #1    F          00:00:00.02 00:00:00.01 501 KB  136 KB  1.57 MB /usr/bin/ptyd
+24    0     0     UB    #1    F          00:00:00.00 00:00:00.00 593 KB  128 KB  1.67 MB /usr/bin/sudo
+28    0     0     UB    #2    F          00:00:00.04 00:00:00.06 3.71 MB 8.05 MB 14.6 MB /usr/bin/fbcond
+29    0     0     UB    #3    F          00:00:01.01 00:00:01.02 773 KB  124 KB  1.80 MB /usr/bin/getty
+31    0     0     UB    #2    F          00:00:00.00 00:00:00.00 537 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+32    0     0     UB    #2    F          00:00:00.00 00:00:00.00 537 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+33    0     0     UB    #2    F          00:00:00.00 00:00:00.00 537 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-spid
+35    0     0     UB    #1    F          00:00:00.06 00:00:00.26 3.96 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+35    0     0     US    #2    F          00:00:00.04 00:00:00.04 3.96 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+35    0     0     UB    #1    F          00:00:00.01 00:00:00.04 3.96 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+35    0     0     US    #1    F          00:00:00.00 00:00:00.00 3.96 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+35    0     0     UB    #1    F          00:00:00.00 00:00:00.00 3.96 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+35    0     0     UB    #3    F          00:00:00.00 00:00:00.00 3.96 MB 440 KB  15.1 MB /usr/lib/drivers/xhcid
+36    0     0     US    #2    F          00:00:00.00 00:00:00.00 2.26 MB 260 KB  7.41 MB /usr/bin/netstack
+36    0     0     UB    #1    F          00:00:00.10 00:00:00.11 2.26 MB 260 KB  7.41 MB /usr/bin/netstack
+36    0     0     US    #2    F          00:00:00.00 00:00:00.00 2.26 MB 260 KB  7.41 MB /usr/bin/netstack
+37    0     0     UB    #2    F          00:00:00.00 00:00:00.16 773 KB  124 KB  1.80 MB /usr/bin/getty
+38    0     0     US    #0    F          00:00:00.01 00:00:00.05 737 KB  124 KB  2.75 MB /usr/bin/logsink
+39    0     0     UB    #0    F          00:00:00.00 00:00:00.02 1005 KB 72.0 KB 1.92 MB /usr/bin/dhcpd
+40    0     0     UB    #1    F          00:00:00.00 00:00:00.00 689 KB  336 KB  7.71 MB /usr/bin/devshd
+40    0     0     UB    #1    F          00:00:00.00 00:00:00.00 689 KB  336 KB  7.71 MB /usr/bin/devshd
+40    0     0     UB    #1    F          00:00:00.00 00:00:00.00 689 KB  336 KB  7.71 MB /usr/bin/devshd
+40    0     0     UR    #1    F          00:00:00.00 00:00:00.00 689 KB  336 KB  7.71 MB /usr/bin/devshd
+45    0     0     US    #1    F          00:00:00.02 00:00:00.25 629 KB  116 KB  1.67 MB /usr/lib/drivers/usbhubd
+46    0     0     US    #0    F          00:00:00.00 00:00:00.03 729 KB  124 KB  1.81 MB /usr/bin/timesync
+47    0     0     UB    #2    F          00:00:00.00 00:00:00.00 1.18 MB 184 KB  2.35 MB /usr/bin/login
+48    0     0     UB    #3    F          00:00:00.34 00:00:00.04 1.23 MB 120 KB  2.29 MB /usr/bin/login
+49    0     0     UB    #3    F          00:00:00.05 00:00:00.09 741 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+50    0     0     UB    #1    F          00:00:00.02 00:00:00.13 741 KB  108 KB  1.73 MB /usr/lib/drivers/usbhidd
+51    0     0     UB    #3    F          00:00:00.02 00:00:00.05 2.99 MB 136 KB  4.12 MB /usr/bin/ion
+55    0     0     UB    #1    F          00:00:00.13 00:00:00.14 1.23 MB 120 KB  2.29 MB /usr/bin/login
+56    0     0     UB    #1    F          00:00:00.00 00:00:00.01 3.00 MB 132 KB  4.12 MB /usr/bin/ion
+58    0     0     UR+   #0    F          00:00:00.00 00:00:00.02 3.72 MB 124 KB  4.96 MB /usr/bin/ps
+### cat /scheme/sys/env  (0.3 s)
+DTB_ADDR=0000000039b56000
+DTB_SIZE=000000000000f000
+DISK_LIVE_ADDR=000000002ba00000
+DISK_LIVE_SIZE=000000000de00000
+REDOXFS_BLOCK=0000000000000000
+REDOXFS_UUID=13922c0f-6b2e-41f4-99d0-0b2b998e2904
+DISPLAY_DRIVER=rpi-fb
+FRAMEBUFFER_ADDR=000000003e2b7000
+FRAMEBUFFER_VIRT=ffff80003e2b7000
+FRAMEBUFFER_WIDTH=0000000000000780
+FRAMEBUFFER_HEIGHT=0000000000000438
+FRAMEBUFFER_STRIDE=0000000000000780
+### ls /scheme  (0.3 s)
+chan	      event    initfs	    log		   pci		 serio	time
+debug	      fbcon.2  input	    logging	   pipe		 shm	udp
+dhcpd	      file     ip	    memory	   proc		 spi	uds_dgram
+disk.live     gpio     irq	    netcfg	   pty		 sudo	uds_stream
+display.rpi   i2c      kernel.acpi  network.genet  rand		 sys	usb.pci-0000-01-00.0_xhci
+display.vesa  icmp     kernel.dtb   null	   rpi-firmware	 tcp	zero
