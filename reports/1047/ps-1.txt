@@ -1,0 +1,71 @@
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.10.0-dev-126-gc5785d27+x604a+oe40d (direct, 2026-12-15T21:27:12Z)
+experiments: dwc2d-netstats mdns netstack-watch oom-test pkg-hold pkg-repo rpi-fb sshd tcc usb-hub-drop
+
+⏎                                                                                                    redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Welcome to Redox OS!
+ 
+⏎                                                                                                    root:~# root:~# root:~# proot:~# psroot:~# ps;root:~# ps; root:~# ps; froot:~# ps; frroot:~# ps; freroot:~# ps; freeroot:~# ps; free;root:~# ps; free; root:~# ps; free; croot:~# ps; free; caroot:~# ps; free; catroot:~# ps; free; cat root:~# ps; free; cat /root:~# ps; free; cat /sroot:~# ps; free; cat /scroot:~# ps; free; cat /schroot:~# ps; free; cat /scheroot:~# ps; free; cat /schemroot:~# ps; free; cat /schemeroot:~# ps; free; cat /scheme/root:~# ps; free; cat /scheme/sroot:~# ps; free; cat /scheme/syroot:~# ps; free; cat /scheme/sysroot:~# ps; free; cat /scheme/sys/root:~# ps; free; cat /scheme/sys/mroot:~# ps; free; cat /scheme/sys/meroot:~# ps; free; cat /scheme/sys/memroot:~# ps; free; cat /scheme/sys/memoroot:~# ps; free; cat /scheme/sys/memorroot:~# ps; free; cat /scheme/sys/memoryroot:~# ps; free; cat /scheme/sys/memory
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #0    F          00:00:00.06 00:00:00.00 85.0 KB 384 KB  1.33 MB initfs
+0     0     0     UB    #0    F          00:00:00.13 00:00:00.01 125 KB  696 KB  1.67 MB procmgr
+0     0     0     UB    #3    F          00:00:00.25 00:00:00.00 97.0 KB 384 KB  1.34 MB initnsmgr
+1     0     0     UB    #0    F          00:00:00.16 00:00:00.32 885 KB  128 KB  1.92 MB /scheme/initfs/bin/init
+2     0     0     UB    #1    F          00:00:00.00 00:00:00.00 577 KB  172 KB  3.58 MB /scheme/initfs/bin/logd
+2     0     0     UB    #3    F          00:00:00.01 00:00:00.00 577 KB  172 KB  3.58 MB /scheme/initfs/bin/logd
+3     0     0     UB    #3    F          00:00:00.00 00:00:00.00 569 KB  236 KB  1.73 MB /scheme/initfs/bin/randd
+4     0     0     UB    #1    F          00:00:00.00 00:00:00.00 525 KB  124 KB  1.55 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #1    F          00:00:00.00 00:00:00.00 449 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #1    F          00:00:00.00 00:00:00.00 565 KB  124 KB  1.62 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #0    F          00:00:00.00 00:00:00.00 449 KB  200 KB  1.56 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #1    F          00:00:00.00 00:00:00.01 1.75 MB 124 KB  2.77 MB /scheme/initfs/bin/ramfs
+9     0     0     UB    #0    F          00:00:01.73 00:00:00.01 633 KB  220 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #1    F          00:00:00.00 00:00:00.00 633 KB  220 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #2    F          00:00:01.50 00:00:01.50 633 KB  220 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #1    F          00:00:00.00 00:00:00.00 641 KB  120 KB  1.67 MB /scheme/initfs/bin/inputd
+12    0     0     UB    #1    F          00:00:00.02 00:00:00.00 1.77 MB 116 KB  2.86 MB /scheme/initfs/bin/vesad
+13    0     0     UB    #1    F          00:00:00.18 00:00:00.38 4.67 MB 132 KB  7.67 MB /scheme/initfs/bin/fbbootlogd
+14    0     0     UB    #1    F          00:02:17.35 00:00:11.46 605 KB  96.0 KB 1.61 MB /scheme/initfs/bin/bcm2835-sdhos
+15    0     0     UB    #2    F          00:00:00.32 00:00:02.68 2.02 MB 1.28 MB 4.22 MB /scheme/initfs/bin/rpi-fbd
+19    0     0     UB    #1    F          00:00:10.67 00:01:55.03 32.8 MB 124 KB  34.7 MB /scheme/initfs/bin/redoxfs
+20    0     0     UB    #0    F          00:00:00.23 00:00:00.19 537 KB  128 KB  1.58 MB /usr/bin/ptyd
+22    0     0     UB    #1    F          00:00:00.00 00:00:00.02 625 KB  128 KB  1.67 MB /usr/bin/sudo
+24    0     0     UB    #2    F          00:00:01.79 00:00:14.66 873 KB  156 KB  1.92 MB /usr/bin/dwc2d
+24    0     0     US    #2    F          00:00:00.18 00:00:01.04 873 KB  156 KB  1.92 MB /usr/bin/dwc2d
+26    0     0     UB    #2    F          00:00:00.02 00:00:00.04 3.11 MB 1.31 MB 7.33 MB /usr/bin/fbcond
+27    0     0     UB    #3    F          00:00:00.53 00:00:00.59 785 KB  128 KB  1.80 MB /usr/bin/getty
+28    0     0     UB    #1    F          00:00:00.00 00:00:00.01 545 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+29    0     0     UB    #0    F          00:00:00.00 00:00:00.01 541 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+30    0     0     UB    #1    F          00:00:00.00 00:00:00.02 545 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-spid
+31    0     0     US    #0    F          00:00:00.27 00:00:00.56 817 KB  172 KB  2.94 MB /usr/bin/logsink
+32    0     0     UB    #2    F          00:00:01.69 00:00:02.04 4.94 MB 300 KB  10.1 MB /usr/bin/netstack
+32    0     0     US    #2    F          00:00:00.01 00:00:00.01 4.94 MB 300 KB  10.1 MB /usr/bin/netstack
+32    0     0     US    #2    F          00:00:00.07 00:00:00.09 4.94 MB 300 KB  10.1 MB /usr/bin/netstack
+34    0     0     UB    #0    F          00:00:00.00 00:00:00.02 533 KB  92.0 KB 1.55 MB /usr/bin/ddcd
+35    0     0     UB    #2    F          00:00:00.00 00:00:00.03 785 KB  128 KB  1.80 MB /usr/bin/getty
+37    0     0     UB    #0    F          00:00:00.17 00:00:00.94 3.95 MB 164 KB  34.4 MB /scheme/initfs/bin/redoxfs
+38    0     0     UB    #2    F          00:00:00.00 00:00:00.00 1.19 MB 184 KB  2.35 MB /usr/bin/login
+39    0     0     UB    #2    F          00:00:00.00 00:00:00.01 1.19 MB 184 KB  2.35 MB /usr/bin/login
+41    0     0     US    #0    F          00:00:00.01 00:00:00.05 749 KB  128 KB  1.87 MB /usr/bin/timesync
+53    0     0     UB    #2    F          00:00:00.00 00:00:00.05 957 KB  92.0 KB 1.92 MB /usr/bin/dhcpd
+54    0     0     UB    #2    F          00:00:00.00 00:00:00.00 841 KB  328 KB  7.89 MB /usr/bin/devshd
+54    0     0     UB    #0    F          00:00:00.00 00:00:00.00 841 KB  328 KB  7.89 MB /usr/bin/devshd
+54    0     0     UB    #2    F          00:00:00.00 00:00:00.00 841 KB  328 KB  7.89 MB /usr/bin/devshd
+54    0     0     UB    #0    F          00:00:00.00 00:00:00.01 841 KB  328 KB  7.89 MB /usr/bin/devshd
+56    0     0     UB    #0    F          00:00:00.32 00:00:00.59 525 KB  128 KB  1.56 MB /usr/bin/mdnsd
+57    0     0     UB    #2    F          00:00:00.41 00:00:00.54 12.6 MB 96.0 KB 13.7 MB /usr/bin/sshd
+87    0     0     UB    #1    F          00:00:00.33 00:00:00.37 1.25 MB 120 KB  2.29 MB /usr/bin/login
+88    0     0     UB    #0    F          00:00:00.01 00:00:00.07 3.02 MB 136 KB  4.13 MB /usr/bin/ion
+90    0     0     UR+   #3    F          00:00:00.00 00:00:00.06 3.78 MB 120 KB  5.00 MB /usr/bin/ps
+             total      used      free
+⏎                                                                                                    root:~# root:~# root:~# eroot:~# exroot:~# exiroot:~# exitroot:~# exit
+
