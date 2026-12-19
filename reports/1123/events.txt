@@ -1,0 +1,22 @@
+start 16:36:13
+staged build_id = "v0.10.0-dev-158-g6c374a36+xab94+o6da5" 16:36:13
+power cycle 16:36:26
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-158-g6c374a36+xab94+o6da5 (netboot, 2026-12-19T16:08:50Z) | btuartd line: 1 16:37:09
+(1) eth0 bound: 1 16:37:15
+(2) bt: no answer to HCI command 1001| 16:37:22
+(3) reset: answered on try 1|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|up|R-up 0| 16:37:33
+(3) R-clock on core 400000000 arm 1400000000|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|scan: LE for 10 s|scan: 45 devices|R-clock on core 400000000 arm 1400000000|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|scan: LE for 10 s|scan: 41 devices|R-clock on core 400000000 arm 1400000000|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|scan: LE for 10 s|scan: 45 devices|lost 0| 16:38:53
+(4) reset: answered on try 1|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|up|reset: answered on try 1|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|up|reset: answered on try 1|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|up|reset: answered on try 1|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|up|reset: answered on try 1|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|up| 16:39:41
+(5) wifi-config rc=0 16:39:49
+(5) lease wait: found after 4 s 16:39:53
+(5) default route: dev wlan0 16:40:15
+(5) reset: answered on try 1|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|up|R-up 0| 16:40:26
+(6) R-clock on core 400000000 arm 1400000000|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|scan: LE for 10 s|scan: 42 devices|R-clock on core 400000000 arm 1400000000|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|scan: LE for 10 s|scan: 44 devices|R-clock on core 399999000 arm 1400000000|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|scan: LE for 10 s|scan: 40 devices| 16:41:41
+(6) R-github 0 2516828|scan: LE for 20 s|scan: 42 devices|lost 0|0x00080000| 16:46:28
+(7) eth0: eth0: bound 192.0.2.x/24 via 192.0.2.x 16:46:38
+(7) pitest rc=0: PASS version: v0.10.0-dev-158-g6c374a36+xab94+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 61 processes (piped)|PASS ps-tty: 61 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 1690 lines of this boot: no panic, out of memory or progr| 16:46:55
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 | reset-try lines 0 | event-ignored lines 0 16:46:56
+power cycle 16:47:08
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" (Wi-Fi settings gone with the RAM root) 16:47:41
