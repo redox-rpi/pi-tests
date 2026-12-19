@@ -1,0 +1,14 @@
+start 20:13:12
+sha: release-netboot.img: OK release-netboot.manifest.toml: OK  img 22e3ad73 20:13:13
+staged build_id = "v0.10.0-dev-144-g51391216+x7c81" 20:13:18
+power cycle 20:13:30
+found after 28 s
+(1) banner: redox-rpi v0.10.0 (v0.10.0-dev-144-g51391216+x7c81) (release-netboot, 2026-12-18T07:47:48Z) 20:14:18
+(2) RELEASE="v0.10.0"|COMMIT="51391216"| 20:14:26
+(3) remote:        github.com|remote_path:   https://github.com/redox-rpi/pkg/releases/download/v0.10.0| 20:14:29
+(4) ### pkg --yes update; echo R-upd $?  (typing 4.7 s, total 5.9 s)|R-upd 0| 20:14:35
+(5) ### pkg --yes install expat; echo R-exp $?  (typing 5.7 s, total 8.1 s)|    Fetching  [  0%] [00:00:00] [                                     ] 0/1 (0s)    Fetching metadata [  0%] [00:00:00] [                             ] 0/1 (0s)    Fetching expat [  0%] [00:00:00] [                                ] 0/1 (0s)    Fetching expat [100%] [00:00:00] [================================] 1/1 (0s)Fetch co 20:14:43
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 20:14:43
+power cycle 20:14:56
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 20:15:30
