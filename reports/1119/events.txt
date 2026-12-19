@@ -1,0 +1,21 @@
+start 15:32:20
+staged build_id = "v0.10.0-dev-156-g2bd28631+xab94+o6da5" 15:32:20
+power cycle 15:32:32
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-156-g2bd28631+xab94+o6da5 (netboot, 2026-12-19T15:17:48Z) | btuartd line: 1 15:33:15
+(1) eth0 bound: 1 15:33:22
+(2) version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|R-up 0|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382| 15:33:42
+(2) scan: LE for 10 s|lost 0|0x00000000| 15:34:09
+(3) wifi-config rc=0 15:34:18
+(3) lease wait: found after 4 s 15:34:22
+(3) default route: dev wlan0 15:34:43
+(3) version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|R-github 0 2516828| 15:35:13
+(4) version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|R-up 1|R-github 0 2516828| 15:35:51
+(4) bt diag saved 15:36:09
+(5) R-github 0 2516828|lost 0|0x00000000| 15:36:55
+(6) eth0: eth0: bound 192.0.2.x/24 via 192.0.2.x 15:37:05
+(6) pitest rc=0: PASS version: v0.10.0-dev-156-g2bd28631+xab94+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 62 processes (piped)|PASS ps-tty: 62 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 1691 lines of this boot: no panic, out of memory or progr| 15:37:23
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 15:37:23
+power cycle 15:37:36
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" (Wi-Fi settings gone with the RAM root) 15:38:10
