@@ -1,0 +1,16 @@
+start 17:21:07
+staged build_id = "v0.10.0-dev-160-g337b4e84+xab94+o6da5" 17:21:07
+power cycle 17:21:19
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-160-g337b4e84+xab94+o6da5 (netboot, 2026-12-19T16:28:51Z) 17:22:02
+(1) eth0 bound: 1 17:22:09
+(2) timers: 20 waits of 50 ms in 1101 ms, longest 50 ms, timeout fired|bt-trouble: timers done|R-timers 0|timers: 20 waits of 50 ms in 1101 ms, longest 50 ms, timeout fired|bt-trouble: timers done|R-timers 0| 17:22:22
+(3) version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|R-up 0| 17:22:33
+(4) scan: started after 999 ms|scan: 38 devices, HID none|bt-trouble: scan done|R-scan 0|scan: started after 938 ms|scan: 36 devices, HID none|bt-trouble: scan done|R-scan 0|scan: started after 980 ms|scan: 36 devices, HID none|bt-trouble: scan done|R-scan 0| 17:23:16
+(5) version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|scan: LE for 10 s|scan: 38 devices| 17:23:35
+(6) lost 0|0x00080000| 17:23:46
+(7) pitest rc=0: PASS version: v0.10.0-dev-160-g337b4e84+xab94+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 61 processes (piped)|PASS ps-tty: 61 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 538 lines of this boot: no panic, out of memory or progra| 17:24:03
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 17:24:03
+power cycle 17:24:16
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 17:25:01
