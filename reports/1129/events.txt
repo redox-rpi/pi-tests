@@ -1,0 +1,32 @@
+start part A 18:30:21
+staged build_id = "v0.10.0-dev-169-g3d7d4c26+x5ba2+o6da5" 18:30:21
+power cycle 18:30:34
+found after 30 s
+(0) banner: redox-rpi v0.10.0-dev-169-g3d7d4c26+x5ba2+o6da5 (netboot, 2026-12-19T18:21:27Z) 18:31:24
+(0) vc4d: vc4d: taking over channel 1 at 1920x1080|vc4d: check: start on channel 1, ctrl 0x80780438 bkgnd 0x01000000 list 1636 active 1636 stat 0xa00022cc (mode 2, frame 2|vc4d: check: before: errors [], dispctrl 0x9a0c0fff dispstat 0x00000000|vc4d: check: PASS channel 1 list start is 2176|vc4d: check: PASS list at 2176 reads back as written, 4 context words filled in by the HVS: [47006017, ff000000, 4438078|vc4d: check: PASS frame count advances (2 frames)|vc4d: check: PASS active word 2176 is in the list 2176..=2191|vc4d: check: PASS cursor at (16, 16) in the HVS, wanted (16, 16)|vc4d: check: PASS channel 1 list start is 2240|vc4d: check: PASS list at 2240 reads back as written, 4 context words filled in by the HVS: [47006017, ff000000, 4438078|vc4d: check: PASS frame count advances (2 frames)|vc4d: check: PASS active word 2240 is in the list 2240..=2255|vc4d: check: PASS cursor at (960, 540) in the HVS, wanted (960, 540)|vc4d: check: PASS no HVS errors on channel 1: []|vc4d: check: back on the firmware list 1636; 11 passed, 0 failed|vc4d: check: PASSED|⏎                                                                                redox login: redox login: vc4d: check: |vc4d: check: after 5 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa0|vc4d: check: after 10 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa| 18:31:24
+shot p0: ### fetched p0: 6220817 bytes, stats (1920, 1080, 0.9973027623899078, 2) 18:32:04
+shot p1: ### fetched p1: 6220817 bytes, stats (1920, 1080, 0.16905839738850686, 8) 18:32:58
+(1) yuvshow: VT 3, screen 1920x1080, plane 23, frames 1280x720 YUV420 shown at 1920x1080+0+0|yuvshow: showing for 60 s|vc4d: check: after 120 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0x80035278 (mode 2, fr|yuvshow: PASS: 1 frames in 60.00 s (0.0 fps), 0 late, SET_PLANE 0.046 ms, input and copy 0.00 ms per frame|R-1 0| 18:33:14
+shot p2: ### fetched p2: 6220817 bytes, stats (1920, 1080, 0.9508083273413475, 7) 18:34:03
+(2) ]0;root: /home/rootroot:~# yuvshow --pattern --nv12 --window 640x360+1500+-100 --seconds 40; echo R-]0;root: /home/rootroot:~# yuvshow -|yuvshow: PASS: 1 frames in 40.00 s (0.0 fps), 0 late, SET_PLANE 0.081 ms, input and copy 0.00 ms per frame|R-2 0| 18:34:06
+ps 3-before: /usr/bin/vc4d 00:00:00.29;/usr/bin/vc4d 00:00:00.00;/usr/bin/vc4d 00:00:02.18; 18:34:17
+shot p3: ### fetched p3: 6220817 bytes, stats (1920, 1080, 0.04260217601922837, 42641) 18:35:26
+ps 720p-during: /usr/bin/vc4d 00:00:00.41;/usr/bin/vc4d 00:00:00.00;/usr/bin/vc4d 00:00:03.84; 18:35:36
+found after 0 s
+ps 720p-after: /usr/bin/vc4d 00:00:00.41;/usr/bin/vc4d 00:00:00.00;/usr/bin/vc4d 00:00:03.84; 18:35:42
+(720p) ⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# yuvshow: VT 3, screen|yuvshow: PASS: 600 frames in 19.97 s (30.0 fps), 4 late, SET_PLANE 0.264 ms, input and copy 12.54 ms per frame| 18:35:42
+ps 480p-during: /usr/bin/vc4d 00:00:00.50;/usr/bin/vc4d 00:00:00.00;/usr/bin/vc4d 00:00:03.85;/usr/bin/ffmpeg-bench 00:00:00.27;/usr/bin/ffmpeg-bench 00:00:01.41;/usr/bin/ffmpeg-bench 00:00:01.59;/usr/bin/ffmpeg-bench 00:00:01.62;/usr/bin/ffmpeg-bench 00:00:01.47;/usr/bin/ffmpeg-bench 00:00:00.09;/usr/bin/ffmpeg-bench 00:00:00.00;/usr/bin/ffmpeg-bench 00:00:00.00;/usr/bin/ffmpeg-bench 00:00:00.00;/usr/bin/ffmpeg-bench 00:00:00.00;/usr/bin/ffmpeg-bench 00:00:00.18;/usr/bin/ffmpeg-bench 00:00:00.17;/usr/bin/ffmpeg-bench 00:00:00.12;/usr/bin/ffmpeg-bench 00:00:00.12;/usr/bin/ffmpeg-bench 00:00:02.45;/usr/bin/yuvshow 00:00:03.47; 18:36:20
+found after 4 s
+ps 480p-after: /usr/bin/vc4d 00:00:00.51;/usr/bin/vc4d 00:00:00.00;/usr/bin/vc4d 00:00:03.85; 18:36:30
+(480p) ⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# [INFO ffmpeg-bench@sr|yuvshow: PASS: 600 frames in 19.97 s (30.0 fps), 0 late, SET_PLANE 0.203 ms, input and copy 6.94 ms per frame| 18:36:30
+ps 1080p-during: /usr/bin/vc4d 00:00:00.63;/usr/bin/vc4d 00:00:00.00;/usr/bin/vc4d 00:00:03.85;/usr/bin/ffmpeg-bench 00:00:00.40;/usr/bin/ffmpeg-bench 00:00:08.04;/usr/bin/ffmpeg-bench 00:00:08.58;/usr/bin/ffmpeg-bench 00:00:09.03;/usr/bin/ffmpeg-bench 00:00:08.41;/usr/bin/ffmpeg-bench 00:00:00.28;/usr/bin/ffmpeg-bench 00:00:00.00;/usr/bin/ffmpeg-bench 00:00:00.00;/usr/bin/ffmpeg-bench 00:00:00.00;/usr/bin/ffmpeg-bench 00:00:00.00;/usr/bin/ffmpeg-bench 00:00:01.21;/usr/bin/ffmpeg-bench 00:00:00.85;/usr/bin/ffmpeg-bench 00:00:00.42;/usr/bin/ffmpeg-bench 00:00:00.23;/usr/bin/ffmpeg-bench 00:00:07.90;/usr/bin/yuvshow 00:00:05.45; 18:37:09
+found after 10 s
+ps 1080p-after: /usr/bin/vc4d 00:00:00.68;/usr/bin/vc4d 00:00:00.00;/usr/bin/vc4d 00:00:03.85; 18:37:26
+(1080p) ⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# yuvshow: VT 3, screen|yuvshow: PASS: 600 frames in 25.91 s (23.2 fps), 599 late, SET_PLANE 0.336 ms, input and copy 42.83 ms per frame| 18:37:26
+shot p4: ### fetched p4: 6220817 bytes, stats (1920, 1080, 0.9973027623899078, 2) 18:38:08
+(6) desktop-check rc=0: PASS vc4d: vc4d runs (its check: in the serial log)|PASS console: 6220817 bytes, 1920x1080, top colour 100%, 2 colours|PASS desktop: Orbital runs; 6220817 bytes, 1920x1080, top colour 56%, 571 colours|PASS cursor: cursor plane in the HVS list at [('1095', '666'), ('480', '299')]| 18:40:01
+(7) R-gov 0|0x00080000| 18:40:16
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 hvs-nonempty=1 linebuf=0 refused=0 18:40:16
+power cycle 18:40:28
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 18:41:02
