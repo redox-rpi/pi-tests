@@ -1,0 +1,540 @@
+### df -h /  (typing 1.1 s, total 1.4 s)
+root:~# df -h /root:~# df -h /root:~# df -h /root:~# df -h /root:~# df -h /root:~# df -h /root:~# df -h /root:~# df -h /
+Path            Size      Used      Free Use%
+/             253.0M    233.4M     19.6M  92%
+⏎                                                                                root:~# root:~# 
+### cat /etc/pkg/packages.toml  (typing 3.9 s, total 5.4 s)
+root:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg.d/40_redox-rpiroot:~# cat /etc/pkg/root:~# cat /etc/pkg/proot:~# cat /etc/pkg/paroot:~# cat /etc/pkg/pacroot:~# cat /etc/pkg/packroot:~# cat /etc/pkg/packaroot:~# cat /etc/pkg/packagroot:~# cat /etc/pkg/packageroot:~# cat /etc/pkg/packagesroot:~# cat /etc/pkg/packages.root:~# cat /etc/pkg/packages.troot:~# cat /etc/pkg/packages.toroot:~# cat /etc/pkg/packages.tomroot:~# cat /etc/pkg/packages.tomlroot:~# cat /etc/pkg/packages.toml
+protected = ["base", "base-initfs", "ion", "kernel", "libgcc", "libstdcxx", "pkg", "relibc"]
+
+[pubkeys."github.com"]
+pkey = "6e75f42e7463660e73a35f5105a5a3dc29dd07a4ab423b9c802e1f86b6950924"
+
+[pubkeys.local]
+pkey = "7c7d701aec5d8282b62ec57f7d60c60a4991f150936bd5126add1c74874650f4"
+
+[pubkeys."static.redox-os.org"]
+pkey = "578b09da56eb4ae1d1ab356b84ab860ca763ca859bed7557a91954c3bf59677e"
+
+[installed.audio-output]
+remote = "local"
+blake3 = "4066d9fd1bdb7107adec64d26007258723a2e1481b9dd8068a21ba281768c480"
+manual = true
+storage_size = 199124
+dependencies = []
+dependents = ["startup-sound"]
+
+[installed.audiotop]
+remote = "local"
+blake3 = "42623042c5f35ffbdebb06db5de2671cd8894301d4f482c08e85a82731120daa"
+manual = true
+storage_size = 264660
+dependencies = []
+dependents = []
+
+[installed.base]
+remote = "local"
+blake3 = "752e1b21b834218fe6c78bc6f6d093f817748763621cd42df9098cdc40726c4e"
+manual = true
+storage_size = 40995771
+dependencies = []
+dependents = []
+
+[installed.bootloader]
+remote = "local"
+blake3 = "cc3e3eee88d2441ab5cadb13c8be90a51bcfb2afa9a8ccd929a4cd130d779f5a"
+manual = true
+storage_size = 332528
+dependencies = []
+dependents = []
+
+[installed.bzip2]
+remote = "local"
+blake3 = "ef4298c5467cc28210a7812f981dd2846d818338bae6c2e6991a9e299bc3752d"
+manual = false
+storage_size = 438222
+dependencies = []
+dependents = ["extrautils"]
+
+[installed.ca-certificates]
+remote = "local"
+blake3 = "db26c6afcb8f8d9f583e7942535f73f9e50661870afefa61d99e21fa583084d9"
+manual = true
+storage_size = 1725994
+dependencies = []
+dependents = ["curl"]
+
+[installed.coreutils]
+remote = "local"
+blake3 = "bb86ed83348bba68e2585970d74be470345677374237bea05bca49e5777cd23c"
+manual = true
+storage_size = 2516828
+dependencies = []
+dependents = []
+
+[installed.curl]
+remote = "local"
+blake3 = "34ed7a161618f427e39fe2edb4ef5e160f3b6c43146d6b4485952d25089fc4dd"
+manual = true
+storage_size = 3511365
+dependencies = ["ca-certificates", "nghttp2", "openssl3", "zlib", "zstd"]
+dependents = []
+
+[installed.ddc]
+remote = "local"
+blake3 = "9a900f55b99eaa382903b165adeff29a658358995a79c268c892e5712270d60c"
+manual = true
+storage_size = 799996
+dependencies = []
+dependents = []
+
+[installed.desktop-runas]
+remote = "github.com"
+blake3 = "2d25a164cad0bf88849bff716ad5b64717e0d026bfda4fb0c5faec0ae9095d0f"
+manual = false
+storage_size = 199124
+dependencies = []
+dependents = ["rpi-desktop"]
+
+[installed.diagread]
+remote = "local"
+blake3 = "6852153a8f18c7206996781123aa2494bbaf199e4fae0972c8da0f79b0076d72"
+manual = true
+storage_size = 264660
+dependencies = []
+dependents = []
+
+[installed.diffutils]
+remote = "local"
+blake3 = "bc1ce75bfa8c3f57846ae7c44c9bb0d5670bc35948c8b1cd28a5f7622552baa8"
+manual = true
+storage_size = 528133
+dependencies = []
+dependents = []
+
+[installed.extrautils]
+remote = "local"
+blake3 = "8b984fa82b76ae47965752553160505929e586bcfeba675ac4f5384ba724234e"
+manual = true
+storage_size = 3839728
+dependencies = ["bzip2", "xz"]
+dependents = []
+
+[installed.i2c]
+remote = "local"
+blake3 = "66ee3f92a85ac44a7fc88f83da4ea7759c7053f12aa23ea3528554fb9545ecd5"
+manual = true
+storage_size = 199124
+dependencies = []
+dependents = []
+
+[installed.ion]
+remote = "local"
+blake3 = "4ba848f226c08ea5ab80563bc699d48ebc1c4f1ff7fe826969e7ffb48eafe956"
+manual = true
+storage_size = 2628204
+dependencies = []
+dependents = []
+
+[installed.kernel]
+remote = "local"
+blake3 = "18c7d1cbb99e23bedc2e59101a5a8c931d15f660ac41da330917d1ead278f997"
+manual = true
+storage_size = 3591356
+dependencies = []
+dependents = []
+
+[installed.kibi]
+remote = "local"
+blake3 = "8ac060a2f92ceb7893a5ef69cdba4ea4d7299e5c95df0e011411983d75ad9a98"
+manual = true
+storage_size = 310674
+dependencies = []
+dependents = []
+
+[installed.libgcc]
+remote = "local"
+blake3 = "9e1a8353bade6a365e18ebcc87ae6331d8bec97463dd58e24d24f790a3bd1758"
+manual = true
+storage_size = 98837
+dependencies = []
+dependents = []
+
+[installed.libmodplug1]
+remote = "github.com"
+blake3 = "4c71b21de701f38adb92e3b3644b8f6c9d5bff52a63ce3c8852fbd012f863c7b"
+manual = false
+storage_size = 377433
+dependencies = []
+dependents = ["ri-li", "rpi-games"]
+
+[installed.libogg]
+remote = "github.com"
+blake3 = "50a1d64eb9f507b00a0dde480d7acb5226990bdc937975c58b276b95ed1bd5de"
+manual = false
+storage_size = 470352
+dependencies = []
+dependents = ["libvorbis", "ri-li"]
+
+[installed.liborbital]
+remote = "github.com"
+blake3 = "e09024291f389c41e7a245057bf6452aed22a961b07f5c5835b6bfdb392f8d35"
+manual = false
+storage_size = 2469128
+dependencies = []
+dependents = ["ri-li", "sdl2"]
+
+[installed.libstdcxx]
+remote = "local"
+blake3 = "a13bdb5c4f31c3bf3fb9d10a699da748925a8f9194474ef370b2afd2e66c8926"
+manual = true
+storage_size = 4486183
+dependencies = []
+dependents = ["ri-li"]
+
+[installed.libvorbis]
+remote = "github.com"
+blake3 = "a5d15a1ffcd26c1813be492f36f50c28059475e2ac37b5ec9f6a5148576fc398"
+manual = false
+storage_size = 1669190
+dependencies = ["libogg"]
+dependents = ["ri-li"]
+
+[installed.logsink]
+remote = "local"
+blake3 = "a07c2a729fabc3661807b9ff910e94f63b60878cad5d6deb82a1fab5b6affca8"
+manual = true
+storage_size = 596904
+dependencies = []
+dependents = []
+
+[installed.net-setup]
+remote = "local"
+blake3 = "0211fcd5330bfae2ed36ecdeca4e4bace333658e93b9a393f8c20f9ed4f3857a"
+manual = true
+storage_size = 463776
+dependencies = []
+dependents = ["wifi"]
+
+[installed.netdb]
+remote = "local"
+blake3 = "da059c7fe2ce8824015aadd22fca224b6f4779b927d230bebb9a384d48ea925d"
+manual = true
+storage_size = 300494
+dependencies = []
+dependents = []
+
+[installed.netutils]
+remote = "local"
+blake3 = "c3890b34c0a46079bdcfb7829d1bdb4d049961decacd9a7b0b299651ea6c850c"
+manual = true
+storage_size = 1254904
+dependencies = []
+dependents = []
+
+[installed.nghttp2]
+remote = "local"
+blake3 = "ce5fa2c134a1e2b3ed6620b17e2361c293ea635575f2ba5572c77288ca814912"
+manual = false
+storage_size = 602288
+dependencies = []
+dependents = ["curl"]
+
+[installed.oomnotice]
+remote = "github.com"
+blake3 = "64bddd26fd70fe8b66204fd425f8b5e305ae54f66a3a4442bf6ef1eedc840ad6"
+manual = false
+storage_size = 1247700
+dependencies = []
+dependents = ["rpi-desktop"]
+
+[installed.openssl3]
+remote = "local"
+blake3 = "0843ff37a48e9cd5d3fec63921c9570689598d476f38de5a713b560d07bef533"
+manual = false
+storage_size = 11179962
+dependencies = ["zlib", "zstd"]
+dependents = ["curl"]
+
+[installed.orbdata]
+remote = "github.com"
+blake3 = "e09ed526e7314eab1fa3eec02b09a55d7e0d01b0edc544fc35a7daeeab305775"
+manual = false
+storage_size = 4327815
+dependencies = []
+dependents = ["orbital", "rpi-desktop"]
+
+[installed.orbital]
+remote = "github.com"
+blake3 = "b78e8304bc7159b7717ab94b2c75a26754c18b3c5ac71765d1b0eda6f038c751"
+manual = false
+storage_size = 1575436
+dependencies = ["orbdata"]
+dependents = ["orbterm", "rpi-desktop"]
+
+[installed.orbterm]
+remote = "github.com"
+blake3 = "92a5c1428b4931f48a374c6638adefa097bf62d056cf1b63018b24cbf823ffb5"
+manual = false
+storage_size = 592828
+dependencies = ["orbital"]
+dependents = ["rpi-desktop"]
+
+[installed.orbutils]
+remote = "github.com"
+blake3 = "4b7201a738e2cf4e87ee5431368ab37a1d61c05aa8aa7e4ce34e32bb72222689"
+manual = false
+storage_size = 7741942
+dependencies = []
+dependents = ["rpi-desktop"]
+
+[installed.pkgutils]
+remote = "local"
+blake3 = "4509d4e59e67b1d64599a1a1aefd461331db8003e2d088d34488c1ca9c67275c"
+manual = true
+storage_size = 3476180
+dependencies = []
+dependents = []
+
+[installed.reboot]
+remote = "local"
+blake3 = "e1b684c563ed94f1556759ab9138299743718dde28ce0532131025f932cd2d4f"
+manual = true
+storage_size = 398112
+dependencies = []
+dependents = []
+
+[installed.relibc]
+remote = "local"
+blake3 = "9b7db80a20cb6a693047a4e4f4a2a33fb8705c203ad719df933b3d303e5849d0"
+manual = true
+storage_size = 15949695
+dependencies = []
+dependents = []
+
+[installed.ri-li]
+remote = "github.com"
+blake3 = "815176462aace365c7e288e01e8df0879db09845c56846cec0ef601aa08f7894"
+manual = false
+storage_size = 140910501
+dependencies = ["libmodplug1", "libogg", "liborbital", "libstdcxx", "libvorbis", "sdl1"]
+dependents = ["rpi-games"]
+
+[installed.rpi-desktop]
+remote = "github.com"
+blake3 = "daed4127fb88aac57cd0f3c284a131e936880f81adf979f38970b4b2685b2edb"
+manual = true
+storage_size = 5970
+dependencies = ["desktop-runas", "oomnotice", "orbdata", "orbital", "orbterm", "orbutils", "zlib"]
+dependents = []
+
+[installed.rpi-games]
+remote = "github.com"
+blake3 = "a38069397d1f608d5ab0242ad36da669e34075fde400f1f3488360092038f422"
+manual = true
+storage_size = 1052
+dependencies = ["libmodplug1", "ri-li", "sdl1", "sdl1-mixer", "sdl2", "sopwith", "zlib"]
+dependents = []
+
+[installed.sdl1]
+remote = "github.com"
+blake3 = "808156046434683558888916b43aaadf27dae9f76ef3d2c3eec51dce1d8acc21"
+manual = false
+storage_size = 1033228
+dependencies = []
+dependents = ["ri-li", "rpi-games"]
+
+[installed.sdl1-mixer]
+remote = "github.com"
+blake3 = "ddf13e455f3cf625feea1fb31bf990bd9fcca57027461c5a5a655d23a067255c"
+manual = false
+storage_size = 271114
+dependencies = []
+dependents = ["rpi-games"]
+
+[installed.sdl2]
+remote = "github.com"
+blake3 = "7c1ec502d9fd00cad06af63d46a596e727fbd8278085df2a148157cbd4ddf3cf"
+manual = false
+storage_size = 4393922
+dependencies = ["liborbital"]
+dependents = ["rpi-games", "sopwith"]
+
+[installed.socdump]
+remote = "local"
+blake3 = "c1569149d4fe59fd7ec6836c22d75f7cce657db543b9d9881a9f61013abd664d"
+manual = true
+storage_size = 330212
+dependencies = []
+dependents = []
+
+[installed.sopwith]
+remote = "github.com"
+blake3 = "d015afef61fb1609efc711896252ff685d290a81f640a8dc96a81d72f658e6c6"
+manual = false
+storage_size = 217649
+dependencies = ["sdl2"]
+dependents = ["rpi-games"]
+
+[installed.spi]
+remote = "local"
+blake3 = "cf249999b0377bc326b7951703229706b17937d513029eb91eba42d5525506bd"
+manual = true
+storage_size = 199124
+dependencies = []
+dependents = []
+
+[installed.startup-sound]
+remote = "local"
+blake3 = "febce9a0e6c7b1114dc89021fe35a305d85666ad71c4d8150cc225d37c4ba2a7"
+manual = true
+storage_size = 4420
+dependencies = ["audio-output", "tone", "volume"]
+dependents = []
+
+[installed.tcc]
+remote = "local"
+blake3 = "ad34cd2b895e1e31ca44d4918c31d0ce7d7403f0af63029a3501ba086f48b4b6"
+manual = true
+storage_size = 3667006
+dependencies = []
+dependents = []
+
+[installed.tcc-bench]
+remote = "local"
+blake3 = "5963577eeb81a64e6750ac965b6d74539fa37fc938d1ad34b1439e31a0b28c34"
+manual = true
+storage_size = 21601
+dependencies = []
+dependents = []
+
+[installed.timesync]
+remote = "local"
+blake3 = "0938b2fe6b57182e1ea073453f41bd065ea94ba04646c1c0c5605b722242e550"
+manual = true
+storage_size = 596460
+dependencies = []
+dependents = []
+
+[installed.tone]
+remote = "local"
+blake3 = "46f5f4c8ef3dc0846657715bd67343b992d7334bd2df70e3662c0b54e92342c7"
+manual = true
+storage_size = 199124
+dependencies = []
+dependents = ["startup-sound"]
+
+[installed.tz]
+remote = "local"
+blake3 = "ce99a1e1c77714c9c0d2df6bf30a93d4e67a853abcbdcc208dbd628beb15f792"
+manual = true
+storage_size = 399780
+dependencies = []
+dependents = []
+
+[installed.userutils]
+remote = "local"
+blake3 = "b591d0cf67c2dc9d5c91552f6d46e41b820f29dbbcae9fe4798094337e008f1f"
+manual = true
+storage_size = 8002470
+dependencies = []
+dependents = []
+
+[installed.uutils]
+remote = "local"
+blake3 = "694cb7838ed6b3662bb55f1b578d568a5bf4ef6bd49cc0f5448577f37b8b0bc7"
+manual = true
+storage_size = 10786072
+dependencies = []
+dependents = []
+
+[installed.uutils-grep]
+remote = "local"
+blake3 = "b41fbfdf987964aa2f61bf99e2b6a91ce614ab6d9e07c73c86a6f0da28856323"
+manual = true
+storage_size = 1605708
+dependencies = []
+dependents = []
+
+[installed.uutils-procps]
+remote = "local"
+blake3 = "8a5a56033a2a28769c6b9223d3f51fd198d6f72ba04800937ad6962d7fb87523"
+manual = true
+storage_size = 3808334
+dependencies = []
+dependents = []
+
+[installed.vc4d]
+remote = "local"
+blake3 = "c2efc3b9de282e4464ebf457352971dca9746fa4320cef795423a816f6f16e20"
+manual = true
+storage_size = 1192888
+dependencies = []
+dependents = []
+
+[installed.volume]
+remote = "local"
+blake3 = "66e739e5d7160335c944415723070ce63ca36614a84c4277b39883cada675572"
+manual = true
+storage_size = 199124
+dependencies = []
+dependents = ["startup-sound"]
+
+[installed.wifi]
+remote = "local"
+blake3 = "8f68e46ac627a6c26bc8fa6085ed395f02a3f24e74f3e5170296781c5e3e4c13"
+manual = true
+storage_size = 1070535
+dependencies = ["net-setup", "wifi-firmware"]
+dependents = []
+
+[installed.wifi-firmware]
+remote = "local"
+blake3 = "a0b8252e33a691efcb48fb17986fd3a515b09262f255cdf6fed77bfb937f39cd"
+manual = true
+storage_size = 2043647
+dependencies = []
+dependents = ["wifi"]
+
+[installed.xz]
+remote = "local"
+blake3 = "cd88ca1caa7a06370557c68153d66edb7bff2a248e465c2ba6b482e3ed1add2b"
+manual = false
+storage_size = 552784
+dependencies = []
+dependents = ["extrautils"]
+
+[installed.zlib]
+remote = "local"
+blake3 = "1158e9c0b3e28b09390e3b5b96ff505b96e91e0ee554abc52beed8d2b485ab4d"
+manual = false
+storage_size = 6641175
+dependencies = []
+dependents = ["curl", "openssl3", "rpi-desktop", "rpi-games"]
+
+[installed.zoneinfo]
+remote = "local"
+blake3 = "af6b4015b5859f62d7a9266835626335730a54db358eaa5bf89ef32818ea0229"
+manual = true
+storage_size = 3164
+dependencies = []
+dependents = []
+
+[installed.zstd]
+remote = "local"
+blake3 = "12919fcd71367c21b63183dc8d2da42776dd68c8f87e73aaf136736d1e2304bf"
+manual = false
+storage_size = 3163186
+dependencies = []
+dependents = ["curl", "openssl3"]
+⏎                                                                                root:~# root:~# 
+### grep oomnotice /usr/bin/desktop-session  (typing 5.9 s, total 6.2 s)
+root:~# groot:~# grroot:~# greroot:~# greproot:~# grep root:~# grep oroot:~# grep ooroot:~# grep oomroot:~# grep oomnroot:~# grep oomnoroot:~# grep oomnotroot:~# grep oomnotiroot:~# grep oomnoticroot:~# grep oomnoticeroot:~# grep oomnotice root:~# grep oomnotice /root:~# grep oomnotice /uroot:~# grep oomnotice /usroot:~# grep oomnotice /usrroot:~# grep oomnotice /usr/root:~# grep oomnotice /usr/broot:~# grep oomnotice /usr/biroot:~# grep oomnotice /usr/binroot:~# grep oomnotice /usr/bin/root:~# grep oomnotice /usr/bin/droot:~# grep oomnotice /usr/bin/deroot:~# grep oomnotice /usr/bin/desroot:~# grep oomnotice /usr/bin/deskroot:~# grep oomnotice /usr/bin/desktroot:~# grep oomnotice /usr/bin/desktoroot:~# grep oomnotice /usr/bin/desktoproot:~# grep oomnotice /usr/bin/desktop-root:~# grep oomnotice /usr/bin/desktop-sroot:~# grep oomnotice /usr/bin/desktop-seroot:~# grep oomnotice /usr/bin/desktop-sesroot:~# grep oomnotice /usr/bin/desktop-sessroot:~# grep oomnotice /usr/bin/desktop-sessiroot:~# grep oomnotice /usr/bin/desktop-sessioroot:~# grep oomnotice /usr/bin/desktop-sessionroot:~# grep oomnotice /usr/bin/desktop-session
+# the session; oomnotice never ends by itself (#1253). desktop-quit ends it.
+oomnotice &!
+⏎                                                                                root:~# root:~# 
+### ls -l /usr/bin/Ri_li /usr/bin/sopwith  (typing 5.6 s, total 5.9 s)
+root:~# lroot:~# lsroot:~# ls root:~# ls -root:~# ls -lroot:~# ls -l root:~# ls -l /root:~# ls -l /uroot:~# ls -l /usroot:~# ls -l /usrroot:~# ls -l /usr/root:~# ls -l /usr/broot:~# ls -l /usr/biroot:~# ls -l /usr/binroot:~# ls -l /usr/bin/root:~# ls -l /usr/bin/Rroot:~# ls -l /usr/bin/Riroot:~# ls -l /usr/bin/Ri_root:~# ls -l /usr/bin/Ri_lroot:~# ls -l /usr/bin/Ri_liroot:~# ls -l /usr/bin/Ri_li root:~# ls -l /usr/bin/Ri_li /root:~# ls -l /usr/bin/Ri_li /uroot:~# ls -l /usr/bin/Ri_li /usroot:~# ls -l /usr/bin/Ri_li /usrroot:~# ls -l /usr/bin/Ri_li /usr/root:~# ls -l /usr/bin/Ri_li /usr/broot:~# ls -l /usr/bin/Ri_li /usr/biroot:~# ls -l /usr/bin/Ri_li /usr/binroot:~# ls -l /usr/bin/Ri_li /usr/bin/root:~# ls -l /usr/bin/Ri_li /usr/bin/sroot:~# ls -l /usr/bin/Ri_li /usr/bin/soroot:~# ls -l /usr/bin/Ri_li /usr/bin/soproot:~# ls -l /usr/bin/Ri_li /usr/bin/sopwroot:~# ls -l /usr/bin/Ri_li /usr/bin/sopwiroot:~# ls -l /usr/bin/Ri_li /usr/bin/sopwitroot:~# ls -l /usr/bin/Ri_li /usr/bin/sopwithroot:~# ls -l /usr/bin/Ri_li /usr/bin/sopwith
+-rwxr-xr-x 1 root root 195744 Dec 19 17:58 /usr/bin/Ri_li
+-rwxr-xr-x 1 root root 146264 Dec 19 17:58 /usr/bin/sopwith
+⏎                                                                                root:~# root:~# 
