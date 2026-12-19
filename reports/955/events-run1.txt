@@ -1,0 +1,6 @@
+start 09:30:24
+power on 09:30:37.509
+rbc-load: ok chain 75816 bytes, start 0x80000200, SDRAM running 09:30:52.516
+A:    4.012  redox-rpi bootcode missing25-6e0223c (release, boots from the SD card, boot screen on HDMI)|   4.155  eth: link up after 2932 ms, 1000 full duplex (LPA CDE1, 1000 3C00)|   4.176  boot64: network up in 4204 ms, TFTP server 192.0.2.x|   4.196  boot64: config.txt: kernel kernel-missing.img, initramfs initramfs, armstub built-in, device_tree default, 2 overlays|   4.236  tftp: rof-missing25/armstub8-redox.bin: 256 bytes (tsize 256) in 3 ms, 0.07 MB/s, blksize 8192, window 1, 0 timeouts, 0 out of ord|   4.236  boot64: armstub8-redox.bin 256 bytes at ARM 00000000 in 16 ms|   4.236  err boot64: not found: kernel-missing.img|   4.236  boot failed: see the line above; nothing else to try| 09:32:22.556
+A counts: notfound 1 failed 1 exception 0 uboot 0 kernel 0 09:32:22.567
+hold for the user 09:32:22.570
