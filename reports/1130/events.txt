@@ -1,0 +1,29 @@
+start 18:45:44
+(0) on build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 18:45:46
+(0) 5.9 MiB/s matches;6.0 MiB/s matches;6.0 MiB/s matches; 18:46:23
+staged build_id = "v0.10.0-dev-164-g0248e186+x61f5+o6da5" 18:46:24
+power cycle 18:46:36
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-164-g0248e186+x61f5+o6da5 (netboot, 2026-12-19T18:23:11Z) 18:47:19
+(1) eth0 bound: 1 18:47:25
+(2) copy lb.c: PUT ok (plain) dest sha ok: True  18:47:30
+(2) R-tcc 0| 18:47:37
+found after 0 s
+(2) clients rc=0: requests: 128 ok|after a reset before accept(): 1 ok| 18:47:59
+(2) pi side: ⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: | 18:48:04
+(2) ### ps | grep bin/netstack  (typing 3.3 s, total 3.6 s)|root:~# proot:~# psroot:~# ps root:~# ps |root:~# ps | root:~# ps | groot:~# ps | grroot:~# ps | greroot:~# ps | greproot:~# ps | grep root:~# ps | grep broot:~# ps | grep biroot:~# ps | grep binroot:~# ps | grep bin/root:~# ps | grep bin/nroot:~# ps | grep bin/neroot:~# ps | grep bin/netroot:~# ps | grep bin/netsroot:~# ps | grep bin/netstroot:~# ps | grep bin/netstaroot:~# ps | grep bin/netstacroot:~# ps | grep bin/netstackroot:~# ps | gr 18:48:08
+(3) keyscan 1: 3 18:48:10
+(3) keyscan 2: 3 18:48:28
+(3) keyscan 3: 2 18:48:44
+(4) R-lines 0| loop took 12 s 18:49:20
+(4) R-shell 0| answered in 5 s 18:50:55
+(4) logsink line for that address: 1 18:50:55
+(5) Dropped packet on eth0: 1 18:50:55
+power cycle 18:51:07
+found after 28 s
+(6) 5.7 MiB/s matches;5.8 MiB/s matches;5.7 MiB/s matches; 18:52:29
+(6) pitest rc=0: PASS version: v0.10.0-dev-164-g0248e186+x61f5+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 58 processes (piped)|PASS ps-tty: 58 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 147 lines of this boot: no panic, out of memory or progra| 18:52:40
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=2 stuck=0 18:52:40
+power cycle 18:52:53
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 18:53:26
