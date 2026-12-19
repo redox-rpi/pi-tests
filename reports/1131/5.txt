@@ -1,0 +1,66 @@
+### ps  (typing 0.3 s, total 0.9 s)
+root:~# psroot:~# psroot:~# ps
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.01 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #1    2          00:00:00.00 00:00:00.01 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.01 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.01 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #0    F          00:00:00.04 00:00:00.00 85.0 KB 388 KB  1.33 MB initfs
+0     0     0     UB    #1    F          00:00:00.81 00:00:00.01 137 KB  684 KB  1.67 MB procmgr
+0     0     0     UB    #1    F          00:00:00.08 00:00:00.00 101 KB  384 KB  1.34 MB initnsmgr
+1     0     0     UB    #3    F          00:00:00.13 00:00:00.25 853 KB  72.0 KB 1.86 MB /scheme/initfs/bin/init
+2     0     0     UB    #1    F          00:00:00.00 00:00:00.00 585 KB  156 KB  3.58 MB /scheme/initfs/bin/logd
+2     0     0     UB    #1    F          00:00:00.01 00:00:00.00 585 KB  156 KB  3.58 MB /scheme/initfs/bin/logd
+3     0     0     UB    #1    F          00:00:00.00 00:00:00.00 561 KB  192 KB  1.69 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.00 517 KB  132 KB  1.56 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 441 KB  132 KB  1.50 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #0    F          00:00:00.00 00:00:00.00 549 KB  132 KB  1.62 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #1    F          00:00:00.00 00:00:00.00 441 KB  256 KB  1.62 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.74 MB 128 KB  2.77 MB /scheme/initfs/bin/ramfs
+9     0     0     US    #1    F          00:00:00.00 00:00:00.00 625 KB  224 KB  5.65 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #1    F          00:00:00.00 00:00:00.00 625 KB  224 KB  5.65 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #2    F          00:00:00.63 00:00:00.63 625 KB  224 KB  5.65 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #3    F          00:00:00.75 00:00:00.01 633 KB  124 KB  1.68 MB /scheme/initfs/bin/inputd
+11    0     0     UB    #1    F          00:00:00.29 00:00:00.01 545 KB  136 KB  1.61 MB /scheme/initfs/bin/lived
+12    0     0     UB    #0    F          00:00:00.19 00:00:00.03 661 KB  120 KB  1.67 MB /scheme/initfs/bin/vesad
+13    0     0     UB    #0    F          00:00:00.71 00:00:01.02 11.0 MB 172 KB  14.1 MB /scheme/initfs/bin/fbbootlogd
+14    0     0     UB    #0    F          00:00:00.30 00:00:00.04 597 KB  96.0 KB 1.61 MB /scheme/initfs/bin/bcm2835-sdhos
+17    0     0     UB    #0    F          00:00:04.33 00:00:01.86 52.7 MB 92.0 KB 68.3 MB /scheme/initfs/bin/redoxfs
+18    0     0     UB    #1    F          00:00:00.20 00:00:00.11 521 KB  120 KB  1.57 MB /usr/bin/ptyd
+20    0     0     UB    #1    F          00:00:00.00 00:00:00.00 609 KB  132 KB  1.68 MB /usr/bin/sudo
+22    0     0     UB    #1    F          00:00:01.94 00:00:00.29 849 KB  160 KB  1.86 MB /usr/bin/dwc2d
+22    0     0     US    #1    F          00:00:00.08 00:00:00.37 849 KB  160 KB  1.86 MB /usr/bin/dwc2d
+23    0     0     UB    #0    F          00:00:00.90 00:00:00.22 27.9 MB 8.12 MB 41.0 MB /usr/bin/vc4d
+23    0     0     UB    #1    F          00:00:00.00 00:00:00.00 27.9 MB 8.12 MB 41.0 MB /usr/bin/vc4d
+23    0     0     US    #1    F          00:00:00.38 00:00:00.39 27.9 MB 8.12 MB 41.0 MB /usr/bin/vc4d
+24    0     0     UB    #1    F          00:00:00.09 00:00:00.07 3.74 MB 8.05 MB 14.7 MB /usr/bin/fbcond
+25    0     0     UB    #0    F          00:00:00.98 00:00:01.18 769 KB  128 KB  1.80 MB /usr/bin/getty
+26    0     0     UB    #3    F          00:00:00.00 00:00:00.01 533 KB  96.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+27    0     0     UB    #3    F          00:00:00.00 00:00:00.01 533 KB  96.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+28    0     0     UB    #1    F          00:00:00.00 00:00:00.01 533 KB  96.0 KB 1.55 MB /usr/bin/bcm2835-spid
+29    0     0     US    #0    F          00:00:00.11 00:00:00.16 773 KB  116 KB  2.81 MB /usr/bin/logsink
+30    0     0     US    #1    F          00:00:00.02 00:00:00.03 2.39 MB 208 KB  5.59 MB /usr/bin/netstack
+30    0     0     UB    #1    F          00:00:01.00 00:00:01.54 2.39 MB 208 KB  5.59 MB /usr/bin/netstack
+32    0     0     UB    #3    F          00:00:01.86 00:00:01.19 785 KB  104 KB  1.82 MB /usr/bin/bcm2835-audiohwd
+33    0     0     UB    #2    F          00:00:00.51 00:00:00.44 589 KB  160 KB  3.58 MB /usr/bin/audiod
+33    0     0     UB    #3    F          00:00:01.38 00:00:02.55 589 KB  160 KB  3.58 MB /usr/bin/audiod
+35    0     0     UB    #1    F          00:00:00.00 00:00:00.07 769 KB  128 KB  1.80 MB /usr/bin/getty
+38    0     0     UB    #3    F          00:00:00.06 00:00:00.21 3.93 MB 164 KB  34.5 MB /usr/bin/redoxfs
+39    0     0     UB    #0    F          00:00:00.00 00:00:00.01 1.18 MB 184 KB  2.35 MB /usr/bin/login
+41    0     0     US    #3    F          00:00:00.00 00:00:00.03 725 KB  128 KB  1.81 MB /usr/bin/timesync
+42    0     0     UB    #2    F          00:00:00.01 00:00:00.03 937 KB  96.0 KB 1.86 MB /usr/bin/dhcpd
+43    0     0     US    #1    F          00:00:00.00 00:00:00.00 725 KB  192 KB  3.75 MB /usr/bin/devshd
+43    0     0     UB    #0    F          00:00:00.00 00:00:00.01 725 KB  192 KB  3.75 MB /usr/bin/devshd
+45    0     0     UB    #0    F          00:00:00.27 00:00:00.14 1.23 MB 120 KB  2.29 MB /usr/bin/login
+50    0     0     UB    #1    F          00:00:00.20 00:00:00.33 3.02 MB 136 KB  4.16 MB /usr/bin/ion
+103   0     0     UR+   #1    F          00:00:00.00 00:00:00.03 3.70 MB 120 KB  4.92 MB /usr/bin/ps
+⏎                                                                                root:~# root:~# 
+### echo ondemand > /scheme/rpi-firmware/governor; echo R-gov $?  (typing 9.0 s, total 9.3 s)
+root:~# echo performance > /scheme/rpi-firmware/governor; echo R-gov $?root:~# echo performance > /scheme/rpi-firmware/governor; echo R-gov $?root:~# echo performance > /scheme/rpi-firmware/governor; echo R-gov $?root:~# echo performance > /scheme/rpi-firmware/governor; echo R-gov $?root:~# echo performance > /scheme/rpi-firmware/governor; echo R-gov $?root:~# echo oroot:~# echo onroot:~# echo ondroot:~# echo onderoot:~# echo ondemroot:~# echo ondemaroot:~# echo ondemanroot:~# echo ondemandroot:~# echo ondemand root:~# echo ondemand >root:~# echo ondemand > root:~# echo ondemand > /root:~# echo ondemand > /sroot:~# echo ondemand > /scroot:~# echo ondemand > /schroot:~# echo ondemand > /scheroot:~# echo ondemand > /schemroot:~# echo ondemand > /schemeroot:~# echo ondemand > /scheme/root:~# echo ondemand > /scheme/rroot:~# echo ondemand > /scheme/rproot:~# echo ondemand > /scheme/rpiroot:~# echo ondemand > /scheme/rpi-root:~# echo ondemand > /scheme/rpi-froot:~# echo ondemand > /scheme/rpi-firoot:~# echo ondemand > /scheme/rpi-firroot:~# echo ondemand > /scheme/rpi-firmroot:~# echo ondemand > /scheme/rpi-firmwroot:~# echo ondemand > /scheme/rpi-firmwaroot:~# echo ondemand > /scheme/rpi-firmwarroot:~# echo ondemand > /scheme/rpi-firmwareroot:~# echo ondemand > /scheme/rpi-firmware/root:~# echo ondemand > /scheme/rpi-firmware/groot:~# echo ondemand > /scheme/rpi-firmware/goroot:~# echo ondemand > /scheme/rpi-firmware/govroot:~# echo ondemand > /scheme/rpi-firmware/goveroot:~# echo ondemand > /scheme/rpi-firmware/goverroot:~# echo ondemand > /scheme/rpi-firmware/governroot:~# echo ondemand > /scheme/rpi-firmware/governoroot:~# echo ondemand > /scheme/rpi-firmware/governorroot:~# echo ondemand > /scheme/rpi-firmware/governor;root:~# echo ondemand > /scheme/rpi-firmware/governor; root:~# echo ondemand > /scheme/rpi-firmware/governor; eroot:~# echo ondemand > /scheme/rpi-firmware/governor; ecroot:~# echo ondemand > /scheme/rpi-firmware/governor; echroot:~# echo ondemand > /scheme/rpi-firmware/governor; echoroot:~# echo ondemand > /scheme/rpi-firmware/governor; echo root:~# echo ondemand > /scheme/rpi-firmware/governor; echo Rroot:~# echo ondemand > /scheme/rpi-firmware/governor; echo R-root:~# echo ondemand > /scheme/rpi-firmware/governor; echo R-groot:~# echo ondemand > /scheme/rpi-firmware/governor; echo R-goroot:~# echo ondemand > /scheme/rpi-firmware/governor; echo R-govroot:~# echo ondemand > /scheme/rpi-firmware/governor; echo R-gov root:~# echo ondemand > /scheme/rpi-firmware/governor; echo R-gov $root:~# echo ondemand > /scheme/rpi-firmware/governor; echo R-gov $?root:~# echo ondemand > /scheme/rpi-firmware/governor; echo R-gov $?
+rpi-firmwared: governor ondemand
+R-gov 0
+⏎                                                                                root:~# root:~# 
+### cat /scheme/rpi-firmware/throttled  (typing 5.1 s, total 5.4 s)
+root:~# croot:~# caroot:~# catroot:~# cat root:~# cat /root:~# cat /sroot:~# cat /scroot:~# cat /schroot:~# cat /scheroot:~# cat /schemroot:~# cat /schemeroot:~# cat /scheme/root:~# cat /scheme/rroot:~# cat /scheme/rproot:~# cat /scheme/rpiroot:~# cat /scheme/rpi-root:~# cat /scheme/rpi-froot:~# cat /scheme/rpi-firoot:~# cat /scheme/rpi-firroot:~# cat /scheme/rpi-firmroot:~# cat /scheme/rpi-firmwroot:~# cat /scheme/rpi-firmwaroot:~# cat /scheme/rpi-firmwarroot:~# cat /scheme/rpi-firmwareroot:~# cat /scheme/rpi-firmware/root:~# cat /scheme/rpi-firmware/troot:~# cat /scheme/rpi-firmware/throot:~# cat /scheme/rpi-firmware/thrroot:~# cat /scheme/rpi-firmware/throroot:~# cat /scheme/rpi-firmware/throtroot:~# cat /scheme/rpi-firmware/throttroot:~# cat /scheme/rpi-firmware/throttlroot:~# cat /scheme/rpi-firmware/throttleroot:~# cat /scheme/rpi-firmware/throttledroot:~# cat /scheme/rpi-firmware/throttled
+0x00080000
+⏎                                                                                root:~# root:~# 

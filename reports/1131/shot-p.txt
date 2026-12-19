@@ -1,0 +1,8 @@
+### time vc4shot 
+vc4shot: channel 1 1920x1080, list at 2048, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 1792 stat 0x8003f0ac (mode 2, frame 63)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3271557120, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: false, format: 8, x: 0, y: 0, width: 1920, height: 1080, bus: 3353346048, pitch: 37888, alpha: false }
+vc4shot: wrote /tmp/p.ppm (6220817 bytes)
+real    3.714226007s
+rc=0
+### fetched p: 6220817 bytes, stats (1920, 1080, 0.9974715507259586, 2)

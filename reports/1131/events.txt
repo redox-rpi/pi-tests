@@ -1,0 +1,22 @@
+start 18:55:01
+staged build_id = "v0.10.0-dev-172-gf8c721e5+xe9e4+o6da5" 18:55:01
+power cycle 18:55:14
+found after 30 s
+(0) banner: redox-rpi v0.10.0-dev-172-gf8c721e5+xe9e4+o6da5 (netboot, 2026-12-19T18:43:31Z) 18:56:04
+(1) done 18:56:19
+found after 0 s
+(2) vidplay: h264 1280x720, 30.00 fps, 30.0 s, sound aac, shown at 1920x1080+0+0|vidplay: PASS: 900 of 900 frames shown in 29.91 s, 0 late, 0 skipped, off the clock by 0.3 ms (at most 1.9 ms), 0 gaps in the sound| 18:56:58
+found after 4 s
+(3) 480p  18:57:28
+found after 4 s
+(3) 720p  18:57:58
+found after 0 s
+(3) 1080p vidplay: h264 1920x1080, 30.00 fps, 20.0 s, sound none, shown at 1920x1080+0+0|vidplay: PASS: 598 of 600 frames shown in 19.95 s, 1 late, 1 skipped, off the clock by 11.2 ms (at most 99.4 ms), 0 gaps in the sound| 18:58:32
+(4) shot: ### time vc4shot |real    3.714226007s|rc=0|### fetched p: 6220817 bytes, stats (1920, 1080, 0.9974715507259586, 2)| 18:59:31
+found after 0 s
+(4)  18:59:34
+(5) R-gov 0|0x00080000| 18:59:50
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 hvs-lines=1 hvs-nonempty=0 linebuf=0 refused=0 noaudio=0 18:59:50
+power cycle 19:00:02
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 19:00:42
