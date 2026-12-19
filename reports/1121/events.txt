@@ -1,0 +1,24 @@
+start 15:52:38
+staged build_id = "v0.10.0-dev-157-gd81b4536+xab94+o6da5" 15:52:38
+power cycle 15:52:50
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-157-gd81b4536+xab94+o6da5 (netboot, 2026-12-19T15:40:58Z) | btuartd line: 1 15:53:34
+(1) eth0 bound: 1 15:53:40
+(2) R-clock performance core 400000000 arm 1400000000|R-clock powersave core 250000000 arm 600000000|R-clock ondemand core 250000000 arm 1400000000| 15:54:23
+(3) bt: no answer to HCI command 1001|bt: no answer to HCI command 0c03|R-up 1|held yes| 15:54:47
+(3) clocks+diag saved: R-clock now core 399999000 arm 1400000000| 15:55:22
+(3) R-clock on core 400000000 arm 1400000000|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|scan: LE for 10 s|R-clock on core 400000000 arm 1400000000|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|scan: LE for 10 s|R-clock on core 400000000 arm 1400000000|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|scan: LE for 10 s|lost 0| 15:56:41
+(4) wifi-config rc=0 15:56:50
+(4) lease wait: found after 4 s 15:56:54
+(4) default route: dev wlan0 15:57:15
+(4) version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|R-up 0|held yes| 15:57:32
+(5) R-clock on core 400000000 arm 1400000000|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|scan: LE for 10 s|R-clock on core 400000000 arm 1400000000|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|scan: LE for 10 s|bt: no answer to HCI command 200c|R-clock on core 400000000 arm 1400000000|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|scan: LE for 10 s| 15:58:49
+(5) clocks+diag saved: R-clock now core 399999000 arm 1400000000| 15:59:24
+(5) bt: no answer to HCI command 0c01|R-github 0 2516828|lost 0|0x00080000| 16:04:10
+(6) held no| 16:04:25
+(7) eth0: eth0: bound 192.0.2.x/24 via 192.0.2.x 16:04:35
+(7) pitest rc=0: PASS version: v0.10.0-dev-157-gd81b4536+xab94+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 62 processes (piped)|PASS ps-tty: 62 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 2324 lines of this boot: no panic, out of memory or progr| 16:04:53
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 16:04:53
+power cycle 16:05:05
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" (Wi-Fi settings gone with the RAM root) 16:05:38
