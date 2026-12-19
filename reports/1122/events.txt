@@ -1,0 +1,16 @@
+start 16:07:07
+staged build_id = "v0.10.0-dev-157-g655f900f+xa98c+o6da5" 16:07:07
+power cycle 16:07:20
+found after 28 s
+(0) banner: redox-rpi v0.10.0-dev-157-g655f900f+xa98c+o6da5 (netboot, 2026-12-19T15:03:38Z) 16:08:18
+(1) done 16:08:44
+(2) started; found after 277 s 16:13:27
+(3) done 16:15:06
+(4) c1: bench: maxrss=0kB 16:16:05
+(4) c2: bench: maxrss=0kB 16:18:25
+(4) c3: bench: maxrss=0kB 16:19:56
+(5) done 16:20:03
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 | BENCH md5: BENCH md5 480p got MD5=ecc5f9cae46773d15b2e4f2df917dd6c want MD5=ecc5f9cae46773d15b2e4f2df917dd6c|BENCH md5 720p got MD5=c44a5c845b5d77f174c580995aee6426 want MD5=c44a5c845b5d77f174c580995aee6426|BENCH md5 1080p got MD5=a6bfeedbb25b25aa4914d76f5b2e682d want MD5=a6bfeedbb25b25aa4914d76f5b2e682d| 16:20:03
+power cycle 16:20:15
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 16:20:43
