@@ -1,0 +1,16 @@
+start 11:46:27
+staged build_id = "v0.10.0-dev-156-g58fb5e69+x9cc2+o6da5" 11:46:27
+power cycle 11:46:39
+found after 29 s
+login 41 s after power-on 11:47:08
+(1) pitest rc=0: PASS version: v0.10.0-dev-156-g58fb5e69+x9cc2+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 58 processes (piped)|PASS ps-tty: 58 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 165 lines of this boot: no panic, out of memory or progra| 11:47:25
+read idle1 rc=0 11:47:26
+read idle2 rc=0 11:48:28
+load rc=0 11:50:19
+ping:  11:50:19
+read after1 rc=0 11:50:31
+read after2 rc=0 11:51:32
+serial: panicked=0 kernel-panic=0 sync-exc=0 unhandled=0 starts=1 11:51:32
+power cycle 11:51:45
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 11:52:18

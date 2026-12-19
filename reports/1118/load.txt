@@ -1,0 +1,102 @@
+### for i in 1..=20; sleep 90 &; end; echo jobs-started; cat /usr/bin/* > /dev/null ^> /dev/null; echo cat-done; sleep 5; echo ===load1; cat /scheme/sys/memory; ps | grep -c sleep; sleep 30; echo ===load2; cat /scheme/sys/memory; sleep 60; echo ===waited; ps | grep -c sleep  (110.3 s)
+ion: bg [0] 175
+ion: ([0] 175) exited with 0
+ion: bg [0] 177
+ion: bg [1] 179
+ion: ([1] 179) exited with 0
+ion: bg [1] 180
+ion: bg [2] 183
+ion: ([2] 183) exited with 0
+ion: bg [2] 185
+ion: bg [3] 187
+ion: bg [4] 189
+ion: bg [5] 191
+ion: ([5] 191) exited with 0
+ion: bg [5] 193
+ion: ([5] 193) exited with 0
+ion: bg [5] 195
+ion: ([5] 195) exited with 0
+ion: bg [5] 197
+ion: bg [6] 199
+ion: bg [7] 201
+ion: ([7] 201) exited with 0
+ion: bg [7] 203
+ion: ([7] 203) exited with 0
+ion: bg [7] 205
+ion: bg [8] 207
+ion: ([8] 207) exited with 0
+ion: bg [8] 209
+ion: ([8] 209) exited with 0
+ion: bg [8] 211
+ion: ([8] 211) exited with 0
+ion: bg [8] 213
+jobs-started
+cat-done
+===load1
+MemTotal: 735772 kB
+MemUsed: 332068 kB
+MemFree: 403704 kB
+KernelHeap: 2048 kB
+KernelHeapUsed: 1812 kB
+KernelStacks: 6464 kB
+PageTables: 3892 kB
+UserPrivate: 305656 kB
+UserShared: 97568 kB
+UserPhys: 70336 kB
+UserVirtual: 733756 kB
+AddressSpaces: 78
+UserFrames: 317876 kB
+UserDma: 0 kB
+Kernel: 14192 kB
+KernelOther: 1788 kB
+Threads: 101
+BootReserved: 2912 kB
+UsedUserMapped: 317256 kB
+UsedUserHeld: 568 kB
+UsedUserDma: 52 kB
+UsedUserTables: 3892 kB
+UsedKernelHeap: 2048 kB
+UsedKernelStacks: 6976 kB
+UsedKernelTables: 12 kB
+UsedFileTables: 1248 kB
+Unaccounted: 16 kB
+20
+===load2
+MemTotal: 735772 kB
+MemUsed: 332076 kB
+MemFree: 403696 kB
+KernelHeap: 2048 kB
+KernelHeapUsed: 1812 kB
+KernelStacks: 6464 kB
+PageTables: 3892 kB
+UserPrivate: 305664 kB
+UserShared: 97568 kB
+UserPhys: 70336 kB
+UserVirtual: 733764 kB
+AddressSpaces: 78
+UserFrames: 317884 kB
+UserDma: 0 kB
+Kernel: 14192 kB
+KernelOther: 1788 kB
+Threads: 101
+BootReserved: 2912 kB
+UsedUserMapped: 317264 kB
+UsedUserHeld: 568 kB
+UsedUserDma: 52 kB
+UsedUserTables: 3892 kB
+UsedKernelHeap: 2048 kB
+UsedKernelStacks: 6976 kB
+UsedKernelTables: 12 kB
+UsedFileTables: 1248 kB
+Unaccounted: 16 kB
+ion: ([0] 177) exited with 0
+ion: ([4] 189) exited with 0
+ion: ([2] 185) exited with 0
+ion: ([3] 187) exited with 0
+ion: ([5] 197) exited with 0
+ion: ([6] 199) exited with 0
+ion: ([7] 205) exited with 0
+ion: ([8] 213) exited with 0
+ion: ([1] 180) exited with 0
+===waited
+0
