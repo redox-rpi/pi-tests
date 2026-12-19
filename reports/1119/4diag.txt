@@ -1,0 +1,56 @@
+### bt diag  (typing 1.1 s, total 18.2 s)
+root:~# bt info | grep versionroot:~# bt info | grep versionroot:~# bt info | grep versionroot:~# bt droot:~# bt diroot:~# bt diaroot:~# bt diagroot:~# bt diag
+gpio 30: mode alt5, level 0, pull up
+gpio 31: mode alt5, level 0, pull none
+gpio 32: mode alt5, level 1, pull none
+gpio 33: mode alt5, level 1, pull up
+gpio 43: mode alt0, level 0, pull unknown
+gpio 43 sampled 200 times: 99 high, 101 low
+lpo: enabled 1, busy 1, source 1, divi 585, divf 3840, rate_hz 32768, ctl 0x00000291, div 0x00249f00
+bt_power: 1
+bt_power_config before: direction out, polarity 0, term_en 0, pull_up 0, state 1
+wifi_power before: 1
+drive test, WL_ON as found: BT_ON 0: gpio 30 0, gpio 33 1
+drive test, WL_ON as found: BT_ON 1, 6272 samples in 2 s: gpio 30 low 6272 (first after 1 ms), gpio 33 high 6272 (first after 1 ms)
+rpi-firmwared: Wi-Fi power 1, tag not marked answered
+wifi_power: 1
+drive test, WL_ON 1: BT_ON 0: gpio 30 0, gpio 33 1
+drive test, WL_ON 1: BT_ON 1, 6275 samples in 2 s: gpio 30 low 6275 (first after 1 ms), gpio 33 high 6275 (first after 1 ms)
+power: cycled
+bt_power_config after: direction out, polarity 0, term_en 0, pull_up 0, state 1
+wifi_power after: 1
+core clock idle: firmware reports 250000000, measures 400000000
+core clock under load: firmware reports 250000000, measures 400000000
+netstack-watch: alive at 180 s, idle for 0 s, 9740 events (5108 network), 5052 frames in
+core clock after: firmware reports 250000000, measures 400000000
+uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low
+flow auto:
+  before: cts_line 0, rts 1, tx_fifo 0, rx_fifo 0, cntl 0x3f, msr 0x10, lost 0
+  after: cts_line 0, rts 1, tx_fifo 4, rx_fifo 0, cntl 0x3f, msr 0x10, lost 0
+  received: nothing
+flow auto-low:
+  before: cts_line 0, rts 0, tx_fifo 0, rx_fifo 0, cntl 0xff, msr 0x10, lost 0
+  after: cts_line 0, rts 0, tx_fifo 0, rx_fifo 0, cntl 0xff, msr 0x10, lost 0
+  received: nothing
+flow none:
+  before: cts_line 0, rts 0, tx_fifo 0, rx_fifo 0, cntl 0x03, msr 0x10, lost 0
+  after: cts_line 0, rts 0, tx_fifo 0, rx_fifo 0, cntl 0x03, msr 0x10, lost 0
+  received: nothing
+no answer with any flow setting
+baud sweep: cts_line 0 after 0 ms
+  assumed core 250 MHz (firmware reports 250000000, measures 249999000): 04 0e 04 01 4c fc 00 04 10 01 00  <- Command Complete
+  assumed core 275 MHz (firmware reports 250000000, measures 250000000): nothing
+  assumed core 300 MHz (firmware reports 250000000, measures 250000000): c2 40 00 f8
+  assumed core 325 MHz (firmware reports 250000000, measures 250000000): 42 40 00 02 21 41 10 08 02 c0
+  assumed core 350 MHz (firmware reports 250000000, measures 250000000): 62 20 02 62 20 02 62 20 02
+  assumed core 375 MHz (firmware reports 250000000, measures 250000000): 22 11 c0 11 06 20 8c 03 f0
+  assumed core 400 MHz (firmware reports 250000000, measures 250000000): 20 84 10 22 08 89 30 80
+  assumed core 450 MHz (firmware reports 250000000, measures 250000000): 10 03 04 20 20 04 00
+  assumed core 500 MHz (firmware reports 250000000, measures 250000000): 09 84 09 84 09 84 09 84
+uart: core clock 250000000 Hz set by firmware (firmware measures 250000000), 115313 baud, flow none
+baud sweep answered for core MHz: 250
+power: cycled
+uart: core clock 250000000 Hz set by firmware (firmware measures 250000000), 115313 baud, flow auto-low
+reset at the driver's clock, flow auto-low: 04 0e 04 01 03 0c 00  <- Command Complete
+reset at the driver's clock, flow none: 04 0e 04 01 03 0c 00  <- Command Complete
+⏎                                                                                root:~# root:~# 
