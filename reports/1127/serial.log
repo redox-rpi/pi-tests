@@ -1,0 +1,520 @@
+]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# r]0;root: /home/rootroot:~# re]0;root: /home/rootroot:~# reb]0;root: /home/rootroot:~# rebo]0;root: /home/rootroot:~# reboo]0;root: /home/rootroot:~# reboot]0;root: /home/rootroot:~# reboot
+kreset�
+
+U-Boot 2026.10 (Nov 24 2026 - 19:42:15 +0000)
+
+DRAM:  3.9 GiB
+RPI 400 (0xc03131)
+Core:  213 devices, 17 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Loading Environment from FAT...Card did not respond to voltage select! : -110
+** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+USB XHCI 1.00
+Bus xhci_pci: 3 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot: 2Hit any key to stop autoboot: 1Hit any key to stop autoboot: 0
+ethernet@7d580000 Waiting for PHY auto negotiation to complete. done
+DHCP client bound to address 192.0.2.x (3 ms)
+##################################################
+5146 bytes transferred in 2 ms (2.5 MiB/s)
+Bytes transferred = 5146 (141a hex)
+## Executing script at 05400000
+*** U-Boot Boot Menu ***Press UP/DOWN to move, ENTER to select, ESC to quit1. Network: pi400/2. Network: stable/0. ExitHit any key to stop autoboot: 3 Hit any key to stop autoboot: 2 Hit any key to stop autoboot: 1 redox-rpi: boot net pi400/
+redox-rpi: network boot from 192.0.2.x
+##################################################
+83764461 bytes transferred in 1443 ms (55.4 MiB/s)
+Bytes transferred = 83764461 (4fe24ed hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 268435456 = 0x10000000
+Created "redox"
+Block 0x0+0x80000 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000022	0x000007ff	"BIOS"
+	attrs:	0x0000000000000000
+	type:	21686148-6449-6e6f-744e-656564454649
+	guid:	920c0412-8a4a-4906-aa23-06acae9ce831
+  2	0x00000800	0x00000fff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	9861933c-4a94-43c7-941d-6cbc5d910518
+  3	0x00001000	0x0007f7ff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	5bff9df9-a627-4e39-adb8-43767899611e
+##################################################
+166400 bytes transferred in 1 ms (158.7 MiB/s)
+Bytes transferred = 166400 (28a00 hex)
+78Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+mmc1 busy timeout increasing to: 200 ms
+mmc1 busy timeout increasing to: 400 ms
+mmc1 busy timeout increasing to: 800 ms
+mmc1 busy timeout increasing to: 1600 ms
+mmc1 busy timeout increasing to: 3200 ms
+mmc1 busy timeout
+Card did not respond to voltage select! : -110
+No EFI variables loaded
+Booting /\pi400\bootloader-live.efi
+WARN - Failed to locate Outputs: Status(0x800000000000000E) "not found"
+INFO - Currently in EL2
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Hardware descriptor: DeviceTree(39b58000, f000)
+Looking for RedoxFS:
+WARN - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+RedoxFS b73f7593-c1f4-4dde-96e4-fff0c0b55847: 253 MiB
+
+live: 0/253 MiBlive: 0/253 MiBlive: 1/253 MiBlive: 2/253 MiBlive: 3/253 MiBlive: 4/253 MiBlive: 5/253 MiBlive: 6/253 MiBlive: 7/253 MiBlive: 8/253 MiBlive: 9/253 MiBlive: 10/253 MiBlive: 11/253 MiBlive: 12/253 MiBlive: 13/253 MiBlive: 14/253 MiBlive: 15/253 MiBlive: 16/253 MiBlive: 17/253 MiBlive: 18/253 MiBlive: 19/253 MiBlive: 20/253 MiBlive: 21/253 MiBlive: 22/253 MiBlive: 23/253 MiBlive: 24/253 MiBlive: 25/253 MiBlive: 26/253 MiBlive: 27/253 MiBlive: 28/253 MiBlive: 29/253 MiBlive: 30/253 MiBlive: 31/253 MiBlive: 32/253 MiBlive: 33/253 MiBlive: 34/253 MiBlive: 35/253 MiBlive: 36/253 MiBlive: 37/253 MiBlive: 38/253 MiBlive: 39/253 MiBlive: 40/253 MiBlive: 41/253 MiBlive: 42/253 MiBlive: 43/253 MiBlive: 44/253 MiBlive: 45/253 MiBlive: 46/253 MiBlive: 47/253 MiBlive: 48/253 MiBlive: 49/253 MiBlive: 50/253 MiBlive: 51/253 MiBlive: 52/253 MiBlive: 53/253 MiBlive: 54/253 MiBlive: 55/253 MiBlive: 56/253 MiBlive: 57/253 MiBlive: 58/253 MiBlive: 59/253 MiBlive: 60/253 MiBlive: 61/253 MiBlive: 62/253 MiBlive: 63/253 MiBlive: 64/253 MiBlive: 65/253 MiBlive: 66/253 MiBlive: 67/253 MiBlive: 68/253 MiBlive: 69/253 MiBlive: 70/253 MiBlive: 71/253 MiBlive: 72/253 MiBlive: 73/253 MiBlive: 74/253 MiBlive: 75/253 MiBlive: 76/253 MiBlive: 77/253 MiBlive: 78/253 MiBlive: 79/253 MiBlive: 80/253 MiBlive: 81/253 MiBlive: 82/253 MiBlive: 83/253 MiBlive: 84/253 MiBlive: 85/253 MiBlive: 86/253 MiBlive: 87/253 MiBlive: 88/253 MiBlive: 89/253 MiBlive: 90/253 MiBlive: 91/253 MiBlive: 92/253 MiBlive: 93/253 MiBlive: 94/253 MiBlive: 95/253 MiBlive: 96/253 MiBlive: 97/253 MiBlive: 98/253 MiBlive: 99/253 MiBlive: 100/253 MiBlive: 101/253 MiBlive: 102/253 MiBlive: 103/253 MiBlive: 104/253 MiBlive: 105/253 MiBlive: 106/253 MiBlive: 107/253 MiBlive: 108/253 MiBlive: 109/253 MiBlive: 110/253 MiBlive: 111/253 MiBlive: 112/253 MiBlive: 113/253 MiBlive: 114/253 MiBlive: 115/253 MiBlive: 116/253 MiBlive: 117/253 MiBlive: 118/253 MiBlive: 119/253 MiBlive: 120/253 MiBlive: 121/253 MiBlive: 122/253 MiBlive: 123/253 MiBlive: 124/253 MiBlive: 125/253 MiBlive: 126/253 MiBlive: 127/253 MiBlive: 128/253 MiBlive: 129/253 MiBlive: 130/253 MiBlive: 131/253 MiBlive: 132/253 MiBlive: 133/253 MiBlive: 134/253 MiBlive: 135/253 MiBlive: 136/253 MiBlive: 137/253 MiBlive: 138/253 MiBlive: 139/253 MiBlive: 140/253 MiBlive: 141/253 MiBlive: 142/253 MiBlive: 143/253 MiBlive: 144/253 MiBlive: 145/253 MiBlive: 146/253 MiBlive: 147/253 MiBlive: 148/253 MiBlive: 149/253 MiBlive: 150/253 MiBlive: 151/253 MiBlive: 152/253 MiBlive: 153/253 MiBlive: 154/253 MiBlive: 155/253 MiBlive: 156/253 MiBlive: 157/253 MiBlive: 158/253 MiBlive: 159/253 MiBlive: 160/253 MiBlive: 161/253 MiBlive: 162/253 MiBlive: 163/253 MiBlive: 164/253 MiBlive: 165/253 MiBlive: 166/253 MiBlive: 167/253 MiBlive: 168/253 MiBlive: 169/253 MiBlive: 170/253 MiBlive: 171/253 MiBlive: 172/253 MiBlive: 173/253 MiBlive: 174/253 MiBlive: 175/253 MiBlive: 176/253 MiBlive: 177/253 MiBlive: 178/253 MiBlive: 179/253 MiBlive: 180/253 MiBlive: 181/253 MiBlive: 182/253 MiBlive: 183/253 MiBlive: 184/253 MiBlive: 185/253 MiBlive: 186/253 MiBlive: 187/253 MiBlive: 188/253 MiBlive: 189/253 MiBlive: 190/253 MiBlive: 191/253 MiBlive: 192/253 MiBlive: 193/253 MiBlive: 194/253 MiBlive: 195/253 MiBlive: 196/253 MiBlive: 197/253 MiBlive: 198/253 MiBlive: 199/253 MiBlive: 200/253 MiBlive: 201/253 MiBlive: 202/253 MiBlive: 203/253 MiBlive: 204/253 MiBlive: 205/253 MiBlive: 206/253 MiBlive: 207/253 MiBlive: 208/253 MiBlive: 209/253 MiBlive: 210/253 MiBlive: 211/253 MiBlive: 212/253 MiBlive: 213/253 MiBlive: 214/253 MiBlive: 215/253 MiBlive: 216/253 MiBlive: 217/253 MiBlive: 218/253 MiBlive: 219/253 MiBlive: 220/253 MiBlive: 221/253 MiBlive: 222/253 MiBlive: 223/253 MiBlive: 224/253 MiBlive: 225/253 MiBlive: 226/253 MiBlive: 227/253 MiBlive: 228/253 MiBlive: 229/253 MiBlive: 230/253 MiBlive: 231/253 MiBlive: 232/253 MiBlive: 233/253 MiBlive: 234/253 MiBlive: 235/253 MiBlive: 236/253 MiBlive: 237/253 MiBlive: 238/253 MiBlive: 239/253 MiBlive: 240/253 MiBlive: 241/253 MiBlive: 242/253 MiBlive: 243/253 MiBlive: 244/253 MiBlive: 245/253 MiBlive: 246/253 MiBlive: 247/253 MiBlive: 248/253 MiBlive: 249/253 MiBlive: 250/253 MiBlive: 251/253 MiBlive: 252/253 MiBlive: 253/253 MiB
+Switching to live disk
+usr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 1/1 MiBusr/lib/boot/kernel: 1/1 MiB
+usr/lib/boot/initfs: 0/11 MiBusr/lib/boot/initfs: 0/11 MiBusr/lib/boot/initfs: 1/11 MiBusr/lib/boot/initfs: 2/11 MiBusr/lib/boot/initfs: 3/11 MiBusr/lib/boot/initfs: 4/11 MiBusr/lib/boot/initfs: 5/11 MiBusr/lib/boot/initfs: 6/11 MiBusr/lib/boot/initfs: 7/11 MiBusr/lib/boot/initfs: 8/11 MiBusr/lib/boot/initfs: 9/11 MiBusr/lib/boot/initfs: 10/11 MiBusr/lib/boot/initfs: 11/11 MiBusr/lib/boot/initfs: 11/11 MiB
+kernel_entry(0x39b76000, 0xffff800039ab4000, 0xffffff000009b1f0, 0x3abfbe20)
+KernelArgs {
+    kernel_base: 0x39901000,
+    kernel_size: 0x18cca8,
+    stack_base: 0x39a94000,
+    stack_size: 0x20000,
+    env_base: 0x398f1000,
+    env_size: 0xc5,
+    acpi_rsdp_base: 0x39b58000,
+    acpi_rsdp_size: 0xf000,
+    areas_base: 0x39ba4030,
+    areas_size: 0x6000,
+    bootstrap_base: 0x28446000,
+    bootstrap_size: 0xb5d000,
+}
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3677 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 7456 KB
+kernel::memory::dma_zone:INFO -- DMA zone: 262144 KiB below 0x40000000 for DMA buffers (RAM up to 0xfc000000)
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x398b2000, idmap=0x398b3000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC xx:xx:xx from the devicetree
+bcmgenetd: link up, Mbit1000
+vesad: No boot framebuffer
+fbbootlogd: No display present yet: Invalid argument (os error 22)
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+removing handle: id: 2, Some(List([48, 10]))
+init: switchroot to /usr /etc
+1970-01-01T01-00-17.684+01:00 [@hwd:18 INFO] using devicetree backend
+1970-01-01T01-00-17.697+01:00 [@pcid::cfg_access::brcmstb:109 INFO] pcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)
+1970-01-01T01-00-17.697+01:00 [@pcid::cfg_access::brcmstb:160 INFO] pcid: PCIe bridge reset 0x3 (bridge in reset)
+1970-01-01T01-00-17.701+01:00 [@pcid::cfg_access::brcmstb:171 INFO] pcid: PCIe bridge out of reset, revision 0x304
+1970-01-01T01-00-17.702+01:00 [@pcid::cfg_access::brcmstb:186 INFO] pcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead
+1970-01-01T01-00-17.802+01:00 [@pcid::cfg_access::brcmstb:232 INFO] pcid: PCIe link up (status 0xb0)
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+1970-01-01T01-00-17.894+01:00 [@pcid::cfg_access::brcmstb:393 INFO] pcid: firmware loaded the VL805 firmware
+1970-01-01T01-00-17.904+01:00 [@pcid::cfg_access::brcmstb:323 INFO] pcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)
+1970-01-01T01-00-17.905+01:00 [@pcid::cfg_access::brcmstb:262 INFO] pcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)
+1970-01-01T01-00-17.906+01:00 [@pcid::cfg_access::brcmstb:267 INFO] pcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)
+1970-01-01T01-00-17.907+01:00 [@pcid:251 INFO] PCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV
+1970-01-01T01-00-17.908+01:00 [@pcid:348 INFO] PCI 0000:00:00.0 14E4:2711 192.0.2.x PciPciBridge
+1970-01-01T01-00-17.909+01:00 [@pcid:348 INFO] PCI 0000:01:00.0 1106:3483 0C.03.30.01 UsbController Xhci
+inputd: keyboard layout de from the firmware (rpi-country-code 5)
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+1970-01-01T01-00-17.984+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+1970-01-01T01-00-17.984+01:00 [@fbcond::text:45 ERROR] fbcond: No display present yet: Invalid argument (os error 22)
+bcm2835-gpiod: 54 pins at 0xfe200000
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+1970-01-01T01-00-18.047+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-18.069+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+1970-01-01T01-00-18.120+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+1970-01-01T01-00-18.141+01:00 [@xhcid::xhci::device::enumerator:115 INFO] Device on port 1 was attached
+devshd: listening on port 2323
+DHCP: eth0 got 192.0.2.x/24
+DHCP: default route via 192.0.2.x (eth0)
+1970-01-01T01-00-18.174+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-18.181+01:00 [@usbhubd:252 INFO] power on port 2
+1970-01-01T01-00-18.187+01:00 [@usbhubd:252 INFO] power on port 3
+1970-01-01T01-00-18.193+01:00 [@usbhubd:252 INFO] power on port 4
+redoxfs: no RedoxFS on /scheme/disk.mmc/0p1, data not mounted
+bootstrap: initfs released, 11384 KiB back to the kernel
+init: initfs released
+timesync: clock set to 2026-12-19 17:21:44 UTC from the build time
+timesync: clock set to 2026-12-19 17:28:50 UTC, offset +426.850 s (pool.ntp.org (192.0.2.x) +426.850 s, pool.ntp.org (192.0.2.x) +426.849 s, pool.ntp.org (192.0.2.x) +426.853 s)
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.10.0-dev-159-g3e463224+xbea8+o6da5 (netboot, 2026-12-19T17:21:44Z)
+experiments: ffmpeg-bench pi400 pi400-mem timesync
+
+⏎                                                                                redox login: redox login: 2026-12-19T18-28-51.832+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(POWER))
+2026-12-19T18-28-51.834+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-19T18-28-51.836+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-19T18-28-51.838+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-19T18-28-51.839+01:00 [@usbhubd:295 INFO] reset port 4
+logsink: sending the log to the syslog server 192.0.2.x:514 (LOG_SERVER) as rpi-netboot-<id>
+2026-12-19T18-28-52.847+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-19T18-28-52.868+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-19T18-28-52.869+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-19T18-28-52.871+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-19T18-28-52.872+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-19T18-28-52.940+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+2026-12-19T18-28-52.951+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-19T18-28-52.958+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-19T18-28-52.962+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-19T18-28-52.962+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-19T18-28-52.965+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-19T18-28-52.971+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-19T18-28-52.971+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-19T18-28-52.972+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-19T18-28-52.991+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-19T18-28-53.019+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Welcome to Redox OS!
+ 
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# c]0;root: /home/rootroot:~# ca]0;root: /home/rootroot:~# cat]0;root: /home/rootroot:~# cat ]0;root: /home/rootroot:~# cat /]0;root: /home/rootroot:~# cat /s]0;root: /home/rootroot:~# cat /sc]0;root: /home/rootroot:~# cat /sch]0;root: /home/rootroot:~# cat /sche]0;root: /home/rootroot:~# cat /schem]0;root: /home/rootroot:~# cat /scheme]0;root: /home/rootroot:~# cat /scheme/]0;root: /home/rootroot:~# cat /scheme/r]0;root: /home/rootroot:~# cat /scheme/rp]0;root: /home/rootroot:~# cat /scheme/rpi]0;root: /home/rootroot:~# cat /scheme/rpi-]0;root: /home/rootroot:~# cat /scheme/rpi-f]0;root: /home/rootroot:~# cat /scheme/rpi-fi]0;root: /home/rootroot:~# cat /scheme/rpi-fir]0;root: /home/rootroot:~# cat /scheme/rpi-firm]0;root: /home/rootroot:~# cat /scheme/rpi-firmw]0;root: /home/rootroot:~# cat /scheme/rpi-firmwa]0;root: /home/rootroot:~# cat /scheme/rpi-firmwar]0;root: /home/rootroot:~# cat /scheme/rpi-firmware]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/t]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/te]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/tem]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temp]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/tempe]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temper]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/tempera]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperat]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperatu]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperatur]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature
+35986
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/c]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/cl]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clo]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/cloc]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clock]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks
+emmc 250000000 250000000
+uart 48000000 1000000000
+arm 600000000 1800000000
+core 200000000 500000000
+v3d 250000000 500000000
+h264 250000000 500000000
+isp 250000000 500000000
+sdram 400000000 400000000
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# f]0;root: /home/rootroot:~# ff]0;root: /home/rootroot:~# ffm]0;root: /home/rootroot:~# ffmp]0;root: /home/rootroot:~# ffmpe]0;root: /home/rootroot:~# ffmpeg]0;root: /home/rootroot:~# ffmpeg-]0;root: /home/rootroot:~# ffmpeg-b]0;root: /home/rootroot:~# ffmpeg-be]0;root: /home/rootroot:~# ffmpeg-ben]0;root: /home/rootroot:~# ffmpeg-benc]0;root: /home/rootroot:~# ffmpeg-bench]0;root: /home/rootroot:~# ffmpeg-bench-]0;root: /home/rootroot:~# ffmpeg-bench-r]0;root: /home/rootroot:~# ffmpeg-bench-ru]0;root: /home/rootroot:~# ffmpeg-bench-run]0;root: /home/rootroot:~# ffmpeg-bench-run
+rpi-firmwared: governor performance
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(23)
+BENCH speed 480p threads=1 round=1 bench: utime=0.000s stime=0.000s rtime=2.868s arm 1800000000 1800000000 temp 36473 0x00000000
+BENCH speed 480p threads=2 round=1 bench: utime=0.000s stime=0.000s rtime=2.455s arm 1800000000 1800000000 temp 37447 0x00000000
+BENCH speed 480p threads=3 round=1 bench: utime=0.000s stime=0.000s rtime=2.336s arm 1800000000 1800000000 temp 36960 0x00000000
+BENCH speed 480p threads=4 round=1 bench: utime=0.000s stime=0.000s rtime=1.817s arm 1800000000 1800000000 temp 38909 0x00000000
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(45)
+BENCH speed 480p threads=1 round=2 bench: utime=0.000s stime=0.000s rtime=2.848s arm 1800000000 1800000000 temp 38909 0x00000000
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(54)
+BENCH speed 480p threads=2 round=2 bench: utime=0.000s stime=0.000s rtime=1.986s arm 1800000000 1800000000 temp 37447 0x00000000
+BENCH speed 480p threads=3 round=2 bench: utime=0.000s stime=0.000s rtime=2.103s arm 1800000000 1800000000 temp 38909 0x00000000
+BENCH speed 480p threads=4 round=2 bench: utime=0.000s stime=0.000s rtime=3.060s arm 1800000000 1800000000 temp 37934 0x00000000
+[INFO ffmpeg-bench@src/platform/redox/mod.rs:825] TODO: getrusage(0, 0x7ffffffffc70): not implemented
+BENCH md5 480p got MD5=ecc5f9cae46773d15b2e4f2df917dd6c want MD5=ecc5f9cae46773d15b2e4f2df917dd6c
+BENCH convert 480p scale=flags=bilinear,format=bgra bench: utime=0.000s stime=0.000s rtime=3.846s arm 1800000000 1800000000
+BENCH convert 480p scale=flags=bilinear+accurate_rnd,format=bgra bench: utime=0.000s stime=0.000s rtime=5.373s arm 1800000000 1800000000
+BENCH convert 480p scale=1920:1080:flags=fast_bilinear,format=bgra bench: utime=0.000s stime=0.000s rtime=12.651s arm 1800000000 1800000000
+ion: bg [0] 110
+PS-BEGIN 480p
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR+   #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #1    F          00:00:00.02 00:00:00.00 85.0 KB 384 KB  1.33 MB initfs
+0     0     0     UB    #2    F          00:00:00.13 00:00:00.01 125 KB  752 KB  1.73 MB procmgr
+0     0     0     UB    #2    F          00:00:00.02 00:00:00.00 97.0 KB 376 KB  1.33 MB initnsmgr
+1     0     0     UB    #1    F          00:00:00.06 00:00:00.11 849 KB  76.0 KB 1.86 MB /scheme/initfs/bin/init
+2     0     0     UB    #3    F          00:00:00.00 00:00:00.00 573 KB  164 KB  3.58 MB /scheme/initfs/bin/logd
+2     0     0     UB    #1    F          00:00:00.01 00:00:00.00 573 KB  164 KB  3.58 MB /scheme/initfs/bin/logd
+3     0     0     UB    #2    F          00:00:00.00 00:00:00.00 637 KB  152 KB  1.73 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.00 517 KB  124 KB  1.55 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 441 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #0    F          00:00:00.00 00:00:00.00 549 KB  124 KB  1.61 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #3    F          00:00:00.00 00:00:00.00 441 KB  316 KB  1.67 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.77 MB 92.0 KB 2.77 MB /scheme/initfs/bin/ramfs
+9     0     0     UB    #2    F          00:00:00.10 00:00:00.07 645 KB  264 KB  5.71 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #0    F          00:00:00.00 00:00:00.00 645 KB  264 KB  5.71 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #0    F          00:00:00.20 00:00:00.20 645 KB  264 KB  5.71 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #3    F          00:00:00.13 00:00:00.08 1.55 MB 136 KB  2.62 MB /scheme/initfs/bin/bcmgenetd
+11    0     0     UB    #0    F          00:00:00.00 00:00:00.00 633 KB  120 KB  1.67 MB /scheme/initfs/bin/inputd
+12    0     0     UB    #0    F          00:00:00.22 00:00:00.00 545 KB  132 KB  1.61 MB /scheme/initfs/bin/lived
+14    0     0     UB    #2    F          00:00:00.00 00:00:00.01 2.73 MB 132 KB  5.85 MB /scheme/initfs/bin/fbbootlogd
+18    0     0     UB    #0    F          00:00:04.14 00:00:01.81 55.6 MB 144 KB  68.3 MB /scheme/initfs/bin/redoxfs
+20    0     0     UB    #0    F          00:00:00.01 00:00:00.04 745 KB  124 KB  1.80 MB /usr/bin/pcid
+21    0     0     UB    #2    F          00:00:00.04 00:00:00.03 505 KB  132 KB  1.56 MB /usr/bin/ptyd
+23    0     0     UB    #0    F          00:00:00.00 00:00:00.00 609 KB  128 KB  1.67 MB /usr/bin/sudo
+26    0     0     UB    #0    F          00:00:00.17 00:00:00.01 2.96 MB 184 KB  6.16 MB /usr/bin/fbcond
+27    0     0     UB    #2    F          00:00:00.54 00:00:00.46 769 KB  128 KB  1.80 MB /usr/bin/getty
+28    0     0     UB    #3    F          00:00:00.00 00:00:00.00 561 KB  128 KB  1.61 MB /usr/bin/bcm2835-gpiod
+29    0     0     UB    #1    F          00:00:00.00 00:00:00.00 553 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+30    0     0     UB    #0    F          00:00:00.00 00:00:00.00 561 KB  128 KB  1.61 MB /usr/bin/bcm2835-spid
+32    0     0     US    #2    F          00:00:00.01 00:00:00.01 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #3    F          00:00:00.01 00:00:00.00 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #2    F          00:00:00.13 00:00:00.05 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     US    #1    F          00:00:00.58 00:00:00.58 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #1    F          00:00:00.00 00:00:00.00 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #0    F          00:00:00.00 00:00:00.00 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+33    0     0     UB    #3    F          00:00:00.16 00:00:00.20 2.12 MB 252 KB  5.32 MB /usr/bin/netstack
+33    0     0     US    #2    F          00:00:00.01 00:00:00.01 2.12 MB 252 KB  5.32 MB /usr/bin/netstack
+34    0     0     UB    #0    F          00:00:00.33 00:00:00.50 769 KB  128 KB  1.80 MB /usr/bin/getty
+35    0     0     US    #1    F          00:00:00.03 00:00:00.05 765 KB  124 KB  2.81 MB /usr/bin/logsink
+36    0     0     US    #2    F          00:00:00.05 00:00:00.14 629 KB  120 KB  1.67 MB /usr/lib/drivers/usbhubd
+37    0     0     UB    #3    F          00:00:00.00 00:00:00.01 1017 KB 76.0 KB 1.92 MB /usr/bin/dhcpd
+38    0     0     UB    #1    F          00:00:00.00 00:00:00.00 637 KB  128 KB  1.67 MB /usr/bin/devshd
+43    0     0     US    #3    F          00:00:00.00 00:00:00.01 725 KB  128 KB  1.81 MB /usr/bin/timesync
+44    0     0     UB    #1    F          00:00:00.13 00:00:00.01 1.23 MB 120 KB  2.29 MB /usr/bin/login
+45    0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.18 MB 184 KB  2.35 MB /usr/bin/login
+46    0     0     UB    #1    F          00:00:00.00 00:00:00.01 745 KB  112 KB  1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #3    F          00:00:00.00 00:00:00.01 745 KB  112 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #0    F          00:00:00.02 00:00:00.05 2.99 MB 136 KB  4.13 MB /usr/bin/ion
+55    0     0     UB    #2    F          00:00:00.08 00:00:00.17 185 KB  2.96 MB 6.01 MB /usr/bin/ffmpeg-bench-run
+55    0     0     US    #0    F          00:00:00.01 00:00:00.01 185 KB  2.96 MB 6.01 MB /usr/bin/ffmpeg-bench-run
+110   0     0     UB    #1    F          00:00:00.00 00:00:00.00 173 KB  2.90 MB 4.00 MB /usr/bin/ffmpeg-bench-run
+112   0     0     US    #2    F          00:00:00.13 00:00:00.15 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+112   0     0     UB    #2    F          00:00:00.48 00:00:00.48 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+112   0     0     UB    #2    F          00:00:00.58 00:00:00.58 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+112   0     0     UB    #2    F          00:00:00.60 00:00:00.60 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+112   0     0     UB    #2    F          00:00:00.52 00:00:00.52 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+112   0     0     UB    #2    F          00:00:00.03 00:00:00.07 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+112   0     0     UB    #2    F          00:00:00.00 00:00:00.00 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+112   0     0     UB    #1    F          00:00:00.00 00:00:00.00 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+112   0     0     UB    #2    F          00:00:00.00 00:00:00.00 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+112   0     0     UB    #1    F          00:00:00.00 00:00:00.00 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+112   0     0     UB    #1    F          00:00:00.01 00:00:00.01 21.2 MB 932 KB  32.6 MB /usr/bin/ffmpeg-bench
+113   0     0     UR+   #2    F          00:00:00.00 00:00:00.02 3.70 MB 120 KB  4.92 MB /usr/bin/ps
+PS-END 480p
+ion: ([0] 110) exited with 0
+BENCH realtime 480p frame=  600 fps= 30 q=-0.0 Lsize=N/A time=00:00:19.96 bitrate=N/A speed=   1x    
+BENCH speed 720p threads=1 round=1 bench: utime=0.000s stime=0.000s rtime=6.339s arm 1800000000 1800000000 temp 38909 0x00000000
+BENCH speed 720p threads=2 round=1 bench: utime=0.000s stime=0.000s rtime=5.291s arm 1800000000 1800000000 temp 38909 0x00000000
+BENCH speed 720p threads=3 round=1 bench: utime=0.000s stime=0.000s rtime=4.333s arm 1800000000 1800000000 temp 39396 0x00000000
+BENCH speed 720p threads=4 round=1 bench: utime=0.000s stime=0.000s rtime=4.334s arm 1800000000 1800000000 temp 39396 0x00000000
+BENCH speed 720p threads=1 round=2 bench: utime=0.000s stime=0.000s rtime=6.288s arm 1800000000 1800000000 temp 38909 0x00000000
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(126)
+BENCH speed 720p threads=2 round=2 bench: utime=0.000s stime=0.000s rtime=4.133s arm 1800000000 1800000000 temp 40857 0x00000000
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(133)
+BENCH speed 720p threads=3 round=2 bench: utime=0.000s stime=0.000s rtime=4.491s arm 1800000000 1800000000 temp 39883 0x00000000
+BENCH speed 720p threads=4 round=2 bench: utime=0.000s stime=0.000s rtime=4.691s arm 1800000000 1800000000 temp 39883 0x00000000
+[INFO ffmpeg-bench@src/platform/redox/mod.rs:825] TODO: getrusage(0, 0x7ffffffffc70): not implemented
+BENCH md5 720p got MD5=c44a5c845b5d77f174c580995aee6426 want MD5=c44a5c845b5d77f174c580995aee6426
+BENCH convert 720p scale=flags=bilinear,format=bgra bench: utime=0.000s stime=0.000s rtime=7.399s arm 1800000000 1800000000
+BENCH convert 720p scale=flags=bilinear+accurate_rnd,format=bgra bench: utime=0.000s stime=0.000s rtime=11.967s arm 1800000000 1800000000
+BENCH convert 720p scale=1920:1080:flags=fast_bilinear,format=bgra bench: utime=0.000s stime=0.000s rtime=17.066s arm 1800000000 1800000000
+ion: bg [0] 184
+ion: ([0] 184) exited with 0
+PS-BEGIN 720p
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR    #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #1    F          00:00:00.02 00:00:00.00 85.0 KB 384 KB  1.33 MB initfs
+0     0     0     UB    #0    F          00:00:00.24 00:00:00.02 125 KB  748 KB  1.72 MB procmgr
+0     0     0     UB    #0    F          00:00:00.04 00:00:00.00 97.0 KB 376 KB  1.33 MB initnsmgr
+1     0     0     UB    #1    F          00:00:00.06 00:00:00.11 849 KB  76.0 KB 1.86 MB /scheme/initfs/bin/init
+2     0     0     UB    #3    F          00:00:00.00 00:00:00.00 573 KB  164 KB  3.58 MB /scheme/initfs/bin/logd
+2     0     0     UB    #1    F          00:00:00.01 00:00:00.00 573 KB  164 KB  3.58 MB /scheme/initfs/bin/logd
+3     0     0     UB    #0    F          00:00:00.00 00:00:00.00 781 KB  152 KB  1.87 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.00 517 KB  124 KB  1.55 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 441 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #0    F          00:00:00.00 00:00:00.00 549 KB  124 KB  1.61 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #1    F          00:00:00.00 00:00:00.00 441 KB  480 KB  1.83 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.77 MB 92.0 KB 2.77 MB /scheme/initfs/bin/ramfs
+9     0     0     UB    #1    F          00:00:00.11 00:00:00.07 645 KB  264 KB  5.71 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #1    F          00:00:00.00 00:00:00.00 645 KB  264 KB  5.71 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #1    F          00:00:00.45 00:00:00.45 645 KB  264 KB  5.71 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #0    F          00:00:00.30 00:00:00.20 1.55 MB 136 KB  2.62 MB /scheme/initfs/bin/bcmgenetd
+11    0     0     UB    #0    F          00:00:00.00 00:00:00.00 633 KB  120 KB  1.67 MB /scheme/initfs/bin/inputd
+12    0     0     UB    #1    F          00:00:00.40 00:00:00.00 545 KB  132 KB  1.61 MB /scheme/initfs/bin/lived
+14    0     0     UB    #2    F          00:00:00.00 00:00:00.01 2.73 MB 132 KB  5.85 MB /scheme/initfs/bin/fbbootlogd
+18    0     0     UB    #1    F          00:00:08.69 00:00:03.79 58.9 MB 144 KB  68.3 MB /scheme/initfs/bin/redoxfs
+20    0     0     UB    #0    F          00:00:00.01 00:00:00.04 745 KB  124 KB  1.80 MB /usr/bin/pcid
+21    0     0     UB    #0    F          00:00:00.09 00:00:00.07 517 KB  120 KB  1.56 MB /usr/bin/ptyd
+23    0     0     UB    #0    F          00:00:00.00 00:00:00.00 609 KB  128 KB  1.67 MB /usr/bin/sudo
+26    0     0     UB    #0    F          00:00:00.17 00:00:00.01 2.96 MB 184 KB  6.16 MB /usr/bin/fbcond
+27    0     0     UB    #0    F          00:00:00.57 00:00:00.50 769 KB  128 KB  1.80 MB /usr/bin/getty
+28    0     0     UB    #3    F          00:00:00.00 00:00:00.00 561 KB  128 KB  1.61 MB /usr/bin/bcm2835-gpiod
+29    0     0     UB    #1    F          00:00:00.00 00:00:00.00 553 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+30    0     0     UB    #0    F          00:00:00.00 00:00:00.00 561 KB  128 KB  1.61 MB /usr/bin/bcm2835-spid
+32    0     0     US    #0    F          00:00:00.04 00:00:00.04 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #3    F          00:00:00.01 00:00:00.00 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #1    F          00:00:00.26 00:00:00.08 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     US    #0    F          00:00:01.39 00:00:01.39 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #1    F          00:00:00.00 00:00:00.00 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #0    F          00:00:00.00 00:00:00.00 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+33    0     0     UB    #0    F          00:00:00.37 00:00:00.46 2.12 MB 252 KB  5.32 MB /usr/bin/netstack
+33    0     0     US    #1    F          00:00:00.02 00:00:00.02 2.12 MB 252 KB  5.32 MB /usr/bin/netstack
+34    0     0     UB    #0    F          00:00:00.33 00:00:00.50 769 KB  128 KB  1.80 MB /usr/bin/getty
+35    0     0     US    #2    F          00:00:00.07 00:00:00.08 765 KB  124 KB  2.81 MB /usr/bin/logsink
+36    0     0     US    #1    F          00:00:00.12 00:00:00.31 629 KB  120 KB  1.67 MB /usr/lib/drivers/usbhubd
+37    0     0     UB    #3    F          00:00:00.00 00:00:00.01 1017 KB 76.0 KB 1.92 MB /usr/bin/dhcpd
+38    0     0     UB    #1    F          00:00:00.00 00:00:00.00 637 KB  128 KB  1.67 MB /usr/bin/devshd
+43    0     0     US    #3    F          00:00:00.00 00:00:00.01 725 KB  128 KB  1.81 MB /usr/bin/timesync
+44    0     0     UB    #1    F          00:00:00.13 00:00:00.01 1.23 MB 120 KB  2.29 MB /usr/bin/login
+45    0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.18 MB 184 KB  2.35 MB /usr/bin/login
+46    0     0     UB    #1    F          00:00:00.00 00:00:00.01 745 KB  112 KB  1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #3    F          00:00:00.00 00:00:00.01 745 KB  112 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #0    F          00:00:00.02 00:00:00.05 2.99 MB 136 KB  4.13 MB /usr/bin/ion
+55    0     0     UB    #0    F          00:00:00.18 00:00:00.34 181 KB  2.91 MB 4.02 MB /usr/bin/ffmpeg-bench-run
+184   0     0     UB    #0    F          00:00:00.00 00:00:00.00 173 KB  2.91 MB 4.01 MB /usr/bin/ffmpeg-bench-run
+186   0     0     US    #3    F          00:00:00.17 00:00:00.18 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+186   0     0     UB    #3    F          00:00:01.13 00:00:01.13 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+186   0     0     UB    #3    F          00:00:01.31 00:00:01.29 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+186   0     0     UB    #3    F          00:00:01.33 00:00:01.32 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+186   0     0     UR+   #3    F          00:00:01.17 00:00:01.17 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+186   0     0     UB    #2    F          00:00:00.05 00:00:00.15 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+186   0     0     UB    #3    F          00:00:00.00 00:00:00.00 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+186   0     0     UB    #0    F          00:00:00.00 00:00:00.00 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+186   0     0     UB    #3    F          00:00:00.00 00:00:00.00 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+186   0     0     UB    #3    F          00:00:00.00 00:00:00.00 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+186   0     0     UB    #0    F          00:00:00.01 00:00:00.01 33.1 MB 820 KB  44.8 MB /usr/bin/ffmpeg-bench
+187   0     0     UR+   #0    F          00:00:00.00 00:00:00.02 3.70 MB 120 KB  4.92 MB /usr/bin/ps
+PS-END 720p
+BENCH realtime 720p frame=  600 fps= 30 q=-0.0 Lsize=N/A time=00:00:19.96 bitrate=N/A speed=   1x    
+BENCH speed 1080p threads=1 round=1 bench: utime=0.000s stime=0.000s rtime=13.719s arm 1800000000 1800000000 temp 38421 0x00000000
+BENCH speed 1080p threads=2 round=1 bench: utime=0.000s stime=0.000s rtime=9.260s arm 1800000000 1800000000 temp 41344 0x00000000
+BENCH speed 1080p threads=3 round=1 bench: utime=0.000s stime=0.000s rtime=8.134s arm 1800000000 1800000000 temp 40370 0x00000000
+BENCH speed 1080p threads=4 round=1 bench: utime=0.000s stime=0.000s rtime=7.984s arm 1800000000 1800000000 temp 41831 0x00000000
+BENCH speed 1080p threads=1 round=2 bench: utime=0.000s stime=0.000s rtime=13.622s arm 1800000000 1800000000 temp 39396 0x00000000
+BENCH speed 1080p threads=2 round=2 bench: utime=0.000s stime=0.000s rtime=9.108s arm 1800000000 1800000000 temp 39883 0x00000000
+BENCH speed 1080p threads=3 round=2 bench: utime=0.000s stime=0.000s rtime=8.319s arm 1800000000 1800000000 temp 41344 0x00000000
+BENCH speed 1080p threads=4 round=2 bench: utime=0.000s stime=0.000s rtime=7.805s arm 1800000000 1800000000 temp 41831 0x00000000
+[INFO ffmpeg-bench@src/platform/redox/mod.rs:825] TODO: getrusage(0, 0x7ffffffffc70): not implemented
+BENCH md5 1080p got MD5=a6bfeedbb25b25aa4914d76f5b2e682d want MD5=a6bfeedbb25b25aa4914d76f5b2e682d
+BENCH convert 1080p scale=flags=bilinear,format=bgra bench: utime=0.000s stime=0.000s rtime=15.828s arm 1800000000 1800000000
+BENCH convert 1080p scale=flags=bilinear+accurate_rnd,format=bgra bench: utime=0.000s stime=0.000s rtime=26.279s arm 1800000000 1800000000
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(222)
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(224)
+BENCH convert 1080p scale=1920:1080:flags=fast_bilinear,format=bgra bench: utime=0.000s stime=0.000s rtime=15.850s arm 1800000000 1800000000
+ion: bg [0] 258
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(224)
+PS-BEGIN 1080p
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR    #0    1          00:00:00.00 00:00:00.01 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #1    2          00:00:00.00 00:00:00.01 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.01 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.01 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #1    F          00:00:00.02 00:00:00.00 85.0 KB 384 KB  1.33 MB initfs
+0     0     0     UB    #0    F          00:00:00.36 00:00:00.04 129 KB  752 KB  1.73 MB procmgr
+0     0     0     UB    #0    F          00:00:00.07 00:00:00.00 97.0 KB 376 KB  1.33 MB initnsmgr
+1     0     0     UB    #1    F          00:00:00.06 00:00:00.11 849 KB  76.0 KB 1.86 MB /scheme/initfs/bin/init
+2     0     0     UB    #3    F          00:00:00.00 00:00:00.00 573 KB  164 KB  3.58 MB /scheme/initfs/bin/logd
+2     0     0     UB    #1    F          00:00:00.01 00:00:00.00 573 KB  164 KB  3.58 MB /scheme/initfs/bin/logd
+3     0     0     UB    #0    F          00:00:00.00 00:00:00.00 925 KB  152 KB  2.01 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.00 517 KB  124 KB  1.55 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 441 KB  128 KB  1.49 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #0    F          00:00:00.00 00:00:00.00 549 KB  124 KB  1.61 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #0    F          00:00:00.00 00:00:00.00 441 KB  644 KB  2.00 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.77 MB 92.0 KB 2.77 MB /scheme/initfs/bin/ramfs
+9     0     0     UB    #1    F          00:00:00.11 00:00:00.07 645 KB  264 KB  5.71 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #1    F          00:00:00.00 00:00:00.00 645 KB  264 KB  5.71 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #0    F          00:00:00.88 00:00:00.88 645 KB  264 KB  5.71 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #1    F          00:00:00.59 00:00:00.40 1.55 MB 136 KB  2.62 MB /scheme/initfs/bin/bcmgenetd
+11    0     0     UB    #0    F          00:00:00.00 00:00:00.00 633 KB  120 KB  1.67 MB /scheme/initfs/bin/inputd
+12    0     0     UB    #2    F          00:00:00.74 00:00:00.01 545 KB  132 KB  1.61 MB /scheme/initfs/bin/lived
+14    0     0     UB    #2    F          00:00:00.00 00:00:00.01 2.73 MB 132 KB  5.85 MB /scheme/initfs/bin/fbbootlogd
+18    0     0     UB    #2    F          00:00:15.33 00:00:06.48 60.5 MB 144 KB  68.3 MB /scheme/initfs/bin/redoxfs
+20    0     0     UB    #0    F          00:00:00.01 00:00:00.04 745 KB  124 KB  1.80 MB /usr/bin/pcid
+21    0     0     UB    #0    F          00:00:00.17 00:00:00.14 517 KB  120 KB  1.56 MB /usr/bin/ptyd
+23    0     0     UB    #0    F          00:00:00.00 00:00:00.00 609 KB  128 KB  1.67 MB /usr/bin/sudo
+26    0     0     UB    #0    F          00:00:00.17 00:00:00.01 2.96 MB 184 KB  6.16 MB /usr/bin/fbcond
+27    0     0     UB    #1    F          00:00:00.60 00:00:00.53 769 KB  128 KB  1.80 MB /usr/bin/getty
+28    0     0     UB    #3    F          00:00:00.00 00:00:00.00 561 KB  128 KB  1.61 MB /usr/bin/bcm2835-gpiod
+29    0     0     UB    #1    F          00:00:00.00 00:00:00.00 553 KB  72.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+30    0     0     UB    #0    F          00:00:00.00 00:00:00.00 561 KB  128 KB  1.61 MB /usr/bin/bcm2835-spid
+32    0     0     US    #1    F          00:00:00.09 00:00:00.09 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #3    F          00:00:00.01 00:00:00.00 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #2    F          00:00:00.49 00:00:00.14 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     US    #0    F          00:00:02.95 00:00:02.95 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #1    F          00:00:00.00 00:00:00.00 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+32    0     0     UB    #0    F          00:00:00.00 00:00:00.00 3.85 MB 440 KB  15.0 MB /usr/lib/drivers/xhcid
+33    0     0     UB    #1    F          00:00:00.74 00:00:00.93 2.12 MB 252 KB  5.32 MB /usr/bin/netstack
+33    0     0     US    #0    F          00:00:00.04 00:00:00.05 2.12 MB 252 KB  5.32 MB /usr/bin/netstack
+34    0     0     UB    #0    F          00:00:00.33 00:00:00.50 769 KB  128 KB  1.80 MB /usr/bin/getty
+35    0     0     US    #0    F          00:00:00.12 00:00:00.15 765 KB  124 KB  2.81 MB /usr/bin/logsink
+36    0     0     US    #2    F          00:00:00.24 00:00:00.61 629 KB  120 KB  1.67 MB /usr/lib/drivers/usbhubd
+37    0     0     UB    #3    F          00:00:00.00 00:00:00.01 1017 KB 76.0 KB 1.92 MB /usr/bin/dhcpd
+38    0     0     UB    #1    F          00:00:00.00 00:00:00.00 637 KB  128 KB  1.67 MB /usr/bin/devshd
+43    0     0     US    #3    F          00:00:00.00 00:00:00.01 725 KB  128 KB  1.81 MB /usr/bin/timesync
+44    0     0     UB    #1    F          00:00:00.13 00:00:00.01 1.23 MB 120 KB  2.29 MB /usr/bin/login
+45    0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.18 MB 184 KB  2.35 MB /usr/bin/login
+46    0     0     UB    #1    F          00:00:00.00 00:00:00.01 745 KB  112 KB  1.73 MB /usr/lib/drivers/usbhidd
+47    0     0     UB    #3    F          00:00:00.00 00:00:00.01 745 KB  112 KB  1.73 MB /usr/lib/drivers/usbhidd
+48    0     0     UB    #0    F          00:00:00.02 00:00:00.05 2.99 MB 136 KB  4.13 MB /usr/bin/ion
+55    0     0     UB    #0    F          00:00:00.29 00:00:00.51 185 KB  2.98 MB 6.03 MB /usr/bin/ffmpeg-bench-run
+55    0     0     US    #1    F          00:00:00.01 00:00:00.02 185 KB  2.98 MB 6.03 MB /usr/bin/ffmpeg-bench-run
+258   0     0     UB    #0    F          00:00:00.00 00:00:00.00 173 KB  2.91 MB 4.02 MB /usr/bin/ffmpeg-bench-run
+260   0     0     US    #3    F          00:00:00.21 00:00:00.19 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+260   0     0     UB    #0    F          00:00:02.52 00:00:02.40 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+260   0     0     UB    #3    F          00:00:02.88 00:00:02.27 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+260   0     0     UB    #1    F          00:00:02.87 00:00:02.44 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+260   0     0     UB    #2    F          00:00:02.57 00:00:02.39 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+260   0     0     UB    #0    F          00:00:00.08 00:00:00.26 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+260   0     0     UB    #1    F          00:00:00.00 00:00:00.00 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+260   0     0     UB    #1    F          00:00:00.00 00:00:00.00 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+260   0     0     UB    #1    F          00:00:00.00 00:00:00.00 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+260   0     0     UB    #1    F          00:00:00.00 00:00:00.00 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+260   0     0     UB    #1    F          00:00:00.01 00:00:00.01 59.2 MB 996 KB  71.3 MB /usr/bin/ffmpeg-bench
+261   0     0     UR+   #0    F          00:00:00.00 00:00:00.01 3.70 MB 120 KB  4.92 MB /usr/bin/ps
+PS-END 1080p
+ion: ([0] 258) exited with 0
+BENCH realtime 1080p frame=  600 fps= 30 q=-0.0 Lsize=N/A time=00:00:19.96 bitrate=N/A speed=   1x    
+rpi-firmwared: governor ondemand
+BENCH done
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/clocks]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/g]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/go]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/gov]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/gove]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/gover]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/govern]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governo]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor
+mode ondemand
+target min
+load 4
+switches 5
+min 600000000
+max 1800000000
+time_min_ms 62648
+time_max_ms 355469
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/governor]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/temperature]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/th]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/thr]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/thro]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/throt]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/thrott]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/throttl]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/throttle]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/throttled]0;root: /home/rootroot:~# cat /scheme/rpi-firmware/throttled
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(251)
+0x00000000
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ffmpeg-bench-run]0;root: /home/rootroot:~# fr]0;root: /home/rootroot:~# fre]0;root: /home/rootroot:~# free]0;root: /home/rootroot:~# free
+             total      used      free
+Mem:       3757352    371332   3386020
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
