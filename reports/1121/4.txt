@@ -1,0 +1,16 @@
+### bt up; echo R-up $?  (typing 2.9 s, total 10.7 s)
+root:~# bt diagroot:~# bt diagroot:~# bt diagroot:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?netstack-watch: alive at 240 s, idle for 0 s, 3333 events (1518 network), 1532 frames in
+root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?
+power: cycled
+uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low
+version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0
+firmware: /usr/lib/firmware/brcm/BCM4345C0.hcd, 323 records in 5850 ms
+version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382
+up
+R-up 0
+⏎                                                                                root:~# root:~# 
+### grep held /scheme/rpi-firmware/governor  (typing 5.9 s, total 6.2 s)
+root:~# grep lost /scheme/btuart/statusroot:~# grep lost /scheme/btuart/statusroot:~# grep lost /scheme/btuart/statusroot:~# grep lost /scheme/btuart/statusroot:~# grep lost /scheme/btuart/statusroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governorroot:~# grep held /scheme/rpi-firmware/governor
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(83)
+held yes
+⏎                                                                                root:~# root:~# 

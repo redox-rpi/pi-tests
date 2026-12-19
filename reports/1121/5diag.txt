@@ -1,0 +1,57 @@
+### bt diag  (typing 1.1 s, total 18.2 s)
+root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt up; echo R-up $?root:~# bt diagroot:~# bt diagroot:~# bt diagroot:~# bt diagroot:~# bt diag
+gpio 30: mode alt5, level 0, pull up
+gpio 31: mode alt5, level 0, pull none
+gpio 32: mode alt5, level 1, pull none
+gpio 33: mode alt5, level 1, pull up
+gpio 43: mode alt0, level 0, pull unknown
+gpio 43 sampled 200 times: 102 high, 98 low
+lpo: enabled 1, busy 1, source 1, divi 585, divf 3840, rate_hz 32768, ctl 0x00000291, div 0x00249f00
+bt_power: 1
+bt_power_config before: direction out, polarity 0, term_en 0, pull_up 0, state 1
+wifi_power before: 1
+drive test, WL_ON as found: BT_ON 0: gpio 30 0, gpio 33 1
+rpi-firmwared: Wi-Fi power 1, tag not marked answered
+drive test, WL_ON as found: BT_ON 1, 6455 samples in 2 s: gpio 30 low 6455 (first after 1 ms), gpio 33 high 6455 (first after 1 ms)
+wifi_power: 1
+drive test, WL_ON 1: BT_ON 0: gpio 30 0, gpio 33 1
+drive test, WL_ON 1: BT_ON 1, 6505 samples in 2 s: gpio 30 low 6505 (first after 1 ms), gpio 33 high 6505 (first after 1 ms)
+power: cycled
+bt_power_config after: direction out, polarity 0, term_en 0, pull_up 0, state 1
+wifi_power after: 1
+core clock idle: firmware reports 250000000, measures 400000000
+core clock under load: firmware reports 250000000, measures 400000000
+core clock after: firmware reports 250000000, measures 400000000
+uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low
+flow auto:
+  before: cts_line 0, rts 1, tx_fifo 0, rx_fifo 0, cntl 0x3f, msr 0x10, lost 0
+  after: cts_line 0, rts 1, tx_fifo 4, rx_fifo 0, cntl 0x3f, msr 0x10, lost 0
+  received: nothing
+flow auto-low:
+  before: cts_line 0, rts 0, tx_fifo 0, rx_fifo 0, cntl 0xff, msr 0x10, lost 0
+  after: cts_line 0, rts 0, tx_fifo 0, rx_fifo 0, cntl 0xff, msr 0x10, lost 0
+  received 7 bytes: 04 0e 04 01 03 0c 00
+flow none:
+  before: cts_line 0, rts 0, tx_fifo 0, rx_fifo 0, cntl 0x03, msr 0x10, lost 0
+  after: cts_line 0, rts 0, tx_fifo 0, rx_fifo 0, cntl 0x03, msr 0x10, lost 0
+  received 7 bytes: 04 0e 04 01 03 0c 00
+answered with flow: auto-low, none
+baud sweep: cts_line 0 after 0 ms
+netstack-watch: alive at 360 s, idle for 0 s, 4430 events (2350 network), 2350 frames in
+  assumed core 250 MHz (firmware reports 250000000, measures 399999000): nothing
+  assumed core 275 MHz (firmware reports 250000000, measures 400000000): 18 0c 84 03 0c 80
+  assumed core 300 MHz (firmware reports 250000000, measures 400000000): nothing
+  assumed core 325 MHz (firmware reports 250000000, measures 400000000): 08 03 28 20 00
+  assumed core 350 MHz (firmware reports 250000000, measures 400000000): 0c c1 16 08 e0
+  assumed core 375 MHz (firmware reports 250000000, measures 400000000): 04 10 01 00
+  assumed core 400 MHz (firmware reports 250000000, measures 400000000): 04 0e 04 01 03 0c 00  <- Command Complete
+  assumed core 450 MHz (firmware reports 250000000, measures 400000000): nothing
+  assumed core 500 MHz (firmware reports 250000000, measures 400000000): nothing
+uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow none
+baud sweep answered for core MHz: 400
+rpi-firmwared: warning: soft temperature limit (flags 0x00080008, 59.6 °C, ARM 1400 MHz)
+power: cycled
+uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low
+reset at the driver's clock, flow auto-low: 04 0e 04 01 03 1c 01  <- Command Complete
+reset at the driver's clock, flow none: nothing
+⏎                                                                                root:~# root:~# 
