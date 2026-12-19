@@ -1,0 +1,26 @@
+root:~# cat /etc/redox-rpi-release;root:~# cat /etc/redox-rpi-release; root:~# cat /etc/redox-rpi-release; eroot:~# cat /etc/redox-rpi-release; ecroot:~# cat /etc/redox-rpi-release; echroot:~# cat /etc/redox-rpi-release; echoroot:~# cat /etc/redox-rpi-release; echo root:~# cat /etc/redox-rpi-release; echo rroot:~# cat /etc/redox-rpi-release; echo r"root:~# cat /etc/redox-rpi-release; echo r"croot:~# cat /etc/redox-rpi-release; echo r"c=root:~# cat /etc/redox-rpi-release; echo r"c=$root:~# cat /etc/redox-rpi-release; echo r"c=$?root:~# cat /etc/redox-rpi-release; echo r"c=$?"root:~# cat /etc/redox-rpi-release; echo r"c=$?"
+NAME="redox-rpi, for the Redox OS operating system"
+VERSION="v0.10.0-dev-164-g918ccfaa"
+BUILD_ID="v0.10.0-dev-164-g918ccfaa+x789c+o6da5"
+IMAGE="netboot"
+BUILD="2026-12-19T20:03:37Z"
+COMMIT="918ccfaa"
+EXPERIMENTS="kill-time netstack-watch oom-test scanf-pipe sig-pipe tcc"
+URL="https://github.com/redox-rpi/redox-rpi"
+rc=0
+⏎                                                                                                    root:~# root:~#
+free at the start: 143772 KB
+PASS copy the test files: w.ion, gap.c
+PASS overwrite: rc 0, 16 of 16 files, 0 with old content []
+PASS gap: 12 of 12 pass []
+PASS space, 100 files of 5000 bytes: used 1200 KB, lost 24 KB after rm
+PASS space, 100 files of 136072 bytes: used 14076 KB, lost 100 KB after rm
+round 1 install: rc=0 in 305 s, free 94740 KB
+round 1 remove: rc=0 in 24 s, free 130068 KB
+round 2 install: rc=0 in 313 s, free 94496 KB
+round 2 remove: rc=0 in 25 s, free 130124 KB
+round 3 install: rc=0 in 319 s, free 94560 KB
+round 3 remove: rc=0 in 25 s, free 130172 KB
+PASS pkg space: free after each remove [130068, 130124, 130172] KB, spread 104 KB (limit 1024)
+free at the end: 131820 KB
+T1277: PASS

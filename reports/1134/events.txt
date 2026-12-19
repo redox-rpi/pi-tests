@@ -1,0 +1,11 @@
+start 20:38:15
+staged build_id = "v0.10.0-dev-164-g918ccfaa+x789c+o6da5" 20:38:21
+power cycle 20:38:33
+found after 28 s
+banner: redox-rpi v0.10.0-dev-164-g918ccfaa+x789c+o6da5 (netboot, 2026-12-19T20:03:37Z) 20:39:16
+(1) t1277 rc=0, last line: T1277: PASS | FAIL lines: 0 20:57:10
+(2) pitest rc=0: PASS version: v0.10.0-dev-164-g918ccfaa+x789c+o6da5|PASS manifest: build ID and libc.so hash match netboot-v0.10.0-dev-164|PASS ps: 52 processes (piped)|PASS ps-tty: 52 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 300 failed|PASS serial: 379 lines of this boot: no panic, out of memory or progra| 20:57:44
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 oom=0 starts=1 20:57:44
+power cycle 20:57:56
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 20:58:31
