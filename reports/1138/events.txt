@@ -1,0 +1,18 @@
+start 23:46:50
+staged build_id = "v0.10.0-dev-159-g71936ead+xab94+o6da5" 23:46:50
+power cycle 23:47:03
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-159-g71936ead+xab94+o6da5 (netboot, 2026-12-19T23:33:06Z) 23:47:46
+(1) eth0 bound: 1 23:47:52
+(1) btuart: bcm2835-btuartd: mini UART at 0x3f215000, 115207 baud (core 400 MHz) 23:47:52
+(2) version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|R-up 0|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382| 23:48:07
+(3.1) scan: LE for 10 s|scan: 152 reports|scan: 49 devices|lost 0|events 4834|empty_reads 3623| 23:48:31
+(3.2) scan: LE for 10 s|scan: 160 reports|scan: 50 devices|lost 0|events 7948|empty_reads 5944| 23:48:55
+(3.3) scan: LE for 10 s|scan: 175 reports|scan: 48 devices|lost 0|events 11302|empty_reads 8492| 23:49:19
+(4) version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382| 23:49:35
+(5) 0x00000000| 0x00000000 23:49:40
+(7) pitest rc=0: PASS version: v0.10.0-dev-159-g71936ead+xab94+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 61 processes (piped)|PASS ps-tty: 61 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 716 lines of this boot: no panic, out of memory or progra| 23:49:58
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 23:49:58
+power cycle 23:50:10
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 23:50:44
