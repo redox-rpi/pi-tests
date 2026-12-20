@@ -1,0 +1,25 @@
+start 00:50:43
+(1) old image 00:50:44
+staged build_id = "v0.10.0-dev-159-g71936ead+xab94+o6da5" 00:50:44
+power cycle 00:50:56
+found after 28 s
+banner: redox-rpi v0.10.0-dev-159-g71936ead+xab94+o6da5 (netboot, 2026-12-19T23:33:06Z) 00:51:39
+eth0 bound: 1 00:51:45
+(2-old-eth) messages 60, without an ACK after 100 ms 58, sent again 13, rtt 1.2 ms | pi: R-nc 0 00:52:28
+serial old: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 00:52:28
+(3) new image 00:52:28
+staged build_id = "v0.11.0-dev-4-g21fa0341+x83a9+o6da5" 00:52:29
+power cycle 00:52:41
+found after 28 s
+banner: redox-rpi v0.11.0-dev-4-g21fa0341+x83a9+o6da5 (netboot, 2026-12-20T00:38:33Z) 00:53:24
+eth0 bound: 1 00:53:30
+(4-new-eth-a) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 60.0 ms | pi: R-nc 0 00:54:13
+(4-new-eth-b) messages 60, without an ACK after 100 ms 34, sent again 15, rtt 219.6 ms | pi: R-nc 0 00:54:55
+(4-new-eth-c) messages 60, without an ACK after 100 ms 45, sent again 5, rtt 190.7 ms | pi: R-nc 0 00:55:37
+(5) wifi-config rc=0 00:55:45
+(5) lease wait: found after 6 s 00:55:51
+(5) default route: dev wlan0 00:56:13
+(5-new-wifi)                ~~~~~~~~~~~~^^ TimeoutError: timed out  | pi:  00:58:13
+(5-dl1)  | total 192.7 s 01:01:40
+(5-dl2)  | total 192.7 s 01:05:08
+01:12:45 ABORTED by hand: net-setup off wlan0 never returned (NO PROMPT), console stuck; step (6) not run

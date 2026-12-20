@@ -1,0 +1,9 @@
+READY
+Traceback (most recent call last):
+  File "~/zrtl-q/keep/pclk-21fa0341/3bp/ack-clock.py", line 18, in <module>
+    s, _ = srv.accept()
+           ~~~~~~~~~~^^
+  File "/usr/lib/python3.14/socket.py", line 298, in accept
+    fd, addr = self._accept()
+               ~~~~~~~~~~~~^^
+TimeoutError: timed out
