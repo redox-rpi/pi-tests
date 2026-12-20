@@ -1,0 +1,28 @@
+start 13:02:15
+(B) staged build_id = "v0.10.0-dev-218-g5bb66c2a+x0c28" 13:02:16
+power cycle 13:02:28
+found after 28 s
+no devsh, serial reset 1 13:04:19
+no devsh, serial reset 2 13:06:22
+power cycle 13:08:38
+(B) kernel::arch::aarch64::start:INFO -- Redox OS starting... 13:11:11
+(B) rpi-fbd lines: rpi-fbd: EDID 256 bytes, monitor NanoKVM|rpi-fbd: boot framebuffer 1824x984 stride 1824 at 0x3e914000|rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)|rpi-fbd: EDID 256 bytes, monitor NanoKVM|rpi-fbd: boot framebuffer 1824x984 stride 1824 at 0x3e914000|rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)|rpi-fbd: EDID 256 bytes, monitor NanoKVM|rpi-fbd: boot framebuffer 1824x984 stride 1824 at 0x3e914000|rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)|rpi-fbd: EDID 256 bytes, monitor NanoKVM|rpi-fbd: boot framebuffer 1824x984 stride 1824 at 0x3e914000|rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)| 13:11:11
+(B) pixel-order line: 0 13:11:11
+(B) (2) RC 0| 13:11:34
+(B) (4) ### desktop --yes  (typing 2.0 s, total 3.8 s)|Redox desktop (beta)|  desktop    on the console: back to the desktop| 13:11:38
+(B) (4) orbital 2 launcher 1 13:12:09
+(B) serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=4 13:12:09
+(A) staged build_id = "v0.10.0-dev-144-g51391216+x7c81" 13:12:13
+power cycle 13:12:25
+found after 28 s
+no devsh, serial reset 1 13:14:15
+no devsh, serial reset 2 13:16:18
+power cycle 13:18:33
+(A) kernel::arch::aarch64::start:INFO -- Redox OS starting... 13:21:06
+(A) rpi-fbd lines: rpi-fbd: EDID 256 bytes, monitor NanoKVM|rpi-fbd: boot framebuffer 1824x984 stride 1824 at 0x3e914000|rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)|rpi-fbd: EDID 256 bytes, monitor NanoKVM|rpi-fbd: boot framebuffer 1824x984 stride 1824 at 0x3e914000|rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)|rpi-fbd: EDID 256 bytes, monitor NanoKVM|rpi-fbd: boot framebuffer 1824x984 stride 1824 at 0x3e914000|rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)|rpi-fbd: EDID 256 bytes, monitor NanoKVM|rpi-fbd: boot framebuffer 1824x984 stride 1824 at 0x3e914000|rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)| 13:21:06
+(A) pixel-order line: 0 13:21:06
+(A) (2) RC 0| 13:21:29
+(A) serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=4 13:21:29
+power cycle 13:21:41
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 13:22:21
