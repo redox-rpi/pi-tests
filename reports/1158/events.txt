@@ -1,0 +1,30 @@
+start 14:56:48
+staged build_id = "v0.11.0-dev-146-g6a41ff77+xde79+o6da5" 14:56:51
+power cycle 14:57:04
+found after 28 s
+(0) banner: redox-rpi v0.11.0-dev-146-g6a41ff77+xde79+o6da5 (netboot, 2026-12-20T14:43:48Z) 14:57:38
+(test) memory: total used free|Mem: 735816 85652 650164|MemTotal: 735816 kB|MemUsed: 92564 kB|MemFree: 643252 kB|KernelHeap: 2048 kB|KernelHeapUsed: 1549 kB|KernelStacks: 3264 kB|PageTables: 1600 kB|UserPrivate: 76552 kB|UserShared: 20360 kB|UserPhys: 43040 kB|UserVirtual: 155568 kB|AddressSpaces: 38|UserFrames: 84632 kB|UserDma: 0 kB|Kernel: 7932 kB|KernelOther: 1020 kB|Threads: 51|BootReserved: 2912 kB|UsedUserMapped: 84264 kB|UsedUserHeld: 320 kB|UsedUserDma: 48 kB|UsedUserTables: 1600 kB|UsedKernelHeap: 20 14:58:09
+(1) pi-test rc=0: PASS version: v0.11.0-dev-146-g6a41ff77+xde79+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 57 processes (piped)|PASS ps-tty: 57 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 300 failed|PASS serial: 110 lines of this boot: no panic, out of memory or progra| 14:58:36
+(2) sendfd-empty: kerncheck sendfd-empty: EINVAL, as expected|RC 0| 14:58:38
+(2) sendfd-huge: kerncheck sendfd-huge: EINVAL, as expected|RC 0| 14:58:40
+(2) regs-float-new: kerncheck regs-float-new: read 520 zero bytes and wrote them back, as expected|RC 0| 14:58:42
+(2) sighandler-edge: kerncheck sighandler-edge: the child set the edge offset, slept and exited 0, as expected|RC 0| 14:58:45
+(2) KERNEL PANIC so far: 0 14:58:46
+(3) rc=0: PASS starts: 0 of 100 failed| 14:58:57
+(test) copy 1: write 1.494846660 s, read+hash 2.488639262 s, cp+hash+rm 5.465501188 s | 64+0 records in|64+0 records out|67108864 bytes (67 MB, 64 MiB) copied, 0.204678 s, 329 MB/s|RC 0| RC 0|3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351 /home/root/big2| 14:59:06
+(test) copy 2: write 1.484907786 s, read+hash 2.436847000 s, cp+hash+rm 5.526062319 s | 64+0 records in|64+0 records out|67108864 bytes (67 MB, 64 MiB) copied, 0.201392 s, 334 MB/s|RC 0| RC 0|3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351 /home/root/big2| 14:59:16
+(test) copy 3: write 1.483550195 s, read+hash 2.437930305 s, cp+hash+rm 5.484851872 s | 64+0 records in|64+0 records out|67108864 bytes (67 MB, 64 MiB) copied, 0.200786 s, 336 MB/s|RC 0| RC 0|3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351 /home/root/big2| 14:59:25
+test serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 14:59:25
+staged build_id = "v0.11.0-dev-61-g58df17a8+x9889+o6da5" 14:59:30
+power cycle 14:59:42
+found after 28 s
+(1157) 525143502e6b7674c4b43e8c339022e30e1c1b2d1c406a724b0b5dcacf93adf8 /usr/bin/clear|12dae690661570e517bc52e9519d4da519564053075b915c3b019dba38243fe8 /usr/bin/reset|50fbcf834ba7d73d36848ad8256211fd666737b59de7352f69f7c0355d7ec77c /usr/lib/charset.alias|ion: syntax error: expected file argument after redirection for output| 15:00:18
+1157 serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 15:00:18
+staged build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 15:00:19
+power cycle 15:00:31
+found after 28 s
+stable up 15:01:05
+(stable) memory: total used free|Mem: 735908 96848 639060|MemTotal: 735908 kB|MemUsed: 108248 kB|MemFree: 627660 kB|KernelHeap: 2048 kB|KernelHeapUsed: 1507 kB|KernelStacks: 3456 kB|PageTables: 1772 kB|UserPrivate: 91788 kB|UserShared: 20796 kB|UserPhys: 44376 kB|UserVirtual: 209296 kB|AddressSpaces: 40|UserFrames: 99920 kB|UserDma: 0 kB|Kernel: 8328 kB|KernelOther: 1052 kB|Path Size Used Free Use%|/ 253.0M 110.4M 142.6M 43%| 15:01:37
+(stable) copy 1: write 1.495566381 s, read+hash 2.476328800 s, cp+hash+rm 5.365658442 s | 64+0 records in|64+0 records out|67108864 bytes (67 MB, 64 MiB) copied, 0.20538 s, 327 MB/s|RC 0| RC 0|3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351 /home/root/big2| 15:01:46
+(stable) copy 2: write 1.492304505 s, read+hash 2.439555092 s, cp+hash+rm 5.047360186 s | 64+0 records in|64+0 records out|67108864 bytes (67 MB, 64 MiB) copied, 0.204669 s, 329 MB/s|RC 0| RC 0|3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351 /home/root/big2| 15:01:55
+(stable) copy 3: write 1.495620670 s, read+hash 2.451048035 s, cp+hash+rm 5.044614473 s | 64+0 records in|64+0 records out|67108864 bytes (67 MB, 64 MiB) copied, 0.205246 s, 327 MB/s|RC 0| RC 0|3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351 /home/root/big2| 15:02:04

@@ -1,0 +1,32 @@
+### free; cat /scheme/sys/memory; df -h /  (0.4 s)
+total      used      free
+Mem:        735816     85652    650164
+MemTotal: 735816 kB
+MemUsed: 92564 kB
+MemFree: 643252 kB
+KernelHeap: 2048 kB
+KernelHeapUsed: 1549 kB
+KernelStacks: 3264 kB
+PageTables: 1600 kB
+UserPrivate: 76552 kB
+UserShared: 20360 kB
+UserPhys: 43040 kB
+UserVirtual: 155568 kB
+AddressSpaces: 38
+UserFrames: 84632 kB
+UserDma: 0 kB
+Kernel: 7932 kB
+KernelOther: 1020 kB
+Threads: 51
+BootReserved: 2912 kB
+UsedUserMapped: 84264 kB
+UsedUserHeld: 320 kB
+UsedUserDma: 48 kB
+UsedUserTables: 1600 kB
+UsedKernelHeap: 2048 kB
+UsedKernelStacks: 3648 kB
+UsedKernelTables: 12 kB
+UsedFileTables: 608 kB
+Unaccounted: 16 kB
+Path            Size      Used      Free Use%
+/             253.0M    110.8M    142.2M  43%
