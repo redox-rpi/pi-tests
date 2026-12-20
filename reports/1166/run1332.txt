@@ -1,0 +1,46 @@
+build: NAME="redox-rpi, for the Redox OS operating system" VERSION="v0.10.0-1-g948cddaf" BUILD_ID="v0.10.0-1-g948cddaf+xea9c+o6da5"
+STATE {"label": "A-console before", "time": "21:10:33", "arm_clock": "1400000000", "throttled": "0x00000000", "temperature": "49388", "clocks_arm": "arm 1400000000 1400000000", "processes": 52, "orbital": 0}
+A-console 1 [5053.259666666667, 120315.71031746031]
+A-console 2 [3591.556666666667, 120387.37988826816]
+A-console 3 [3591.7495, 120393.843575419]
+A-console 4 [3591.7561666666666, 120394.06703910614]
+A-console 5 [3591.6925, 120391.93296089386]
+A-console 6 [3591.833833333333, 120396.67039106146]
+A-console 7 [3591.9005, 120398.90502793297]
+A-console 8 [5191.956833333334, 120276.99613899614]
+A-console 9 [3591.8683333333333, 120397.82681564246]
+A-console 10 [3591.931666666667, 120399.9497206704]
+STATE {"label": "A-console after", "time": "21:11:39", "arm_clock": "1400000000", "throttled": "0x00000000", "temperature": "51540", "clocks_arm": "arm 1400000000 1400000000", "processes": 52, "orbital": 0}
+starting the desktop: ['Redox desktop (beta)', 'Super+F2   back to the text console', 'desktop    on the console: back to the desktop', 'Super+T    a terminal', 'Exit (launcher menu): back to the console,', 'the desktop ends', 'Known limits:', '- Slow: everything draws in software; dragging a', 'window costs much of a core.', '- Exit (in the launcher menu) ends it and gives', 'its memory back.', '- No browser, one screen resolution, no HDMI hotplug.', 'desktop: starting Orbital for root, its log goes to /tmp/desktop.log', 'desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop']
+STATE {"label": "B-desktop before", "time": "21:12:13", "arm_clock": "1400000000", "throttled": "0x00000000", "temperature": "49925", "clocks_arm": "arm 1400000000 1400000000", "processes": 66, "orbital": 2}
+B-desktop 1 [3570.1705, 120342.83146067416]
+B-desktop 2 [3570.3055, 120347.38202247191]
+B-desktop 3 [3570.3823333333335, 120349.97191011236]
+B-desktop 4 [3569.6226666666666, 120324.36516853933]
+B-desktop 5 [3570.3858333333333, 120350.08988764045]
+B-desktop 6 [3569.265, 120312.30898876404]
+B-desktop 7 [5160.6835, 120015.8992248062]
+B-desktop 8 [5160.7615, 120017.71317829458]
+B-desktop 9 [5160.809333333334, 120018.82558139534]
+B-desktop 10 [3569.9, 120333.71348314607]
+STATE {"label": "B-desktop after", "time": "21:13:29", "arm_clock": "1400000000", "throttled": "0x00000000", "temperature": "51540", "clocks_arm": "arm 1400000000 1400000000", "processes": 66, "orbital": 2}
+STATE {"label": "C before", "time": "21:13:40", "arm_clock": "1400000000", "throttled": "0x00000000", "temperature": "50464", "clocks_arm": "arm 1400000000 1400000000", "processes": 66, "orbital": 2}
+C 1 [8009.834833333333, 249010.41450777202]
+C 2 [8190.2905, 240890.9019607843]
+C 3 [8160.157666666667, 252376.01546391752]
+C 4 [8020.935, 281436.3216374269]
+STATE {"label": "C after", "time": "21:14:25", "arm_clock": "1400000000", "throttled": "0x00080000", "temperature": "52078", "clocks_arm": "arm 1400000000 1400000000", "processes": 66, "orbital": 2}
+
+SUMMARY (passes per millisecond)
+A-console    loop1: n=10 min=3591.6 median=3591.9 max=5192.0 spread=44.6%
+A-console    loop2: n=10 min=120277.0 median=120394.0 max=120399.9 spread=0.1%
+B-desktop    loop1: n=10 min=3569.3 median=3570.3 max=5160.8 spread=44.6%
+B-desktop    loop2: n=10 min=120015.9 median=120329.0 max=120350.1 spread=0.3%
+C-4copies    loop1: n=4 min=8009.8 median=8090.5 max=8190.3 spread=2.2%
+C-4copies    loop2: n=4 min=240890.9 median=250693.2 max=281436.3 spread=16.2%
+A-console before 21:10:33 arm_clock=1400000000 clocks=arm 1400000000 1400000000 throttled=0x00000000 temp=49388 procs=52 orbital=0
+A-console after  21:11:39 arm_clock=1400000000 clocks=arm 1400000000 1400000000 throttled=0x00000000 temp=51540 procs=52 orbital=0
+B-desktop before 21:12:13 arm_clock=1400000000 clocks=arm 1400000000 1400000000 throttled=0x00000000 temp=49925 procs=66 orbital=2
+B-desktop after  21:13:29 arm_clock=1400000000 clocks=arm 1400000000 1400000000 throttled=0x00000000 temp=51540 procs=66 orbital=2
+C before         21:13:40 arm_clock=1400000000 clocks=arm 1400000000 1400000000 throttled=0x00000000 temp=50464 procs=66 orbital=2
+C after          21:14:25 arm_clock=1400000000 clocks=arm 1400000000 1400000000 throttled=0x00080000 temp=52078 procs=66 orbital=2
