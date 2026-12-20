@@ -1,0 +1,26 @@
+start 14:28:04
+staged build_id = "v0.11.0-dev-61-g58df17a8+x9889+o6da5" 14:28:09
+power cycle 14:28:21
+found after 28 s
+(0) banner: redox-rpi v0.11.0-dev-61-g58df17a8+x9889+o6da5 (netboot, 2026-12-20T14:15:32Z) 14:29:01
+(1) pi-test rc=0: PASS version: v0.11.0-dev-61-g58df17a8+x9889+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 57 processes (piped)|PASS ps-tty: 57 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 300 failed|PASS serial: 205 lines of this boot: no panic, out of memory| 14:29:29
+(2) run.ion rc=0 in 53 s, lines 476 14:30:22
+(2) compare rc=0: FIXED ./bins_dynamic/netdb/getaddrinfo: on the list, but passed|FIXED ./bins_dynamic/pthread/rwlock_randtest: on the list, but passed|SUMMARY v0.11.0-dev-61-g58df17a8+x9889+o6da5: 327 tests, 5 failed (5 known, 0 flaky, 0 new), 2 fixed| 14:30:22
+(2) stdio/printf-wide: # ./bins_dynamic/stdio/printf-wide #| 14:30:22
+(2) locale/setlocale-env: # ./bins_dynamic/locale/setlocale-env #| 14:30:22
+(2) locale/setlocale: # ./bins_dynamic/locale/setlocale-env #|# ./bins_dynamic/locale/setlocale #| 14:30:22
+(2) stdio/fmemopen: # ./bins_dynamic/stdio/fmemopen #| 14:30:22
+(2) stdio/open_memstream: # ./bins_dynamic/stdio/open_memstream #| 14:30:22
+(3) starts 100 rc=0: PASS starts: 0 of 100 failed| 14:30:33
+(4) times taken on the test image 14:31:10
+(5) sh+sed: aXc|RC 0| 14:31:12
+(5) versions: GNU bash, version 5.3.0(1)-release (aarch64-unknown-redox)|sed (GNU sed) 4.4| 14:31:13
+(5) install 1: RC 0, conflict lines 0 14:31:16
+(5) install 2: RC 0, conflict lines 0 14:31:18
+(5) owners: error: unrecognized subcommand 'owner'|Usage: pkg [OPTIONS] <COMMAND>|For more information, try '--help'.|-rwxrwxr-x 1 root root 198696 Dec 20 14:20 /usr/bin/clear|-rwxrwxr-x 1 root root 198696 Dec 20 14:20 /usr/bin/reset|-rw-r--r-- 1 root root    194 Dec 20 14:20 /usr/lib/charset.alias| 14:31:19
+(5) update:  14:46:26
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 14:46:26
+power cycle 14:46:38
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 14:47:13
+(4) times taken on stable 14:48:29

@@ -1,0 +1,60 @@
+test|bash --version|1|0|1.276517558
+test|bash --version|2|0|1.256925355
+test|bash --version|3|0|1.255098499
+test|bash --version|4|0|1.257316480
+test|bash --version|5|0|1.260641964
+test|bash --version|6|0|1.254445899
+test|sed --version|1|0|1.238629344
+test|sed --version|2|0|1.232124922
+test|sed --version|3|0|1.229375129
+test|sed --version|4|0|1.229696075
+test|sed --version|5|0|1.231997493
+test|sed --version|6|0|1.230582733
+test|ion -c 'echo hi'|1|0|1.213682673
+test|ion -c 'echo hi'|2|0|1.217206795
+test|ion -c 'echo hi'|3|0|1.214040308
+test|ion -c 'echo hi'|4|0|1.369265528
+test|ion -c 'echo hi'|5|0|1.213945489
+test|ion -c 'echo hi'|6|0|1.211426703
+test|ls /usr/bin > /dev/null|1|0|1.337574309
+test|ls /usr/bin > /dev/null|2|0|1.293660756
+test|ls /usr/bin > /dev/null|3|0|1.287468560
+test|ls /usr/bin > /dev/null|4|0|1.288003452
+test|ls /usr/bin > /dev/null|5|0|1.288496095
+test|ls /usr/bin > /dev/null|6|0|1.287359551
+test|true|1|0|1.181977354
+test|true|2|0|1.182322089
+test|true|3|0|1.185035083
+test|true|4|0|1.190254531
+test|true|5|0|1.183889917
+test|true|6|0|1.183119418
+stable|bash --version|1|0|1.992293649
+stable|bash --version|2|0|2.002414670
+stable|bash --version|3|0|2.011606874
+stable|bash --version|4|0|2.000914011
+stable|bash --version|5|0|1.995856550
+stable|bash --version|6|0|1.999493840
+stable|sed --version|1|0|2.005359350
+stable|sed --version|2|0|2.006523794
+stable|sed --version|3|0|2.055244388
+stable|sed --version|4|0|2.009319226
+stable|sed --version|5|0|2.005916982
+stable|sed --version|6|0|2.008566626
+stable|ion -c 'echo hi'|1|0|1.223443571
+stable|ion -c 'echo hi'|2|0|1.231623749
+stable|ion -c 'echo hi'|3|0|1.231086507
+stable|ion -c 'echo hi'|4|0|1.226510869
+stable|ion -c 'echo hi'|5|0|1.222284077
+stable|ion -c 'echo hi'|6|0|1.221344760
+stable|ls /usr/bin > /dev/null|1|0|1.358911179
+stable|ls /usr/bin > /dev/null|2|0|1.310152345
+stable|ls /usr/bin > /dev/null|3|0|1.301286786
+stable|ls /usr/bin > /dev/null|4|0|1.298831580
+stable|ls /usr/bin > /dev/null|5|0|1.302450481
+stable|ls /usr/bin > /dev/null|6|0|1.301637982
+stable|true|1|0|1.197585875
+stable|true|2|0|1.193130436
+stable|true|3|0|1.194667295
+stable|true|4|0|1.198127497
+stable|true|5|0|1.195376315
+stable|true|6|0|1.192719761
