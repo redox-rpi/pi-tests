@@ -1,0 +1,29 @@
+start 04:11:45
+staged build_id = "v0.10.0-16-gefa0090c+xab94+o6da5" 04:11:45
+power cycle 04:11:58
+found after 28 s
+(b1) banner: redox-rpi v0.10.0-16-gefa0090c+xab94+o6da5 (netboot, 2026-12-20T03:08:16Z) 04:12:46
+(b1) S: chip off|firmware 0|connected 0|starts 0| 04:12:52
+(b2) scan: 152 reports scan: 44 devices  | typing 3.9 s, total 21.9 s 04:13:14
+(b2) S: chip on|firmware 382|connected 0|starts 1| 04:13:18
+(b3) wifi-config rc=0 04:13:26
+(b3) lease: found after 4 s 04:13:31
+(b3) gateway ping: 5 packets transmitted, 5 packets received, 0.00% packet loss R-ping 0  04:13:46
+(b3) routes: default via A dev eth0 src A|A/4  dev wlan0 src A|A/4  dev eth0 src A|A/8  dev loopback src A|A/24  dev wlan0 src A|A/24  dev eth0 src A|::1/128  dev loopback src ::1| 04:13:51
+(4) scan started in background 04:13:58
+(4) R-off 0 04:14:06
+(4) order: 04:14:06.456 net-setup: /etc/net/config.toml written|04:14:06.557 DHCP: wlan0 setting changed, 192.0.2.x/24 and its routes removed|04:14:06.557 DHCP: reload, new setting for wlan0|04:14:06.557 wlan0  no IPv4 from dhcpd|04:14:06.557 R-off 0|04:14:33.679 scan: 211 reports|04:14:33.679 scan: 47 devices|04:14:33.879 R-wait 0| 04:14:36
+(b4) S: chip on|firmware 382|connected 0|starts 2| 04:14:39
+(b5) wifi-config rc=0 04:14:50
+(b5) lease: found after 0 s 04:14:50
+(b5a) gateway ping: 5 packets transmitted, 5 packets received, 0.00% packet loss R-ping 0  04:15:05
+(b5) scan: 94 reports scan: 44 devices  | typing 3.9 s, total 14.1 s 04:15:20
+(b5) S: chip on|firmware 382|connected 0|starts 2| 04:15:24
+(b5b) gateway ping: 5 packets transmitted, 5 packets received, 0.00% packet loss R-ping 0  04:15:49
+(b5) wifi off: R-off 0 04:15:55
+(b5end) S: [src/procmgr.rs:377 WARN] Cancellation for unknown id Id(75)|chip on|firmware 382|connected 0|starts 2| 04:15:58
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 04:15:58
+btd: btd: the chip was reset, starting it again| 04:15:58
+power cycle 04:16:11
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 04:16:44

@@ -1,0 +1,33 @@
+start 04:02:27
+staged build_id = "v0.10.0-16-gefa0090c+xab94+o6da5" 04:02:27
+power cycle 04:02:39
+found after 28 s
+(1) banner: redox-rpi v0.10.0-16-gefa0090c+xab94+o6da5 (netboot, 2026-12-20T03:08:16Z) 04:03:27
+(1) S: chip off|firmware 0|connected 0|starts 0| 04:03:34
+(2a) scan: 165 reports scan: 46 devices  | typing 3.9 s, total 21.9 s 04:03:56
+(2a) S: chip on|firmware 382|connected 0|starts 1| 04:04:00
+(2b) scan: 162 reports scan: 48 devices  | typing 3.9 s, total 14.1 s 04:04:14
+(2b) S: chip on|firmware 382|connected 0|starts 1| 04:04:18
+(3) wifi-config rc=0 04:04:26
+(3) lease: found after 4 s 04:04:30
+(3) scan: 71 reports scan: 46 devices  | typing 3.9 s, total 21.6 s 04:04:57
+(3) S: chip on|firmware 382|connected 0|starts 2| 04:05:01
+(4) scan: 225 reports scan: 51 devices R-off 0 R-wait 0  | total 74.4 s total 5.4 s total 3.3 s  04:06:25
+(4) S: chip on|firmware 382|connected 0|starts 2| 04:06:28
+(5) wifi-config rc=0 04:06:39
+(5) lease: found after 0 s 04:06:39
+(5a) gateway ping: R-ping 2  04:06:49
+(5a) github: R-github 0 2516828 | total 24.9 s 04:07:14
+(5) scan: 80 reports scan: 44 devices  | typing 3.9 s, total 21.6 s 04:07:36
+(5) S: chip on|firmware 382|connected 0|starts 3| 04:07:40
+(5b) gateway ping: R-ping 2  04:07:44
+(5b) github: R-github 0 2516828 | total 24.6 s 04:08:09
+(5) wifi off: R-off 0 04:08:15
+(6) netstack-watch: alive at 360 s, idle for 0 s, 16058 events (7501 network), 6229 |[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(93)|chip off|firmware 0|connected 0|starts 3|[src/procmgr.rs:372 WARN] State Id(95) was placeholder!|0| 04:09:41
+(7) lost 0|0x00000000| 04:09:53
+(7) pitest rc=0: PASS version: v0.10.0-16-gefa0090c+xab94+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 63 processes (piped)|PASS ps-tty: 63 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 1867 lines of this boot: no panic, out of memory or progr| 04:10:05
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 04:10:05
+btd lines: 1 04:10:05
+power cycle 04:10:17
+found after 29 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 04:10:51
