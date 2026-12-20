@@ -1,0 +1,33 @@
+start 05:58:41
+image A 05:58:41
+staged build_id = "v0.10.0-1-g97f639d5+x7c81" 05:58:41
+power cycle 05:58:54
+found after 28 s
+banner: redox-rpi v0.10.1-rc1 (v0.10.0-1-g97f639d5+x7c81) (netboot, 2026-12-20T05:40:13Z) 05:59:37
+found after 0 s
+eth0 bound: 1 05:59:43
+(2-1) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 16.7 ms | pi: R-nc 0 06:00:25
+(2-2) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 14.2 ms | pi: R-nc 0 06:01:32
+(2-3) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 16.9 ms | pi: R-nc 0 06:02:40
+(2-4) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 13.4 ms | pi: R-nc 0 06:03:47
+(2-5) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 17.5 ms | pi: R-nc 0 06:04:54
+(3) pitest rc=0: PASS version: v0.10.1-rc1 (v0.10.0-1-g97f639d5+x7c81)|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 62 processes (piped)|PASS ps-tty: 62 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 577 lines of this boot: no panic, out of memory or progra| 06:05:11
+(3) speed: 5.8 MiB/s matches;5.9 MiB/s matches;5.8 MiB/s matches; 06:05:49
+serial A: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 06:05:49
+image B 06:05:49
+staged build_id = "v0.10.0-dev-144-g51391216+x7c81" 06:05:49
+power cycle 06:06:01
+found after 28 s
+banner: redox-rpi v0.10.0 (v0.10.0-dev-144-g51391216+x7c81) (release-netboot, 2026-12-18T07:47:48Z) 06:06:45
+found after 0 s
+eth0 bound: 1 06:06:51
+(4) 259c65671fe8fc3b 06:06:56
+(5)     Fetching  [100%] [00:00:00] [=====================================] 0/0 (0s)    Fetching metadat|R-pkg 0| 06:07:02
+(6) hold lines: 6 06:07:39
+(7) update took 11 s (incl. typing): typing 4.7 s, total 11.0 s 06:07:50
+(7) netstack e92ff61a1278e8f8 | df: / 253.0M 146.8M 106.2M 58% 06:07:56
+(8)     Fetching  [100%] [00:00:00] [=====================================] 0/0 (0s)    Fetching metadat|R-pkg 0| 06:08:02
+serial B: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 06:08:02
+power cycle 06:08:14
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 06:08:47
