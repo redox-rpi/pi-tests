@@ -1,0 +1,51 @@
+build: NAME="redox-rpi, for the Redox OS operating system" VERSION="v0.11.0-dev-109-gd597e399" BUILD_ID="v0.11.0-dev-109-gd597e399+x9ea9+o6da5"
+governor: {'mode': 'ondemand', 'target': 'max', 'load': '0', 'switches': '4', 'min': '600000000', 'max': '1400000000', 'time_min_ms': '122578', 'time_max_ms': '17244'}
+  1 bench alone {'t': 3.1, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': ['#2'], 'target': 'max', 'load': '100'}
+  1 bench alone {'t': 5.9, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': ['#1'], 'target': 'max', 'load': '100'}
+  1 bench alone {'t': 8.7, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '43'}
+1 bench alone [8378.762166666667, 280852.3687150838] at min clock 0.0 s of 9.2 s
+  1 bench alone {'t': 7.8, 'clock': 'arm measured 1399 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '34'}
+1 bench alone [8380.708833333334, 280917.62011173187] at min clock 0.0 s of 8.4 s
+  1 bench alone {'t': 8.0, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': ['#1'], 'target': 'max', 'load': '43'}
+  1 bench alone {'t': 15.8, 'clock': 'arm measured 600 MHz set 600 MHz', 'cpu': [], 'target': 'max', 'load': '100'}
+1 bench alone [8380.466333333334, 280909.49162011174] at min clock 3.3 s of 16.3 s
+  2 bench + 3 busy {'t': 13.0, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '100'}
+2 bench + 3 busy [8143.406833333333, 258520.85714285713] at min clock 0.0 s of 18.5 s
+  2 bench + 3 busy {'t': 8.0, 'clock': 'arm measured 1200 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '100'}
+2 bench + 3 busy [7210.9805, 240366.02222222224] at min clock 0.0 s of 18.4 s
+  3 plain alone {'t': 3.0, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '14'}
+3 plain alone [279981.3350443304] at min clock 0.0 s of 3.6 s
+  3 plain alone {'t': 3.1, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '47'}
+3 plain alone [279981.3350443304] at min clock 0.0 s of 3.7 s
+  3 plain + 3 busy {'t': 8.2, 'clock': 'arm measured 1200 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '100'}
+3 plain + 3 busy [241448.692555332] at min clock 0.0 s of 8.9 s
+  4 bench, performance {'t': 7.9, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': ['#1'], 'target': 'max', 'load': '39'}
+  4 bench, performance {'t': 15.5, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '15'}
+4 bench, performance [8331.1465, 280825.1685393258] at min clock 0.0 s of 16.1 s
+  4 bench, performance {'t': 8.0, 'clock': 'arm measured 1399 MHz set 1400 MHz', 'cpu': ['#0'], 'target': 'max', 'load': '13'}
+  4 bench, performance {'t': 15.7, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '0'}
+4 bench, performance [8330.564, 280805.53370786516] at min clock 0.0 s of 16.3 s
+  4 bench, performance {'t': 3.0, 'clock': 'arm measured 1399 MHz set 1400 MHz', 'cpu': ['#0'], 'target': 'max', 'load': '100'}
+  4 bench, performance {'t': 5.8, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': ['#0'], 'target': 'max', 'load': '100'}
+  4 bench, performance {'t': 8.6, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '1'}
+4 bench, performance [8327.991666666667, 280718.82584269665] at min clock 0.0 s of 9.2 s
+  4 plain, performance {'t': 7.9, 'clock': 'arm measured 1399 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '46'}
+4 plain, performance [279981.3350443304] at min clock 0.0 s of 8.5 s
+  4 plain, performance {'t': 7.9, 'clock': 'arm measured 1400 MHz set 1400 MHz', 'cpu': [], 'target': 'max', 'load': '47'}
+4 plain, performance [279981.3350443304] at min clock 0.0 s of 8.5 s
+governor at the end: {'mode': 'ondemand', 'target': 'max', 'load': '99', 'switches': '16', 'min': '600000000', 'max': '1400000000', 'time_min_ms': '155701', 'time_max_ms': '246868'}
+
+SUMMARY (passes per millisecond; for bench loop 1 and loop 2, for plain the one value)
+1 bench alone          [8379, 280852]  at min 0.0 s of 9.2 s  cores ['#2', '#1']  ['arm measured 1400 MHz set 1400 MHz']
+1 bench alone          [8381, 280918]  at min 0.0 s of 8.4 s  cores []  ['arm measured 1399 MHz set 1400 MHz']
+1 bench alone          [8380, 280909]  at min 3.3 s of 16.3 s  cores ['#1']  ['arm measured 1400 MHz set 1400 MHz', 'arm measured 600 MHz set 600 MHz']
+2 bench + 3 busy       [8143, 258521]  at min 0.0 s of 18.5 s  cores []  ['arm measured 1400 MHz set 1400 MHz']
+2 bench + 3 busy       [7211, 240366]  at min 0.0 s of 18.4 s  cores []  ['arm measured 1200 MHz set 1400 MHz']
+3 plain alone          [279981]  at min 0.0 s of 3.6 s  cores []  ['arm measured 1400 MHz set 1400 MHz']
+3 plain alone          [279981]  at min 0.0 s of 3.7 s  cores []  ['arm measured 1400 MHz set 1400 MHz']
+3 plain + 3 busy       [241449]  at min 0.0 s of 8.9 s  cores []  ['arm measured 1200 MHz set 1400 MHz']
+4 bench, performance   [8331, 280825]  at min 0.0 s of 16.1 s  cores ['#1']  ['arm measured 1400 MHz set 1400 MHz']
+4 bench, performance   [8331, 280806]  at min 0.0 s of 16.3 s  cores ['#0']  ['arm measured 1399 MHz set 1400 MHz', 'arm measured 1400 MHz set 1400 MHz']
+4 bench, performance   [8328, 280719]  at min 0.0 s of 9.2 s  cores ['#0', '#0']  ['arm measured 1399 MHz set 1400 MHz', 'arm measured 1400 MHz set 1400 MHz']
+4 plain, performance   [279981]  at min 0.0 s of 8.5 s  cores []  ['arm measured 1399 MHz set 1400 MHz']
+4 plain, performance   [279981]  at min 0.0 s of 8.5 s  cores []  ['arm measured 1400 MHz set 1400 MHz']
