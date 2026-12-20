@@ -1,0 +1,16 @@
+start 16:26:07
+staged ~/redox-rpi-graphics/keep/ss2-netboot (build_id = "v0.10.0-dev-140-g9744dc09+x0cdf") 16:26:07
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-140-g9744dc09+x0cdf (netboot, 2026-12-15T16:47:46Z) 16:27:00
+(1) boot login | sd lines: rpi-firmwared: SD card slot power cycled, on at 3.3 V|bcm2835-sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100|bcm2835-sdhcid: EMMC2 clock 100 MHz|bcm2835-sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz|bcm2835-sdhcid: card of 30436 MiB, 4 bit at 12500 kHz, init attempt 1| 16:27:01
+(1) 0  0p0	0p1|Path            Size      Used      Free Use%|/             259072    110928    148144  42%| 16:27:07
+(2) write: 209715200 bytes (210 MB, 200 MiB) copied, 44.1491 s, 4.8 MB/s 16:28:00
+(2) sha 95acfd8479a7309d / 95acfd8479a7309d same 16:29:26
+(3) pitest rc=0: PASS version: v0.10.0-dev-140-g9744dc09+x0cdf|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 69 processes (piped)|PASS ps-tty: 69 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 422 lines of this boot: no panic, out of memory or program crash| 16:29:41
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-140-g9744dc09+x0cdf (netboot, 2026-12-15T16:47:46Z) 16:30:35
+(4) reboot login 16:30:35
+(4) sha 95acfd8479a7309d same 16:31:21
+(5) p0 sha dec8a2e198368f1f MATCH 16:32:25
+serial: panicked=0 kernel-panic=0 unhandled=0 sdhcid-failed=0 16:32:25
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 16:32:25
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 16:33:10
+own image: login build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5" 16:33:10
