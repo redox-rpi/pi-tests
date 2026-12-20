@@ -1,0 +1,24 @@
+staged build_id = "v0.10.0-dev-172-gf8c721e5+xe9e4+o6da5" 15:23:03
+power cycle 15:23:43
+found after 30 s
+booted 15:24:28
+1080p EDID HP 27 FHD; startup-sound skipped (hdmi: no display) 15:24:34
+first boot without monitor (720x480); user attached monitor, reboot 15:25:10
+power cycle 15:25:22
+found after 30 s
+boot 2: startup-sound played (hdmi) 15:26:10
+(1) user: 8 bars in order, white frame on all edges, squares sharp, no flicker 15:26:45
+(2) user: movement smooth; asked to run again for flash/beep 15:28:00
+(2) user: no crackle 15:28:16
+(2) user: flash and beep together 15:28:34
+(3) user: space pauses and resumes 15:33:54
+(3) user: right/left arrow do not jump 10 s; they jump to frame 0 or 8.333 s (frame 250), then 500, 750; never beyond 750 (keyframe positions?) 15:33:54
+(3) user: flash and beep in sync after the jumps; q works 15:33:54
+(3) vidplay: 814 of 1120 frames shown in 234.97 s, 0 late, 9 skipped, off the clock at most 30.0 ms, 0 gaps in the sound 15:33:59
+(3) user: after q the login is back, nothing left 15:34:50
+(4) user: 1080p smooth, not torn 15:34:50
+vidplay: PASS: 600 of 600 frames shown in 42.44 s, 0 late, 0 skipped, off the clock by 3.1 ms (at most 89.1 ms), 0 gaps in the sound
+monitor to Mac: R-ddc 0 15:35:09
+power cycle 15:35:21
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 15:35:49
+HDMI back to NanoKVM (user) 15:36:51
