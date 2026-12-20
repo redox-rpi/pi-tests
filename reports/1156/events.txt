@@ -1,0 +1,31 @@
+start 13:22:41
+staged build_id = "v0.11.0-dev-61-gbf3901fb+xab94+o6da5" 13:22:41
+power cycle 13:22:54
+found after 28 s
+(1) banner: redox-rpi v0.11.0-dev-61-gbf3901fb+xab94+o6da5 (netboot, 2026-12-20T12:49:52Z) 13:23:42
+(1) bt list lines: 0 R-list 0 13:23:48
+(1) status: chip off|firmware 0|connected 0|starts 0| 13:23:52
+(2a) pair: R-pair 1 | listed: 0 | /tmp/e: bt: no keyboard, mouse or game controller found; put the device in pairing mode first; | total 23.6 s 13:24:21
+(2b) pair: R-pair 1 | listed: 0 | /tmp/e: bt: no keyboard, mouse or game controller found; put the device in pairing mode first; | total 16.1 s 13:24:43
+(2c) pair: R-pair 1 | listed: 0 | /tmp/e: bt: no keyboard, mouse or game controller found; put the device in pairing mode first; | total 16.1 s 13:25:04
+(3) scan: LE for 10 s, through btd scan: 93 reports scan: 37 devices  | S: chip on|firmware 382|connected 0|starts 1| 13:25:22
+(4) k.ion: kill $(ps | grep /usr/bin/bt | grep -v btd | cut -d " " -f1); echo R-kill $? 13:25:40
+(4) R-kill 0  13:25:53
+(4) after kill: bt pair lines 0, btd processes 1 13:25:57
+(4) pair: R-pair 1 | listed: 0 | /tmp/e: bt: no keyboard, mouse or game controller found; put the device in pairing mode first; | total 16.1 s 13:26:18
+(5on1) wifi-config rc=0 13:26:27
+(5on1) lease: found after 4 s 13:26:31
+(5) wifi off: R-off 0 13:26:41
+(5on2) wifi-config rc=0 13:26:57
+(5on2) lease: found after 0 s 13:26:57
+(5) pair: R-pair 1 | listed: 0 | /tmp/e: bt: no keyboard, mouse or game controller found; put the device in pairing mode first; | total 23.6 s 13:27:31
+(5) scan: LE for 10 s, through btd scan: 57 reports scan: 38 devices  | S: chip on|firmware 382|connected 0|starts 2| 13:27:49
+(5) wifi off at end: R-off 0 13:27:55
+(6) after 90 s idle: chip off|firmware 0|connected 0|starts 2| 13:29:29
+(7) ls: cannot access '/etc/bluetooth': No such file or directory|ls: cannot access '/scheme/data/bluetooth': No such file or directory|lost 0|0x00000000| 13:29:47
+(8) pitest rc=0: PASS version: v0.11.0-dev-61-gbf3901fb+xab94+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 64 processes (piped)|PASS ps-tty: 64 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 2007 lines of this boot: no panic, out of memory or progr| 13:29:59
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 13:29:59
+bt/btd lines: 1 13:29:59
+power cycle 13:30:11
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 13:30:46
