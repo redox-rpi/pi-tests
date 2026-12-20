@@ -1,0 +1,16 @@
+start 05:23:16
+staged build_id = "v0.10.0-dev-230-gbb494bd7+x9957" 05:23:16
+power cycle 05:23:29
+found after 28 s
+(1) banner: redox-rpi v0.10.0-dev-230-gbb494bd7+x9957 (release-netboot, 2026-12-20T02:54:44Z) 05:24:12
+(1) mode ondemand|target max|load 100|switches 4|min 600000000|max 1400000000|time_min_ms 20266|time_max_ms 5338|             total      used      free|Mem:        734452     94688    639764| 05:24:22
+(2) orbital=2 launcher=1 05:24:57
+(3) run.ion started 05:25:07
+found after 735 s
+(3) lines: LAYOUT=4 IDLE=16 TIMERS=2 05:37:27
+(4) nsneu started; NanoKVM picture skipped (sign-in not available to the agent) 05:37:51
+(4) throttled: 0x00000000 05:37:58
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 05:38:03
+power cycle 05:38:15
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 05:38:48
