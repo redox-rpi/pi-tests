@@ -1,0 +1,61 @@
+start 09:32:32
+staged build_id = "v0.10.0-dev-144-g51391216+x7c81" 09:32:32
+power cycle 09:32:44
+found after 28 s
+(1) banner: redox-rpi v0.10.0 (v0.10.0-dev-144-g51391216+x7c81) (release-netboot, 2026-12-18T07:47:48Z) 09:33:27
+(1) eth0 off: R 0 09:33:35
+(1) state: wlan0 none | eth0  | default  | nameservers 0 | link  | wifi state=off  09:34:07
+(1) LOOKUP 1 rc=6 time: real 6.637828350s | console total 15.9 s curl: (6) Could not resolve host: example.com 09:34:26
+(2) wifi-config (right) rc=0 09:34:35
+(2) lease: found after 6 s 09:34:41
+(2) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link 1 | wifi state=joined  09:35:08
+(2) LOOKUP 2 rc=0 time: real 0.401925206s | console total 9.6 s  09:35:20
+(2) pkg:  Downloading  [  0%] [00:00:00] [                   ] 0 B/283.33 KiB (0 B/s, 0s) Downloading nano.pkgar [  0%] [00:00:00] [         ] 0 B/283.33 KiB (0 B/s, 0s) | total 30.8 s real    26.594261169s 09:35:56
+(3) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link 1 | wifi state=joined  09:37:23
+(3) LOOKUP 3 rc=0 time: real 0.397870302s | console total 9.6 s  09:37:35
+(4.1) off R 0 on R 0 09:37:58
+(4.1) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link [src/procmgr.rs:372 WARN] Stat | wifi state=joined  09:38:26
+(4.1-now) LOOKUP 4 rc=0 time: real 0.389747798s | console total 9.6 s  09:38:38
+(4.1-60s) LOOKUP 5 rc=0 time: real 0.322645396s | console total 9.6 s  09:39:51
+(4.2) off R 0 on R 0 09:40:12
+(4.2) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link 1 | wifi state=joined  09:40:39
+(4.2-now) LOOKUP 6 rc=0 time: real 0.360600889s | console total 9.6 s  09:40:52
+(4.2-60s) LOOKUP 7 rc=0 time: real 0.325735360s | console total 9.6 s  09:42:04
+(4.3) off R 0 on R 0 09:42:26
+(4.3) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link 1 | wifi state=joined  09:42:53
+(4.3-now) LOOKUP 8 rc=0 time: real 0.361880988s | console total 9.6 s  09:43:06
+(4.3-60s) LOOKUP 9 rc=0 time: real 0.309846967s | console total 9.6 s  09:44:18
+(4.4) off R 0 on R 0 09:44:39
+(4.4) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link 1 | wifi state=joined  09:45:07
+(4.4-now) LOOKUP 10 rc=0 time: real 0.346798122s | console total 9.6 s  09:45:19
+(4.4-60s) LOOKUP 11 rc=0 time: real 0.341512114s | console total 9.6 s  09:46:31
+(4.5) off R 0 on R 0 09:46:54
+(4.5) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link 1 | wifi state=joined  09:47:22
+(4.5-now) LOOKUP 12 rc=0 time: real 0.348482013s | console total 9.6 s  09:47:34
+(4.5-60s) LOOKUP 13 rc=0 time: real 0.345057607s | console total 9.6 s  09:48:46
+(5w) wifi-config (wrong) rc=0 09:48:57
+(5w) state: wlan0 no | eth0  | default  | nameservers 0 | link 0 | wifi state=joining  09:50:24
+(5) wifi-config (right) rc=0 09:50:35
+(5) lease: found after 0 s 09:50:35
+(5) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link 1 | wifi state=joined  09:51:03
+(5-now) LOOKUP 14 rc=0 time: real 0.353768438s | console total 9.6 s  09:51:15
+(5-60s) LOOKUP 15 rc=0 time: real 0.315903544s | console total 9.6 s  09:52:28
+(6.1) net-setup wifi done: total 0.3 s) 09:53:11
+(6.1) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link 1 | wifi state=joined  09:53:39
+(6.1-now) LOOKUP 16 rc=0 time: real 0.354477495s | console total 9.6 s  09:53:51
+(6.1-60s) LOOKUP 17 rc=0 time: real 0.309733212s | console total 9.6 s  09:55:03
+(6.2) net-setup wifi done: total 0.3 s) 09:55:47
+(6.2) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link 1 | wifi state=joined  09:56:15
+(6.2-now) LOOKUP 18 rc=0 time: real 0.370087862s | console total 9.6 s  09:56:27
+(6.2-60s) LOOKUP 19 rc=0 time: real 0.360687912s | console total 9.6 s  09:57:39
+(6.3) net-setup wifi done: total 0.3 s) 09:58:23
+(6.3) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link [src/procmgr.rs:377 WARN] Canc | wifi state=joined  09:58:50
+(6.3-now) LOOKUP 20 rc=0 time: real 0.374624252s | console total 9.6 s  09:59:03
+(6.3-60s) LOOKUP 21 rc=0 time: real 0.355921239s | console total 9.6 s  10:00:15
+(7) idle 10 min 10:00:15
+(7) state: wlan0 bound | eth0  | default dev wlan0 | nameservers 0 | link 1 | wifi state=joined  10:10:43
+(7) LOOKUP 22 rc=0 time: real 0.350128949s | console total 9.6 s  10:10:55
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 10:10:55
+power cycle 10:11:07
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 10:11:42
