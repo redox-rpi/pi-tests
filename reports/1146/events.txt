@@ -1,0 +1,20 @@
+start 05:42:47
+staged build_id = "v0.11.0-dev-8-g9971e65b+x9cc2+o6da5" 05:42:47
+power cycle 05:43:00
+found after 28 s
+banner: redox-rpi v0.11.0-dev-8-g9971e65b+x9cc2+o6da5 (netboot, 2026-12-20T05:27:36Z) 05:43:43
+found after 0 s
+eth0: eth0: bound 05:43:50
+(2.1)  | link up: none in 60 s | dwc2d lines: 1 removed/disconnected lines: 2 | rpi-firmwared lines: 0 05:45:34
+(2.2)  | link up: none in 60 s | dwc2d lines: 0 removed/disconnected lines: 0 | rpi-firmwared lines: 0 05:47:32
+(2.3)  | link up: none in 60 s | dwc2d lines: 0 removed/disconnected lines: 0 | rpi-firmwared lines: 0 05:49:30
+(core 1) NO LINK in 150 s (case 1) | lost-line: 0 | onboard hub reset: 0 05:52:36
+(core 1) reboot with the same image 05:52:36
+power cycle 05:52:49
+found after 28 s
+banner: redox-rpi v0.11.0-dev-8-g9971e65b+x9cc2+o6da5 (netboot, 2026-12-20T05:27:36Z) 05:53:32
+found after 0 s
+eth0: eth0: bound 05:53:39
+(core 2) link up after 8.4 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 05:55:09
+(core 3) link up after 8.8 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 05:56:40
+(core 4) link up after 9.1 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 05:58:11
