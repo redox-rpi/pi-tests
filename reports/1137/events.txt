@@ -1,0 +1,41 @@
+start 10:16:47
+config.txt: hdmi_force_hotplug=1, hdmi_drive=2 added 10:16:47
+staged ~/redox-rpi-graphics/keep/t1228-pi400-netboot (build_id = "v0.10.0-dev-218-g03d2d549+x12c7+o6da5") 10:16:47
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-218-g03d2d549+x12c7+o6da5 (netboot, 2026-12-19T20:29:42Z) 10:17:47
+serial desk done 10:17:53
+serial ddc done 10:18:18
+desktop + ddc: R-ddc 0 10:18:18
+fb: rpi-fbd: 640x480 stride 640 at 0x3e857000, double buffered 10:18:18
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-218-g03d2d549+x12c7+o6da5 (netboot, 2026-12-19T20:29:42Z) 10:20:10
+serial desk2 done 10:20:16
+serial ddc2 done 10:20:39
+(1) startup sound: not sure (user) 10:21:51
+(1) user: sound works in general (startup sound itself not sure) 10:21:58
+(2) user: Tux Paint starts full screen 10:22:34
+(2) user: German; no serial lines from Tux Paint (start time only from the user) 10:22:39
+(2) user: Tux Paint has sound 10:22:40
+(3) user: drawing works 10:22:57
+(3) user: lines follow the mouse, looks normal 10:23:52
+(3) user: no squares, sound while drawing, no crackle 10:24:06
+(4) user: circle and magic work, text 'Zoë äöü yz' correct (German layout fits) 10:25:41
+(5) user: picture in the list, comes back complete 10:27:04
+(6) user: Esc -> desktop back; restarted, picture opens complete again 10:27:43
+serial ls6 done 10:27:49
+(6) saved: 2 files, 46663 and 154388 bytes 10:27:52
+serial sch done 10:29:04
+serial sch2 done 10:29:15
+(7) user: Tux Typing started from its icon, played a simple lesson 10:31:00
+(7) user: pointer and clicks in Tux Typing OK 10:31:07
+serial gt done 10:31:17
+serial col1 done 10:32:44
+serial col2 done 10:33:08
+serial gt2 done 10:33:24
+serial ddcmac done 10:33:35
+monitor to Mac: R-ddc 0 10:33:35
+config.txt restored (diff same) 10:33:35
+row 325 files back (build_id = "v0.5.0-dev-90-g92a6387c+x54e8") 10:33:35
+boot: login, U-Boot retries 0, banner: redox-rpi v0.5.0-dev-90-g92a6387c+x54e8 (netboot, 2026-11-11T15:30:57Z) 10:34:22
+after restore: login 10:34:22
+Pi 400 stable staged (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 10:34:29
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 10:35:19
+stable boot: login 10:35:19

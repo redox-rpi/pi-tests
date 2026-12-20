@@ -1,0 +1,609 @@
+
+
+U-Boot 2026.10 (Nov 24 2026 - 19:42:15 +0000)
+
+DRAM:  3.9 GiB
+RPI 400 (0xc03131)
+Core:  213 devices, 17 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Loading Environment from FAT...Card did not respond to voltage select! : -110
+** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+[?25h
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+USB XHCI 1.00
+Bus xhci_pci: 3 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+[2KHit any key to stop autoboot: 2[2KHit any key to stop autoboot: 1[2KHit any key to stop autoboot: 0
+ethernet@7d580000 Waiting for PHY auto negotiation to complete. done
+DHCP client bound to address <addr> (3 ms)
+##################################################
+5146 bytes transferred in 3 ms (1.6 MiB/s)
+Bytes transferred = 5146 (141a hex)
+## Executing script at 05400000
+[?25l[2J[1;1H[1;1H[2K[2;3H*** U-Boot Boot Menu ***[0K[3;1H[2K[8;1H[2K[9;3HPress UP/DOWN to move, ENTER to select, ESC to quit[0K[10;1H[2K[4;7H[7m1. Network: pi400/[0m[5;7H2. Network: stable/[6;7H0. Exit[8;3HHit any key to stop autoboot: 3 [8;3HHit any key to stop autoboot: 2 [8;3HHit any key to stop autoboot: 1 [8;1H[2K[?25h[2J[1;1Hredox-rpi: boot net pi400/
+redox-rpi: network boot from <addr>
+##################################################
+105837745 bytes transferred in 1840 ms (54.9 MiB/s)
+Bytes transferred = 105837745 (64ef4b1 hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 268435456 = 0x10000000
+Created "redox"
+Block 0x0+0x80000 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000022	0x000007ff	"BIOS"
+	attrs:	0x0000000000000000
+	type:	21686148-6449-6e6f-744e-656564454649
+	guid:	349fbf7b-14f3-4339-a73d-f07112217596
+  2	0x00000800	0x00000fff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	57818942-2e85-40c4-bda1-99c116a3f947
+  3	0x00001000	0x0007f7ff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	497c57b7-41f2-413f-821b-8fbc051757c7
+##################################################
+166400 bytes transferred in 1 ms (158.7 MiB/s)
+Bytes transferred = 166400 (28a00 hex)
+7[r[999;999H[6n8Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+mmc1 busy timeout increasing to: 200 ms
+mmc1 busy timeout increasing to: 400 ms
+mmc1 busy timeout increasing to: 800 ms
+mmc1 busy timeout increasing to: 1600 ms
+mmc1 busy timeout increasing to: 3200 ms
+mmc1 busy timeout
+Card did not respond to voltage select! : -110
+No EFI variables loaded
+Booting /\pi400\bootloader-live.efi
+[2J[1;1HWARN - Failed to get EFI EDID from handle Handle(986487296): Status(0x8000000000000003) "unsupported"
+[?25lINFO - Currently in EL2
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Hardware descriptor: DeviceTree(39b56000, f000)
+Looking for RedoxFS:
+WARN - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+RedoxFS 11665bd6-aaa2-4506-92fb-78ff65b5187e: 253 MiB
+
+Output 0, best resolution: 640x480
+Arrow keys and enter select mode
+Press l to disable live mode
+Press e to edit boot environment
+Continuing with the selected mode in 5 seconds
+
+ [17;2H[0;30;47m 640x480    4:3  [0;37;40m
+live: 0/253 MiBlive: 0/253 MiBlive: 1/253 MiBlive: 2/253 MiBlive: 3/253 MiBlive: 4/253 MiBlive: 5/253 MiBlive: 6/253 MiBlive: 7/253 MiBlive: 8/253 MiBlive: 9/253 MiBlive: 10/253 MiBlive: 11/253 MiBlive: 12/253 MiBlive: 13/253 MiBlive: 14/253 MiBlive: 15/253 MiBlive: 16/253 MiBlive: 17/253 MiBlive: 18/253 MiBlive: 19/253 MiBlive: 20/253 MiBlive: 21/253 MiBlive: 22/253 MiBlive: 23/253 MiBlive: 24/253 MiBlive: 25/253 MiBlive: 26/253 MiBlive: 27/253 MiBlive: 28/253 MiBlive: 29/253 MiBlive: 30/253 MiBlive: 31/253 MiBlive: 32/253 MiBlive: 33/253 MiBlive: 34/253 MiBlive: 35/253 MiBlive: 36/253 MiBlive: 37/253 MiBlive: 38/253 MiBlive: 39/253 MiBlive: 40/253 MiBlive: 41/253 MiBlive: 42/253 MiBlive: 43/253 MiBlive: 44/253 MiBlive: 45/253 MiBlive: 46/253 MiBlive: 47/253 MiBlive: 48/253 MiBlive: 49/253 MiBlive: 50/253 MiBlive: 51/253 MiBlive: 52/253 MiBlive: 53/253 MiBlive: 54/253 MiBlive: 55/253 MiBlive: 56/253 MiBlive: 57/253 MiBlive: 58/253 MiBlive: 59/253 MiBlive: 60/253 MiBlive: 61/253 MiBlive: 62/253 MiBlive: 63/253 MiBlive: 64/253 MiBlive: 65/253 MiBlive: 66/253 MiBlive: 67/253 MiBlive: 68/253 MiBlive: 69/253 MiBlive: 70/253 MiBlive: 71/253 MiBlive: 72/253 MiBlive: 73/253 MiBlive: 74/253 MiBlive: 75/253 MiBlive: 76/253 MiBlive: 77/253 MiBlive: 78/253 MiBlive: 79/253 MiBlive: 80/253 MiBlive: 81/253 MiBlive: 82/253 MiBlive: 83/253 MiBlive: 84/253 MiBlive: 85/253 MiBlive: 86/253 MiBlive: 87/253 MiBlive: 88/253 MiBlive: 89/253 MiBlive: 90/253 MiBlive: 91/253 MiBlive: 92/253 MiBlive: 93/253 MiBlive: 94/253 MiBlive: 95/253 MiBlive: 96/253 MiBlive: 97/253 MiBlive: 98/253 MiBlive: 99/253 MiBlive: 100/253 MiBlive: 101/253 MiBlive: 102/253 MiBlive: 103/253 MiBlive: 104/253 MiBlive: 105/253 MiBlive: 106/253 MiBlive: 107/253 MiBlive: 108/253 MiBlive: 109/253 MiBlive: 110/253 MiBlive: 111/253 MiBlive: 112/253 MiBlive: 113/253 MiBlive: 114/253 MiBlive: 115/253 MiBlive: 116/253 MiBlive: 117/253 MiBlive: 118/253 MiBlive: 119/253 MiBlive: 120/253 MiBlive: 121/253 MiBlive: 122/253 MiBlive: 123/253 MiBlive: 124/253 MiBlive: 125/253 MiBlive: 126/253 MiBlive: 127/253 MiBlive: 128/253 MiBlive: 129/253 MiBlive: 130/253 MiBlive: 131/253 MiBlive: 132/253 MiBlive: 133/253 MiBlive: 134/253 MiBlive: 135/253 MiBlive: 136/253 MiBlive: 137/253 MiBlive: 138/253 MiBlive: 139/253 MiBlive: 140/253 MiBlive: 141/253 MiBlive: 142/253 MiBlive: 143/253 MiBlive: 144/253 MiBlive: 145/253 MiBlive: 146/253 MiBlive: 147/253 MiBlive: 148/253 MiBlive: 149/253 MiBlive: 150/253 MiBlive: 151/253 MiBlive: 152/253 MiBlive: 153/253 MiBlive: 154/253 MiBlive: 155/253 MiBlive: 156/253 MiBlive: 157/253 MiBlive: 158/253 MiBlive: 159/253 MiBlive: 160/253 MiBlive: 161/253 MiBlive: 162/253 MiBlive: 163/253 MiBlive: 164/253 MiBlive: 165/253 MiBlive: 166/253 MiBlive: 167/253 MiBlive: 168/253 MiBlive: 169/253 MiBlive: 170/253 MiBlive: 171/253 MiBlive: 172/253 MiBlive: 173/253 MiBlive: 174/253 MiBlive: 175/253 MiBlive: 176/253 MiBlive: 177/253 MiBlive: 178/253 MiBlive: 179/253 MiBlive: 180/253 MiBlive: 181/253 MiBlive: 182/253 MiBlive: 183/253 MiBlive: 184/253 MiBlive: 185/253 MiBlive: 186/253 MiBlive: 187/253 MiBlive: 188/253 MiBlive: 189/253 MiBlive: 190/253 MiBlive: 191/253 MiBlive: 192/253 MiBlive: 193/253 MiBlive: 194/253 MiBlive: 195/253 MiBlive: 196/253 MiBlive: 197/253 MiBlive: 198/253 MiBlive: 199/253 MiBlive: 200/253 MiBlive: 201/253 MiBlive: 202/253 MiBlive: 203/253 MiBlive: 204/253 MiBlive: 205/253 MiBlive: 206/253 MiBlive: 207/253 MiBlive: 208/253 MiBlive: 209/253 MiBlive: 210/253 MiBlive: 211/253 MiBlive: 212/253 MiBlive: 213/253 MiBlive: 214/253 MiBlive: 215/253 MiBlive: 216/253 MiBlive: 217/253 MiBlive: 218/253 MiBlive: 219/253 MiBlive: 220/253 MiBlive: 221/253 MiBlive: 222/253 MiBlive: 223/253 MiBlive: 224/253 MiBlive: 225/253 MiBlive: 226/253 MiBlive: 227/253 MiBlive: 228/253 MiBlive: 229/253 MiBlive: 230/253 MiBlive: 231/253 MiBlive: 232/253 MiBlive: 233/253 MiBlive: 234/253 MiBlive: 235/253 MiBlive: 236/253 MiBlive: 237/253 MiBlive: 238/253 MiBlive: 239/253 MiBlive: 240/253 MiBlive: 241/253 MiBlive: 242/253 MiBlive: 243/253 MiBlive: 244/253 MiBlive: 245/253 MiBlive: 246/253 MiBlive: 247/253 MiBlive: 248/253 MiBlive: 249/253 MiBlive: 250/253 MiBlive: 251/253 MiBlive: 252/253 MiBlive: 253/253 MiB
+Switching to live disk
+usr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 1/1 MiBusr/lib/boot/kernel: 1/1 MiB
+usr/lib/boot/initfs: 0/12 MiBusr/lib/boot/initfs: 0/12 MiBusr/lib/boot/initfs: 1/12 MiBusr/lib/boot/initfs: 2/12 MiBusr/lib/boot/initfs: 3/12 MiBusr/lib/boot/initfs: 4/12 MiBusr/lib/boot/initfs: 5/12 MiBusr/lib/boot/initfs: 6/12 MiBusr/lib/boot/initfs: 7/12 MiBusr/lib/boot/initfs: 8/12 MiBusr/lib/boot/initfs: 9/12 MiBusr/lib/boot/initfs: 10/12 MiBusr/lib/boot/initfs: 11/12 MiBusr/lib/boot/initfs: 12/12 MiBusr/lib/boot/initfs: 12/12 MiB
+kernel_entry(0x39b71000, 0xffff800039ab2000, 0xffffff000009b2d8, 0x3abfbe20)
+KernelArgs {
+    kernel_base: 0x398fc000,
+    kernel_size: 0x18ccf8,
+    stack_base: 0x39a92000,
+    stack_size: 0x20000,
+    env_base: 0x398ec000,
+    env_size: 0x174,
+    acpi_rsdp_base: 0x39b56000,
+    acpi_rsdp_size: 0xf000,
+    areas_base: 0x39ba4030,
+    areas_size: 0x6000,
+    bootstrap_base: 0x282d8000,
+    bootstrap_size: 0xc14000,
+}
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3676 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 7464 KB
+kernel::memory::dma_zone:INFO -- DMA zone: 262144 KiB below 0x40000000 for DMA buffers (RAM up to 0xfc000000)
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x398a0000, idmap=0x398a1000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC xx:xx:xx from the devicetree
+bcmgenetd: link up, Mbit1000
+vesad: 640x480 stride 640 at 0x3E983000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+rpi-fbd: EDID 256 bytes, monitor HP 27 FHD
+rpi-fbd: 640x480 stride 640 at 0x3e857000, double buffered
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+Finished graphical debug
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+removing handle: id: 2, Some(List([48, 10]))
+init: switchroot to /usr /etc
+[3m[38;5;15m1970-01-01T01-00-29.076[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@hwd[39m:18 [1m[38;5;12mINFO[m[39m] [1m[38;5;15musing devicetree backend[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.090[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:109 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.091[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:160 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: PCIe bridge reset 0x3 (bridge in reset)[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.094[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:171 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: PCIe bridge out of reset, revision 0x304[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.095[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:186 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.196[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:232 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: PCIe link up (status 0xb0)[m[39m
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+[3m[38;5;15m1970-01-01T01-00-29.289[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:393 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: firmware loaded the VL805 firmware[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.299[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:323 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.300[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:262 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.301[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:267 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.302[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid[39m:251 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mPCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.303[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid[39m:348 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mPCI 0000:00:00.0 14E4:2711 <addr> PciPciBridge[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.304[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid[39m:348 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mPCI 0000:01:00.0 1106:3483 0C.03.30.01 UsbController Xhci[m[39m
+inputd: keyboard layout de from the firmware (rpi-country-code 5)
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+vc4d: not chosen (DISPLAY_DRIVER is not vc4d), display left as it is
+[3m[38;5;15m1970-01-01T01-00-29.402[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@fbcond::text[39m:40 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mfbcond: Performing handoff[m[39m
+fbbootlogd: another VT is active, display released
+[s[999;999H[6nbcm2835-gpiod: 54 pins at 0xfe200000
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+[3m[38;5;15m1970-01-01T01-00-29.488[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid_spawner[39m:93 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid-spawner: spawn "/usr/lib/drivers/xhcid"[m[39m
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+[3m[38;5;15m1970-01-01T01-00-29.510[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid[39m:98 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mXHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])[m[39m
+logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+devshd: listening on port 2323
+[3m[38;5;15m1970-01-01T01-00-29.564[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0[m[39m
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+[3m[38;5;15m1970-01-01T01-00-29.587[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::enumerator[39m:115 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mDevice on port 1 was attached[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.611[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 1[m[39m
+bcm2835-audiohwd: no headphone jack on this board (raspberrypi,400), HDMI only
+ddcd: BCM2711 HDMI0 I2C, the bus opens at the first use of /scheme/ddc
+ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
+[3m[38;5;15m1970-01-01T01-00-29.617[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 2[m[39m
+dvp sw_init=0x00000000 misc_config=0x00000000
+[3m[38;5;15m1970-01-01T01-00-29.624[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 3[m[39m
+bcm2835-audiohwd: hdmi: HDMI hdmi0 at 0xfef00700, hotplug yes, HDMI mode, pixel clock 25.200 MHz (phy), sample clock from 108.000 MHz (dvp), N 5644 CTS 25196, DMA channel 0 (DREQ 10), 8 x 512 frames
+bcm2835-audiohwd: outputs hdmi, playing on hdmi (built-in)
+[3m[38;5;15m1970-01-01T01-00-29.630[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 4[m[39m
+redoxfs: no RedoxFS on /scheme/disk.mmc/0p1, data not mounted
+bootstrap: initfs released, 12116 KiB back to the kernel
+init: initfs released
+timesync: clock set to 2026-12-19 20:29:42 UTC from the build time
+timesync: clock set to 2026-12-20 10:17:39 UTC, offset +49677.442 s (pool.ntp.org (<addr>) +49677.442 s, pool.ntp.org (<addr>) +49677.445 s, pool.ntp.org (<addr>) +49677.441 s)
+[u########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.10.0-dev-218-g03d2d549+x12c7+o6da5 (netboot, 2026-12-19T20:29:42Z)
+experiments: desktop keyboard-de orbital pi400 pi400-mem rpi-fb sound timesync tuxpaint tuxtype
+
+⏎                                                                                [1mredox login:[0m [?1000l[?1l[J[1mredox login:[0m [3m[38;5;15m2026-12-20T11-17-40.365[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1 status V2(HubPortStatusV2(POWER))[m[39m
+[3m[38;5;15m2026-12-20T11-17-40.367[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 2 status V2(HubPortStatusV2(POWER))[m[39m
+[3m[38;5;15m2026-12-20T11-17-40.369[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 3 status V2(HubPortStatusV2(POWER))[m[39m
+[3m[38;5;15m2026-12-20T11-17-40.371[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-17-40.372[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:295 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mreset port 4[m[39m
+logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-netboot-104f23
+[3m[38;5;15m2026-12-20T11-17-41.380[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.401[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:150 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mattach port 1.4 at xHCI speed 2[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.402[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device[39m:115 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.4: speed 2 from its hub (root port speed 3)[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.404[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::controller::extended[39m:356 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.405[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::slot[39m:144 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.4 parent_hub_slot_id 1 parent_port_num 4[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.473[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.484[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.492[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:58 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.495[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:24 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver: "Raspberry Pi Internal Keyboard" serial ""[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.496[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:50 [1m[38;5;11mWARN[m[39m] [1m[38;5;15musing endpoint 0x81 Interrupt In[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.499[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:58 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.504[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:73 [1m[38;5;12mINFO[m[39m] [1m[38;5;15minterface 0: HID country code 0[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.504[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:24 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver: "Raspberry Pi Internal Keyboard" serial ""[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.505[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:50 [1m[38;5;11mWARN[m[39m] [1m[38;5;15musing endpoint 0x82 Interrupt In[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.524[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:73 [1m[38;5;12mINFO[m[39m] [1m[38;5;15minterface 1: HID country code 0[m[39m
+[3m[38;5;15m2026-12-20T11-17-41.554[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::input::keyboard[39m:126 [1m[38;5;11mWARN[m[39m] [1m[38;5;15munknown usage_page 0x7 usage 0x0[m[39m
+[?1000l[?1l[J[1mredox login:[0m 
+
+⏎                                                                                [1mredox login:[0m [?1000l[?1l[J[1mredox login:[0m [?1000l[?1l[J[1mredox login:[0m r[?1000l[?1l[J[1mredox login:[0m ro[?1000l[?1l[J[1mredox login:[0m roo[?1000l[?1l[J[1mredox login:[0m root[?1000l[?1l[J[1mredox login:[0m root
+[1mpassword:[0m 
+Type `desktop` to start the graphical desktop (beta).
+
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0md[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mde[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdes[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdesk[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdeskt[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdeskto[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdesktop[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdesktop [?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdesktop -[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdesktop --[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdesktop --ybcm2835-audiohwd: hdmi: measured 44056 frames/s
+[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdesktop --ye[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdesktop --yes[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdesktop --yes
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(20)
+Redox desktop (beta)
+
+  Super+F2   back to the text console
+  desktop    on the console: back to the desktop
+  Super+T    a terminal
+  Exit (launcher menu): back to the console,
+             the desktop ends
+
+Known limits:
+- Slow: everything draws in software; dragging a
+  window costs much of a core.
+- Exit (in the launcher menu) ends it and gives
+  its memory back.
+- No browser, one screen resolution, no HDMI hotplug.
+
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(34)
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+⏎                                                                                ]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(41)
+[3m[38;5;15m2026-12-20T11-18-05.667[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 2 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-18-05.668[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:295 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mreset port 2[m[39m
+[3m[38;5;15m2026-12-20T11-18-06.676[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 2 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-18-06.697[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:150 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mattach port 1.2 at xHCI speed 3[m[39m
+[3m[38;5;15m2026-12-20T11-18-06.698[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device[39m:115 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2: speed 3 from its hub (root port speed 3)[m[39m
+[3m[38;5;15m2026-12-20T11-18-06.701[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::slot[39m:144 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2 parent_hub_slot_id 0 parent_port_num 0[m[39m
+[3m[38;5;15m2026-12-20T11-18-06.717[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HUB" for port 1.2 iface 0 alternate 0 class 9.0 proto 1[m[39m
+[3m[38;5;15m2026-12-20T11-18-06.742[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 1[m[39m
+[3m[38;5;15m2026-12-20T11-18-06.746[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 2[m[39m
+[3m[38;5;15m2026-12-20T11-18-06.750[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 3[m[39m
+[3m[38;5;15m2026-12-20T11-18-06.754[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 4[m[39m
+[3m[38;5;15m2026-12-20T11-18-07.757[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-18-07.758[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:295 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mreset port 1[m[39m
+[3m[38;5;15m2026-12-20T11-18-07.761[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 2 status V2(HubPortStatusV2(POWER))[m[39m
+[3m[38;5;15m2026-12-20T11-18-07.763[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 3 status V2(HubPortStatusV2(POWER))[m[39m
+[3m[38;5;15m2026-12-20T11-18-07.766[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.769[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.790[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:150 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mattach port 1.2.1 at xHCI speed 2[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.791[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device[39m:115 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.1: speed 2 from its hub (root port speed 3)[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.793[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::controller::extended[39m:356 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.1: speed ID 2 not among the port's own IDs [3], default ID used: true[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.794[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::slot[39m:144 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.1 parent_hub_slot_id 3 parent_port_num 1[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.852[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HID" for port 1.2.1 iface 0 alternate 0 class 3.1 proto 1[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.862[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HID" for port 1.2.1 iface 1 alternate 0 class 3.0 proto 0[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.868[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:58 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2.1, interface 0[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.876[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:24 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver: "RPI Wired Keyboard 5" serial ""[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.877[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:50 [1m[38;5;11mWARN[m[39m] [1m[38;5;15musing endpoint 0x81 Interrupt In[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.879[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:58 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2.1, interface 1[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.886[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:73 [1m[38;5;12mINFO[m[39m] [1m[38;5;15minterface 0: HID country code 0[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.889[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:295 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mreset port 4[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.889[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:24 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver: "RPI Wired Keyboard 5" serial ""[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.890[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:50 [1m[38;5;11mWARN[m[39m] [1m[38;5;15musing endpoint 0x82 Interrupt In[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.909[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:73 [1m[38;5;12mINFO[m[39m] [1m[38;5;15minterface 1: HID country code 0[m[39m
+[3m[38;5;15m2026-12-20T11-18-08.939[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::input::keyboard[39m:126 [1m[38;5;11mWARN[m[39m] [1m[38;5;15munknown usage_page 0x7 usage 0x0[m[39m
+startup-sound: no data partition, using /etc/startup-sound
+[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(43)
+[3m[38;5;15m2026-12-20T11-18-09.917[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-18-09.938[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:150 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mattach port 1.2.4 at xHCI speed 2[m[39m
+[3m[38;5;15m2026-12-20T11-18-09.939[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device[39m:115 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.4: speed 2 from its hub (root port speed 3)[m[39m
+[3m[38;5;15m2026-12-20T11-18-09.941[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::controller::extended[39m:356 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.4: speed ID 2 not among the port's own IDs [3], default ID used: true[m[39m
+[3m[38;5;15m2026-12-20T11-18-09.942[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::slot[39m:144 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.4 parent_hub_slot_id 3 parent_port_num 4[m[39m
+[3m[38;5;15m2026-12-20T11-18-09.968[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HID" for port 1.2.4 iface 0 alternate 0 class 3.1 proto 2[m[39m
+[3m[38;5;15m2026-12-20T11-18-09.981[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:58 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2.4, interface 0[m[39m
+[3m[38;5;15m2026-12-20T11-18-09.982[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:24 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver: "USB Optical Mouse" serial ""[m[39m
+[3m[38;5;15m2026-12-20T11-18-09.983[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:50 [1m[38;5;11mWARN[m[39m] [1m[38;5;15musing endpoint 0x81 Interrupt In[m[39m
+[3m[38;5;15m2026-12-20T11-18-09.988[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:73 [1m[38;5;12mINFO[m[39m] [1m[38;5;15minterface 0: HID country code 0[m[39m
+startup-sound: played (hdmi)
+[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m
+⏎                                                                                ]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0md[38;5;3mesktop --yes[39m[12D[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mdd[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc [?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc s[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc se[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set [?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set i[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set in[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set inp[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set inpu[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input [?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 1[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17;[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; [?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; e[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; ec[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; ech[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo [?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo Rkernel::syscall::fs:WARN -- funmap passed length 0x6400 instead of 0x7000
+[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo R-[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo R-d[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo R-dd[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo R-ddc[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(58)
+[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo R-ddc [?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo R-ddc $[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo R-ddc $?[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mddc set input 17; echo R-ddc $?
+ddcd: edid: BCM2711 HDMI0 DDC controller at 0xfef04500, auto-i2c at 0xfef00b00, released
+VCP 0x60 set to 17
+R-ddc 0
+⏎                                                                                ]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mbcm2835-audiohwd: stopped, hdmi output off
+kreset�
+
+U-Boot 2026.10 (Nov 24 2026 - 19:42:15 +0000)
+
+DRAM:  3.9 GiB
+RPI 400 (0xc03131)
+Core:  213 devices, 17 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Loading Environment from FAT...Card did not respond to voltage select! : -110
+** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+[?25h
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+USB XHCI 1.00
+Bus xhci_pci: 6 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+[2KHit any key to stop autoboot: 2[2KHit any key to stop autoboot: 1[2KHit any key to stop autoboot: 0
+DHCP client bound to address <addr> (4 ms)
+##################################################
+5146 bytes transferred in 3 ms (1.6 MiB/s)
+Bytes transferred = 5146 (141a hex)
+## Executing script at 05400000
+[?25l[2J[1;1H[1;1H[2K[2;3H*** U-Boot Boot Menu ***[0K[3;1H[2K[8;1H[2K[9;3HPress UP/DOWN to move, ENTER to select, ESC to quit[0K[10;1H[2K[4;7H[7m1. Network: pi400/[0m[5;7H2. Network: stable/[6;7H0. Exit[8;3HHit any key to stop autoboot: 3 [8;3HHit any key to stop autoboot: 2 [8;3HHit any key to stop autoboot: 1 [8;1H[2K[?25h[2J[1;1Hredox-rpi: boot net pi400/
+redox-rpi: network boot from <addr>
+##################################################
+105837745 bytes transferred in 1850 ms (54.6 MiB/s)
+Bytes transferred = 105837745 (64ef4b1 hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 268435456 = 0x10000000
+Created "redox"
+Block 0x0+0x80000 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000022	0x000007ff	"BIOS"
+	attrs:	0x0000000000000000
+	type:	21686148-6449-6e6f-744e-656564454649
+	guid:	349fbf7b-14f3-4339-a73d-f07112217596
+  2	0x00000800	0x00000fff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	57818942-2e85-40c4-bda1-99c116a3f947
+  3	0x00001000	0x0007f7ff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	497c57b7-41f2-413f-821b-8fbc051757c7
+##################################################
+166400 bytes transferred in 1 ms (158.7 MiB/s)
+Bytes transferred = 166400 (28a00 hex)
+7[r[999;999H[6n8Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+mmc1 busy timeout increasing to: 200 ms
+mmc1 busy timeout increasing to: 400 ms
+mmc1 busy timeout increasing to: 800 ms
+mmc1 busy timeout increasing to: 1600 ms
+mmc1 busy timeout increasing to: 3200 ms
+mmc1 busy timeout
+Card did not respond to voltage select! : -110
+No EFI variables loaded
+Booting /\pi400\bootloader-live.efi
+[2J[1;1HWARN - Failed to get EFI EDID from handle Handle(986513792): Status(0x8000000000000003) "unsupported"
+[?25lINFO - Currently in EL2
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Hardware descriptor: DeviceTree(39b56000, f000)
+Looking for RedoxFS:
+WARN - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+RedoxFS 11665bd6-aaa2-4506-92fb-78ff65b5187e: 253 MiB
+
+Output 0, best resolution: 1920x1080
+Arrow keys and enter select mode
+Press l to disable live mode
+Press e to edit boot environment
+Continuing with the selected mode in 5 seconds
+
+ [17;2H[0;30;47m1920x1080  16:9  [0;37;40m
+live: 0/253 MiBlive: 0/253 MiBlive: 1/253 MiBlive: 2/253 MiBlive: 3/253 MiBlive: 4/253 MiBlive: 5/253 MiBlive: 6/253 MiBlive: 7/253 MiBlive: 8/253 MiBlive: 9/253 MiBlive: 10/253 MiBlive: 11/253 MiBlive: 12/253 MiBlive: 13/253 MiBlive: 14/253 MiBlive: 15/253 MiBlive: 16/253 MiBlive: 17/253 MiBlive: 18/253 MiBlive: 19/253 MiBlive: 20/253 MiBlive: 21/253 MiBlive: 22/253 MiBlive: 23/253 MiBlive: 24/253 MiBlive: 25/253 MiBlive: 26/253 MiBlive: 27/253 MiBlive: 28/253 MiBlive: 29/253 MiBlive: 30/253 MiBlive: 31/253 MiBlive: 32/253 MiBlive: 33/253 MiBlive: 34/253 MiBlive: 35/253 MiBlive: 36/253 MiBlive: 37/253 MiBlive: 38/253 MiBlive: 39/253 MiBlive: 40/253 MiBlive: 41/253 MiBlive: 42/253 MiBlive: 43/253 MiBlive: 44/253 MiBlive: 45/253 MiBlive: 46/253 MiBlive: 47/253 MiBlive: 48/253 MiBlive: 49/253 MiBlive: 50/253 MiBlive: 51/253 MiBlive: 52/253 MiBlive: 53/253 MiBlive: 54/253 MiBlive: 55/253 MiBlive: 56/253 MiBlive: 57/253 MiBlive: 58/253 MiBlive: 59/253 MiBlive: 60/253 MiBlive: 61/253 MiBlive: 62/253 MiBlive: 63/253 MiBlive: 64/253 MiBlive: 65/253 MiBlive: 66/253 MiBlive: 67/253 MiBlive: 68/253 MiBlive: 69/253 MiBlive: 70/253 MiBlive: 71/253 MiBlive: 72/253 MiBlive: 73/253 MiBlive: 74/253 MiBlive: 75/253 MiBlive: 76/253 MiBlive: 77/253 MiBlive: 78/253 MiBlive: 79/253 MiBlive: 80/253 MiBlive: 81/253 MiBlive: 82/253 MiBlive: 83/253 MiBlive: 84/253 MiBlive: 85/253 MiBlive: 86/253 MiBlive: 87/253 MiBlive: 88/253 MiBlive: 89/253 MiBlive: 90/253 MiBlive: 91/253 MiBlive: 92/253 MiBlive: 93/253 MiBlive: 94/253 MiBlive: 95/253 MiBlive: 96/253 MiBlive: 97/253 MiBlive: 98/253 MiBlive: 99/253 MiBlive: 100/253 MiBlive: 101/253 MiBlive: 102/253 MiBlive: 103/253 MiBlive: 104/253 MiBlive: 105/253 MiBlive: 106/253 MiBlive: 107/253 MiBlive: 108/253 MiBlive: 109/253 MiBlive: 110/253 MiBlive: 111/253 MiBlive: 112/253 MiBlive: 113/253 MiBlive: 114/253 MiBlive: 115/253 MiBlive: 116/253 MiBlive: 117/253 MiBlive: 118/253 MiBlive: 119/253 MiBlive: 120/253 MiBlive: 121/253 MiBlive: 122/253 MiBlive: 123/253 MiBlive: 124/253 MiBlive: 125/253 MiBlive: 126/253 MiBlive: 127/253 MiBlive: 128/253 MiBlive: 129/253 MiBlive: 130/253 MiBlive: 131/253 MiBlive: 132/253 MiBlive: 133/253 MiBlive: 134/253 MiBlive: 135/253 MiBlive: 136/253 MiBlive: 137/253 MiBlive: 138/253 MiBlive: 139/253 MiBlive: 140/253 MiBlive: 141/253 MiBlive: 142/253 MiBlive: 143/253 MiBlive: 144/253 MiBlive: 145/253 MiBlive: 146/253 MiBlive: 147/253 MiBlive: 148/253 MiBlive: 149/253 MiBlive: 150/253 MiBlive: 151/253 MiBlive: 152/253 MiBlive: 153/253 MiBlive: 154/253 MiBlive: 155/253 MiBlive: 156/253 MiBlive: 157/253 MiBlive: 158/253 MiBlive: 159/253 MiBlive: 160/253 MiBlive: 161/253 MiBlive: 162/253 MiBlive: 163/253 MiBlive: 164/253 MiBlive: 165/253 MiBlive: 166/253 MiBlive: 167/253 MiBlive: 168/253 MiBlive: 169/253 MiBlive: 170/253 MiBlive: 171/253 MiBlive: 172/253 MiBlive: 173/253 MiBlive: 174/253 MiBlive: 175/253 MiBlive: 176/253 MiBlive: 177/253 MiBlive: 178/253 MiBlive: 179/253 MiBlive: 180/253 MiBlive: 181/253 MiBlive: 182/253 MiBlive: 183/253 MiBlive: 184/253 MiBlive: 185/253 MiBlive: 186/253 MiBlive: 187/253 MiBlive: 188/253 MiBlive: 189/253 MiBlive: 190/253 MiBlive: 191/253 MiBlive: 192/253 MiBlive: 193/253 MiBlive: 194/253 MiBlive: 195/253 MiBlive: 196/253 MiBlive: 197/253 MiBlive: 198/253 MiBlive: 199/253 MiBlive: 200/253 MiBlive: 201/253 MiBlive: 202/253 MiBlive: 203/253 MiBlive: 204/253 MiBlive: 205/253 MiBlive: 206/253 MiBlive: 207/253 MiBlive: 208/253 MiBlive: 209/253 MiBlive: 210/253 MiBlive: 211/253 MiBlive: 212/253 MiBlive: 213/253 MiBlive: 214/253 MiBlive: 215/253 MiBlive: 216/253 MiBlive: 217/253 MiBlive: 218/253 MiBlive: 219/253 MiBlive: 220/253 MiBlive: 221/253 MiBlive: 222/253 MiBlive: 223/253 MiBlive: 224/253 MiBlive: 225/253 MiBlive: 226/253 MiBlive: 227/253 MiBlive: 228/253 MiBlive: 229/253 MiBlive: 230/253 MiBlive: 231/253 MiBlive: 232/253 MiBlive: 233/253 MiBlive: 234/253 MiBlive: 235/253 MiBlive: 236/253 MiBlive: 237/253 MiBlive: 238/253 MiBlive: 239/253 MiBlive: 240/253 MiBlive: 241/253 MiBlive: 242/253 MiBlive: 243/253 MiBlive: 244/253 MiBlive: 245/253 MiBlive: 246/253 MiBlive: 247/253 MiBlive: 248/253 MiBlive: 249/253 MiBlive: 250/253 MiBlive: 251/253 MiBlive: 252/253 MiBlive: 253/253 MiB
+Switching to live disk
+usr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 1/1 MiBusr/lib/boot/kernel: 1/1 MiB
+usr/lib/boot/initfs: 0/12 MiBusr/lib/boot/initfs: 0/12 MiBusr/lib/boot/initfs: 1/12 MiBusr/lib/boot/initfs: 2/12 MiBusr/lib/boot/initfs: 3/12 MiBusr/lib/boot/initfs: 4/12 MiBusr/lib/boot/initfs: 5/12 MiBusr/lib/boot/initfs: 6/12 MiBusr/lib/boot/initfs: 7/12 MiBusr/lib/boot/initfs: 8/12 MiBusr/lib/boot/initfs: 9/12 MiBusr/lib/boot/initfs: 10/12 MiBusr/lib/boot/initfs: 11/12 MiBusr/lib/boot/initfs: 12/12 MiBusr/lib/boot/initfs: 12/12 MiB
+kernel_entry(0x39b71000, 0xffff800039ab2000, 0xffffff000009b2d8, 0x3abfbe20)
+KernelArgs {
+    kernel_base: 0x398fc000,
+    kernel_size: 0x18ccf8,
+    stack_base: 0x39a92000,
+    stack_size: 0x20000,
+    env_base: 0x398ec000,
+    env_size: 0x174,
+    acpi_rsdp_base: 0x39b56000,
+    acpi_rsdp_size: 0xf000,
+    areas_base: 0x39ba4030,
+    areas_size: 0x6000,
+    bootstrap_base: 0x282d8000,
+    bootstrap_size: 0xc14000,
+}
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3676 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 7476 KB
+kernel::memory::dma_zone:INFO -- DMA zone: 262144 KiB below 0x40000000 for DMA buffers (RAM up to 0xfc000000)
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x398a0000, idmap=0x398a1000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC xx:xx:xx from the devicetree
+bcmgenetd: link up, Mbit1000
+vesad: 1920x1080 stride 1920 at 0x3E2B7000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+rpi-fbd: EDID 256 bytes, monitor HP 27 FHD
+rpi-fbd: 1920x1080 stride 1920 at 0x3dadd000, double buffered
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+Finished graphical debug
+fbbootlogd: handoff requested
+removing handle: id: 2, Some(List([48, 10]))
+init: switchroot to /usr /etc
+fbbootlogd: mapped display
+[3m[38;5;15m1970-01-01T01-00-29.160[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@hwd[39m:18 [1m[38;5;12mINFO[m[39m] [1m[38;5;15musing devicetree backend[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.183[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:109 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.184[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:160 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: PCIe bridge reset 0x3 (bridge in reset)[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.187[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:171 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: PCIe bridge out of reset, revision 0x304[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.188[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:186 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.289[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:232 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: PCIe link up (status 0xb0)[m[39m
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+[3m[38;5;15m1970-01-01T01-00-29.381[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:393 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: firmware loaded the VL805 firmware[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.392[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:323 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.393[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:262 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.394[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid::cfg_access::brcmstb[39m:267 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.394[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid[39m:251 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mPCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.395[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid[39m:348 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mPCI 0000:00:00.0 14E4:2711 <addr> PciPciBridge[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.396[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid[39m:348 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mPCI 0000:01:00.0 1106:3483 0C.03.30.01 UsbController Xhci[m[39m
+inputd: keyboard layout de from the firmware (rpi-country-code 5)
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+vc4d: not chosen (DISPLAY_DRIVER is not vc4d), display left as it is
+[3m[38;5;15m1970-01-01T01-00-29.534[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@fbcond::text[39m:40 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mfbcond: Performing handoff[m[39m
+fbbootlogd: another VT is active, display released
+[s[999;999H[6nbcm2835-gpiod: 54 pins at 0xfe200000
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+[3m[38;5;15m1970-01-01T01-00-29.722[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@pcid_spawner[39m:93 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpcid-spawner: spawn "/usr/lib/drivers/xhcid"[m[39m
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+[3m[38;5;15m1970-01-01T01-00-29.745[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid[39m:98 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mXHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])[m[39m
+logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+[3m[38;5;15m1970-01-01T01-00-29.798[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0[m[39m
+[3m[38;5;15m1970-01-01T01-00-29.815[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::enumerator[39m:115 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mDevice on port 1 was attached[m[39m
+devshd: listening on port 2323
+DHCP: eth0 got <addr>/24
+[3m[38;5;15m1970-01-01T01-00-29.845[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 1[m[39m
+DHCP: default route via <addr> (eth0)
+[3m[38;5;15m1970-01-01T01-00-29.855[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 2[m[39m
+ddcd: BCM2711 HDMI0 I2C, the bus opens at the first use of /scheme/ddc
+ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
+[3m[38;5;15m1970-01-01T01-00-29.862[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 3[m[39m
+bcm2835-audiohwd: no headphone jack on this board (raspberrypi,400), HDMI only
+[3m[38;5;15m1970-01-01T01-00-29.868[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 4[m[39m
+dvp sw_init=0x00000000 misc_config=0x00000000
+bcm2835-audiohwd: hdmi: HDMI hdmi0 at 0xfef00700, hotplug yes, HDMI mode, pixel clock 148.500 MHz (phy), sample clock from 108.000 MHz (dvp), N 5644 CTS 148478, DMA channel 0 (DREQ 10), 8 x 512 frames
+bcm2835-audiohwd: outputs hdmi, playing on hdmi (built-in)
+redoxfs: no RedoxFS on /scheme/disk.mmc/0p1, data not mounted
+bootstrap: initfs released, 12116 KiB back to the kernel
+init: initfs released
+timesync: clock set to 2026-12-19 20:29:42 UTC from the build time
+timesync: clock set to 2026-12-20 10:19:08 UTC, offset +49765.948 s (pool.ntp.org (<addr>) +49765.948 s, pool.ntp.org (<addr>) +49765.948 s, pool.ntp.org (<addr>) +49765.949 s)
+[u########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.10.0-dev-218-g03d2d549+x12c7+o6da5 (netboot, 2026-12-19T20:29:42Z)
+experiments: desktop keyboard-de orbital pi400 pi400-mem rpi-fb sound timesync tuxpaint tuxtype
+
+⏎                                                                                [1mredox login:[0m [?1000l[?1l[J[1mredox login:[0m [3m[38;5;15m2026-12-20T11-19-08.844[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1 status V2(HubPortStatusV2(POWER))[m[39m
+[3m[38;5;15m2026-12-20T11-19-08.846[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 2 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-19-08.847[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:295 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mreset port 2[m[39m
+[3m[38;5;15m2026-12-20T11-19-08.850[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 3 status V2(HubPortStatusV2(POWER))[m[39m
+[3m[38;5;15m2026-12-20T11-19-08.852[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))[m[39m
+logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-netboot-104f23
+[3m[38;5;15m2026-12-20T11-19-09.857[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 2 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-19-09.878[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:150 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mattach port 1.2 at xHCI speed 3[m[39m
+[3m[38;5;15m2026-12-20T11-19-09.879[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device[39m:115 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2: speed 3 from its hub (root port speed 3)[m[39m
+[3m[38;5;15m2026-12-20T11-19-09.882[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::slot[39m:144 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2 parent_hub_slot_id 0 parent_port_num 0[m[39m
+[3m[38;5;15m2026-12-20T11-19-09.898[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HUB" for port 1.2 iface 0 alternate 0 class 9.0 proto 1[m[39m
+[3m[38;5;15m2026-12-20T11-19-09.912[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:295 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mreset port 4[m[39m
+[3m[38;5;15m2026-12-20T11-19-09.923[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 1[m[39m
+[3m[38;5;15m2026-12-20T11-19-09.927[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 2[m[39m
+[3m[38;5;15m2026-12-20T11-19-09.931[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 3[m[39m
+[3m[38;5;15m2026-12-20T11-19-09.935[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:252 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mpower on port 4[m[39m
+[3m[38;5;15m2026-12-20T11-19-10.922[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-19-10.938[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-19-10.939[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:295 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mreset port 1[m[39m
+[3m[38;5;15m2026-12-20T11-19-10.942[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 2 status V2(HubPortStatusV2(POWER))[m[39m
+[3m[38;5;15m2026-12-20T11-19-10.943[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:150 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mattach port 1.4 at xHCI speed 2[m[39m
+[3m[38;5;15m2026-12-20T11-19-10.944[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 3 status V2(HubPortStatusV2(POWER))[m[39m
+[3m[38;5;15m2026-12-20T11-19-10.944[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device[39m:115 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.4: speed 2 from its hub (root port speed 3)[m[39m
+[3m[38;5;15m2026-12-20T11-19-10.946[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::controller::extended[39m:356 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true[m[39m
+[3m[38;5;15m2026-12-20T11-19-10.947[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::slot[39m:144 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.4 parent_hub_slot_id 1 parent_port_num 4[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.015[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.027[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.032[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:58 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.041[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:24 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver: "Raspberry Pi Internal Keyboard" serial ""[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.041[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.042[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:50 [1m[38;5;11mWARN[m[39m] [1m[38;5;15musing endpoint 0x81 Interrupt In[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.042[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:58 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.052[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:73 [1m[38;5;12mINFO[m[39m] [1m[38;5;15minterface 0: HID country code 0[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.052[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:24 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver: "Raspberry Pi Internal Keyboard" serial ""[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.053[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:50 [1m[38;5;11mWARN[m[39m] [1m[38;5;15musing endpoint 0x82 Interrupt In[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.072[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:73 [1m[38;5;12mINFO[m[39m] [1m[38;5;15minterface 1: HID country code 0[m[39m
+[3m[38;5;15m2026-12-20T11-19-11.105[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::input::keyboard[39m:126 [1m[38;5;11mWARN[m[39m] [1m[38;5;15munknown usage_page 0x7 usage 0x0[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.045[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.066[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:150 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mattach port 1.2.1 at xHCI speed 2[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.067[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device[39m:115 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.1: speed 2 from its hub (root port speed 3)[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.070[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::controller::extended[39m:356 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.1: speed ID 2 not among the port's own IDs [3], default ID used: true[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.071[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::slot[39m:144 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.1 parent_hub_slot_id 2 parent_port_num 1[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.130[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HID" for port 1.2.1 iface 0 alternate 0 class 3.1 proto 1[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.140[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HID" for port 1.2.1 iface 1 alternate 0 class 3.0 proto 0[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.144[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:58 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2.1, interface 0[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.155[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:58 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2.1, interface 1[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.156[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:24 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver: "RPI Wired Keyboard 5" serial ""[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.157[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:50 [1m[38;5;11mWARN[m[39m] [1m[38;5;15musing endpoint 0x81 Interrupt In[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.159[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:24 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver: "RPI Wired Keyboard 5" serial ""[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.160[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:50 [1m[38;5;11mWARN[m[39m] [1m[38;5;15musing endpoint 0x82 Interrupt In[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.165[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:73 [1m[38;5;12mINFO[m[39m] [1m[38;5;15minterface 1: HID country code 0[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.167[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:73 [1m[38;5;12mINFO[m[39m] [1m[38;5;15minterface 0: HID country code 0[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.169[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:295 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mreset port 4[m[39m
+[3m[38;5;15m2026-12-20T11-19-12.224[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::input::keyboard[39m:126 [1m[38;5;11mWARN[m[39m] [1m[38;5;15munknown usage_page 0x7 usage 0x0[m[39m
+[3m[38;5;15m2026-12-20T11-19-13.217[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:247 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))[m[39m
+[3m[38;5;15m2026-12-20T11-19-13.238[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhubd[39m:150 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mattach port 1.2.4 at xHCI speed 2[m[39m
+[3m[38;5;15m2026-12-20T11-19-13.239[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device[39m:115 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.4: speed 2 from its hub (root port speed 3)[m[39m
+[3m[38;5;15m2026-12-20T11-19-13.241[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::controller::extended[39m:356 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.4: speed ID 2 not among the port's own IDs [3], default ID used: true[m[39m
+[3m[38;5;15m2026-12-20T11-19-13.242[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::slot[39m:144 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mport 1.2.4 parent_hub_slot_id 2 parent_port_num 4[m[39m
+[3m[38;5;15m2026-12-20T11-19-13.268[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@xhcid::xhci::device::drivers[39m:103 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mLoading subdriver "USB HID" for port 1.2.4 iface 0 alternate 0 class 3.1 proto 2[m[39m
+[3m[38;5;15m2026-12-20T11-19-13.281[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:58 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2.4, interface 0[m[39m
+[3m[38;5;15m2026-12-20T11-19-13.282[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:24 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mUSB HID driver: "USB Optical Mouse" serial ""[m[39m
+[3m[38;5;15m2026-12-20T11-19-13.283[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd::device::interface[39m:50 [1m[38;5;11mWARN[m[39m] [1m[38;5;15musing endpoint 0x81 Interrupt In[m[39m
+[3m[38;5;15m2026-12-20T11-19-13.288[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@usbhidd[39m:73 [1m[38;5;12mINFO[m[39m] [1m[38;5;15minterface 0: HID country code 0[m[39m
+bcm2835-audiohwd: hdmi: measured 44056 frames/s
+[?1000l[?1l[J[1mredox login:[0m 
+
+⏎                                                                                [1mredox login:[0m [?1000l[?1l[J[1mredox login:[0m [?1000l[?1l[J[1mredox login:[0m r[?1000l[?1l[J[1mredox login:[0m ro[?1000l[?1l[J[1mredox login:[0m roo[?1000l[?1l[J[1mredox login:[0m root[?1000l[?1l[J[1mredox login:[0m root
+[1mpassword:[0m 
+Type `desktop` to start the graphical desktop (beta).
+
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mr[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mre[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mreb[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mrebo[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mreboo[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mreboot[?1000l[?1l[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mreboot
+bcm2835-audiohwd: stopped, hdmi output off
+kreset�
