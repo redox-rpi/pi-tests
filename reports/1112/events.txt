@@ -1,0 +1,34 @@
+serial ddc0 done 15:51:48
+staged ~/redox-rpi-graphics/keep/t1238-pi400-netboot (build_id = "v0.10.0-dev-144-g3be3f9c3+x334b+oe40d") 15:52:04
+user ready: monitor on Pi 400, keyboard and mouse 15:54:04
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-144-g3be3f9c3+x334b+oe40d (netboot, 2026-12-18T08:33:36Z) 15:55:07
+serial p1 done 15:55:16
+serial p2 done 15:55:39
+serial p3 done 15:55:53
+user: startup sound comes, but quite late 15:55:58
+(1) pkg-persist install tuxtype: 'pkg-persist: No such device (os error 19)', RC 1 (no data partition on network boot); falling back to plain pkg install 15:55:58
+serial p4 done 15:56:37
+(1) pkg --yes install tuxtype: RC 0 (Install size 57.7 MB) 15:56:42
+serial d done 15:56:46
+serial ps1 done 15:58:10
+serial dl done 15:58:23
+(2) user: click on Tux Typing shows a short bar over the icon, nothing starts; empty desktop 15:59:37
+serial le done 15:59:48
+serial sc done 15:59:55
+(2) cause: /usr/bin/tuxtype-de ends with 'tuxtype @args[1..]'; without arguments ion fails: 'ion: expansion error: Invalid range between (1,-1) for sequence with length 1' (3 lines in /tmp/desktop.log, one per click). Workaround: user starts tuxtype from a terminal 16:00:01
+(2) user: in a terminal 'tuxtype' says /usr/bin/tuxtype not found 16:01:08
+serial tt done 16:01:34
+serial ld done 16:02:04
+(2) cause 2: ld.so: failed to locate 'libz.so.1' (needed by libfreetype.so.6); zlib is not pulled in by the tuxtype packages 16:02:08
+serial z done 16:02:27
+(2) pkg --yes install zlib RC 0; tuxtype --help now works 16:02:28
+(2) user: icon still does not start it; from the terminal it starts 16:03:33
+(3) user: not full screen (window) 16:03:33
+(4) user: many errors in the terminal, keyboard does not reach the game 16:04:16
+serial ps2 done 16:04:24
+(4) user: the terminal errors are 'libpng warning: iCCP: too many profiles' 16:04:37
+serial ddc done 16:04:42
+ddc: R-ddc 0 16:04:42
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 16:04:44
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 16:05:38
+Pi 400 own image: login 16:05:38
