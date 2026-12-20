@@ -1,0 +1,11 @@
+start 01:25:35
+staged: staged by hand (gzip + .toml), bootloader kept 01:25:40
+power cycle 01:25:52
+found after 28 s
+banner: redox-rpi v0.11.0-dev-4-g200ed5a9+x789c+o6da5 (netboot, 2026-12-20T00:37:13Z) 01:26:35
+(1) rc=0 pass=16 last: T1232: PASS 01:27:34
+(2) pitest rc=0: PASS version: v0.11.0-dev-4-g200ed5a9+x789c+o6da5|PASS manifest: build ID and libc.so hash match netboot-v0.11.0-dev-4-g|PASS ps: 52 processes (piped)|PASS ps-tty: 52 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 137 lines of this boot: no panic, out of memory or progra| 01:27:45
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 01:27:45
+power cycle 01:27:58
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 01:28:32

@@ -1,0 +1,17 @@
+['v0.11.0-dev-4-g200ed5a9+x789c+o6da5']
+PASS touch -d: rc 0, {'src/a': 1577919600, 'src/sub/b': 1577919600, 'src/sub': 1577919600, 'src': 1577919600} 
+PASS touch -h -d: rc 0, {'src/l': 1577919600, 'src/a': 1577919600} 
+PASS cp -p: rc 0, {'p': 1577919600} 
+PASS cp -a: rc 0, {'a': 1577919600} 
+PASS cp --preserve=timestamps: rc 0, {'t': 1577919600} 
+PASS cp -rp tree: rc 0, {'rp/a': 1577919600, 'rp/sub/b': 1577919600, 'rp/sub': 1577919600, 'rp': 1577919600} 
+PASS cp -a tree with a link: rc 0, {'ra/a': 1577919600, 'ra/sub/b': 1577919600, 'ra/l': 1577919600, 'ra/sub': 1577919600, 'ra': 1577919600} 
+PASS install -p: rc 0, {'i': 1577919600} 
+PASS mv: rc 0, {'m2': 1577919600} 
+PASS tar x: rc 0, {'x/src/a': 1577919600, 'x/src/sub/b': 1577919600} 
+PASS plain cp takes the current time: rc 0, mtime 1797730030, now 1797730032
+PASS plain touch takes the current time: rc 0, mtime 1797730034, now 1797730032
+PASS touch -m leaves the other time: %X is ['1577919600']
+PASS touch -a leaves the other time: %Y is ['1577919600']
+PASS times.c: 16 of 16 pass
+T1232: PASS
