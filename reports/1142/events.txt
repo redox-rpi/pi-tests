@@ -1,0 +1,37 @@
+start 02:16:27
+image A 02:16:27
+staged build_id = "v0.11.0-dev-5-gfdf64f94+x83a9+o6da5" 02:16:27
+power cycle 02:16:39
+found after 28 s
+banner: redox-rpi v0.11.0-dev-5-gfdf64f94+x83a9+o6da5 (netboot, 2026-12-20T01:44:52Z) 02:17:22
+eth0 bound: 1 02:17:29
+(2-A-eth-1) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 14.8 ms | pi: R-nc 0 02:18:11
+(2-A-eth-2) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 16.8 ms | pi: R-nc 0 02:19:18
+(2-A-eth-3) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 16.8 ms | pi: R-nc 0 02:20:25
+(2-A-eth-4) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 15.9 ms | pi: R-nc 0 02:21:32
+(2-A-eth-5) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 14.0 ms | pi: R-nc 0 02:22:39
+(3) pitest rc=0: PASS version: v0.11.0-dev-5-gfdf64f94+x83a9+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 59 processes (piped)|PASS ps-tty: 59 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 563 lines of this boot: no panic, out of memory or progra| 02:22:57
+(3) speed: 5.6 MiB/s matches;5.7 MiB/s matches;5.7 MiB/s matches; 02:23:35
+(3) ssh logins: 0 sshd entries in manifest -> skipped if 0 02:23:35
+(4) wifi-config rc=0 02:23:44
+(4) lease wait: found after 4 s 02:23:48
+(4) default route: dev wlan0 02:24:09
+(4-dl1) R-github 0 2516828 | total 25.5 s 02:24:35
+(4-dl2) R-github 0 2516828 | total 25.2 s 02:25:00
+(4) wifi off: RC=0   02:25:06
+serial A: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 02:25:06
+image B 02:25:06
+staged build_id = "v0.11.0-dev-17-ge2296268+x83a9+o6da5" 02:25:06
+power cycle 02:25:18
+found after 28 s
+banner: redox-rpi v0.11.0-dev-17-ge2296268+x83a9+o6da5 (netboot, 2026-12-20T01:51:36Z) 02:26:01
+eth0 bound: 1 02:26:08
+(B) restart 1 at 02:26:42 02:26:42
+(B) line-keeper: gap of 8.1 s at 16 s|lines 112, last one 1 s ago, connection still open| 02:28:26
+(B) status: eth0: bound 02:28:48
+(B) lines: 02:26:42.095 ⏎                                                                                root:|02:26:42.996 ⏎                                                                                root:|02:26:43.497 DHCP: eth0 link down, keeping <addr>/24 for 30 s|02:26:51.002 dwc2d: link up on the LAN7800 at address 3, flow control on|02:26:51.503 DHCP: eth0 link up, <addr>/24 stays|02:27:43.443 dwc2d: USB works again after 1 restart(s); timeouts 0 halt-failures 0 restarts 1 device-resets 0 suppressed 0| 02:28:48
+(5-B-eth) messages 60, without an ACK after 100 ms 0, sent again 0, rtt 17.6 ms | pi: R-nc 0 02:29:40
+serial B: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 02:29:40
+power cycle 02:29:52
+found after 29 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 02:30:26
