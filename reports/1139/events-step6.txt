@@ -1,0 +1,14 @@
+start 01:35:47
+(3) new image, step (6) only 01:35:47
+staged build_id = "v0.11.0-dev-4-g21fa0341+x83a9+o6da5" 01:35:47
+power cycle 01:35:59
+found after 28 s
+banner: redox-rpi v0.11.0-dev-4-g21fa0341+x83a9+o6da5 (netboot, 2026-12-20T00:38:33Z) 01:36:42
+eth0 bound: 1 01:36:49
+(6) pitest rc=0: PASS version: v0.11.0-dev-4-g21fa0341+x83a9+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 59 processes (piped)|PASS ps-tty: 59 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 172 lines of this boot: no panic, out of memory or progra| 01:37:06
+(6) speed: 5.7 MiB/s matches;5.8 MiB/s matches;5.8 MiB/s matches; 01:37:44
+(6) ssh logins: skipped, image has no sshd 01:37:44
+serial new: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 01:37:44
+power cycle 01:37:56
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 01:38:29
