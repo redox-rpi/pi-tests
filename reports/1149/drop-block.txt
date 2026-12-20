@@ -1,0 +1,8 @@
+dwc2d: drop: 64.5 s ago: first timeout: address 2 on channel 0
+dwc2d: drop: 64.5 s ago: HFNUM 0x1b8a2100>0x198f2108 GINTSTS 0x5700882d GINTMSK 0x2000000 HAINT 0x2 HPRT0 0x100d GRSTCTL 0x80000000 GNPTXSTS 0x8080400 HPTXSTS 0x80400 GAHBCFG 0x21 GUSBCFG 0x20001700 PCGCCTL 0x0
+dwc2d: drop: 64.5 s ago: ch0 idle address 2 endpoint 0 out HCCHAR 0x900040 HCINT 0x0>0x0 HCTSIZ 0x0>0x0 HCDMA 0xc2bec000>0xc2bec000
+dwc2d: drop: 64.5 s ago: ch1 idle address 3 endpoint 1 in HCCHAR 0xd88a00 HCINT 0x23>0x23 HCTSIZ 0xc0f83f6b>0xc0f83f6b HCDMA 0xeb4bc098>0xeb4bc098
+dwc2d: drop: 64.5 s ago: ch2 idle address 3 endpoint 2 out HCCHAR 0xd81200 HCINT 0x0>0x0 HCTSIZ 0x3e>0x3e HCDMA 0xeb699040>0xeb699040
+dwc2d: drop: 60.5 s ago: controller stuck (nothing answered for 3 s), restart 1 (channels and root port): timeouts 5 halt-failures 0 restarts 0 device-resets 0 suppressed 5; GINTSTS 0x5700882d HPRT0 0x100d HFNUM 0x5ca1e4d GRSTCTL 0x80000000 GNPTXSTS 0x8080400 HPTXSTS 0x80400 HAINT 0x2; ch0 HCCHAR 0x900040 HCINT 0x0 HCTSIZ 0x0; ch1 HCCHAR 0xd88a00 HCINT 0x23 HCTSIZ 0xc0f83f6b; ch2 HCCHAR 0xd81200 HCINT 0x0 HCTSIZ 0x3e
+dwc2d: drop: now: throttled 0x00000000
+dwc2d: drop: now: arm_clock 600000000

@@ -1,0 +1,17 @@
+start 07:54:57
+staged build_id = "v0.11.0-dev-10-gfbdeb116+x9cc2+o6da5" 07:54:57
+power cycle 07:55:09
+found after 28 s
+(1) banner: redox-rpi v0.11.0-dev-10-gfbdeb116+x9cc2+o6da5 (netboot, 2026-12-20T07:39:54Z) 07:55:52
+found after 0 s
+(1) drop lines so far: 0 07:55:52
+(2) speed: 5.7 MiB/s matches;5.8 MiB/s matches;5.7 MiB/s matches; 07:56:36
+(3) stall written 07:56:44
+(3) link up: 07:56:58.175 | drop lines in serial: 8 07:58:24
+(4) lines: 8 07:58:53
+log server: 8 drop lines, 186 lines 07:59:03
+(5) pitest rc=0: PASS version: v0.11.0-dev-10-gfbdeb116+x9cc2+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 58 processes (piped)|PASS ps-tty: 58 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 260 lines of this boot: no panic, out of memory or progra| 07:59:15
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 07:59:15
+power cycle 07:59:28
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 08:00:02
