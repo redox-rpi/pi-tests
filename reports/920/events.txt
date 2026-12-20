@@ -1,0 +1,23 @@
+staged build_id = "v0.9.0-dev-56-g272aef93+x329c" 15:44:27
+HDMI unplugged by user 15:44:47
+power cycle 15:44:59
+found after 28 s
+rpi-fbd: no EDID (no monitor, or the firmware does not read it)
+rpi-fbd: the firmware does not report the HDMI timing
+rpi-fbd: 656x416 stride 656 at 0x3ede6000, double buffered
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+(1) no EDID; firmware does not report the HDMI timing; 656x416 15:45:45
+(2) user: plugged into HP 27, monitor says no signal 15:46:32
+(2) serial: monitor connected: HP 27 FHD; the firmware keeps HDMI at its mode (has no timing tag for 1920x1080 60 Hz, 148.500 MHz), the mode stays 656x416 15:46:42
+(3) fbshot 656x416 RC 0; (4) desktop: orbital 2 launcher 1 fbcond 1 15:47:18
+(6) user: HDMI pulled 15:48:26
+(6) ps: orbital 2 launcher 1 fbcond 1 15:48:27
+(7) user: HDMI plugged back 15:48:54
+rpi-fbd: monitor connected: HP 27 FHD (EDID 256 bytes)
+rpi-fbd: the firmware keeps HDMI at its mode (has no timing tag for 1920x1080 60 Hz, 148.500 MHz), the mode stays 656x416
+(7) ps: orbital 2 launcher 1 fbcond 1 15:49:04
+ddc: R-ddc 0  15:49:16
+(5) panicked=0 kp=0 unh=0 pagefault=0 starts=1
+(8) not done: the monitor never showed a picture 15:49:20
+power cycle 15:49:32
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 15:50:01
