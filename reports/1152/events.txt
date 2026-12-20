@@ -1,0 +1,24 @@
+start 10:23:42
+staged build_id = "v0.11.0-dev-16-g5ca9385c+x83a9+o6da5" 10:23:42
+power cycle 10:23:54
+found after 28 s
+(1) banner: redox-rpi v0.11.0-dev-16-g5ca9385c+x83a9+o6da5 (netboot, 2026-12-20T10:07:44Z) 10:24:42
+(1) wifi-set count: 0 | R-eth 0 10:24:57
+(2) wifi-config rc=0: Wi-Fi: joined|/etc/net/config.toml: network name N of N bytes, passphrase N of N bytes; values in the log: no|net-setup apply: applied| 10:25:11
+(2) lease: found after 0 s (script took 8 s) 10:25:11
+(3) step 3: state=joined link=up R-curl 0  10:25:30
+(4) wifi-config rc=0: Wi-Fi: joined|/etc/net/config.toml: network name N of N bytes, passphrase N of N bytes; values in the log: no|net-setup apply: applied| 10:25:32
+(4) lease: timeout waiting for: DHCP: wlan0 got (script took 151 s) 10:28:03
+(4) step 3: state=joined link=up R-curl 0  10:28:22
+(5) R-off 0 R-on 0 | lease: found after 0 s 10:28:49
+(5) step 3: state=joined link=up R-curl 0  10:29:08
+(6) mode: -rw------- R-rm 0 10:29:18
+timeout waiting for: redox login:
+(6) no login after reset 10:34:21
+(6) after reset: banner 0 | lease: timeout waiting for: DHCP: wlan0 got 10:36:41
+(6) step 3: state=joined link=up R-curl 0  10:37:01
+(7) leak check: 0 10:37:01
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 10:37:01
+power cycle 10:37:13
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 10:37:46
