@@ -1,0 +1,409 @@
+[
+ {
+  "label": "1 bench alone",
+  "prog": "bench1332",
+  "spinners": 0,
+  "values": [
+   5941.443166666667,
+   120029.15824915825
+  ],
+  "out": [
+   "3.565e7 after 5 seconds elapsed time 6000 millisecs",
+   "5941.443166666667 per millisecond",
+   "3.565e7 after elapsed time 297 millisecs",
+   "120029.15824915825 per millisecond",
+   "Done"
+  ],
+  "wall_s": 8.5,
+  "at_min_s": 4.4,
+  "mode": "ondemand",
+  "samples": [
+   {
+    "t": 7.9,
+    "clock": "arm measured 600 MHz set 600 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "62"
+   }
+  ]
+ },
+ {
+  "label": "1 bench alone",
+  "prog": "bench1332",
+  "spinners": 0,
+  "values": [
+   8135.612833333334,
+   280538.3793103448
+  ],
+  "out": [
+   "4.881e7 after 5 seconds elapsed time 6000 millisecs",
+   "8135.612833333334 per millisecond",
+   "4.881e7 after elapsed time 174 millisecs",
+   "280538.3793103448 per millisecond",
+   "Done"
+  ],
+  "wall_s": 11.5,
+  "at_min_s": 2.6,
+  "mode": "ondemand",
+  "samples": [
+   {
+    "t": 3.2,
+    "clock": "arm measured 600 MHz set 600 MHz",
+    "cpu": [
+     "#0"
+    ],
+    "target": "max",
+    "load": "30"
+   },
+   {
+    "t": 10.9,
+    "clock": "arm measured 1399 MHz set 1400 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "70"
+   }
+  ]
+ },
+ {
+  "label": "1 bench alone",
+  "prog": "bench1332",
+  "spinners": 0,
+  "values": [
+   7569.7508333333335,
+   280361.14814814815
+  ],
+  "out": [
+   "4.542e7 after 5 seconds elapsed time 6000 millisecs",
+   "7569.7508333333335 per millisecond",
+   "4.542e7 after elapsed time 162 millisecs",
+   "280361.14814814815 per millisecond",
+   "Done"
+  ],
+  "wall_s": 14.4,
+  "at_min_s": 4.4,
+  "mode": "ondemand",
+  "samples": [
+   {
+    "t": 3.2,
+    "clock": "arm measured 600 MHz set 600 MHz",
+    "cpu": [
+     "#0"
+    ],
+    "target": "max",
+    "load": "17"
+   },
+   {
+    "t": 6.0,
+    "clock": "arm measured 600 MHz set 600 MHz",
+    "cpu": [
+     "#0"
+    ],
+    "target": "max",
+    "load": "58"
+   },
+   {
+    "t": 13.8,
+    "clock": "arm measured 1400 MHz set 1400 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "75"
+   }
+  ]
+ },
+ {
+  "label": "2 bench + 3 busy",
+  "prog": "bench1332",
+  "spinners": 3,
+  "values": [
+   8157.688833333334,
+   245960.47236180905
+  ],
+  "out": [
+   "4.895e7 after 5 seconds elapsed time 6000 millisecs",
+   "8157.688833333334 per millisecond",
+   "4.895e7 after elapsed time 199 millisecs",
+   "245960.47236180905 per millisecond",
+   "Done"
+  ],
+  "wall_s": 18.5,
+  "at_min_s": 2.8,
+  "mode": "ondemand",
+  "samples": [
+   {
+    "t": 17.7,
+    "clock": "arm measured 1399 MHz set 1400 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "45"
+   }
+  ]
+ },
+ {
+  "label": "2 bench + 3 busy",
+  "prog": "bench1332",
+  "spinners": 3,
+  "values": [
+   7707.263666666667,
+   239604.05699481865
+  ],
+  "out": [
+   "4.624e7 after 5 seconds elapsed time 6000 millisecs",
+   "7707.263666666667 per millisecond",
+   "4.624e7 after elapsed time 193 millisecs",
+   "239604.05699481865 per millisecond",
+   "Done"
+  ],
+  "wall_s": 26.8,
+  "at_min_s": 9.5,
+  "mode": "ondemand",
+  "samples": [
+   {
+    "t": 8.5,
+    "clock": "arm measured 1399 MHz set 1400 MHz",
+    "cpu": [
+     "#2"
+    ],
+    "target": "max",
+    "load": "37"
+   },
+   {
+    "t": 21.2,
+    "clock": "arm measured 1199 MHz set 1400 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "39"
+   }
+  ]
+ },
+ {
+  "label": "3 plain alone",
+  "prog": "bench1332-plain",
+  "spinners": 0,
+  "values": [
+   241060.66733627964
+  ],
+  "out": [
+   "6.000e8 after elapsed time 2489 millisecs",
+   "241060.66733627964 per millisecond"
+  ],
+  "wall_s": 3.7,
+  "at_min_s": 0.6,
+  "mode": "ondemand",
+  "samples": [
+   {
+    "t": 3.1,
+    "clock": "arm measured 600 MHz set 600 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "64"
+   }
+  ]
+ },
+ {
+  "label": "3 plain alone",
+  "prog": "bench1332-plain",
+  "spinners": 0,
+  "values": [
+   267022.6973742768
+  ],
+  "out": [
+   "6.000e8 after elapsed time 2247 millisecs",
+   "267022.6973742768 per millisecond"
+  ],
+  "wall_s": 3.8,
+  "at_min_s": 0.6,
+  "mode": "ondemand",
+  "samples": [
+   {
+    "t": 3.2,
+    "clock": "arm measured 600 MHz set 600 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "68"
+   }
+  ]
+ },
+ {
+  "label": "3 plain + 3 busy",
+  "prog": "bench1332-plain",
+  "spinners": 3,
+  "values": [
+   279850.7467350746
+  ],
+  "out": [
+   "6.000e8 after elapsed time 2144 millisecs",
+   "279850.7467350746 per millisecond"
+  ],
+  "wall_s": 23.4,
+  "at_min_s": 8.0,
+  "mode": "ondemand",
+  "samples": [
+   {
+    "t": 17.9,
+    "clock": "arm measured 600 MHz set 600 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "60"
+   }
+  ]
+ },
+ {
+  "label": "4 bench, performance",
+  "prog": "bench1332",
+  "spinners": 0,
+  "values": [
+   8330.2595,
+   280795.2696629214
+  ],
+  "out": [
+   "4.998e7 after 5 seconds elapsed time 6000 millisecs",
+   "8330.2595 per millisecond",
+   "4.998e7 after elapsed time 178 millisecs",
+   "280795.2696629214 per millisecond",
+   "Done"
+  ],
+  "wall_s": 11.4,
+  "at_min_s": 0.0,
+  "mode": "performance",
+  "samples": [
+   {
+    "t": 8.0,
+    "clock": "arm measured 1400 MHz set 1400 MHz",
+    "cpu": [
+     "#0"
+    ],
+    "target": "max",
+    "load": "75"
+   },
+   {
+    "t": 10.8,
+    "clock": "arm measured 1400 MHz set 1400 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "79"
+   }
+  ]
+ },
+ {
+  "label": "4 bench, performance",
+  "prog": "bench1332",
+  "spinners": 0,
+  "values": [
+   8330.735333333334,
+   280811.30898876407
+  ],
+  "out": [
+   "4.998e7 after 5 seconds elapsed time 6000 millisecs",
+   "8330.735333333334 per millisecond",
+   "4.998e7 after elapsed time 178 millisecs",
+   "280811.30898876407 per millisecond",
+   "Done"
+  ],
+  "wall_s": 16.1,
+  "at_min_s": 0.0,
+  "mode": "performance",
+  "samples": [
+   {
+    "t": 7.9,
+    "clock": "arm measured 1400 MHz set 1400 MHz",
+    "cpu": [
+     "#0"
+    ],
+    "target": "max",
+    "load": "38"
+   },
+   {
+    "t": 15.5,
+    "clock": "arm measured 1399 MHz set 1400 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "9"
+   }
+  ]
+ },
+ {
+  "label": "4 bench, performance",
+  "prog": "bench1332",
+  "spinners": 0,
+  "values": [
+   8330.296833333334,
+   280796.52808988764
+  ],
+  "out": [
+   "4.998e7 after 5 seconds elapsed time 6000 millisecs",
+   "8330.296833333334 per millisecond",
+   "4.998e7 after elapsed time 178 millisecs",
+   "280796.52808988764 per millisecond",
+   "Done"
+  ],
+  "wall_s": 16.3,
+  "at_min_s": 0.0,
+  "mode": "performance",
+  "samples": [
+   {
+    "t": 8.0,
+    "clock": "arm measured 1399 MHz set 1400 MHz",
+    "cpu": [
+     "#0"
+    ],
+    "target": "max",
+    "load": "15"
+   },
+   {
+    "t": 15.7,
+    "clock": "arm measured 1400 MHz set 1400 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "0"
+   }
+  ]
+ },
+ {
+  "label": "4 plain, performance",
+  "prog": "bench1332-plain",
+  "spinners": 0,
+  "values": [
+   279981.3350443304
+  ],
+  "out": [
+   "6.000e8 after elapsed time 2143 millisecs",
+   "279981.3350443304 per millisecond"
+  ],
+  "wall_s": 8.5,
+  "at_min_s": 0.0,
+  "mode": "performance",
+  "samples": [
+   {
+    "t": 7.9,
+    "clock": "arm measured 1400 MHz set 1400 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "27"
+   }
+  ]
+ },
+ {
+  "label": "4 plain, performance",
+  "prog": "bench1332-plain",
+  "spinners": 0,
+  "values": [
+   279981.3350443304
+  ],
+  "out": [
+   "6.000e8 after elapsed time 2143 millisecs",
+   "279981.3350443304 per millisecond"
+  ],
+  "wall_s": 3.6,
+  "at_min_s": 0.0,
+  "mode": "performance",
+  "samples": [
+   {
+    "t": 3.0,
+    "clock": "arm measured 1400 MHz set 1400 MHz",
+    "cpu": [],
+    "target": "max",
+    "load": "1"
+   }
+  ]
+ }
+]
