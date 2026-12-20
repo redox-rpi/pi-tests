@@ -1,0 +1,19 @@
+start 20:03:15
+staged ~/redox-rpi-graphics/keep/ck-pi400-netboot (build_id = "v0.11.0-dev-77-ge1a3739f+x0cdf+o6da5") 20:03:15
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-77-ge1a3739f+x0cdf+o6da5 (netboot, 2026-12-20T17:47:52Z) 20:04:06
+(1) boot login | bcm2835-sdhcid: card of 30436 MiB, 4 bit at 25000 kHz, init attempt 1| 20:04:06
+(2) read 1: dec8a2e198368f1f MATCH | 314572800 bytes (315 MB, 300 MiB) copied, 28.4909 s, 11 MB/s 20:04:46
+(2) read 2: dec8a2e198368f1f MATCH | 314572800 bytes (315 MB, 300 MiB) copied, 28.484 s, 11 MB/s 20:05:24
+(3) write: 314572800 bytes (315 MB, 300 MiB) copied, 38.2638 s, 8.2 MB/s 20:06:15
+(3) sha 97eda8bbe7387def / 97eda8bbe7387def same 20:07:27
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-77-ge1a3739f+x0cdf+o6da5 (netboot, 2026-12-20T17:47:52Z) 20:08:15
+(4.1) boot login, sha 97eda8bbe7387def same 20:08:54
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-77-ge1a3739f+x0cdf+o6da5 (netboot, 2026-12-20T17:47:52Z) 20:09:38
+(4.2) boot login, sha 97eda8bbe7387def same 20:10:17
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-77-ge1a3739f+x0cdf+o6da5 (netboot, 2026-12-20T17:47:52Z) 20:11:10
+(4.3) boot login, sha 97eda8bbe7387def same 20:11:49
+(5) pitest rc=0: PASS version: v0.11.0-dev-77-ge1a3739f+x0cdf+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 69 processes (piped)|PASS ps-tty: 69 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 271 lines of this boot: no panic, out of memory or program crash| 20:12:03
+serial: panicked=0 kernel-panic=0 unhandled=0 lowered=0 retrying=0 card-error=0 card-of=      4 bcm2835-sdhcid: card of 30436 MiB, 4 bit at 25000 kHz, init attempt 1| 20:12:03
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 20:12:03
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 20:12:53
+own image: login build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5" 20:12:53
