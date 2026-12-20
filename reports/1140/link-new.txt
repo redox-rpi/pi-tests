@@ -1,0 +1,5 @@
+01:16:29.954 dwc2d: controller stuck (restart requested), restart 1 (channels and root port): timeouts 0 halt-failures 0 restarts 0 device-resets 0 suppressed 0; GINTSTS 0x5500880d HPRT0 0x100d HFNUM 0x1a882596 GRSTCTL 0x80000000 GNPTXSTS 0x8000400 HPTXSTS 0x80400 HAINT 0x0; ch0 HCCHAR 0x900040 HCINT 0x0 HCTSIZ 0x0; ch1 HCCHAR 0x80d88a00 HCINT 0x10 HCTSIZ 0x41004000; ch2 HCCHAR 0xd81200 HCINT 0x0 HCTSIZ 0x400000be
+01:16:30.555 DHCP: eth0 link down, keeping 192.0.2.x/24 for 30 s
+01:16:37.961 dwc2d: link up on the LAN7800 at address 3, flow control on
+01:16:38.461 DHCP: eth0 link up, 192.0.2.x/24 stays
+01:17:30.501 dwc2d: USB works again after 1 restart(s); timeouts 0 halt-failures 0 restarts 1 device-resets 0 suppressed 0

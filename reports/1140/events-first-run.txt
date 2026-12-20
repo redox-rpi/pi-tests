@@ -1,0 +1,33 @@
+start 01:12:55
+old image 01:12:55
+staged build_id = "v0.11.0-dev-4-g21fa0341+x83a9+o6da5" 01:12:55
+power cycle 01:13:07
+found after 28 s
+(1) banner: redox-rpi v0.11.0-dev-4-g21fa0341+x83a9+o6da5 (netboot, 2026-12-20T00:38:33Z) 01:13:50
+(1) eth0: bound 01:13:57
+(old) restart 1 at 01:14:32 01:14:32
+(old) line-keeper: lines 16, last one 11 s ago, connection broken after 27 s: ConnectionResetError| 01:14:43
+(old) status: eth0: bound 01:14:51
+(old) lines: 01:14:31.241 root:~# echo restart > /tmp/root:~# echo restart > /tmp/dwc2d-c|01:14:33.042 ⏎                                                                                root:|01:14:33.243 DHCP: eth0 link down, <addr>/24 and its routes removed|01:14:41.050 dwc2d: link up on the LAN7800 at address 3, flow control on|01:14:41.051 DHCP: eth0 got <addr>/24|01:14:41.051 DHCP: default route via <addr> (eth0)| 01:14:51
+serial old: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 01:14:51
+new image 01:14:51
+staged build_id = "v0.11.0-dev-15-gf00c8a6c+x83a9+o6da5" 01:14:51
+power cycle 01:15:03
+found after 28 s
+(1) banner: redox-rpi v0.11.0-dev-15-gf00c8a6c+x83a9+o6da5 (netboot, 2026-12-20T00:48:44Z) 01:15:46
+(1) eth0: bound 01:15:53
+(new) restart 1 at 01:16:29 01:16:29
+(new) line-keeper: gap of 8.2 s at 17 s|lines 113, last one 0 s ago, connection still open| 01:18:12
+(new) status: eth0: bound 01:18:34
+(new) lines: 01:16:29.054 ⏎                                                                                root:|01:16:29.954 dwc2d: controller stuck (restart requested), restart 1 (channels and root port): timeouts 0 halt-failures 0 restarts 0 device-r|01:16:30.555 DHCP: eth0 link down, keeping <addr>/24 for 30 s|01:16:37.961 dwc2d: link up on the LAN7800 at address 3, flow control on|01:16:38.461 DHCP: eth0 link up, <addr>/24 stays|01:17:30.501 dwc2d: USB works again after 1 restart(s); timeouts 0 halt-failures 0 restarts 1 device-resets 0 suppressed 0| 01:18:34
+(new2) restart 1 at 01:19:16 01:19:16
+(new2) restart 2 at 01:19:46 01:19:46
+(new2) line-keeper: gap of 8.1 s at 18 s|lines 45, last one 73 s ago, connection still open| 01:20:54
+(new2) status: eth0: no 01:21:31
+(new2) lines: 01:19:06.908 ⏎                                                                                root:|01:19:06.908 root:~# echo restart > /tmp/dwc2d-cycle|01:19:08.009 root:~# echo restart > /tmp/dwc2d-cycle|01:19:09.010 root:~# echo restart > /tmp/dwc2d-cycle|01:19:10.111 root:~# echo restart > /tmp/dwc2d-cycle|01:19:10.912 root:~# echo restart > /tmp/dwc2d-cycle|01:19:12.513 dwc2d: controller stuck (restart requested), restart 1 (channels and root port): timeouts 0 halt-failures 0 restarts 1 device-r|01:19:12.513 DHCP: eth0 link down, keeping <addr>/24 for 30 s|01:19:20.419 dwc2d: link up on the LAN7800 at address 3, flow control on|01:19:20.720 DHCP: eth0 link up, <addr>/24 stays|01:19:36.932 ⏎                                                                                root:|01:19:38.033 root:~# echo restart > /tmp/dwc2d-cycle|01:19:38.134 root:~# echo restart > /tmp/dwc2d-cycle|01:19:39.134 root:~# echo restart > /tmp/dwc2d-cycle|01:19:40.135 root:~# echo restart > /tmp/dwc2d-cycle|01:19:41.036 root:~# echo restart > /tmp/dwc2d-cycle|01:19:41.637 dwc2d: controller stuck (restart requested), restart 2 (core reset): timeouts 0 halt-failures 0 restarts 2 device-resets 0 supp|01:19:41.837 DHCP: eth0 link down, keeping <addr>/24 for 30 s|01:20:11.860 DHCP: eth0 link down, <addr>/24 and its routes removed|01:20:42.284 dwc2d: USB works again after 2 restart(s); timeouts 0 halt-failures 0 restarts 3 device-resets 0 suppressed 0| 01:21:31
+no devsh, serial reset 1 01:23:40
+(7) pitest rc=0: PASS version: v0.11.0-dev-15-gf00c8a6c+x83a9+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 58 processes (piped)|PASS ps-tty: 58 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 150 lines of this boot: no panic, out of memory or progra| 01:24:29
+serial new: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=2 01:24:29
+power cycle 01:24:42
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 01:25:22
