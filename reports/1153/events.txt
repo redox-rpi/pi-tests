@@ -1,0 +1,29 @@
+start 10:59:05
+staged build_id = "v0.11.0-dev-59-gd28d2200+xab94+o6da5" 10:59:05
+power cycle 10:59:17
+found after 28 s
+(1) banner: redox-rpi v0.11.0-dev-59-gd28d2200+xab94+o6da5 (netboot, 2026-12-20T10:44:01Z) 11:00:05
+(1) bt list lines: 0 R-list 0 11:00:12
+(2a) pair: R-pair 1 | listed: 0 | /tmp/e: bt: no keyboard, mouse or game controller found; put the device in pairing mode first; | total 23.9 s 11:00:42
+(2b) pair: R-pair 1 | listed: 0 | /tmp/e: bt: no keyboard, mouse or game controller found; put the device in pairing mode first; | total 16.4 s 11:01:03
+(2c) pair: R-pair 1 | listed: 0 | /tmp/e: bt: no keyboard, mouse or game controller found; put the device in pairing mode first; | total 16.4 s 11:01:25
+(3) scan: LE for 10 s, through btd scan: 103 reports scan: 39 devices  | S: chip on|firmware 382|connected 0|starts 1| 11:01:43
+(4) k.ion: kill $(ps | grep /usr/bin/bt | grep -v btd | cut -d " " -f1); echo R-kill $? 11:02:00
+(4) R-kill 0  11:02:14
+(4) after kill: bt pair lines 0, btd processes 1 11:02:18
+(4) pair: R-pair 1 | listed: 0 | /tmp/e: bt: no keyboard, mouse or game controller found; put the device in pairing mode first; | total 16.4 s 11:02:39
+(5on1) wifi-config rc=0 11:02:48
+(5on1) lease: found after 6 s 11:02:54
+(5) wifi off: R-off 0 11:03:05
+(5on2) wifi-config rc=0 11:03:20
+(5on2) lease: found after 0 s 11:03:20
+(5) pair: R-pair 1 | listed: 0 | /tmp/e: bt: no keyboard, mouse or game controller found; put the device in pairing mode first; | total 23.9 s 11:03:55
+(5) scan: LE for 10 s, through btd scan: 56 reports scan: 35 devices  | S: chip on|firmware 382|connected 0|starts 2| 11:04:13
+(5) wifi off at end: R-off 0 11:04:18
+(6) ls: cannot access '/etc/bluetooth': No such file or directory|ls: cannot access '/scheme/data/bluetooth': No such file or directory|lost 0|0x00000000| 11:04:36
+(7) pitest rc=0: PASS version: v0.11.0-dev-59-gd28d2200+xab94+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 64 processes (piped)|PASS ps-tty: 64 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 1960 lines of this boot: no panic, out of memory or progr| 11:04:48
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 11:04:48
+bt/btd lines: 2 11:04:48
+power cycle 11:05:01
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 11:05:34
