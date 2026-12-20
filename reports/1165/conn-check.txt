@@ -1,0 +1,6 @@
+PASS pkg-no-route: ended after 0.147022918 s: Fetching  [  0%] [00:00:00] [                                                         ] 0/1 (0s) | Fetching metadata [  0%] [00:00:00] [                                                 ] 0/1 (0s) | Fetching nano [  0%] [00:00:00] [                                                     ] 0/1 (0s)error: Download error: Other ureq error: io: Network is unreachable (os error 101) | real    0.147022918s
+PASS route: default route is back
+PASS pkg-again: 0.489864469 s: Fetch complete. | real    0.489864469s | GNU nano, version 9.2 | (C) 2026 the Free Software Foundation and various contributors | Compiled options: --disable-libmagic --disable-nls --enable-utf8
+PASS silent-host: ended after 75.060119629 s (expected about 75 s)
+PASS open-connection: data after 180 s without any: STILL-OPEN {'open': True}
+ALL PASS

@@ -1,0 +1,23 @@
+start 20:44:06
+image A 20:44:06
+staged build_id = "v0.11.0-dev-109-g0eb97d31+xde79+o6da5" 20:44:06
+power cycle 20:44:18
+found after 28 s
+(1) first pkg:   + terminfo|  Download size:  762 KB|  Install size:   2.14 MB| Downloading  [  0%] [00:00:00] [                   ] 0 B/283.33 KiB (0 B/s, 0s) Downloading nano.pkgar [  0%] [00:00:00] [         ] 0 B/283.33 KiB (0 B/s, 0s)|  Committing  [  0%] [00:00:00] [                                   ] 0/207 (0s)  Committing changes [  0%] [00:00:00] [                            ] 0/207 (0s)|real    24.987451553s| total 29.3 s  20:45:19
+(1) order: 200:⏎                                                                                redox login: redox login:|212:redox login: |214:⏎                                                                                redox login: redox login:|216:redox login: rredox login: roredox login: rooredox login: rootredox login: root|222:]0;root: /home/rootroot:~# time pkg]0;root: /home/rootroot:~# time pkg DHCP: eth0 got <addr>/24|225:]0;root: /home/rootroot:~# time pkg --]0;root: /home/rootroot:~# time pkg --y]0;root: /home/rootroot|226:]0;root: /home/rootroot:~# time pkg --yes install]0;root: /home/rootroot:~# time pkg --yes install ]0| 20:45:19
+(1) second: ### nano --version  (typing 2.1 s, total 2.4 s)| GNU nano, version 9.2| (C) 2026 the Free Software Foundation and various contributors| Compiled options: --disable-libmagic --disable-nls --enable-utf8| 20:45:36
+(2) conn-check rc=0: PASS pkg-no-route: ended after 0.147022918 s: Fetching  [  0%] [00:00:00] [                                   |PASS route: default route is back|PASS pkg-again: 0.489864469 s: Fetch complete. | real    0.489864469s | GNU nano, version 9.2 | (C) 2026 the F|PASS silent-host: ended after 75.060119629 s (expected about 75 s)|PASS open-connection: data after 180 s without any: STILL-OPEN {'open': True}|ALL PASS| 20:48:41
+(3) regression rc=0: PASS dns: name server <addr>; unknown names: nosuch-9ad6d6.invalid 0.08 s; nosuch-9ad6d6 0.07 s (limit 3 s)|PASS dns-silent: silent name server <addr> (IPv6 name server from the router answers after it): fully qualifie|PASS no-route: TCP connection ends at once; name lookup ends after 6.3 s (limit 10 s); default route and name |PASS tcp: 4 MiB from the build host in 2.2 s, 1.8 MiB/s, SHA-256 matches| 20:49:18
+(4-A) speed: 5.7 MiB/s;5.8 MiB/s;5.7 MiB/s; 20:50:02
+(5) pitest rc=0: PASS version: v0.11.0-dev-109-g0eb97d31+xde79+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 560 lines of this boot: no panic, out of memory or progra| 20:50:14
+serial A: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 20:50:14
+image B 20:50:14
+staged build_id = "v0.11.0-dev-107-g32c84034+xde79+o6da5" 20:50:14
+power cycle 20:50:26
+found after 28 s
+banner B: redox-rpi v0.11.0-dev-107-g32c84034+xde79+o6da5 (netboot, 2026-12-20T20:29:47Z) 20:51:15
+(6-B) speed: 5.7 MiB/s;5.8 MiB/s;5.7 MiB/s; 20:51:53
+serial B: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 20:51:53
+power cycle 20:52:05
+found after 29 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 20:52:39

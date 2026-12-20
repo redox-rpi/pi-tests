@@ -1,0 +1,5 @@
+PASS dns: name server <addr>; unknown names: nosuch-9ad6d6.invalid 0.08 s; nosuch-9ad6d6 0.07 s (limit 3 s)
+PASS dns-silent: silent name server <addr> (IPv6 name server from the router answers after it): fully qualified 6.5 s Name does not resolve (limit 10 s), short name 6.5 s Name does not resolve (limit 15 s); set back: resolves again
+PASS no-route: TCP connection ends at once; name lookup ends after 6.3 s (limit 10 s); default route and name server are back
+PASS tcp: 4 MiB from the build host in 2.2 s, 1.8 MiB/s, SHA-256 matches
+4 pass, 0 fail, 0 skip in 35 s
