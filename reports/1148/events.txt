@@ -1,0 +1,40 @@
+start 06:25:09
+staged build_id = "v0.11.0-dev-9-g3f4e5e29+x9cc2+o6da5" 06:25:09
+power cycle 06:25:22
+found after 28 s
+banner: redox-rpi v0.11.0-dev-9-g3f4e5e29+x9cc2+o6da5 (netboot, 2026-12-20T06:08:08Z) 06:26:05
+found after 0 s
+eth0: eth0: bound 06:26:12
+(2.1) prompt back: typing 8.4 s, total 8.7 s 06:26:21
+(2.1) R-hub 0 | link up: 8.7 | dwc2d lines: 26 removed/disconnected lines: 2 | rpi-firmwared lines: 0 06:27:00
+(2.2) prompt back: typing 8.4 s, total 13.5 s 06:27:14
+(2.2) R-hub 0 | link up: 3.1 | dwc2d lines: 26 removed/disconnected lines: 2 | rpi-firmwared lines: 0 06:27:48
+(2.3) prompt back: typing 8.4 s, total 8.7 s 06:27:57
+(2.3) R-hub 0 | link up: 8.3 | dwc2d lines: 26 removed/disconnected lines: 2 | rpi-firmwared lines: 0 06:28:36
+(core 1) link up after 9.2 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:30:08
+(core 2) link up after 8.5 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:31:38
+(core 3) link up after 10.9 s | lost-line: 1 | onboard hub reset: 1 | USB works again: 1 06:33:11
+(core 4) link up after 11.3 s | lost-line: 1 | onboard hub reset: 1 | USB works again: 1 06:34:44
+(core 5) link up after 8.6 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:36:15
+(core 6) link up after 9.0 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:37:45
+(core 7) link up after 10.4 s | lost-line: 1 | onboard hub reset: 1 | USB works again: 1 06:39:17
+(core 8) link up after 10.8 s | lost-line: 1 | onboard hub reset: 1 | USB works again: 1 06:40:50
+(core 9) link up after 9.1 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:42:21
+(core 10) link up after 8.4 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:43:52
+(core 11) link up after 10.8 s | lost-line: 1 | onboard hub reset: 1 | USB works again: 1 06:45:24
+(core 12) link up after 8.2 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:46:55
+(core 13) link up after 11.6 s | lost-line: 1 | onboard hub reset: 1 | USB works again: 1 06:48:28
+(core 14) link up after 8.9 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:49:59
+(core 15) link up after 10.3 s | lost-line: 1 | onboard hub reset: 1 | USB works again: 1 06:51:31
+(core 16) link up after 10.7 s | lost-line: 1 | onboard hub reset: 1 | USB works again: 1 06:53:04
+(core 17) link up after 9.0 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:54:34
+(core 18) link up after 9.4 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:56:06
+(core 19) link up after 10.8 s | lost-line: 1 | onboard hub reset: 1 | USB works again: 1 06:57:38
+(core 20) link up after 8.1 s | lost-line: 0 | onboard hub reset: 0 | USB works again: 1 06:59:09
+core resets done: 20, lost hub: 9, without link in 150 s: 0 06:59:09
+end eth0: eth0: bound 06:59:13
+(5) pitest rc=0: PASS version: v0.11.0-dev-9-g3f4e5e29+x9cc2+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 58 processes (piped)|PASS ps-tty: 58 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 2030 lines of this boot: no panic, out of memory or progr| 06:59:26
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 06:59:26
+power cycle 06:59:38
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 07:00:11

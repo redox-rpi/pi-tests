@@ -1,0 +1,14 @@
+start 06:21:47
+staged build_id = "v0.11.0-dev-9-g3f4e5e29+x9cc2+o6da5" 06:21:47
+power cycle 06:21:59
+found after 28 s
+banner: redox-rpi v0.11.0-dev-9-g3f4e5e29+x9cc2+o6da5 (netboot, 2026-12-20T06:08:08Z) 06:22:42
+found after 0 s
+eth0: eth0: bound 06:22:50
+(2.1) prompt back: typing 8.4 s, total 8.7 s 06:22:59
+(2.1) R-hub 0 | link up: 8.6 | dwc2d lines: 26 removed/disconnected lines: 2 | rpi-firmwared lines: 0 06:23:38
+(2.2) PROMPT DID NOT COME BACK within 5 s: stop | ### echo reset > /scheme/rpi-firmware/usb_hub; echo R-hub $?  (typing 8.4 s, total 13.5 s, NO PROMPT) | lines: 26 dwc2d, 0 rpi-firmwared 06:24:02
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 06:24:02
+power cycle 06:24:14
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 06:24:48
