@@ -1,0 +1,31 @@
+start 10:13:13
+staged build_id = "v0.10.0-21-ga44a1ef3+xab94+o6da5" 10:13:13
+power cycle 10:13:25
+found after 28 s
+(1) banner: redox-rpi v0.10.0-21-ga44a1ef3+xab94+o6da5 (netboot, 2026-12-20T08:23:44Z) 10:14:13
+(1) bt list lines: 0 R-list 0 10:14:20
+(2a) pair: R-pair 1 | listed:  | /tmp/e: bt: the Bluetooth host stopped: BleHost(Hci(Unknown HCI Command)); | total 15.5 s 10:14:41
+(2b) pair: R-pair 1 | listed:  | /tmp/e: bt: the Bluetooth host stopped: BleHost(Hci(Unknown HCI Command)); | total 8.0 s 10:14:54
+(2c) pair: R-pair 1 | listed:  | /tmp/e: bt: the Bluetooth host stopped: BleHost(Hci(Unknown HCI Command)); | total 8.0 s 10:15:08
+(3) scan: LE for 10 s, through btd scan: 155 reports scan: 48 devices  | S: chip on|firmware 382|connected 0|starts 1| 10:15:26
+(4) bt pids: 30 30 30  10:15:38
+(4) kill 30: R-kill 0 10:15:42
+(4) kill 30: R-kill 1 10:15:46
+(4) kill 30: R-kill 1 10:15:50
+(4) bt still running after kill: 0 10:15:54
+(4) pair: R-pair 1 | listed:  | /tmp/e: bt: btd is not running; | total 7.7 s 10:16:07
+(5on1) wifi-config rc=0 10:16:15
+(5on1) lease: found after 6 s 10:16:21
+(5) wifi off: R-off 0 10:16:32
+(5on2) wifi-config rc=0 10:16:48
+(5on2) lease: found after 0 s 10:16:48
+(5) pair: R-pair 1 | listed:  | /tmp/e: bt: btd is not running; | total 7.7 s 10:17:06
+(5) scan: LE for 10 s scan: 146 reports scan: 47 devices  | S:  10:17:24
+(5) wifi off at end: R-off 0 10:17:30
+(6) ls: cannot access '/etc/bluetooth': No such file or directory|ls: cannot access '/scheme/data/bluetooth': No such file or directory|lost 0|0x00000000| 10:17:48
+(7) pitest rc=0: PASS version: v0.10.0-21-ga44a1ef3+xab94+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 61 processes (piped)|PASS ps-tty: 61 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 1952 lines of this boot: no panic, out of memory or progr| 10:18:05
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 10:18:05
+bt/btd lines: 0 10:18:05
+power cycle 10:18:17
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 10:18:50
