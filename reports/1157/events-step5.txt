@@ -1,0 +1,13 @@
+start 14:51:15
+staged build_id = "v0.11.0-dev-61-g58df17a8+x9889+o6da5" 14:51:20
+power cycle 14:51:32
+found after 28 s
+(0) banner: redox-rpi v0.11.0-dev-61-g58df17a8+x9889+o6da5 (netboot, 2026-12-20T14:15:32Z) 14:52:12
+(5) sh+sed before: aXc|RC 0| 14:52:14
+(5) pkg --yes update: RC 0 in 59 s; conflict lines 0; updated 68 14:53:13
+(5) after: -rwxrwxr-x 1 root root 198696 Dec 20 15:20 /usr/bin/clear|-rwxrwxr-x 1 root root 198696 Dec 20 15:20 /usr/bin/reset|-rw-r--r-- 1 root root 194 Dec 20 15:20 /usr/lib/charset.alias|GNU bash, version 5.3.0(1)-release (aarch64-unknown-redox)|RC-bash 0|sed (GNU sed) 4.4|RC-sed 0|aXc|RC-s 0| 14:53:15
+(5) serial: RC-clear 0 RC-reset 0  14:53:25
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 14:53:25
+power cycle 14:53:38
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 14:54:12
