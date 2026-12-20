@@ -1,0 +1,50 @@
+start 04:17:33
+staged build_id = "v0.11.0-dev-7-g79caea71+x9cc2+o6da5" 04:17:33
+power cycle 04:17:45
+found after 28 s
+banner: redox-rpi v0.11.0-dev-7-g79caea71+x9cc2+o6da5 (netboot, 2026-12-20T03:46:59Z) 04:18:28
+found after 0 s
+eth0: eth0: bound 04:18:35
+(2.1) eth0: eth0: bound | restart lines: see pair-N.txt 04:20:40
+(2.2) eth0: eth0: bound | restart lines: see pair-N.txt 04:22:45
+(2.3) eth0: eth0: bound | restart lines: see pair-N.txt 04:24:50
+(2.4) eth0: eth0: bound | restart lines: see pair-N.txt 04:26:55
+(2.5) eth0: eth0: bound | restart lines: see pair-N.txt 04:29:00
+(2.6) eth0: eth0: bound | restart lines: see pair-N.txt 04:31:05
+(2.7) eth0: eth0: bound | restart lines: see pair-N.txt 04:33:10
+(2.8) eth0: eth0: bound | restart lines: see pair-N.txt 04:35:14
+(2.9) eth0: eth0: bound | restart lines: see pair-N.txt 04:37:19
+(2.10) eth0: eth0: bound | restart lines: see pair-N.txt 04:39:24
+(3.1) link up after 8.7 s | USB works again: 1 | lost-line: 0 04:40:54
+(3.2) link up after 9.1 s | USB works again: 1 | lost-line: 0 04:42:26
+(3.3) link up after 8.4 s | USB works again: 1 | lost-line: 0 04:43:56
+(3.4) LOST: no link up in 150 s (case 1) 04:46:33
+(3.4) did not come back within 10 min 04:54:05
+(3.4) lost-line: 8 USB-works-again: 0 04:54:05
+(3.4) reboot with the same image 04:54:05
+power cycle 04:54:17
+found after 28 s
+banner: redox-rpi v0.11.0-dev-7-g79caea71+x9cc2+o6da5 (netboot, 2026-12-20T03:46:59Z) 04:55:00
+found after 0 s
+eth0: eth0: bound 04:55:07
+(3.5) link up after 8.3 s | USB works again: 1 | lost-line: 0 04:56:38
+(3.6) LOST: no link up in 150 s (case 2) 04:59:14
+(3.6) did not come back within 10 min 05:06:46
+(3.6) lost-line: 8 USB-works-again: 0 05:06:46
+(3.6) reboot with the same image 05:06:46
+power cycle 05:06:58
+found after 28 s
+banner: redox-rpi v0.11.0-dev-7-g79caea71+x9cc2+o6da5 (netboot, 2026-12-20T03:46:59Z) 05:07:41
+found after 0 s
+eth0: eth0: bound 05:07:49
+(3.7) link up after 8.3 s | USB works again: 1 | lost-line: 0 05:09:19
+(3.8) LOST: no link up in 150 s (case 3) 05:11:55
+(3.8) did not come back within 10 min 05:19:27
+(3.8) lost-line: 8 USB-works-again: 0 05:19:27
+(3) stop after 3 lost cases 05:19:27
+no devsh, serial reset 1 05:21:34
+(4) pitest rc=0: PASS version: v0.11.0-dev-7-g79caea71+x9cc2+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 57 processes (piped)|PASS ps-tty: 57 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 133 lines of this boot: no panic, out of memory or progra| 05:22:24
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=4 05:22:24
+power cycle 05:22:36
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 05:23:09

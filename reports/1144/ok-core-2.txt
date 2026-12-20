@@ -1,0 +1,30 @@
+04:41:02.351 dwc2d: controller stuck (restart requested), restart 1 (core reset): timeouts 0 halt-failures 0 restarts 21 device-resets 0 suppressed 0; GINTSTS 0x55000009 HPRT0 0x100f HFNUM 0xa562f5c GRSTCTL 0x80000000 GNPTXSTS 0x8000400 HPTXSTS 0x80400 HAINT 0x0; ch0 HCCHAR 0x900040 HCINT 0x0 HCTSIZ 0x0; ch1 HCCHAR 0x80d88a00 HCINT 0x10 HCTSIZ 0x41004000; ch2 HCCHAR 0xd81200 HCINT 0x0 HCTSIZ 0x400000d7
+04:41:02.351 DHCP: eth0 link down, <addr>/24 and its routes removed
+04:41:03.552 dwc2d: device on root port, High speed
+04:41:03.552 dwc2d: address 1: 0424:2514, USB 2.00, class 0x09, High speed
+04:41:03.552 dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+04:41:03.552 dwc2d:     endpoint 0x81: interrupt max packet 1
+04:41:03.653 dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+04:41:03.653 dwc2d:     endpoint 0x81: interrupt max packet 1
+04:41:03.653 dwc2d: hub at address 1: 4 ports, power switching per port
+04:41:03.753 dwc2d: hub 1 port 1: device connected
+04:41:03.753 dwc2d:   address 2: 0424:2514, USB 2.00, class 0x09, High speed
+04:41:03.753 dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+04:41:03.753 dwc2d:       endpoint 0x81: interrupt max packet 1
+04:41:03.753 dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+04:41:03.753 dwc2d:       endpoint 0x81: interrupt max packet 1
+04:41:03.753 dwc2d:   hub at address 2: 3 ports, power switching per port
+04:41:04.954 dwc2d:   hub 2 port 1: device connected
+04:41:05.054 dwc2d:     address 3: 0424:7800, USB 2.10, class 0xff, High speed
+04:41:05.054 dwc2d:       interface 0 alt 0: class 0xff subclass 0x00 protocol 0xff
+04:41:05.054 dwc2d:         endpoint 0x81: bulk max packet 512
+04:41:05.054 dwc2d:         endpoint 0x02: bulk max packet 512
+04:41:05.054 dwc2d:         endpoint 0x83: interrupt max packet 16
+04:41:05.054 dwc2d: LAN7800 at address 3
+04:41:05.154 dwc2d: LAN78xx chip 7800 rev 0002
+04:41:05.254 dwc2d: network on the adapter at address 3
+04:41:05.257 dwc2d: LAN7800 multicast filter: 3 groups
+04:41:10.361 dwc2d: link up on the LAN7800 at address 3, flow control on
+04:41:10.361 DHCP: eth0 got <addr>/24
+04:41:10.361 DHCP: default route via <addr> (eth0)
+04:42:02.802 dwc2d: USB works again after 1 restart(s); timeouts 0 halt-failures 0 restarts 22 device-resets 0 suppressed 0
