@@ -1,0 +1,20 @@
+start 17:48:40
+harddrive.img.gz: OK
+manifest.toml: OK
+(1) config.txt sha256 220ef1acce83b14022305eca360aef2ae4058e25a5be59bcaaa2d3b4bd277968 17:48:40
+staged build_id = "v0.11.0-dev-137-gc7c73646+x59f3+o6da5" 17:48:40
+(2) 1080p lines appended 17:48:40
+power cycle 17:48:52
+found after 29 s
+(1080p) regs lines 256, PACKET_AVI_0 1, display:   channel 1: on 1920x1080, background 0x01000000, mode 2 full 1 empty 0 frame 62 line 270, cob 2048..=15503, list at word 1636     plane at word 1636: rgba8888 1920x1035 at (0, 22) scaled from 1824x98 17:50:29
+(1080p) panics 0 17:50:29
+(4) hdmi_mode=4: 1 17:50:29
+power cycle 17:50:41
+found after 29 s
+(720p) regs lines 256, PACKET_AVI_0 1, display:   channel 1: on 1920x1080, background 0x01000000, mode 2 full 0 empty 0 frame 59 line 287, cob 2048..=15503, list at word 1636     plane at word 1636: rgba8888 1920x1035 at (0, 22) scaled from 1824x98 17:52:18
+(720p) panics 0 17:52:18
+config.txt restored, sha256 same 17:52:18
+power cycle 17:52:31
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 17:53:04
+trap: config.txt restored 17:53:04
