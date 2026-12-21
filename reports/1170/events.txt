@@ -1,0 +1,22 @@
+start 18:11:30
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.11.0-dev-137-g9f609893+xc959+o6da5" 18:11:30
+power cycle 18:11:42
+found after 48 s
+(A) regs 224 lines; display:   pv2 (HDMI): control 0x00177005 v_control 0x00000003, video 1, 1920x1080, h 1920 fp 88 sync 44 bp 148 (total 2200), v 1080 fp 4 sync 5 bp 36 (total 1125); pixel clock pllh_pix 148.500 MHz, 60.000 Hz; stat 0x00000444 intstat 0x00000000 hact_act 1920   1920x108 18:13:14
+(A) mode4: 720p: from the firmware's 1920x1080@60 to 1280x720@60 on channel 1 (Restore(15));720p: PLLH 1485000000 Hz, PLLH_PIX 1;720p: AVI packet [000d0282, 00a810a7, 00000010, 00000000, 00000000, 00000000, 00000000, 00000000, 00000000], valid;before: 60 HVS counts/s, 60 encoder frames/s;720p: switching (scree 18:13:17
+(A) panics 0, check FAILED 0 18:13:17
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.11.0-dev-137-g40f3a5da+xc959+o6da5" 18:13:17
+power cycle 18:13:30
+found after 30 s
+(B) regs 224 lines; display:   pv2 (HDMI): control 0x00177005 v_control 0x00000003, video 1, 1280x720, h 1280 fp 110 sync 40 bp 220 (total 1650), v 720 fp 5 sync 5 bp 20 (total 750); pixel clock pllh_pix 74.250 MHz, 60.000 Hz; stat 0x00000444 intstat 0x00000000 hact_act 1920   1280x720, h 18:14:44
+(B4) root:~# vroot:~# vcroot:~# vc4root:~# vc4sroot:~# vc4shroot:~# vc4shoroot:~# vc4shotroot:~# vc4shot root:~# vc4shot /root:~# vc4shot /troot:~# vc4shot /tmroot:~# vc4shot /tmproot:~# vc4shot /tmp/root:~# vc4shot /tmp/broot:~# vc4shot /tmp/b.root:~# vc4shot /tmp/b.proot:~# vc4shot /tmp/b.pproot:~# vc4 18:14:55
+(B6) new vc4d lines in 3 min: 2 vc4d: check: after 60 s: PASS frames advance, errors [], ctrl 0x805002d0 bkgnd 0x01000000 list 2048 active 2048 stat 0xa00201fc (mode 2, frame 32) vc4d: check: after 120 s: PASS frames advance, errors 18:17:55
+(B) mode4: 720p: from the firmware's 1920x1080@60 to 1280x720@60 on channel 1 (Keep);720p: PLLH 1485000000 Hz, PLLH_PIX 1;720p: AVI packet [000d0282, 00a810a7, 00000010, 00000000, 00000000, 00000000, 00000000, 00000000, 00000000], valid;before: 61 HVS counts/s, 61 encoder frames/s;720p: switching (screen blank 18:17:58
+(B) panics 0, check FAILED 0 18:17:58
+power cycle 18:18:10
+found after 29 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 18:18:44

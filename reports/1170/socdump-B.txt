@@ -1,0 +1,27 @@
+### serial login done
+### socdump display  (typing 2.3 s, total 2.6 s)
+socdump: BCM2837, peripherals at 0x3f000000, crystal 19.200 MHz (devicetree)
+
+HVS (DISPCTRL 0x9a0c0fff, enabled 1, DISPSTAT 0x00000000)
+  channel 0: off 0x0, background 0x00000000, mode 0 full 0 empty 1 frame 31 line 0, cob 15504..=20735, list at word 0
+  channel 1: on 1280x720, background 0x01000000, mode 2 full 1 empty 0 frame 38 line 200, cob 2048..=15503, list at word 2048
+    plane at word 2048: rgba8888 1280x720 at (0, 0) unscaled, 7 words: 47006017 ff000000 42d00500 00ca0000 c2800000 c28fdc00 00001400
+  channel 2: off 0x0, background 0x00000000, mode 0 full 0 empty 1 frame 0 line 0, cob 0..=2047, list at word 0
+
+Pixel valves
+  pv0 (DSI0 or DPI): control 0x00048000 v_control 0x00000000, off
+  pv1 (DSI1): control 0x00048000 v_control 0x00000000, off
+  pv2 (HDMI): control 0x00177005 v_control 0x00000003, video 1, 1280x720, h 1280 fp 110 sync 40 bp 220 (total 1650), v 720 fp 5 sync 5 bp 20 (total 750); pixel clock pllh_pix 74.250 MHz, 60.000 Hz; stat 0x00000444 intstat 0x00000000 hact_act 1920
+
+HDMI (core rev 0x00000600)
+  1280x720, h 1280 fp 110 sync 40 bp 220 (total 1650), v 720 fp 5 sync 5 bp 20 (total 750), hsync +, vsync +; pixel clock pllh_pix 74.250 MHz, 60.000 Hz
+  scheduler 0x000cb02b (hdmi mode 1, active 1), hotplug 0x00000000, fifo_ctl 0x00004041, misc 0x00000000
+  phy: reset_ctl 0x00000000, ctl_0 0x8c000000
+  hd: m_ctl 0x00000201, vid_ctl 0x80000000 (enable 1), csc_ctl 0x0000002f, frame count 3239
+
+⏎                                                                                root:~# root:~# 
+### socdump regs > /tmp/a.regs  (typing 3.9 s, total 4.2 s)
+⏎                                                                                root:~# root:~# 
+### wc -l /tmp/a.regs  (typing 2.6 s, total 2.9 s)
+224 /tmp/a.regs
+⏎                                                                                root:~# root:~# 
