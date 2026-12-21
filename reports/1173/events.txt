@@ -1,0 +1,19 @@
+start 19:29:16
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.11.0-dev-142-g44f946a4+xc959+o6da5" 19:29:16
+power cycle 19:29:29
+found after 28 s
+(1) ### login as user: ok ### whoami user:~$ wuser:~$ whuser:~$ whouser:~$ whoauser:~$ whoamuser:~$ whoamiuser:~$ whoami user ⏎                                                                                user:~$ user:~$  ### vc4mode user:~$ vuser:~$ vcuser:~$ vc4user:~$ vc4muser:~$ vc4mouser:~$ vc4moduser:~$ vc4modeuser:~$ vc4mode * 1920x1080@60   1280x720@60 The monitor also has these, vc4d cannot 19:30:38
+a: vc4shot: channel 1 1920x1080, list at 1792, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 1792 active 1792 stat 0xa000202c (mode 2, frame 2) vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch:  | serial:  19:31:19
+m1: 1280x720@60 is on. Keep it? Type y and Enter within 15 s: 1280x720@60 stays until the next boot  | serial: mode4: 1280x720@60: PASS;displaymode: 1280x720@60 on, console and desktop told; 19:31:27
+b: vc4shot: channel 1 1280x720, list at 1792, 2 planes, ctrl 0x805002d0 bkgnd 0x01000000 list 1792 active 1792 stat 0xa001f1fd (mode 2, frame 31) vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1280, height: 720, bus: 3263168512, pitch: 5 | serial:  19:31:40
+m2: 1920x1080@60 is on. Keep it? Type y and Enter within 15 s: 1920x1080@60 stays until the next boot  | serial: mode4: 1920x1080@60: PASS;displaymode: 1920x1080@60 on, console and desktop told; 19:31:47
+c: vc4shot: channel 1 1920x1080, list at 2048, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa0003007 (mode 2, frame 3) vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch:  | serial: check: after 120 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa00251f6 (mode 2, frame 37); 19:31:59
+a.ppm: got 6220817 bytes 19:32:32
+b.ppm: got 2764816 bytes 19:33:05
+c.ppm: got 6220817 bytes 19:33:39
+panics 0, check FAILED 0 19:33:42
+power cycle 19:33:54
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 19:34:34
