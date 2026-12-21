@@ -1,0 +1,39 @@
+start 15:32:51
+staged ~/redox-rpi-graphics/keep/ck-pi400-netboot (build_id = "v0.11.0-dev-77-ge1a3739f+x0cdf+o6da5") 15:32:53
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-77-ge1a3739f+x0cdf+o6da5 (netboot, 2026-12-20T17:47:52Z) 15:34:06
+(1) bcm2835-sdhcid: card of 30436 MiB, 4 bit at 25000 kHz, init attempt 1 15:34:06
+(1) ls: 0  0p0	0p1|removing handle: id: 7, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))| 15:34:12
+(2) /usr/bin/redoxfs PIDs: 44 | initfs redoxfs lines: 1 15:34:20
+(2) after kill: ### ps | grep -c /usr/bin/redoxfs  (typing 4.4 s, total 4.7 s)|0| 15:34:27
+(3.1) removing handle: id: 11, Some(Disk(0))| 15:34:38
+(4.1) 1104150528 bytes (1.1 GB, 1.0 GiB) copied, 161.254 s, 6.8 MB/s|removing handle: id: 13, Some(Disk(0))| total 185.0 s  15:37:43
+(5.1) 1048576 bytes (1.0 MB, 1.0 MiB) copied, 0.251995 s, 4.2 MB/s|removing handle: id: 15, Some(Disk(0))| 15:38:08
+(6.1) eb8b1765735c7948 MATCH total 143.1 s 15:40:31
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 15:40:31
+(7) login 47.3 s and desktop 78.3 s after the first U-Boot line | U-Boot lines 2 | SD start: 0 | rootcheck: 0 | growfs: growfs: partition 2 from 990 MiB to 30372 MiB (the whole card), then restart|growfs: RedoxFS on /scheme/disk.mmc/0p1 from 990 MiB to 30372 MiB| | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:       2 GET /pi400-home/v0.11.0-dev-152/  15:41:56
+(7) load 100|switches 10|min 600000000|max 1800000000|time_min_ms 29150|time_max_ms 20324| 15:42:04
+(8) login 21.1 s and desktop 52.0 s after the first U-Boot line | U-Boot lines 1 | SD start: 0 | rootcheck: 0 | growfs:  | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:       1 GET /pi400-home/v0.11.0-dev-152/  15:43:02
+(8) min 600000000|max 1800000000|time_min_ms 25339|time_max_ms 17836|### df -h /  (typing 1.1 s, total 1.4 s)|Path            Size      Used      Free Use%|/              29.7G    319.8M     29.3G   1%|### cat /etc/hostname  (typing 2.6 s, total 2.9 s)| 15:43:13
+(C10) login 18.5 s and desktop 59.1 s after the first U-Boot line | U-Boot lines 1 | SD start: 0 | rootcheck: 0 | growfs:  | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:       1 GET /pi400-home/v0.11.0-dev-152/  15:44:45
+(C 10 s) before 6af57e6cf7d18c4c after 6af57e6cf7d18c4c273d57c902bde7131db53b6016b343cf375401d1f271b005 SAME | 6af57e6cf7d18c4c273d57c902bde7131db53b6016b343cf375401d1f271b005  /home/user/cut.txt|### cat /home/user/cut.txt  (typing 3.3 s, total 3.6 s)|Mon Dec 21 16:43:28 CET 2026| 15:44:54
+(C2) login 18.5 s and desktop 49.5 s after the first U-Boot line | U-Boot lines 1 | SD start: 0 | rootcheck: 0 | growfs:  | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:       1 GET /pi400-home/v0.11.0-dev-152/  15:46:09
+(C 2 s) before aeef7c81df9af16d after aeef7c81df9af16d39665714ebc24acff01c79933105a6e02cd0ddf558d656d4 SAME | aeef7c81df9af16d39665714ebc24acff01c79933105a6e02cd0ddf558d656d4  /home/user/cut.txt|### cat /home/user/cut.txt  (typing 3.3 s, total 3.6 s)|Mon Dec 21 16:45:09 CET 2026| 15:46:18
+(C0) login 18.5 s and desktop 49.5 s after the first U-Boot line | U-Boot lines 1 | SD start: 0 | rootcheck: 0 | growfs:  | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:       1 GET /pi400-home/v0.11.0-dev-152/  15:47:29
+(C 0 s) before aaabe33816d67e24 after aaabe33816d67e24438ab09e7fc887955b959d3ba4a5e8c46a339847250c11b9 SAME | ### cat /home/user/cut.txt  (typing 3.3 s, total 3.6 s)|[src/procmgr.rs:377 WARN] Cancellation for unknown id Id(36)|Mon Dec 21 16:46:32 CET 2026| 15:47:39
+(9) folder renamed 15:47:39
+(9) login 31.2 s and desktop 62.1 s after the first U-Boot line | U-Boot lines 1 | SD start: 1 | rootcheck: 0 | growfs:  | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:  15:48:47
+folder name back 15:48:47
+(10) login 21.2 s and desktop 52.1 s after the first U-Boot line | U-Boot lines 1 | SD start: 0 | rootcheck: 0 | growfs:  | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:       1 GET /pi400-home/v0.11.0-dev-152/  15:49:46
+(11) initfs-id 7a491ccf42e8 15:49:51
+(11) login 21.2 s and desktop 52.2 s after the first U-Boot line | U-Boot lines 1 | SD start: 0 | rootcheck: 1 | growfs:  | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:       1 GET /pi400-home/v0.11.0-dev-152/  15:51:01
+(11) rootcheck line: rootcheck: the boot image (build 7a491ccf42e8) and the installed system (build 000000000000) do not match; update the older one| 15:51:01
+(12) written back: 7a491ccf42e8| 15:51:14
+(12) login 21.2 s and desktop 52.2 s after the first U-Boot line | U-Boot lines 1 | SD start: 0 | rootcheck: 0 | growfs:  | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:       1 GET /pi400-home/v0.11.0-dev-152/  15:52:12
+(13) noted: redox_version=v0.11.0-dev-152 15:52:47
+(13) redox_version=v0.11.0-dev-149|### sleep 5  (typing 1.1 s, total 6.2 s)| 15:53:08
+(13) login 22.8 s and desktop 54.4 s after the first U-Boot line | U-Boot lines 1 | SD start: 0 | rootcheck: 1 | growfs:  | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:       1 GET /pi400-home/v0.11.0-dev-149/  15:54:09
+(13) rootcheck: rootcheck: the boot image (build 7ca4ba75be7a) and the installed system (build 7a491ccf42e8) do not match; update the older one 15:54:09
+(14) ### cat /scheme/boot/redox-boot.txt  (typing 4.7 s, total 5.0 s)|redox_version=v0.11.0-dev-152|### sleep 5  (typing 1.1 s, total 6.2 s)| 15:55:06
+(14) login 21.2 s and desktop 61.9 s after the first U-Boot line | U-Boot lines 1 | SD start: 0 | rootcheck: 0 | growfs:  | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | http:       1 GET /pi400-home/v0.11.0-dev-152/  15:56:14
+serial: panicked=0 kernel-panic=0 unhandled=0 sdhcid-err=0 rootcheck-total=2 15:56:14
+folder: v0.11.0-dev-152  15:56:14
