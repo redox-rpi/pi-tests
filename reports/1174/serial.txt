@@ -1,0 +1,327 @@
+
+
+redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector)
+VPU cpuid 0x4000140
+from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 318566 us
+rbc> monitor: press Enter within 5 s
+rbc> no input, normal boot
+rbc> chain built-in bootcode.bin, 52624 bytes, crc32 53C9B136
+ok chain 52624 bytes, start 0x80000200, SDRAM untouched
+
+
+U-Boot 2026.10 (Dec 03 2026 - 17:17:06 +0000)
+
+DRAM:  998 MiB
+RPI 3 Model B+ (0xa020d3)
+Core:  85 devices, 14 uclasses, devicetree: board
+MMC:   mmc@7e300000: 2
+Loading Environment from FAT...Unable to read "uboot.env" from mmc2:1... 
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   No ethernet found.
+
+starting USB...
+USB DWC2
+Bus usb@7e980000: 5 USB Device(s) found
+       scanning usb for storage devices... 1 Storage Device(s) found
+Hit any key to stop autoboot: 0
+** Booting bootflow 'mmc@7e300000.bootdev.part_1' with script
+lan78xx_eth Waiting for PHY auto negotiation to complete....... done
+DHCP client bound to address <addr> (4 ms)
+Using lan78xx_eth device
+TFTP from server <addr>; our IP address is <addr>
+Filename 'redox/netboot.scr'.
+Load address: 0x5400000
+Loading: ##################################################  7.5 KiB
+	 1.5 MiB/s
+done
+Bytes transferred = 7667 (1df3 hex)
+## Executing script at 05400000
+redox-rpi: boot net redox/
+redox-rpi: network boot from <addr>
+##################################################
+131527092 bytes transferred in 5494 ms (22.8 MiB/s)
+Bytes transferred = 131527092 (7d6f1b4 hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 268435456 = 0x10000000
+Created "redox"
+Block 0x0+0x80000 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000022	0x000007ff	"BIOS"
+	attrs:	0x0000000000000000
+	type:	21686148-6449-6e6f-744e-656564454649
+	guid:	987b2a07-2f10-4837-8daa-2d172f01a6fa
+  2	0x00000800	0x00000fff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	175eea4c-2a16-48cf-bd7c-7cdc09a54a79
+  3	0x00001000	0x0007f7ff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	dc1f5597-a1ac-4a65-98be-8df1b8194a02
+##################################################
+166400 bytes transferred in 7 ms (22.7 MiB/s)
+Bytes transferred = 166400 (28a00 hex)
+78No EFI variables loaded
+Missing RNG device for EFI_RNG_PROTOCOL
+Booting /\redox\bootloader-live.efi
+INFO - Failed to get EFI EDID from handle Handle(1039382096): Status(0x8000000000000003) "unsupported"
+INFO - Currently in EL2
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Hardware descriptor: DeviceTree(3ce63000, 9000)
+Looking for RedoxFS:
+INFO - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+RedoxFS on Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 0, 0, 0, 0, 0, 0, 0, 0]/Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 72, 0, 0, 0, 0, 0, 0, 0]/Messaging 0x1A [2]/Messaging 0x1A [0]/HD(0x2,MBR,0x5F2953C5) has no kernel, skipping
+RedoxFS 505247a6-fe90-4358-a6c6-7e2f7cad7828: 253 MiB
+
+Output 0, best resolution: 1824x984
+Arrow keys and enter select mode
+Press l to disable live mode
+Press e to edit boot environment
+Continuing with the selected mode in 5 seconds
+
+ 1824x984   76:41 
+live: 0/253 MiBlive: 0/253 MiBlive: 1/253 MiBlive: 2/253 MiBlive: 3/253 MiBlive: 4/253 MiBlive: 5/253 MiBlive: 6/253 MiBlive: 7/253 MiBlive: 8/253 MiBlive: 9/253 MiBlive: 10/253 MiBlive: 11/253 MiBlive: 12/253 MiBlive: 13/253 MiBlive: 14/253 MiBlive: 15/253 MiBlive: 16/253 MiBlive: 17/253 MiBlive: 18/253 MiBlive: 19/253 MiBlive: 20/253 MiBlive: 21/253 MiBlive: 22/253 MiBlive: 23/253 MiBlive: 24/253 MiBlive: 25/253 MiBlive: 26/253 MiBlive: 27/253 MiBlive: 28/253 MiBlive: 29/253 MiBlive: 30/253 MiBlive: 31/253 MiBlive: 32/253 MiBlive: 33/253 MiBlive: 34/253 MiBlive: 35/253 MiBlive: 36/253 MiBlive: 37/253 MiBlive: 38/253 MiBlive: 39/253 MiBlive: 40/253 MiBlive: 41/253 MiBlive: 42/253 MiBlive: 43/253 MiBlive: 44/253 MiBlive: 45/253 MiBlive: 46/253 MiBlive: 47/253 MiBlive: 48/253 MiBlive: 49/253 MiBlive: 50/253 MiBlive: 51/253 MiBlive: 52/253 MiBlive: 53/253 MiBlive: 54/253 MiBlive: 55/253 MiBlive: 56/253 MiBlive: 57/253 MiBlive: 58/253 MiBlive: 59/253 MiBlive: 60/253 MiBlive: 61/253 MiBlive: 62/253 MiBlive: 63/253 MiBlive: 64/253 MiBlive: 65/253 MiBlive: 66/253 MiBlive: 67/253 MiBlive: 68/253 MiBlive: 69/253 MiBlive: 70/253 MiBlive: 71/253 MiBlive: 72/253 MiBlive: 73/253 MiBlive: 74/253 MiBlive: 75/253 MiBlive: 76/253 MiBlive: 77/253 MiBlive: 78/253 MiBlive: 79/253 MiBlive: 80/253 MiBlive: 81/253 MiBlive: 82/253 MiBlive: 83/253 MiBlive: 84/253 MiBlive: 85/253 MiBlive: 86/253 MiBlive: 87/253 MiBlive: 88/253 MiBlive: 89/253 MiBlive: 90/253 MiBlive: 91/253 MiBlive: 92/253 MiBlive: 93/253 MiBlive: 94/253 MiBlive: 95/253 MiBlive: 96/253 MiBlive: 97/253 MiBlive: 98/253 MiBlive: 99/253 MiBlive: 100/253 MiBlive: 101/253 MiBlive: 102/253 MiBlive: 103/253 MiBlive: 104/253 MiBlive: 105/253 MiBlive: 106/253 MiBlive: 107/253 MiBlive: 108/253 MiBlive: 109/253 MiBlive: 110/253 MiBlive: 111/253 MiBlive: 112/253 MiBlive: 113/253 MiBlive: 114/253 MiBlive: 115/253 MiBlive: 116/253 MiBlive: 117/253 MiBlive: 118/253 MiBlive: 119/253 MiBlive: 120/253 MiBlive: 121/253 MiBlive: 122/253 MiBlive: 123/253 MiBlive: 124/253 MiBlive: 125/253 MiBlive: 126/253 MiBlive: 127/253 MiBlive: 128/253 MiBlive: 129/253 MiBlive: 130/253 MiBlive: 131/253 MiBlive: 132/253 MiBlive: 133/253 MiBlive: 134/253 MiBlive: 135/253 MiBlive: 136/253 MiBlive: 137/253 MiBlive: 138/253 MiBlive: 139/253 MiBlive: 140/253 MiBlive: 141/253 MiBlive: 142/253 MiBlive: 143/253 MiBlive: 144/253 MiBlive: 145/253 MiBlive: 146/253 MiBlive: 147/253 MiBlive: 148/253 MiBlive: 149/253 MiBlive: 150/253 MiBlive: 151/253 MiBlive: 152/253 MiBlive: 153/253 MiBlive: 154/253 MiBlive: 155/253 MiBlive: 156/253 MiBlive: 157/253 MiBlive: 158/253 MiBlive: 159/253 MiBlive: 160/253 MiBlive: 161/253 MiBlive: 162/253 MiBlive: 163/253 MiBlive: 164/253 MiBlive: 165/253 MiBlive: 166/253 MiBlive: 167/253 MiBlive: 168/253 MiBlive: 169/253 MiBlive: 170/253 MiBlive: 171/253 MiBlive: 172/253 MiBlive: 173/253 MiBlive: 174/253 MiBlive: 175/253 MiBlive: 176/253 MiBlive: 177/253 MiBlive: 178/253 MiBlive: 179/253 MiBlive: 180/253 MiBlive: 181/253 MiBlive: 182/253 MiBlive: 183/253 MiBlive: 184/253 MiBlive: 185/253 MiBlive: 186/253 MiBlive: 187/253 MiBlive: 188/253 MiBlive: 189/253 MiBlive: 190/253 MiBlive: 191/253 MiBlive: 192/253 MiBlive: 193/253 MiBlive: 194/253 MiBlive: 195/253 MiBlive: 196/253 MiBlive: 197/253 MiBlive: 198/253 MiBlive: 199/253 MiBlive: 200/253 MiBlive: 201/253 MiBlive: 202/253 MiBlive: 203/253 MiBlive: 204/253 MiBlive: 205/253 MiBlive: 206/253 MiBlive: 207/253 MiBlive: 208/253 MiBlive: 209/253 MiBlive: 210/253 MiBlive: 211/253 MiBlive: 212/253 MiBlive: 213/253 MiBlive: 214/253 MiBlive: 215/253 MiBlive: 216/253 MiBlive: 217/253 MiBlive: 218/253 MiBlive: 219/253 MiBlive: 220/253 MiBlive: 221/253 MiBlive: 222/253 MiBlive: 223/253 MiBlive: 224/253 MiBlive: 225/253 MiBlive: 226/253 MiBlive: 227/253 MiBlive: 228/253 MiBlive: 229/253 MiBlive: 230/253 MiBlive: 231/253 MiBlive: 232/253 MiBlive: 233/253 MiBlive: 234/253 MiBlive: 235/253 MiBlive: 236/253 MiBlive: 237/253 MiBlive: 238/253 MiBlive: 239/253 MiBlive: 240/253 MiBlive: 241/253 MiBlive: 242/253 MiBlive: 243/253 MiBlive: 244/253 MiBlive: 245/253 MiBlive: 246/253 MiBlive: 247/253 MiBlive: 248/253 MiBlive: 249/253 MiBlive: 250/253 MiBlive: 251/253 MiBlive: 252/253 MiBlive: 253/253 MiB
+Switching to live disk
+usr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 1/1 MiBusr/lib/boot/kernel: 1/1 MiB
+usr/lib/boot/initfs: 0/11 MiBusr/lib/boot/initfs: 0/11 MiBusr/lib/boot/initfs: 1/11 MiBusr/lib/boot/initfs: 2/11 MiBusr/lib/boot/initfs: 3/11 MiBusr/lib/boot/initfs: 4/11 MiBusr/lib/boot/initfs: 5/11 MiBusr/lib/boot/initfs: 6/11 MiBusr/lib/boot/initfs: 7/11 MiBusr/lib/boot/initfs: 8/11 MiBusr/lib/boot/initfs: 9/11 MiBusr/lib/boot/initfs: 10/11 MiBusr/lib/boot/initfs: 11/11 MiBusr/lib/boot/initfs: 11/11 MiB
+kernel_entry(0x3ce72000, 0xffff80003cd19000, 0xffffff000003a040, 0x3df00df0)
+KernelArgs {
+    kernel_base: 0x2cd7c000,
+    kernel_size: 0x183ee8,
+    stack_base: 0x3ccf9000,
+    stack_size: 0x20000,
+    env_base: 0x3cce9000,
+    env_size: 0x174,
+    acpi_rsdp_base: 0x3ce63000,
+    acpi_rsdp_size: 0x9000,
+    areas_base: 0x3cea5030,
+    areas_size: 0x6000,
+    bootstrap_base: 0x2b6da000,
+    bootstrap_size: 0xb51000,
+}
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 720 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 1544 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3cca3000, idmap=0x3cca4000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0x3f104000 (1 ms)
+rpi-firmwared: mailbox at 0x3f00b880, revision 0x00a020d3, model Raspberry Pi 3 Model B+
+rpi-firmwared: ARM clock 600 -> 1400 MHz
+vesad: 1824x984 stride 1824 at 0x3E914000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhostd: controller at 0x3f202000
+bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200924 GPFSEL5 0x00000924
+bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+bcm2835-sdhostd: SDHC/SDXC card, 15193 MiB, 4-bit bus, high speed, up to 50 MHz
+bcm2835-sdhostd: serving /scheme/disk.mmc
+removing handle: id: 2, Some(Disk(0))
+removing handle: id: 2, Some(List([48, 10]))
+init: switchroot to /usr /etc
+dwc2d: board address <mac> from the serial number (devicetree)
+dwc2d: controller at 0x3f980000, core id 0x4f54280a
+dwc2d: at start HPRT0 0x100d PCGCCTL 0x0
+dwc2d: root port working at start, no core reset
+dwc2d: host mode, 8 channels
+vc4d: edid: DDC controller at 0x3f805000
+vc4d: edid: raw 000: 00 ff ff ff ff ff ff 00 4e 04 01 33 15 00 00 00
+vc4d: edid: raw 010: 1e 23 01 03 80 30 1b 78 2a 69 25 a3 5b 50 a3 27
+vc4d: edid: raw 020: 11 50 54 a5 4b 00 d1 c0 81 80 01 01 01 01 01 01
+vc4d: edid: raw 030: 01 01 01 01 01 01 02 3a 80 18 71 38 2d 40 58 2c
+vc4d: edid: raw 040: 45 00 dc 0c 11 00 00 1e 00 00 00 ff 00 4e 61 6e
+vc4d: edid: raw 050: 6f 4b 56 4d 0a 20 20 20 20 20 00 00 00 fc 00 4e
+vc4d: edid: raw 060: 61 6e 6f 4b 56 4d 0a 20 20 20 20 20 00 00 00 fd
+vc4d: edid: raw 070: 00 38 4c 1e 53 11 00 0a 20 20 20 20 20 20 01 f5
+vc4d: edid: raw 080: 02 03 11 30 46 04 1f 14 13 01 10 65 03 0c 00 10
+vc4d: edid: raw 090: 00 02 3a 80 18 71 38 2d 40 58 2c 45 00 dc 0c 11
+vc4d: edid: raw 0a0: 00 00 1e 01 1d 00 72 51 d0 1e 20 6e 28 55 00 dc
+vc4d: edid: raw 0b0: 0c 11 00 00 1e 00 00 00 00 00 00 00 00 00 00 00
+vc4d: edid: raw 0c0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+vc4d: edid: raw 0d0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+vc4d: edid: raw 0e0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+vc4d: edid: raw 0f0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 da
+vc4d: edid: PASS: SPD product 0x3301 serial 21 "NanoKVM", EDID 1.3, made week 30 of 2025, digital, 48x27 cm, 1 extension(s)
+vc4d: edid: preferred 1920x1080@60.000 Hz, pixel clock 148.500 MHz, h 1920 fp 88 sync 44 bp 148 (total 2200), v 1080 fp 4 sync 5 bp 36 (total 1125), sync ++
+vc4d: edid: range 56-76 Hz vertical, 30-83 kHz horizontal, pixel clock up to 170 MHz
+vc4d: edid: established 720x400@70 640x480@60 640x480@75 800x600@60 800x600@75 1024x768@60 1024x768@75 1280x1024@75
+vc4d: edid: standard 1920x1080@60 1280x1024@60
+vc4d: edid: CEA-861 rev 3, HDMI, video codes 4=1280x720@60 31=1920x1080@50 20=1920x1080i@50 19=1280x720@50 1=640x480@60 16=1920x1080@60
+vc4d: edid: CEA detailed 1920x1080@60.000 Hz, pixel clock 148.500 MHz, h 1920 fp 88 sync 44 bp 148 (total 2200), v 1080 fp 4 sync 5 bp 36 (total 1125), sync ++
+vc4d: edid: CEA detailed 1280x720@60.000 Hz, pixel clock 74.250 MHz, h 1280 fp 110 sync 40 bp 220 (total 1650), v 720 fp 5 sync 5 bp 20 (total 750), sync ++
+vc4d: ddc: DDC/CI at 0x37 on /scheme/ddc
+vc4d: HVS at 0x3f400000, id 0x64647276, enabled
+vc4d: mode: pv2 HORZA     ours 0x0094002c firmware 0x0094002c
+vc4d: mode: pv2 HORZB     ours 0x00580780 firmware 0x00580780
+vc4d: mode: pv2 VERTA     ours 0x00240005 firmware 0x00240005
+vc4d: mode: pv2 VERTB     ours 0x00040438 firmware 0x00040438
+vc4d: mode: pv2 CONTROL   ours 0x00177005 firmware 0x00177005
+vc4d: mode: pv2 V_CONTROL ours 0x00000003 firmware 0x00000003
+vc4d: mode: PASS: pixel valve 2 values for 1920x1080@60 equal the firmware's
+vc4d: mode: hdmi HORZA     ours 0x00006780 firmware 0x00006780
+vc4d: mode: hdmi HORZB     ours 0x0940b058 firmware 0x0940b058
+vc4d: mode: hdmi VERTA0    ours 0x00508438 firmware 0x00508438
+vc4d: mode: hdmi VERTB0    ours 0x00000024 firmware 0x00000024
+vc4d: mode: hdmi VERTA1    ours 0x00508438 firmware 0x00508438
+vc4d: mode: hdmi VERTB1    ours 0x00000024 firmware 0x00000024
+vc4d: mode: PASS: HDMI timing for 1920x1080@60 equals the firmware's (CM_HSMCTL 0x000002d6)
+vc4d: dispctrl 0x9a0c0fff dispstat 0x00000000
+vc4d: channel 0: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x119cb000 (mode 0, frame 0)
+vc4d: channel 1: ctrl 0x80780438 bkgnd 0x01000000 list 1636 active 1636 stat 0xa003023d (mode 2, frame 48)
+vc4d: channel 1: 1920x1080, list [4e005807, ff016000, 040b0780, 43d80720, 020f0000, fe914000, fecbeb80, 00001c80, 00008300, 40f33261, 40f36260, c0013214, 00000ff4, 00000ff4, 80000000]
+vc4d: channel 2: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x10000000 (mode 0, frame 0)
+vc4d: taking over channel 1 at 1920x1080
+vc4d: check: start on channel 1, ctrl 0x80780438 bkgnd 0x01000000 list 1636 active 1636 stat 0xa0033253 (mode 2, frame 51)
+vc4d: check: before: errors [], dispctrl 0x9a0c0fff dispstat 0x00000000
+dwc2d: device on root port, High speed
+dwc2d: address 1: 0424:2514, USB 2.00, class 0x09, High speed
+vc4d: check: PASS channel 1 list start is 2176
+vc4d: check: PASS list at 2176 reads back as written, 4 context words filled in by the HVS: [47006017, ff000000, 44380780, 00060000, c2800000, c280b400, 00001e00, 47006017, ff010010, 00400040, 00000000, c2fec000, c2fec000, 00000100, 80000000]
+dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+vc4d: check: PASS frame count advances (2 frames)
+dwc2d:     endpoint 0x81: interrupt max packet 1
+vc4d: check: PASS active word 2176 is in the list 2176..=2191
+dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+vc4d: check: PASS cursor at (16, 16) in the HVS, wanted (16, 16)
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d: hub at address 1: 4 ports, power switching per port
+vc4d: check: PASS channel 1 list start is 2240
+vc4d: check: PASS list at 2240 reads back as written, 4 context words filled in by the HVS: [47006017, ff000000, 44380780, 001c0000, c2800000, c2834800, 00001e00, 47006017, ff21c3c0, 00400040, 00000000, c2fec000, c2fec000, 00000100, 80000000]
+vc4d: check: PASS frame count advances (2 frames)
+vc4d: check: PASS active word 2240 is in the list 2240..=2255
+vc4d: check: PASS cursor at (960, 540) in the HVS, wanted (960, 540)
+dwc2d: hub 1 port 1: device connected
+dwc2d:   address 2: 0424:2514, USB 2.00, class 0x09, High speed
+dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:   hub at address 2: 3 ports, power switching per port
+vc4d: check: PASS no HVS errors on channel 1: []
+vc4d: check: back on the firmware list 1636; 11 passed, 0 failed
+vc4d: check: PASSED
+vc4d: flip: two scanout buffers, damage copied
+Finished graphical debug
+vc4d: no primary plane, firmware list again
+dwc2d: 2 device(s) enumerated
+1970-01-01T01-00-22.556+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+fbbootlogd: handoff requested
+vc4d: no primary plane, firmware list again
+vc4d: list 1 at 1792: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [47006017, ff000000, 44380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+bcm2835-gpiod: 54 pins at 0x3f200000
+fbbootlogd: mapped display
+bcm2835-i2cd: bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
+vc4d: list 2 at 2048: [Plane { bus: 3263168512, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [47006017, ff000000, 44380780, c0c0c0c0, c2800000, c0c0c0c0, 00001e00, 80000000]
+bcm2835-spid: bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
+vc4d: list 3 at 2304: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [47006017, ff000000, 44380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+dwc2d: hub 1 port 2: device connected
+logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+dwc2d:   address 3: 0781:5583, USB 2.10, class 0x00, High speed
+dwc2d:     interface 0 alt 0: class 0x08 subclass 0x06 protocol 0x50
+dwc2d:       endpoint 0x81: bulk max packet 512
+dwc2d:       endpoint 0x02: bulk max packet 512
+dwc2d:     interface 0 alt 1: class 0x08 subclass 0x06 protocol 0x62
+dwc2d:       endpoint 0x82: bulk max packet 512
+dwc2d:       endpoint 0x03: bulk max packet 512
+dwc2d:       endpoint 0x84: bulk max packet 512
+dwc2d:       endpoint 0x01: bulk max packet 512
+vc4d: list 4 at 1792: [Plane { bus: 3263168512, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [47006017, ff000000, 44380780, c0c0c0c0, c2800000, c0c0c0c0, 00001e00, 80000000]
+bcm2835-audiohwd: jack: PWM at 0x3f20c000, clock 250 MHz (PLLD/2), range 2834 (44107 Hz), DMA channel 2 at 0x3f007000, 8 x 512 frames
+bcm2835-audiohwd: hdmi: no pixel clock from rpi-firmwared (no pixel line in the clocks file), using pllh
+bcm2835-audiohwd: hdmi: HDMI vc4 at 0x3f902000, hotplug no, HDMI mode, pixel clock 148.500 MHz (pllh), sample clock from 163.683 MHz (cprman), N 5644 CTS 148478, DMA channel 0 (DREQ 17), 8 x 512 frames
+bcm2835-audiohwd: outputs jack hdmi, playing on hdmi (built-in)
+dwc2d:   hub 2 port 1: device connected
+dwc2d:     address 4: 0424:7800, USB 2.10, class 0xff, High speed
+dwc2d:       interface 0 alt 0: class 0xff subclass 0x00 protocol 0xff
+dwc2d:         endpoint 0x81: bulk max packet 512
+dwc2d:         endpoint 0x02: bulk max packet 512
+dwc2d:         endpoint 0x83: interrupt max packet 16
+dwc2d: mass storage at address 3
+dwc2d: LAN7800 at address 4
+removing handle: id: 3, Some(Partition(0, 1))
+removing handle: id: 4, Some(Partition(0, 1))
+dwc2d: LAN78xx chip 7800 rev 0002
+dwc2d: devices ready after 1162 ms
+dwc2d: network on the adapter at address 4
+dwc2d: network address <mac>
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.11.0-dev-191-g7db32188+xef1e+o6da5 (netboot, 2026-12-21T19:37:06Z)
+experiments: ffmpeg-bench sound timesync usb-fat vc4d video-plane video-player
+
+⏎                                                                                redox login: redox login: dwc2d: mass storage /scheme/disk.usb-dwc2+2-scsi: USB SanDisk 3.2Gen1, 117311 MiB, 512-byte blocks
+timesync: clock set to 2026-12-21 19:37:06 UTC from the build time
+usbmountd: watching for USB disks
+removing handle: id: 2, Some(List([48, 10, 48, 112, 48, 10]))
+devshd: listening on port 2323
+volume: 70 from /scheme/data/audio-volume
+bootstrap: initfs released, 11336 KiB back to the kernel
+init: initfs released
+fbbootlogd: another VT is active, display released
+removing handle: id: 3, Some(List([48, 10, 48, 112, 48, 10]))
+removing handle: id: 4, Some(Partition(0, 0))
+usbmountd: /scheme/disk.usb-dwc2+2-scsi/0p0 (FAT) on /scheme/usb0
+fatfsd: /scheme/disk.usb-dwc2+2-scsi/0p0 Fat32, label "REDOX", 512 byte blocks
+fatfsd: serving /scheme/usb0 after 1 ms
+vc4d: check: after 2 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa003d02a (mode 2, frame 61)
+dwc2d: LAN7800 multicast filter: 1 groups
+dwc2d: LAN7800 multicast filter: 3 groups
+startup-sound: played (hdmi)
+vc4d: check: after 5 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa0031029 (mode 2, frame 49)
+dwc2d: link up on the LAN7800 at address 4, flow control on
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+bcm2835-audiohwd: hdmi: measured 44056 frames/s
+timesync: clock set to 2026-12-21 19:41:37 UTC, offset +265.239 s (pool.ntp.org (<addr>) +265.239 s, pool.ntp.org (<addr>) +265.239 s, pool.ntp.org (<addr>) +265.245 s)
+logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-netboot-<id>
+vc4d: check: after 10 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa001d027 (mode 2, frame 29)
+vc4d: no primary plane, firmware list again
+vc4d: check: after 30 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 1792 active 1792 stat 0xa000d075 (mode 2, frame 13)
+vc4d: no primary plane, firmware list again
+vc4d: no primary plane, firmware list again
+vc4d: no primary plane, firmware list again
+vc4d: no primary plane, firmware list again
+vc4d: no primary plane, firmware list again
+vc4d: check: after 60 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa001506d (mode 2, frame 21)

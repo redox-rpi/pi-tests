@@ -1,0 +1,15 @@
+start 19:40:48
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.11.0-dev-191-g7db32188+xef1e+o6da5" 19:40:48
+power cycle 19:41:00
+found after 32 s
+(1) temp 50464  19:41:50
+(2) done ### ion /usr/share/vidplay/formats.ion  (27.6 s) 19:42:18
+(3) vidplay: video h264 1280x720 yuv420p, 60.00 fps, 6.0 Mbit/s; sound aac 44100 Hz, 1 channels vidplay: h264 1280x720, 60.00 fps, 20.0 s, sound aac, shown at 1920x1080+0+0 vidplay: PASS: 1151 of 1200 frames shown in 20.00 s, 46 late, 3 skipped, off the clock by 3.7 ms (at most 170.1 ms), 0 gaps in the sound, paused for 0.0 s  19:42:40
+(3) temp 55843  19:42:41
+(4) /scheme/usb0  disk.usb-dwc2+2-scsi/0 rc=0  19:42:42
+panics 0, UNHANDLED 0 19:42:45
+power cycle 19:42:57
+found after 29 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 19:43:31
