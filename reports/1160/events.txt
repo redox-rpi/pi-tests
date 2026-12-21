@@ -1,0 +1,21 @@
+start 15:59:42
+(1) login 21.6 s, desktop 52.6 s after the first U-Boot line | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | build ok: 1 | display: Output 0, best resolution: 1920x1080|Arrow keys and enter select mode|Press l to  enable live mode| 16:00:41
+(2) ### df -h /  (typing 1.1 s, total 1.4 s)|Path            Size      Used      Free Use%|/              29.7G    320.0M     29.3G   1%|### free -h  (typing 1.1 s, total 1.4 s)|             total      used      free|Mem:          3.8G    398.9M      3.4G|### date  (typing 0.6 s, total 1.8 s)|Mon Dec 21 17:00:45 CET 2026|### ps | grep -E "vc4d|rpi-fbd"  (typing 4.1 s, total 4.4 s)|29    0     0     UB    #0    F          00:00:00.32 00:00:00.12 24.7 MB 16.0 MB 43.6 MB /usr/bin/vc4d|29    0     0     US    #0    F          00:00:00.00 00:00:00.00 24.7 MB 16.0 MB 43.6 MB /usr/bin/vc4d| 16:00:50
+(2) pi-test:  16:00:51
+(3) tuxtype-de: running after 60 s: 1 | log: openaudio success|Setting mode 1920x1080@32|/usr/share/tuxtypelibpng warning: iCCP: known incorrect sRGB profile| 16:02:15
+(3) tuxpaint-de: running after 60 s: 1 | log: [src/procmgr.rs:377 WARN] Cancellation for unknown id Id(69)|The system error that occurred was:|No such file or directory| 16:03:40
+stopped at (3) Ri_li: the wrapper kill left the real programs running; all killed 16:05:01
+(3) again, one program at a time: the wrapper kill had left the real programs running 16:05:28
+(3) tuxtype-de: processes after 60 s / after the kill: 3 0  | log: openaudio success|Setting mode 1920x1080@32|/usr/share/tuxtypelibpng warning: iCCP: known incorrect sRGB profile| 16:07:30
+(3) tuxpaint-de: processes after 60 s / after the kill: 4 0  | log: ### tail -3 /tmp/p.log  (typing 2.7 s, total 3.0 s)|The system error that occurred was:|No such file or directory| 16:09:32
+(3) Ri_li: processes after 60 s / after the kill: 3 0  | log: Setting mode 800x600@32|WARNING: You are using the SDL redox audio driver!|openaudio success| 16:11:32
+(3) sopwith: processes after 60 s / after the kill: 3 0  | log: Initializing orbital window at 480,240 with size 960x600 with flags 9|Error opening the system-wide high scores file (/var/games/sopwith/hiscores.txt): Permission denied. The file might not have the necessary permissions set for t|WARNING: You are using the SDL redox audio driver!| 16:13:32
+(3) netsurf-fb: processes after 60 s / after the kill: 2 0  | log: WARNING: You are using the SDL orbital video driver!|Setting mode 800x600@32|Setting mode 800x600@32| 16:15:35
+(3) cosmic-files: processes after 60 s / after the kill: 12 0  | log: ### tail -3 /tmp/p.log  (typing 2.7 s, total 3.0 s)|  2026-12-21T16:15:59.181051Z ERROR  /home/user/.cache/thumbnails/x-large failed to create directory, this error can be expected on first run|    at src/thumbnail_cacher.rs:40 on tokio-rt-worker| 16:17:38
+(3) cosmic-edit: processes after 60 s / after the kill: 9 0  | log: [INFO desktop-runas@src/platform/redox/mod.rs:1317] TODO: setgroups(3, 0x3aa340): not implemented|[2026-12-21T16:17:49Z WARN  cosmic_text::font::system] failed to get system locale, falling back to en-US|[2026-12-21T16:17:49Z WARN  fontdb] Fallback to loading from known font dir paths.| 16:19:41
+(3) gamepad-test: processes after 60 s / after the kill: 1 0  | log: 0|### tail -3 /tmp/p.log  (typing 2.7 s, total 3.0 s)|[INFO desktop-runas@src/platform/redox/mod.rs:1317] TODO: setgroups(3, 0x3aa320): not implemented| 16:21:45
+(4) before: Mon Dec 21 17:21:49 CET 2026|### free -h  (typing 1.1 s, total 1.4 s)|             total      used      free|Mem:          3.8G    462.5M      3.4G| 16:21:54
+(4) after 30 min: ### free -h  (typing 1.1 s, total 1.4 s)|             total      used      free|Mem:          3.8G    462.6M      3.4G| 16:51:56
+(5) login 19.0 s, desktop 30.4 s after the first U-Boot line | banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) | build ok: 1 | display: Arrow keys and enter select mode|Press l to  enable live mode|Continuing with the selected mode in 5 seconds| 16:52:34
+(5) ### cat /home/user/kept.txt  (typing 3.5 s, total 4.7 s)|Mon Dec 21 17:21:49 CET 2026|### date  (typing 0.6 s, total 0.9 s)|Mon Dec 21 17:52:39 CET 2026| 16:52:40
+serial: panicked=0 kernel-panic=0 unhandled=0 sdhcid-err=0 16:52:40
