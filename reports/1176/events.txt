@@ -1,0 +1,15 @@
+start 20:02:21
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.11.0-dev-201-g3a9cbf4e+xef1e+o6da5" 20:02:21
+power cycle 20:02:33
+found after 33 s
+(1) * 1920x1080@60 1280x720@60  20:03:23
+(2) ### ion /usr/share/vidplay/modeshow.ion  (84.6 s); PASS 2, FAIL 0, shown: shown at 1280x720+0+0;shown at 1920x1080+0+0; 20:04:49
+(3) PASS 6, FAIL 7 20:05:17
+(4) /scheme/usb0  disk.usb-dwc2+2-scsi/0  20:05:18
+last mode: * 1920x1080@60 20:05:19
+panics 0, UNHANDLED 0, check FAILED 0 20:05:23
+power cycle 20:05:35
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 20:06:08

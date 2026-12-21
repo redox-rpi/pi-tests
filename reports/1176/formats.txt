@@ -1,0 +1,47 @@
+### ion /usr/share/vidplay/formats.ion  (27.4 s)
+STEP ok.mp4
+vidplay: video h264 854x480 yuv420p, 30.00 fps, 1.3 Mbit/s; sound aac 44100 Hz, 1 channels
+vidplay: h264 854x480, 30.00 fps, 4.0 s, sound aac, shown at 1920x1080+0+0
+vidplay: PASS: 120 of 120 frames shown in 3.98 s, 0 late, 0 skipped, off the clock by 0.2 ms (at most 1.8 ms), 0 gaps in the sound, paused for 0.0 s
+STEP ok720p60.mp4
+vidplay: video h264 1280x720 yuv420p, 60.00 fps, 6.0 Mbit/s; sound aac 44100 Hz, 1 channels
+vidplay: h264 1280x720, 60.00 fps, 20.0 s, sound aac, shown at 1920x1080+0+0
+vidplay: PASS: 296 of 297 frames shown in 5.00 s, 0 late, 1 skipped, off the clock by 0.9 ms (at most 33.5 ms), 0 gaps in the sound, paused for 0.0 s
+STEP alac.mov
+vidplay: video h264 854x480 yuv420p, 30.00 fps, 1.3 Mbit/s; sound alac 44100 Hz, 1 channels
+vidplay: h264 854x480, 30.00 fps, 4.0 s, sound alac, shown at 1920x1080+0+0
+vidplay: PASS: 120 of 120 frames shown in 4.00 s, 0 late, 0 skipped, off the clock by 0.2 ms (at most 1.8 ms), 0 gaps in the sound, paused for 0.0 s
+STEP eac3.mkv
+vidplay: video h264 854x480 yuv420p, 30.00 fps, 1.4 Mbit/s; sound eac3 44100 Hz, 1 channels
+vidplay: h264 854x480, 30.00 fps, 4.0 s, sound eac3, shown at 1920x1080+0+0
+vidplay: PASS: 120 of 120 frames shown in 4.02 s, 0 late, 0 skipped, off the clock by 0.2 ms (at most 1.9 ms), 0 gaps in the sound, paused for 0.0 s
+STEP hevc.mp4
+vidplay: video hevc 640x360 yuv420p, 30.00 fps, 0.5 Mbit/s; sound aac 44100 Hz, 1 channels
+vidplay: hevc 640x360, 30.00 fps, 4.0 s, sound aac, shown at 1920x1080+0+0
+vidplay: PASS: 120 of 120 frames shown in 4.00 s, 0 late, 0 skipped, off the clock by 0.2 ms (at most 1.8 ms), 0 gaps in the sound, paused for 0.0 s
+STEP hevc10.mp4
+vidplay: video hevc 640x360 yuv420p10le, 30.00 fps, 0.5 Mbit/s; sound aac 44100 Hz, 1 channels
+vidplay: FAIL: 10-bit video (yuv420p10le), only 8-bit video is possible
+STEP big4k.mp4
+vidplay: video h264 3840x2160 yuv420p, 30.00 fps, 61.5 Mbit/s
+vidplay: FAIL: 3840x2160 is too large, at most 1920 pixels each way
+STEP av1.mp4
+vidplay: video av1 640x360 unknown pixels, 30.00 fps, 0.7 Mbit/s
+vidplay: FAIL: no decoder for av1; H.264, HEVC, MPEG-1, 2 and 4, VP8 and VP9 work
+STEP prores.mov
+vidplay: video prores 640x360 unknown pixels, 30.00 fps, 17.9 Mbit/s
+vidplay: FAIL: no decoder for prores; H.264, HEVC, MPEG-1, 2 and 4, VP8 and VP9 work
+STEP turned.mp4
+vidplay: video h264 854x480 yuv420p, 30.00 fps, 1.3 Mbit/s; sound aac 44100 Hz, 1 channels
+vidplay: the picture is meant to be turned by -90 degrees, this player shows it as stored
+vidplay: h264 854x480, 30.00 fps, 4.0 s, sound aac, shown at 1920x1080+0+0
+vidplay: PASS: 120 of 120 frames shown in 3.99 s, 0 late, 0 skipped, off the clock by 0.2 ms (at most 1.5 ms), 0 gaps in the sound, paused for 0.0 s
+STEP notes.mp4
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0xab46e0] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0xab46e0] moov atom not found
+vidplay: FAIL: not a video file this player knows (MP4, MKV, WebM, AVI, MPEG-TS, MPEG-PS)
+STEP only-sound.m4a
+vidplay: FAIL: no video in this file: Stream not found
+STEP missing.mp4
+vidplay: FAIL: /usr/share/vidplay/missing.mp4: No such file or directory
+STEP end
