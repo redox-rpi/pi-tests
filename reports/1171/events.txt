@@ -1,0 +1,15 @@
+start 18:20:43
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.11.0-dev-137-g40f3a5da+xc959+o6da5" 18:20:43
+power cycle 18:20:55
+found after 30 s
+(1) 720p: PASS;720p: kept (keep), the desktop starts at 1280x720; 18:21:35
+(2)       1 /usr/bin/launcher       2 /usr/bin/orbital       3 /usr/bin/vc4d  18:22:04
+(3) ### vc4shot /tmp/d.ppm  (2.6 s) vc4shot: channel 1 1280x720, list at 1792, 2 planes, ctrl 0x805002d0 bkgnd 0x01000000 list 1792 active 1792 stat 0xa0007197 (mode 2, frame 7) vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1280, height: 720, bus: 3263168512, pitch: 5120, alph 18:22:07
+ppm: got 2764816 bytes P6 1280 720  18:22:40
+(4) new vc4d lines: 1 vc4d: check: after 120 s: PASS frames advance, errors [], ctrl 0x805002d0 bkgnd 0x01000000 list 2048 active 2048 stat 0xa0030201 (mode 2, frame 48)  18:24:40
+panics 0, check FAILED 0 18:24:43
+power cycle 18:24:55
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 18:25:30
