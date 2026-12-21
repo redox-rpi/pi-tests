@@ -1,0 +1,83 @@
+### ion /usr/share/modes.ion  (67.8 s)
+* 1920x1080 60
+1920x1080 50
+1280x720 60
+1280x720 50
+The monitor also has these, vc4d cannot set them yet:
+1280x1024@75 1280x1024@60 1024x768@75 1024x768@60 800x600@75 800x600@60 640x480@75 640x480@60 720x400@70
+ion: bg [0] 60
+ion: ([0] 60) exited with 0
+STEP 1 1920x1080 50
+1920x1080@50 is on. Keep it? Type y and Enter within 15 s: 1920x1080@50 stays until the next boot
+vc4shot: channel 1 1920x1080, list at 2048, 1 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa002f172 (mode 2, frame 47)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch: 7680, alpha: false }
+vc4shot: wrote /tmp/m1.ppm (6220817 bytes)
+cts 0x000243fe
+pixel_hz 148500000 pllh
+underruns 1
+dma_faults 0
+STEP 2 1280x720 50
+1280x720@50 is on. Keep it? Type y and Enter within 15 s: 1280x720@50 stays until the next boot
+vc4shot: channel 1 1280x720, list at 1792, 1 planes, ctrl 0x805002d0 bkgnd 0x01000000 list 1792 active 1792 stat 0xa001816d (mode 2, frame 24)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1280, height: 720, bus: 3271557120, pitch: 5120, alpha: false }
+vc4shot: wrote /tmp/m2.ppm (2764816 bytes)
+cts 0x000121ff
+pixel_hz 74250000 pllh
+underruns 1
+dma_faults 0
+STEP 3 1280x720 60
+1280x720@60 is on. Keep it? Type y and Enter within 15 s: 1280x720@60 stays until the next boot
+vc4shot: channel 1 1280x720, list at 2048, 1 planes, ctrl 0x805002d0 bkgnd 0x01000000 list 2048 active 2048 stat 0xa000f2c5 (mode 2, frame 15)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1280, height: 720, bus: 3271557120, pitch: 5120, alpha: false }
+vc4shot: wrote /tmp/m3.ppm (2764816 bytes)
+cts 0x000121ff
+pixel_hz 74250000 pllh
+underruns 1
+dma_faults 0
+STEP 4 1920x1080 50
+1920x1080@50 is on. Keep it? Type y and Enter within 15 s: 1920x1080@50 stays until the next boot
+vc4shot: channel 1 1920x1080, list at 1792, 1 planes, ctrl 0x80780438 bkgnd 0x01000000 list 1792 active 1792 stat 0x80000177 (mode 2, frame 0)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch: 7680, alpha: false }
+vc4shot: wrote /tmp/m4.ppm (6220817 bytes)
+cts 0x000243fe
+pixel_hz 148500000 pllh
+underruns 1
+dma_faults 0
+STEP 5 1920x1080 60
+1920x1080@60 is on. Keep it? Type y and Enter within 15 s: 1920x1080@60 stays until the next boot
+vc4shot: channel 1 1920x1080, list at 2048, 1 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa00142d8 (mode 2, frame 20)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch: 7680, alpha: false }
+vc4shot: wrote /tmp/m5.ppm (6220817 bytes)
+cts 0x000243fe
+pixel_hz 148500000 pllh
+underruns 1
+dma_faults 0
+STEP 6 1280x720 50
+1280x720@50 is on. Keep it? Type y and Enter within 15 s: 1280x720@50 stays until the next boot
+vc4shot: channel 1 1280x720, list at 1792, 1 planes, ctrl 0x805002d0 bkgnd 0x01000000 list 1792 active 1792 stat 0xa0014195 (mode 2, frame 20)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1280, height: 720, bus: 3271557120, pitch: 5120, alpha: false }
+vc4shot: wrote /tmp/m6.ppm (2764816 bytes)
+cts 0x000121ff
+pixel_hz 74250000 pllh
+underruns 1
+dma_faults 0
+STEP 7 1920x1080 60
+1920x1080@60 is on. Keep it? Type y and Enter within 15 s: 1920x1080@60 stays until the next boot
+vc4shot: channel 1 1920x1080, list at 2304, 1 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa000f14e (mode 2, frame 15)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch: 7680, alpha: false }
+vc4shot: wrote /tmp/m7.ppm (6220817 bytes)
+cts 0x000243fe
+pixel_hz 148500000 pllh
+underruns 1
+dma_faults 0
+STEP refused by the tool
+vc4mode: 1920x1080@24 cannot be set here; vc4mode lists what can
+vc4mode: 1280x1024@60 cannot be set here; vc4mode lists what can
+1920x1080@60 is on already
+STEP end
+* 1920x1080 60
+1920x1080 50
+1280x720 60
+1280x720 50
+The monitor also has these, vc4d cannot set them yet:
+1280x1024@75 1280x1024@60 1024x768@75 1024x768@60 800x600@75 800x600@60 640x480@75 640x480@60 720x400@70
