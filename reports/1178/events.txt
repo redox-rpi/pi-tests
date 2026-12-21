@@ -1,0 +1,23 @@
+start 20:15:40
+harddrive.img.gz: OK
+manifest.toml: OK
+staged build_id = "v0.11.0-dev-140-g0078be09+xa82e+o6da5" 20:15:40
+power cycle 20:15:52
+found after 28 s
+l1: ADDRESS <v6> <v6> <v6>  20:17:00
+(1) address found: yes 20:17:00
+d1: Redox desktop (beta)   Super+F2   back to the text console   desktop    on the console: back to the desktop   Super+T    a terminal   Exit (launcher menu): back to the console,              the desktop ends Known limits: - Slow: everything draws in software; dragging a   window costs much of a core. 20:17:03
+a: vc4shot: channel 1 1920x1080, list at 2176, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2176 active 2176 stat 0xa001b223 (mode 2, frame 27) vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3271557120, pitch: 7680, alpha: false } vc4shot: plane 1:  20:17:33
+rm: Not configured <v6> <v6> <v6>  20:17:49
+b: vc4shot: channel 1 1920x1080, list at 2048, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa00222ce (mode 2, frame 34) vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3271557120, pitch: 7680, alpha: false } vc4shot: plane 1:  20:18:00
+set: ADDRESS <v6> <v6> <v6>  20:18:16
+c: vc4shot: channel 1 1920x1080, list at 2176, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2176 active 2176 stat 0xa0004169 (mode 2, frame 4) vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3271557120, pitch: 7680, alpha: false } vc4shot: plane 1: L 20:18:27
+ps1: 68    0     0     UB    #2    F          00:00:00.17 00:00:00.59 7.96 MB 684 KB  11.6 MB /usr/bin/launcher 68    0     0     US    #2    F          00:00:00.04 00:00:00.06 7.96 MB 684 KB  11.6 MB /usr/bin/launcher  20:18:30
+ps2: 68    0     0     UB    #2    F          00:00:00.27 00:00:00.99 7.96 MB 684 KB  11.6 MB /usr/bin/launcher 68    0     0     US    #2    F          00:00:00.07 00:00:00.10 7.96 MB 684 KB  11.6 MB /usr/bin/launcher  20:19:33
+a.ppm: got 6220817 bytes 20:20:08
+b.ppm: got 6220817 bytes 20:20:41
+c.ppm: got 6220817 bytes 20:21:15
+panics 0, UNHANDLED 0 20:21:18
+power cycle 20:21:30
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 20:22:05
