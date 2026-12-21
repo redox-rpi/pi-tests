@@ -1,0 +1,23 @@
+start 17:06:36
+staged build_id = "v0.11.0-dev-63-g79fd5c14+xab94+o6da5" 17:06:36
+power cycle 17:06:48
+found after 28 s
+banner: redox-rpi v0.11.0-dev-63-g79fd5c14+xab94+o6da5 (netboot, 2026-12-20T16:08:22Z) 17:07:31
+(2) keyboard 1 not found by bt pair (the maintainer: probably not LE); chip on, firmware 382, lost 0; trying a second keyboard 17:15:08
+(2) device 2 (BLE remote, keyboard+mouse) found; pairing failed: Security(AuthenticationRequirements) (from the maintainer's screen photo) 17:23:13
+(8) 0 lost 0 0x00000000  17:23:26
+serial: panicked=0 kernel-panic=0 unhandled=0 17:23:26
+power cycle 17:23:39
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 17:24:12
+re-staged for a third device: build_id = "v0.11.0-dev-63-g79fd5c14+xab94+o6da5" 17:24:17
+power cycle 17:24:29
+found after 28 s
+banner: redox-rpi v0.11.0-dev-63-g79fd5c14+xab94+o6da5 (netboot, 2026-12-20T16:08:22Z) 17:25:07
+(2) device 3 (BLE keyboard) found; same failure: Security(AuthenticationRequirements) 17:28:05
+the maintainer ended the visit 17:30:53
+(8) end: 0 lost 0 0x00000000  17:31:26
+serial 2: panicked=0 unhandled=0 17:31:26
+power cycle 17:31:38
+found after 28 s
+stable up build_id = "v0.10.0-dev-132-ga0355293+xdf8a+oc98d" 17:32:12
