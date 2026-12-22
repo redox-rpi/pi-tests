@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T03:30+00:00",
+ "generated": "2026-12-22T04:25+00:00",
  "days": 30,
  "rev": "HEAD",
  "tests_repo": "redox-rpi/pi-tests",
@@ -689,7 +689,7 @@
   }
  ],
  "nightly": {
-  "pass": 16,
+  "pass": 15,
   "fail": 5
  },
  "direct_patch_commits": [],
@@ -872,13 +872,13 @@
    }
   },
   "kernel": {
-   "todo": 0,
+   "todo": 3,
    "unimplemented": 1,
-   "expect_todo": 0,
+   "expect_todo": 4,
    "panic": 29,
-   "unreachable": 19,
-   "unwrap": 129,
-   "expect": 112
+   "unreachable": 20,
+   "unwrap": 137,
+   "expect": 110
   },
   "runtime": {
    "panics": [
@@ -901,6 +901,7 @@
    "since": "2026-11-22"
   },
   "over_limits": [
+   "todo 3 > 2",
    "kernel patches todo 1 > 0",
    "kernel patches expect_todo 1 > 0"
   ]
@@ -1189,7 +1190,7 @@
   {
    "key": "nightly_pass_rate",
    "name": "Nightly pass rate",
-   "value": "76 % (16 pass, 5 fail)",
+   "value": "75 % (15 pass, 5 fail)",
    "ok": false,
    "details": ""
   },
@@ -1266,9 +1267,9 @@
   {
    "key": "panic_static",
    "name": "Panic paths in the kernel (aarch64 and generic)",
-   "value": "unimplemented! 1, panic! 29, unreachable! 19, unwrap 129, expect 112",
+   "value": "todo! 3, unimplemented! 1, expect(\"TODO 4, panic! 29, unreachable! 20, unwrap 137, expect 110",
    "ok": false,
-   "details": "lines our kernel patches add: todo! 1, expect(\"TODO 1, unwrap 5, expect 11; lines our base patches add: panic! 10, unreachable! 6, unwrap 183, expect 120; **over the limit:** kernel patches todo 1 > 0, kernel patches expect_todo 1 > 0"
+   "details": "lines our kernel patches add: todo! 1, expect(\"TODO 1, unwrap 5, expect 11; lines our base patches add: panic! 10, unreachable! 6, unwrap 183, expect 120; **over the limit:** todo 3 > 2, kernel patches todo 1 > 0, kernel patches expect_todo 1 > 0"
   },
   {
    "key": "panic_runtime",
