@@ -1,0 +1,13 @@
+start 16:53:05
+before reboot, top: ### top -b -n 1 2>/dev/null | head -15 || ps  (typing 6.0 s, total 6.3 s)|ion: command not found: top| 16:53:11
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T20:14:29Z) 16:53:47
+desktop: launcher 1| | display: vc4d: taking over channel 1 at 1920x1080 16:54:15
+idle after boot:  16:54:43
+tuxtype-de: running after 30 s / after kill: 3 0 | log: openaudio success|Setting mode 1920x1080@32|/usr/share/tuxtypelibpng warning: iCCP: known incorrect sRGB profile| 16:55:50
+tuxpaint-de: running after 30 s / after kill: 4 0 | log: ### tail -3 /tmp/p.log  (typing 2.7 s, total 3.0 s)|The system error that occurred was:|No such file or directory| 16:57:22
+Ri_li: running after 30 s / after kill: 3 0 | log: Setting mode 800x600@32|WARNING: You are using the SDL redox audio driver!|openaudio success| 16:58:52
+sopwith: running after 30 s / after kill: 3 0 | log: Initializing orbital window at 480,240 with size 960x600 with flags 9|Error opening the system-wide high scores file (/var/games/sopwith/hiscores.txt): Permission denied. The file might not have the necessary permissions set for t|WARNING: You are using the SDL redox audio driver!| 17:00:22
+netsurf-fb: running after 30 s / after kill: 2 0 | log: WARNING: You are using the SDL orbital video driver!|Setting mode 800x600@32|Setting mode 800x600@32| 17:01:55
+tuxpaint dirs: ### ls -la /home/user/Pictures /home/user/.tuxpaint 2>&1 | tail -8  (typing 9.3 s, total 9.6 s)|ion: syntax error: expected file argument after redirection for output|### which shutdown reboot  (typing 3.2 s, total 3.5 s)|/usr/bin/shutdown|/usr/bin/reboot| 17:02:08
+governor: mode ondemand|target max|load 62|switches 54|min 600000000|max 1800000000|time_min_ms 340373|time_max_ms 180410|### cat /scheme/rpi-firmware/arm_clock  (typing 5.1 s, total 5.4 s)|1800000000| 17:02:19
+panics 0, UNHANDLED 0, rootcheck 0 17:02:19
