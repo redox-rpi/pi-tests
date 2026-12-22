@@ -1,0 +1,13 @@
+start <v6>
+sha ok <v6>
+saved current Pi 400 files: build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5" <v6>
+staged build_id = "v0.11.0-dev-245-ga0f3cc3b+x128a+o7c69" <v6>
+stop autoboot: at U-Boot prompt <v6>
+u-boot: DHCP client bound to address <addr> (3 ms)|Bytes transferred = 5146 (141a hex)| <v6>
+boot: uboot, banner:  <v6>
+retry b <v6>
+u-boot b: redox_dir=pi400/|redox_img_addr=0x10000000|redox_gz_addr=0x40000000| <v6>
+boot: uboot, unzip:  banner:  <v6>
+retry c <v6>
+u-boot c: redox_dir=pi400/|redox_img_addr=0x10000000|redox_gz_addr=0x30000000| <v6>
+boot: timeout, unzip: Uncompressed size: 536870912 = 0x20000000  banner:  <v6>

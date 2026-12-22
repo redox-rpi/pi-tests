@@ -1,0 +1,80 @@
+root:~# 
+⏎                                                                                root:~# root:~# root:~# rroot:~# reroot:~# rebroot:~# reboroot:~# rebooroot:~# rebootroot:~# reboot
+bcm2835-audiohwd: stopped, hdmi output off
+kreset�
+
+U-Boot 2026.10 (Dec 20 2026 - <v6> +0000)
+
+DRAM:  3.9 GiB
+RPI 400 (0xc03131)
+Core:  213 devices, 17 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Loading Environment from FAT...** Bad device specification mmc 2 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+USB XHCI 1.00
+Bus xhci_pci: 6 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot: 0Hit any key to stop autoboot: 0
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> 
+U-Boot> setenv autoload no
+U-Boot> setenv redox_menu_default net
+U-Boot> setenv redox_dir pi400/
+U-Boot> setenv redox_server <addr>
+U-Boot> dhcp
+DHCP client bound to address <addr> (3 ms)
+U-Boot> setenv serverip <addr>
+U-Boot> tftpboot 0x5400000 pi400/netboot.scr
+Using ethernet@7d580000 device
+TFTP from server <addr>; our IP address is <addr>
+Filename 'pi400/netboot.scr'.
+Load address: 0x5400000
+Loading: ##################################################  5 KiB
+	 294.9 KiB/s
+done
+Bytes transferred = 5146 (141a hex)
+U-Boot> source 0x5400000
+## Executing script at 05400000
+*** U-Boot Boot Menu ***Press UP/DOWN to move, ENTER to select, ESC to quit1. Network: pi400/2. Network: stable/0. ExitHit any key to stop autoboot: 3 Hit any key to stop autoboot: 2 Hit any key to stop autoboot: 1 redox-rpi: boot net pi400/
+redox-rpi: network boot from <addr>
+##################################################
+149808883 bytes transferred in 2615 ms (54.6 MiB/s)
+Bytes transferred = 149808883 (8ede6f3 hex)
+redox-rpi: image loaded over HTTP
+Error: inflate() returned -3
+U-Boot> 

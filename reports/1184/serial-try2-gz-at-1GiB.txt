@@ -1,0 +1,19 @@
+setenv redox_gz_addr 0x40000000
+U-Boot> printenv redox_dir redox_img_addr redox_gz_addr
+redox_dir=pi400/
+redox_img_addr=0x10000000
+redox_gz_addr=0x40000000
+U-Boot> source 0x5400000
+## Executing script at 05400000
+redox-rpi: network boot from <addr>
+
+wget error: trying to overwrite reserved memory
+
+HTTP client error 4
+Using ethernet@7d580000 device
+TFTP from server <addr>; our IP address is <addr>
+Filename 'pi400/harddrive.img.gz'.
+Load address: 0x40000000
+Loading: 
+TFTP error: trying to overwrite reserved memory...
+U-Boot> 

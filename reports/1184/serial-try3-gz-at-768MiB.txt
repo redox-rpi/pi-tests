@@ -1,0 +1,57 @@
+setenv redox_gz_addr 0x30000000
+U-Boot> printenv redox_dir redox_img_addr redox_gz_addr
+redox_dir=pi400/
+redox_img_addr=0x10000000
+redox_gz_addr=0x30000000
+U-Boot> source 0x5400000
+## Executing script at 05400000
+redox-rpi: network boot from <addr>
+##################################################
+149808883 bytes transferred in 11603 ms (12.3 MiB/s)
+Bytes transferred = 149808883 (8ede6f3 hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 536870912 = 0x20000000
+Created "redox"
+Block 0x0+0x100000 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000022	0x000007ff	"BIOS"
+	attrs:	0x0000000000000000
+	type:	21686148-6449-6e6f-744e-656564454649
+	guid:	8ac471eb-3d6b-4137-8453-aaa27478b405
+  2	0x00000800	0x00000fff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	cf64c509-548f-4666-82ba-405641769155
+  3	0x00001000	0x000ff7ff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	bb9da154-08bb-4df5-ad30-181320298646
+##################################################
+166400 bytes transferred in 4 ms (39.7 MiB/s)
+Bytes transferred = 166400 (28a00 hex)
+78Card did not respond to voltage select! : -110
+No EFI variables loaded
+Booting /\pi400\bootloader-live.efi
+WARN - Failed to get EFI EDID from handle Handle(986500704): Status(0x8000000000000003) "unsupported"
+INFO - Currently in EL2
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Hardware descriptor: DeviceTree(39b50000, f000)
+Looking for RedoxFS:
+WARN - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+RedoxFS 9a4e1cc0-7b17-49fb-b42e-88dcfeda3998: 509 MiB
+
+Output 0, best resolution: 1920x1080
+Arrow keys and enter select mode
+Press l to disable live mode
+Press e to edit boot environment
+Continuing with the selected mode in 5 seconds
+
+ 1920x1080  16:9  
+live: 0/509 MiBSETUP PANIC: panicked at src/os/uefi/mod.rs:56:10:
+called `Result::unwrap()` on an `Err` value: Status(0x8000000000000009) "out of resources"
