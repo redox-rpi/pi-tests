@@ -1,0 +1,20 @@
+start <v6>
+sha ok <v6>
+saved current Pi 400 files: build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5" <v6>
+staged build_id = "v0.11.0-dev-246-g761c25ad+xb057+o7c69" <v6>
+stop autoboot: at U-Boot prompt <v6>
+u-boot: DHCP client bound to address <addr> (6 ms)|Bytes transferred = 5146 (141a hex)| <v6>
+boot: login, banner: redox-rpi v0.11.0-dev-246-g761c25ad+xb057+o7c69 (netboot, 2026-12-22T<v6>Z) <v6>
+desktop --yes: desktop: starting Orbital for root, its log goes to /tmp/desktop.log|bcm2835-audiohwd: hdmi: measured 44056 frames/s|desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop| <v6>
+desktop: launcher 1| | display: vc4d: taking over channel 1 at 1920x1080 <v6>
+(0) before programs: flip: vc4d: flip: two scanout buffers, damage copied || vblank: vc4d: vblank: pixel valve 2, /scheme/irq/phandle-1/0,101,4 <v6>
+(1) Ri_li: running after 60 s / after kill: 3 0 | log: Setting mode 800x600@32|WARNING: You are using the SDL redox audio driver!|openaudio success| <v6>
+(1) after Ri_li: flip: vc4d: flip: 3628 copies, 7295 MB, 3232 deferred, 665 changed before flush || vblank: vc4d: vblank: 3000 interrupts; flips shown on the interrupt 2842, on the timer 136 <v6>
+(2) Ri_li: running after 60 s / after kill: 3 0 | log: Setting mode 800x600@32|WARNING: You are using the SDL redox audio driver!|openaudio success| <v6>
+(2) after Ri_li: flip: vc4d: flip: 7070 copies, 14102 MB, 6444 deferred, 1347 changed before flush || vblank: vc4d: vblank: 6000 interrupts; flips shown on the interrupt 5691, on the timer 258 <v6>
+vblank 18000: 0 | flip: vc4d: flip: 7070 copies, 14102 MB, 6444 deferred, 1347 changed before flush || vblank: vc4d: vblank: 6000 interrupts; flips shown on the interrupt 5691, on the timer 258 <v6>
+panics 0, UNHANDLED 0, check FAILED 0, flip lines 5, with deferred 4 <v6>
+Pi 400 TFTP files back: build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5" <v6>
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T<v6>Z) <v6>
+card boot after test: login <v6>
+flip lines: 5 <v6>

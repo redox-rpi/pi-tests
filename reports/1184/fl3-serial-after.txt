@@ -1,0 +1,315 @@
+root:~# 
+⏎                                                                                root:~# root:~# root:~# rroot:~# reroot:~# rebroot:~# reboroot:~# rebooroot:~# rebootroot:~# reboot
+bcm2835-audiohwd: stopped, hdmi output off
+kreset�
+
+U-Boot 2026.10 (Dec 20 2026 - <v6> +0000)
+
+DRAM:  3.9 GiB
+RPI 400 (0xc03131)
+Core:  213 devices, 17 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Loading Environment from FAT...** Bad device specification mmc 2 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+USB XHCI 1.00
+Bus xhci_pci: 6 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+Hit any key to stop autoboot: 0
+Card did not respond to voltage select! : -110
+Card did not respond to voltage select! : -110
+Card did not respond to voltage select! : -110
+Card did not respond to voltage select! : -110
+** Booting bootflow 'mmc@7e340000.bootdev.part_1' with script
+30 bytes read in 12 ms (2 KiB/s)
+ethernet@7d580000 Waiting for PHY auto negotiation to complete... done
+DHCP client bound to address <addr> (4 ms)
+Using ethernet@7d580000 device
+TFTP from server <addr>; our IP address is <addr>
+Filename 'pi400-home/v0.11.0-dev-152/netboot.scr'.
+Load address: 0x5400000
+Loading: ##################################################  8.2 KiB
+	 355.5 KiB/s
+done
+Bytes transferred = 8384 (20c0 hex)
+## Executing script at 05400000
+redox-rpi: boot net pi400-home/v0.11.0-dev-152/
+redox-rpi: network boot from <addr>
+##################################################
+6382607 bytes transferred in 96 ms (63.4 MiB/s)
+Bytes transferred = 6382607 (61640f hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 28311552 = 0x1B00000
+Created "redox"
+Block 0x0+0xd800 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000800	0x000017ff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	4edd3239-a3af-403a-98b2-e09e724f6d6b
+  2	0x00001800	0x0000cfff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	65fd66eb-614f-4163-bf7d-deff5af43eef
+165376 bytes read in 0 ms
+78Card did not respond to voltage select! : -110
+No EFI variables loaded
+Booting /EFI\BOOT\BOOTAA64.EFI
+INFO - Failed to get EFI EDID from handle Handle(986576352): Status(0x8000000000000003) "unsupported"
+INFO - Currently in EL2
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Hardware descriptor: DeviceTree(39b54000, f000)
+Looking for RedoxFS:
+RedoxFS 7265646f-7872-7069-2d72-6f6f74000001: 23 MiB
+
+Output 0, best resolution: 1920x1080
+Arrow keys and enter select mode
+Press l to  enable live mode
+Press e to edit boot environment
+Continuing with the selected mode in 5 seconds
+
+ 1920x1080  16:9  
+usr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 1/1 MiBusr/lib/boot/kernel: 1/1 MiB
+usr/lib/boot/initfs: 0/12 MiBusr/lib/boot/initfs: 0/12 MiBusr/lib/boot/initfs: 1/12 MiBusr/lib/boot/initfs: 2/12 MiBusr/lib/boot/initfs: 3/12 MiBusr/lib/boot/initfs: 4/12 MiBusr/lib/boot/initfs: 5/12 MiBusr/lib/boot/initfs: 6/12 MiBusr/lib/boot/initfs: 7/12 MiBusr/lib/boot/initfs: 8/12 MiBusr/lib/boot/initfs: 9/12 MiBusr/lib/boot/initfs: 10/12 MiBusr/lib/boot/initfs: 11/12 MiBusr/lib/boot/initfs: 12/12 MiBusr/lib/boot/initfs: 12/12 MiB
+kernel_entry(0x39b6f000, 0xffff800039a70000, 0xffffff00000c1060, 0x3abfb7d0)
+KernelArgs {
+    kernel_base: 0x398be000,
+    kernel_size: 0x18cf98,
+    stack_base: 0x39a50000,
+    stack_size: 0x20000,
+    env_base: 0x398ae000,
+    env_size: 0x134,
+    acpi_rsdp_base: 0x39b54000,
+    acpi_rsdp_size: 0xf000,
+    areas_base: 0x39ba1030,
+    areas_size: 0x6000,
+    bootstrap_base: 0x37e1c000,
+    bootstrap_size: 0xcf2000,
+}
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3927 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 7980 KB
+kernel::memory::dma_zone:INFO -- DMA zone: 262144 KiB below 0x40000000 for DMA buffers (RAM up to 0xfc000000)
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3b05c000, idmap=0x3b05d000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+rpi-firmwared: SD card slot power cycled, on at 3.3 V
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC <v6> from the devicetree
+bcmgenetd: link up, Mbit1000
+vesad: 1920x1080 stride 1920 at 0x3E302000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100
+bcm2835-sdhcid: EMMC2 clock 100 MHz
+bcm2835-sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz
+bcm2835-sdhcid: card of 30436 MiB, 4 bit at 25000 kHz, init attempt 1
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+rpi-fbd: off (vc4d is the default on the BCM2711 with a monitor at boot; DISPLAY_DRIVER=rpi-fb keeps rpi-fbd)
+removing handle: id: 2, Some(Disk(0))
+removing handle: id: 4, Some(Disk(0))
+removing handle: id: 5, Some(Partition(0, 0))
+removing handle: id: 3, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+init: switchroot to /usr /etc
+1970-01-01T01-00-17.262+01:00 [@hwd:18 INFO] using devicetree backend
+1970-01-01T01-00-17.325+01:00 [@pcid::cfg_access::brcmstb:109 INFO] pcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)
+1970-01-01T01-00-17.326+01:00 [@pcid::cfg_access::brcmstb:160 INFO] pcid: PCIe bridge reset 0x3 (bridge in reset)
+1970-01-01T01-00-17.329+01:00 [@pcid::cfg_access::brcmstb:171 INFO] pcid: PCIe bridge out of reset, revision 0x304
+1970-01-01T01-00-17.330+01:00 [@pcid::cfg_access::brcmstb:186 INFO] pcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead
+1970-01-01T01-00-17.431+01:00 [@pcid::cfg_access::brcmstb:232 INFO] pcid: PCIe link up (status 0xb0)
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+1970-01-01T01-00-17.523+01:00 [@pcid::cfg_access::brcmstb:393 INFO] pcid: firmware loaded the VL805 firmware
+1970-01-01T01-00-17.534+01:00 [@pcid::cfg_access::brcmstb:323 INFO] pcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)
+1970-01-01T01-00-17.535+01:00 [@pcid::cfg_access::brcmstb:262 INFO] pcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)
+1970-01-01T01-00-17.536+01:00 [@pcid::cfg_access::brcmstb:267 INFO] pcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)
+1970-01-01T01-00-17.538+01:00 [@pcid:251 INFO] PCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV
+1970-01-01T01-00-17.539+01:00 [@pcid:348 INFO] PCI <v6>.0 14E4:2711 <addr> PciPciBridge
+1970-01-01T01-00-17.540+01:00 [@pcid:348 INFO] PCI <v6>.0 1106:3483 0C.03.30.01 UsbController Xhci
+inputd: keyboard layout de from the command line
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+vc4d: display driver Vc4d: the default on the BCM2711 with a monitor at boot
+vc4d: BCM2711, HVS5: the firmware's mode, no mode registers, no EDID (VC4D_EDID=on or /etc/vc4d-edid-on reads it)
+vc4d: HVS at 0xfe400000, id 0x64647276, enabled
+vc4d: dispctrl 0x9a0ddfff dispstat 0x00200000
+vc4d: channel 0: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x119b0000 (mode 0, frame 2)
+vc4d: channel 1: ctrl 0x87800438 bkgnd 0x81000000 list 1636 active 1636 stat 0xa00881c2 (mode 2, frame 8)
+vc4d: channel 1: 1920x1080, list [4800f807, 00000000, 4000fff0, 04380780, 01c30000, fe302000, fe64fa00, 00001e00, 80000000]
+vc4d: channel 2: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x10300000 (mode 0, frame 0)
+vc4d: taking over channel 1 at 1920x1080
+unexpected irq num 1023
+vc4d: irq probe: hvs at 0xfe400000, DISPCTRL DISPSTAT DISPSTAT before [9a0ddfff, 00200000, 00200000] after [9a0ddfff, 00000000, 00000000], /scheme/irq/phandle-1/0,97,4: 123 interrupts in 1000 ms
+vc4d: irq probe: pv2 at 0xfe20a000, CONTROL INTEN INTSTAT before [07174001, 00000000, 00000000] after [07174001, 00000000, 00000000], /scheme/irq/phandle-1/0,101,4: 0 interrupts in 1000 ms
+vc4d: check: start on channel 1, ctrl 0x87800438 bkgnd 0x81000000 list 1636 active 1636 stat 0xa0074298 (mode 2, frame 52)
+vc4d: check: before: errors [], dispctrl 0x9a0ddfff dispstat 0x00000000
+vc4d: check: PASS channel 1 list start is 2176
+vc4d: check: PASS list at 2176 reads back as written, 4 context words filled in by the HVS: [4800d807, 00000000, 4000fff0, 04380780, 00060000, c2101000, c210c400, 00001e00, 4800d807, 00100010, 0000fff0, 00400040, 00000000, c28ea000, c28ea000, 00000100, 80000000]
+vc4d: check: PASS frame count advances (2 frames)
+vc4d: check: PASS active word 2176 is in the list 2176..=2193
+vc4d: check: PASS cursor at (16, 16) in the HVS, wanted (16, 16)
+vc4d: check: PASS channel 1 list start is 2240
+vc4d: check: PASS list at 2240 reads back as written, 4 context words filled in by the HVS: [4800d807, 00000000, 4000fff0, 04380780, 00060000, c2101000, c210c400, 00001e00, 4800d807, 021c03c0, 0000fff0, 00400040, 00000000, c28ea000, c28ea000, 00000100, 80000000]
+vc4d: check: PASS frame count advances (2 frames)
+vc4d: check: PASS active word 2240 is in the list 2240..=2257
+vc4d: check: PASS cursor at (960, 540) in the HVS, wanted (960, 540)
+vc4d: check: PASS no HVS errors on channel 1: []
+vc4d: check: back on the firmware list 1636; 11 passed, 0 failed
+vc4d: check: PASSED
+vc4d: flip: two scanout buffers, damage copied
+vc4d: vblank: pixel valve 2, /scheme/irq/phandle-1/0,101,4
+Finished graphical debug
+vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+vc4d: no primary plane, firmware list again
+vc4d: list 1 at 2048: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+fbbootlogd: mapped display
+vc4d: list 2 at 2176: [Plane { bus: 3255832576, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c2101000, c0c0c0c0, 00001e00, 80000000]
+vc4d: list 3 at 2304: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+vc4d: list 4 at 2048: [Plane { bus: 3255832576, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c2101000, c0c0c0c0, 00001e00, 80000000]
+1970-01-01T01-00-20.684+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+bcm2835-gpiod: 54 pins at 0xfe200000
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+1970-01-01T01-00-21.003+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-21.219+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+1970-01-01T01-00-21.287+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+1970-01-01T01-00-21.431+01:00 [@xhcid::xhci::device::enumerator:115 INFO] Device on port 1 was attached
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.11.0-dev-152-gb99ffe84+x8eba+o1751 (pi400-sdcard, 2026-12-20T<v6>Z)
+experiments: cosmic-apps-source desktop gamepad-test keyboard-de netsurf orbital orbital-apps pi400 pi400-mem pi400-ready pkg-hold pkg-repo redox-fatfs2 rpi-fb sound timesync tuxpaint tuxtype
+
+⏎                                                                                redox login: redox login: 1970-01-01T01-00-21.545+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-21.566+01:00 [@usbhubd:252 INFO] power on port 2
+1970-01-01T01-00-21.578+01:00 [@usbhubd:252 INFO] power on port 3
+1970-01-01T01-00-21.593+01:00 [@usbhubd:252 INFO] power on port 4
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+ddcd: display driver Vc4d: the default on the BCM2711 with a monitor at boot
+ddcd: vc4d is the display driver (DISPLAY_DRIVER=vc4d), it serves /scheme/ddc
+bcm2835-audiohwd: no headphone jack on this board (raspberrypi,400), HDMI only
+dvp sw_init=0x00000000 misc_config=0x00000000
+bcm2835-audiohwd: hdmi: HDMI hdmi0 at 0xfef00700, hotplug yes, HDMI mode, pixel clock 148.500 MHz (phy), sample clock from 108.000 MHz (dvp), N 5644 CTS 148478, DMA channel 0 (DREQ 10), 8 x 512 frames
+bcm2835-audiohwd: outputs hdmi, playing on hdmi (built-in)
+1970-01-01T01-00-22.608+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+1970-01-01T01-00-22.609+01:00 [@usbhubd:295 INFO] reset port 1
+1970-01-01T01-00-22.613+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+1970-01-01T01-00-22.617+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+1970-01-01T01-00-22.621+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+vc4d: check: after 2 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2176 active 2176 stat 0xa00f009e (mode 2, frame 48)
+desktop-boot: starting the desktop
+bootstrap: initfs released, 13004 KiB back to the kernel
+init: initfs released
+timesync: clock set to 2026-12-22 <v6> UTC from the saved time
+timesync: clock set to 2026-12-22 <v6> UTC, offset +1013.580 s (pool.ntp.org (<addr>) +1013.581 s, pool.ntp.org (<addr>) +1013.578 s, pool.ntp.org (<addr>) +1013.580 s)
+2026-12-22T21-57-30.009+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-22T21-57-30.030+01:00 [@usbhubd:150 INFO] attach port 1.1 at xHCI speed 3
+2026-12-22T21-57-30.031+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-22T21-57-30.034+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-22T21-57-30.050+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-22T21-57-30.178+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-22T21-57-30.237+01:00 [@usbhubd:252 INFO] power on port 1
+2026-12-22T21-57-30.242+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-22T21-57-30.248+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-22T21-57-30.252+01:00 [@usbhubd:252 INFO] power on port 4
+fbbootlogd: another VT is active, display released
+2026-12-22T21-57-31.188+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-22T21-57-31.209+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-22T21-57-31.210+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-22T21-57-31.213+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-22T21-57-31.214+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-22T21-57-31.282+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+logsink: writing the system log to /var/log/boot.log
+2026-12-22T21-57-31.644+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-22T21-57-31.651+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-22T21-57-31.664+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-22T21-57-31.665+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-22T21-57-31.667+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-22T21-57-31.670+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-22T21-57-31.673+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-22T21-57-31.677+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-22T21-57-31.679+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-22T21-57-31.679+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-22T21-57-31.681+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-22T21-57-31.700+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-22T21-57-31.702+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-22T21-57-31.728+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-22T21-57-31.738+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+vc4d: check: after 5 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2048 active 2048 stat 0xa00183a1 (mode 2, frame 24)
+2026-12-22T21-57-32.731+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-22T21-57-32.752+01:00 [@usbhubd:150 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-22T21-57-32.753+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-22T21-57-32.755+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-22T21-57-32.756+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 2 parent_port_num 1
+2026-12-22T21-57-32.816+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+startup-sound: played (hdmi)
+2026-12-22T21-57-32.923+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-22T21-57-32.930+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 0
+2026-12-22T21-57-32.945+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-22T21-57-32.946+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-22T21-57-32.949+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 1
+2026-12-22T21-57-32.958+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-22T21-57-32.958+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-22T21-57-32.960+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-22T21-57-32.961+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-22T21-57-32.961+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-22T21-57-33.021+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-22T21-57-33.990+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-22T21-57-34.011+01:00 [@usbhubd:150 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-22T21-57-34.012+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-22T21-57-34.014+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-22T21-57-34.015+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-22T21-57-34.041+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-22T21-57-34.054+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.4, interface 0
+2026-12-22T21-57-34.056+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-22T21-57-34.056+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-22T21-57-34.061+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
