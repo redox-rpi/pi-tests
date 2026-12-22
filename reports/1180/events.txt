@@ -1,0 +1,22 @@
+start 16:45:54
+sha 4c71d83ee3cc1dd9 16:45:54
+staged build_id = "v0.11.0-dev-145-g13e5fa09+xde79+o6da5" 16:45:57
+power cycle 16:46:09
+found after 29 s
+pi-test: PASS manifest: PASS ps-tty: PASS ps: PASS sdcard: PASS serial: PASS starts: PASS version:  16:47:05
+(1) usbmountd: watching for USB disks;dwc2d: mass storage at address 3;dwc2d: mass storage /scheme/disk.usb-dwc2+2-scsi: USB SanDisk 3.2Gen1, 117311 MiB, 512-byte blocks;usbmountd: /scheme/disk.usb-dwc2+2-scsi/0p0 (FAT) on /scheme/usb0;fatfsd: /scheme/disk.usb-dwc2+2-scsi/0p0 Fat32, label "REDOX", 512 byte blocks;fatfsd: serving /scheme/usb0 after 1 ms; 16:47:05
+(2,3) ready yes 16:47:35
+cyc:   [(0.2 s)] 16:47:37
+found after 4 s
+(4) dwc2d: mass storage /scheme/disk.usb-dwc2+2-scsi removed;usbmountd: disk.usb-dwc2+2-scsi/0 went away, stopping /scheme/usb0;fatfsd: unmounting /scheme/usb0;fatfsd: the disk is gone (No such device (os error 19)), exiting;dwc2d: mass storage at address 3;dwc2d: mass storage /scheme/disk.usb-dwc2+2-scsi: USB SanDisk 3.2Gen1, 117311 MiB, 512-byte blocks;usbmountd: /scheme/usb0 ended (exit status: 2);usbmountd: /scheme/disk.usb-dwc2+2-scsi/0p0 (FAT) on /scheme/usb0; 16:47:41
+user session ended 16:47:51
+rm:   [(0.3 s)] 16:47:52
+list: /scheme/usb0  disk.usb-dwc2+2-scsi/0  [(0.2 s)] 16:47:53
+ps1: 38    0     0     US    #1    F          00:00:00.04 00:00:00.07 653 KB  120 KB  1.68 MB /usr/bin/usbmountd 187   0     0     UB    #1    F          00:00:00.01 00:00:00.04 3.96 MB 124 KB  5.19 MB /usr/bin/fatfsd  [(0.3 s)] 16:47:55
+ej: usbmountd: usb0 unmounted, the stick can be removed  [(1.0 s)] 16:47:57
+ps2: 38    0     0     US    #1    F          00:00:00.04 00:00:00.07 653 KB  120 KB  1.68 MB /usr/bin/usbmountd  [(0.3 s)] 16:47:58
+net: HTTP/2 200  [(1.0 s)] 16:48:00
+failed lines: 0, panics 0, UNHANDLED 0 16:48:00
+power cycle 16:48:12
+found after 28 s
+stable up build_id = "v0.11.0-dev-141-gf03bb3b9+x8a34+oc98d" 16:48:40
