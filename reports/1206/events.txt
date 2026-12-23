@@ -1,0 +1,46 @@
+start 20:44:05
+power on 20:44:18
+T38 rbc-load rc=0: ok chain 38772 bytes, start 0x80000200, SDRAM running chained monitor open  20:44:27
+T38 sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 20:44:29
+T38 fl START.ELF c2000000: ok 4.21 | ok START.ELF 3023104 bytes crc32 893A6167 20:44:34
+T38 fb 780 438 20 1: ok 3.51 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 20:44:38
+T38 fb 400 300 10 0: ok 0.75 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 20:44:39
+T38 rc=0 20:44:39
+P4 reset sent 20:44:39
+P4 rbc-load rc=0: ok chain 38776 bytes, start 0x80000200, SDRAM running chained monitor open  20:44:48
+P4 sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 20:44:50
+P4 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 20:44:54
+P4 fb 780 438 20 1: ok 3.21 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 20:44:58
+P4 fb 400 300 10 0: ok 0.70 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 20:44:59
+P4 rc=0 20:44:59
+P8 reset sent 20:45:00
+P8 rbc-load rc=0: ok chain 38780 bytes, start 0x80000200, SDRAM running chained monitor open  20:45:08
+P8 sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 20:45:10
+P8 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 20:45:15
+P8 fb 780 438 20 1: ok 3.21 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 20:45:18
+P8 fb 400 300 10 0: ok 0.70 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 20:45:20
+P8 rc=0 20:45:20
+P12 reset sent 20:45:20
+P12 rbc-load rc=0: ok chain 38784 bytes, start 0x80000200, SDRAM running chained monitor open  20:45:28
+P12 sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 20:45:30
+P12 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 20:45:35
+P12 fb 780 438 20 1: ok 3.11 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern rea 20:45:39
+P12 fb 400 300 10 0: ok 0.70 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 20:45:40
+P12 rc=0 20:45:40
+P16 reset sent 20:45:40
+P16 rbc-load rc=0: ok chain 38788 bytes, start 0x80000200, SDRAM running chained monitor open  20:45:49
+P16 sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 20:45:50
+P16 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 20:45:55
+P16 fb 780 438 20 1: ok 3.16 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 20:45:59
+P16 fb 400 300 10 0: ok 0.70 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 20:46:00
+P16 rc=0 20:46:00
+T38B reset sent 20:46:00
+T38B rbc-load rc=0: ok chain 38772 bytes, start 0x80000200, SDRAM running chained monitor open  20:46:09
+T38B sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 20:46:10
+T38B fl START.ELF c2000000: ok 4.21 | ok START.ELF 3023104 bytes crc32 893A6167 20:46:15
+T38B fb 780 438 20 1: ok 3.51 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 20:46:19
+T38B fb 400 300 10 0: ok 0.75 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 20:46:21
+T38B rc=0 20:46:21
+power on 20:46:33
+found after 28 s
+stable up: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) 20:47:07
