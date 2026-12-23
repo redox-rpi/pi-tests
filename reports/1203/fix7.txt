@@ -1,0 +1,73 @@
+### wasibench runall /tmp/list-fix.txt  (typing 5.1 s, total 17.1 s)
+
+root:~# w
+root:~# wa
+root:~# was
+root:~# wasi
+root:~# wasib
+root:~# wasibe
+root:~# wasibennetstack-watch: alive at 180 s, idle for 0 s, 55096 events (45432 network), 42709 frames in
+
+root:~# wasibenc
+root:~# wasibench
+root:~# wasibench 
+root:~# wasibench r
+root:~# wasibench ru
+root:~# wasibench run
+root:~# wasibench runa
+root:~# wasibench runal
+root:~# wasibench runall
+root:~# wasibench runall 
+root:~# wasibench runall /
+root:~# wasibench runall /t
+root:~# wasibench runall /tm
+root:~# wasibench runall /tmp
+root:~# wasibench runall /tmp/
+root:~# wasibench runall /tmp/l
+root:~# wasibench runall /tmp/li
+root:~# wasibench runall /tmp/lis
+root:~# wasibench runall /tmp/list
+root:~# wasibench runall /tmp/list-
+root:~# wasibench runall /tmp/list-f
+root:~# wasibench runall /tmp/list-fi
+root:~# wasibench runall /tmp/list-fix
+root:~# wasibench runall /tmp/list-fix.
+root:~# wasibench runall /tmp/list-fix.t
+root:~# wasibench runall /tmp/list-fix.tx
+root:~# wasibench runall /tmp/list-fix.txt
+root:~# wasibench runall /tmp/list-fix.txt
+
+WTS rust/close_preopen rc 0 exp 0 1670 ms
+
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+
+WTS rust/directory_seek rc 0 exp 0 1600 ms
+
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+
+WTS rust/fd_fdstat_set_rights rc 0 exp 0 1704 ms
+
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+
+WTS rust/fd_filestat_set rc 0 exp 0 1601 ms
+
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+
+WTS rust/path_filestat rc 0 exp 0 1700 ms
+
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+
+WTS rust/symlink_filestat rc 0 exp 0 1603 ms
+
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+
+WTS rust/truncation_rights rc 0 exp 0 1701 ms
+
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | implementation doesn't support setting file sizes, skipping | 
+
+WTS-END
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 
