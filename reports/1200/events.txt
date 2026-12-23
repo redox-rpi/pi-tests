@@ -1,0 +1,24 @@
+start <v6>
+staged build_id = "v0.11.0-dev-158-gaa68757e+x9250+o6da5" <v6>
+power on <v6>
+(1) login prompt after 24.23 s from power-on <v6>
+(1) redox-rpi v0.11.0-dev-158-gaa68757e+x9250+o6da5 (netboot, 2026-12-23T19:20:35Z) <v6>
+(1) init ready lines: 5 <v6>
+(2) regression-set rc=1 PASS 9 FAIL 1 SKIP 6; service-sleep:  <v6>
+(3) status output lines 90 <v6>
+(4) sshd-keys: init: [2.31 s] 91_sshd-keys.service ready after 1331 ms <v6>
+(4) run 1: 1798054813.278 hi 1798054817.374 bye  <v6>
+(4) run 2: 1798054818.294 hi 1798054822.398 bye  <v6>
+(4) run 3: 1798054823.319 hi 1798054827.415 bye  <v6>
+(4) ssh -tt without key:  |⏎                                                                                root:~# root:~# root:~# | <v6>
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED EXCEPTION 0, FATAL 0 <v6>
+power cycle <v6>
+stable: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) <v6>
+(2b) rerun with the PR branch's regression-set (aa68757e); the pitest clone was old and had no service-sleep <v6>
+staged build_id = "v0.11.0-dev-158-gaa68757e+x9250+o6da5" <v6>
+power cycle <v6>
+(2b) boot: redox-rpi v0.11.0-dev-158-gaa68757e+x9250+o6da5 (netboot, 2026-12-23T19:20:35Z) <v6>
+(2b) regression-set rc=1 22 pass, 1 fail, 8 skip in 222 s; raw output of the failed checks in /tmp/regression-raw-20261223T194324Z; service-sleep: PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.0 ms <v6>
+serial 2: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED EXCEPTION 0, FATAL 0 <v6>
+power cycle <v6>
+stable: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) <v6>

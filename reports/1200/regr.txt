@@ -1,0 +1,17 @@
+PASS basics: 7 of 7 pass in 10 s
+PASS signals-stop: inputd 10, logd 2; after STOP/CONT: {'logd': '2', 'inputd': '10'}; /scheme/log line on the serial console
+PASS waitpid: WAITPID-OK status=7
+SKIP sig-pipe: no /usr/share/sig-pipe/check.ion or no tcc (experiments sig-pipe, tcc)
+SKIP scanf-pipe: no /usr/share/scanf-pipe/check.ion or no tcc (experiments scanf-pipe, tcc)
+SKIP kill-time: no /usr/share/kill-time/check.ion or no tcc (experiments kill-time, tcc)
+PASS tcc: 49.8 s; all 5 steps and TCC-TEST done; bench total 1357.0 ms; tcc.c built in 1013 ms
+PASS dns: name server <addr>; unknown names: nosuch-4d3f96.invalid 0.07 s; nosuch-4d3f96 0.12 s (limit 1 s)
+SKIP launcher-sopwith: no /usr/share/ui/apps/70_sopwith (experiment orbital-apps)
+PASS ifconfig-mac: ifconfig shows <v6>, as netstack has it
+SKIP gamepad-console: no gamepad-test (experiment gamepad-test)
+SKIP bugreport: no /usr/bin/bugreport (experiment bugreport)
+PASS oom: oomtest touch: SIGKILL after 608 MiB; oomtest -t 4: SIGKILL after 608 MiB; oomtest pipe: SIGKILL after 608 MiB; no oomtest context left; used memory +8 KB
+PASS tcp: 4 MiB from the build host in 2.2 s, 1.8 MiB/s, SHA-256 matches
+PASS end: devsh answers; used 88200 KB at the start, 90984 KB now
+FAIL serial: 9 bad lines: ERR  | thread 'main' (1) panicked at tests/rust/wasm32-wasip1/src/bin/close_preopen.rs:14:50: | fail; ERR  | thread 'main' (1) panicked at tests/rust/wasm32-wasip1/src/bin/directory_seek.rs:35:42: | fai; ERR  | thread 'main' (1) panicked at tests/rust/wasm32-wasip1/src/lib.rs:181:43: | fd_fdstat_get fai; no pcid, no rtcd
+9 pass, 1 fail, 6 skip in 117 s
