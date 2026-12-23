@@ -1,0 +1,36 @@
+start 14:08:02
+staged build_id = "v0.11.0-dev-67-gdf5958f1+xab94+o6da5" 14:08:03
+boot: redox-rpi v0.11.0-dev-67-gdf5958f1+xab94+o6da5 (netboot, 2026-12-23T13:55:30Z) 14:08:34
+(1) status answered: 2 lines | bt list lines: 0 | R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 0 14:09:14
+(2) step lines 0, btd: pair: lines 2, ^C seen 0, prompt after 2 14:09:59
+(3) status lines 2 | list: R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 
+R-list 0 | btd/bt-pair counts: 4 0  14:10:14
+(4) pitest rc=0:       1 PASS version: v0.11.0-dev-67-gdf5958f1+xab94+o6da5|      1 PASS starts: 0 of 100 failed|      1 PASS serial: 367 lines of this boot: no panic, out of memory|      1 PASS sdcard: write, read back, delete on /scheme/data| 14:10:25
+bads: panicked=0 kernel-panic=0 relibc=0 unhandled=0 14:10:25
+stable back build_id = "v0.11.0-dev-145-gbb010034+x8a34+oc98d" 14:10:54
