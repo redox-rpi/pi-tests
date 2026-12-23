@@ -1,0 +1,112 @@
+root:~# 
+⏎                                                                                root:~# root:~# root:~# iroot:~# ioroot:~# ionroot:~# ion root:~# ion /root:~# ion /uroot:~# ion /usroot:~# ion /usrroot:~# ion /usr/root:~# ion /usr/sroot:~# ion /usr/shroot:~# ion /usr/sharoot:~# ion /usr/sharroot:~# ion /usr/shareroot:~# ion /usr/share/root:~# ion /usr/share/vroot:~# ion /usr/share/viroot:~# ion /usr/share/vidroot:~# ion /usr/share/vidproot:~# ion /usr/share/vidplroot:~# ion /usr/share/vidplaroot:~# ion /usr/share/vidplayroot:~# ion /usr/share/vidplay/root:~# ion /usr/share/vidplay/mroot:~# ion /usr/share/vidplay/moroot:~# ion /usr/share/vidplay/modroot:~# ion /usr/share/vidplay/moderoot:~# ion /usr/share/vidplay/modesroot:~# ion /usr/share/vidplay/modeshroot:~# ion /usr/share/vidplay/modeshoroot:~# ion /usr/share/vidplay/modeshowroot:~# ion /usr/share/vidplay/modeshow.root:~# ion /usr/share/vidplay/modeshow.iroot:~# ion /usr/share/vidplay/modeshow.ioroot:~# ion /usr/share/vidplay/modeshow.ionroot:~# ion /usr/share/vidplay/modeshow.ion
+STEP tone, change to 1280x720
+ion: bg [0] 78
+ion: ([0] 78) exited with 0
+vc4d: mode4: 720p: PLLH 1485000000 Hz, PLLH_PIX 1
+vc4d: mode4: 720p: AVI packet [000d0282, 00a810a7, 00000010, 00000000, 00000000, 00000000, 00000000, 00000000, 00000000], valid
+vc4d: mode4: before: 60 HVS counts/s, 60 encoder frames/s
+vc4d: mode4: 1280x720@60: 1920x1080 to 1280x720, switching (screen blank for a moment)
+bcm2835-audiohwd: hdmi: pixel clock 148.500 -> 74.250 MHz (mode change), CTS 74239
+vc4d: mode4: 1280x720@60: 60 HVS counts/s (expected 60), 60 encoder frames/s (expected 60)
+vc4d: mode4: 1280x720@60: SCHEDULER_CONTROL 0x000cb02b FIFO_CTL 0x00004041 RAM_PACKET_CONFIG 0x00010015 STATUS 0x00000015 PLLH_PIX 2
+vc4d: mode4: 1280x720@60: EDID still answers, checksum good
+vc4d: mode4: 1280x720@60: PASS
+vc4d: displaymode: 1280x720@60 on, console and desktop told
+1280x720@60 is on. Keep it? Type y and Enter within 15 s: vc4d: displaymode: 1280x720@60 confirmed
+1280x720@60 stays until the next boot
+STEP change back to 1920x1080
+vc4d: mode4: 1920x1080@60: 1280x720 to 1920x1080, switching (screen blank for a moment)
+bcm2835-audiohwd: hdmi: pixel clock 74.250 -> 148.500 MHz (mode change), CTS 148478
+vc4d: mode4: 1920x1080@60: 60 HVS counts/s (expected 60), 60 encoder frames/s (expected 60)
+vc4d: mode4: 1920x1080@60: SCHEDULER_CONTROL 0x000cb02b FIFO_CTL 0x00004041 RAM_PACKET_CONFIG 0x00010015 STATUS 0x00000015 PLLH_PIX 1
+vc4d: mode4: 1920x1080@60: EDID still answers, checksum good
+vc4d: mode4: 1920x1080@60: PASS
+vc4d: displaymode: 1920x1080@60 on, console and desktop told
+1920x1080@60 is on. Keep it? Type y and Enter within 15 s: vc4d: displaymode: 1920x1080@60 confirmed
+1920x1080@60 stays until the next boot
+STEP film at 1280x720
+vc4d: mode4: 1280x720@60: 1920x1080 to 1280x720, switching (screen blank for a moment)
+bcm2835-audiohwd: hdmi: pixel clock 148.500 -> 74.250 MHz (mode change), CTS 74239
+vc4d: mode4: 1280x720@60: 60 HVS counts/s (expected 60), 60 encoder frames/s (expected 60)
+vc4d: mode4: 1280x720@60: SCHEDULER_CONTROL 0x000cb02b FIFO_CTL 0x00004041 RAM_PACKET_CONFIG 0x00010015 STATUS 0x00000015 PLLH_PIX 2
+vc4d: mode4: 1280x720@60: EDID still answers, checksum good
+vc4d: mode4: 1280x720@60: PASS
+vc4d: displaymode: 1280x720@60 on, console and desktop told
+1280x720@60 is on. Keep it? Type y and Enter within 15 s: vc4d: displaymode: 1280x720@60 confirmed
+1280x720@60 stays until the next boot
+vidplay: video h264 1280x720 yuv420p, 30.00 fps, 3.0 Mbit/s; sound aac 48000 Hz, 2 channels
+vidplay: h264 1280x720, 30.00 fps, 30.0 s, sound aac, shown at 1280x720+0+0
+vc4d: no primary plane, firmware list again
+vidplay: PASS: 450 of 455 frames shown in 15.00 s, 0 late, 0 skipped, off the clock by 0.4 ms (at most 1.8 ms), 0 gaps in the sound, paused for 0.0 s
+STEP film at 1920x1080
+vc4d: mode4: 1920x1080@60: 1280x720 to 1920x1080, switching (screen blank for a moment)
+vc4d: mode4: 1920x1080@60: 60 HVS counts/s (expected 60), 60 encoder frames/s (expected 60)
+vc4d: mode4: 1920x1080@60: SCHEDULER_CONTROL 0x000cb02b FIFO_CTL 0x00004041 RAM_PACKET_CONFIG 0x00010015 STATUS 0x00000015 PLLH_PIX 1
+vc4d: mode4: 1920x1080@60: EDID still answers, checksum good
+vc4d: mode4: 1920x1080@60: PASS
+vc4d: displaymode: 1920x1080@60 on, console and desktop told
+1920x1080@60 is on. Keep it? Type y and Enter within 15 s: vc4d: displaymode: 1920x1080@60 confirmed
+1920x1080@60 stays until the next boot
+vidplay: video h264 1280x720 yuv420p, 30.00 fps, 3.0 Mbit/s; sound aac 48000 Hz, 2 channels
+vidplay: h264 1280x720, 30.00 fps, 30.0 s, sound aac, shown at 1920x1080+0+0
+vc4d: no primary plane, firmware list again
+vidplay: PASS: 449 of 454 frames shown in 15.00 s, 0 late, 0 skipped, off the clock by 0.4 ms (at most 1.8 ms), 0 gaps in the sound, paused for 0.0 s
+output hdmi
+mode hdmi-dma
+port vc4
+hdmi 0x3f902000
+dma_channel 0
+dreq 17
+mai_ctl 0x00003229
+mai_smp 0x0187761a
+mai_thr 0x08080608
+mai_fmt 0x00020800
+channel_map 0x00000008
+crp_cfg 0x0100160c
+cts 0x000243fe
+ram_packet_config 0x00010015
+ram_packet_status 0x00000015
+infoframe_active yes
+hotplug_now no
+video_now yes
+hotplug no
+hdmi_mode yes
+forced_hdmi_mode no
+scheduler 0x000cb02b
+pixel_hz 148500000 pllh
+pixel_changes 4
+hsm_hz 163682864 cprman
+pllh ctrl=0x0002104d frac=0x00058000 ana1=0x0000000c pix=0x00000001
+cm_hsm ctl=0x000002d6 div=0x000030e0
+infoframe_sent yes
+sample_rate 44100
+slots 8x512
+output_uptime_s 513.4
+played_slots 44224
+measured_rate_hz 44099
+rate_window_hz 44100 over 507.4 s
+rate_last_measured_hz 44043
+rate_settled yes
+long_gaps 0
+tones 0
+sound_slots 44224
+underruns 1
+queued 6
+dma_faults 0
+mai_underflow_polls 0
+mai_overflow_polls 0
+reprogrammed 0
+selected hdmi
+outputs jack hdmi
+switches 0
+uptime_s 513.4
+chunks 44228
+loud_chunks 11972
+peak 5040
+* 1920x1080@60
+  1280x720@60
+The monitor also has these, vc4d cannot set them yet:
+  1920x1080@75 1920x1080@50 1680x1050@60 1600x900@60 1280x1024@75 1280x1024@60 1440x900@60 1280x800@60 1280x720@50 1024x768@75 1024x768@60 800x600@75 800x600@60 720x576@50 720x480@60 640x480@75 640x480@60 720x400@70
+STEP end
+⏎                                                                                root:~# root:~# 
