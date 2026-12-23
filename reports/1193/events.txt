@@ -1,0 +1,17 @@
+start 14:44:19
+sha ok; staged: build_id = "v0.11.0-dev-145-gbb010034+x8a34+oc98d" 14:44:19
+boot: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) 14:44:50
+(1) PKG 0 14:45:54
+(2) line 1 done: D0 1798037173690936671 D1 1798037174465535473 D2 1798037175064195212  | WTS lines 0 14:46:15
+(2) line 2 done: C0 1798037204355603754 C1 1798037204485428702 C2 1798037206889821671 C3 1798037207101590733  | WTS lines 0 14:46:47
+(2) line 3 done: CHECK 0  | WTS lines 0 14:47:09
+(2) line 4 done: BENCH 0  | WTS lines 0 14:47:36
+(2) line 5 done: MEM  | WTS lines 0 14:47:53
+(2) line 6 done: COMPILE 0  | WTS lines 0 14:48:08
+(2) line 7 done: PRE 0  | WTS lines 0 14:48:18
+(2) line 8 done: OSC-DONE  | WTS lines 0 14:48:24
+(2) line 9 done: WTS-END  | WTS lines 73 14:50:35
+(2) line 10 done: WTS-END  | WTS lines 73 14:52:56
+(3) df done 14:52:57
+bads: panicked 9, KERNEL PANIC 0, UNHANDLED 0, Not an SVC 0; net up: yes 14:52:58
+rebooted, stable build_id = "v0.11.0-dev-145-gbb010034+x8a34+oc98d" 14:53:27

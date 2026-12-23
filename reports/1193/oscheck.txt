@@ -1,0 +1,7 @@
+OSC fcntl_getfl_dir rc -1 errno 9
+OSC fcntl_getfl_file rc 16908288
+OSC futimens_file Err((Unsupported, None))
+OSC futimens_readonly_fd Err((Unsupported, None))
+OSC link_onto_existing Err((AlreadyExists, Some(17)))
+OSC link_new Ok(())
+OSC-DONE
