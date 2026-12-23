@@ -1,0 +1,22 @@
+start 15:15:17
+staged build_id = "v0.11.0-dev-149-g1c847695+x745a+oc98d" 15:15:17
+boot: redox-rpi v0.11.0-dev-149-g1c847695+x745a+oc98d (netboot, 2026-12-23T15:03:52Z) 15:15:57
+(A) runs done 30, hangs 0, killed children left files open total 0, 'no EOF' lines 0, last: killrace: 0 of 15 killed children left their files open 15:20:20
+(A) leftover killrace processes: 0 15:20:26
+(B) desktop: launcher 1 15:20:56
+(B) 1: orbterm before/after kill: 2 0  15:22:28
+(B) 1 fbshot: ### fetched B1: 5384464 bytes, stats (1824, 984, 0.9510926159210306, 635) 15:23:02
+(B) 2: orbterm before/after kill: 1 0  15:24:34
+(B) 3: orbterm before/after kill: 1 0  15:26:06
+(B) 4: orbterm before/after kill: 1 0  15:26:39
+(B) 5: orbterm before/after kill: 1 0  15:28:11
+(B) 6: orbterm before/after kill: 1 0  15:29:43
+(B) 7: orbterm before/after kill: 1 0  15:30:15
+(B) 8: orbterm before/after kill: 1 0  15:31:47
+(B) 9: orbterm before/after kill: 1 0  15:33:19
+(B) 10: orbterm before/after kill: 1 0  15:34:52
+(B) 10 fbshot: ### fetched B10: 5384464 bytes, stats (1824, 984, 0.9510926159210306, 638) 15:35:26
+(B) windows gone (orbterm ran and 0 left): 10 of 10 15:35:26
+(B) desktop ended 15:35:40
+bads: panicked 0, KERNEL PANIC 0, UNHANDLED 0 15:35:40
+stable back build_id = "v0.11.0-dev-145-gbb010034+x8a34+oc98d" 15:36:09
