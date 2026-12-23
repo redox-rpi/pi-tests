@@ -1,0 +1,14 @@
+start <v6>
+staged a: build_id = "v0.11.0-dev-159-g298f9f62+xbaf2+o6da5" <v6>
+boot A: redox-rpi v0.11.0-dev-159-g298f9f62+xbaf2+o6da5 (netboot, 2026-12-23T18:50:21Z) <v6>
+(A1) RELIBC-TESTS rc=1 <v6>
+(A2) compare rc=0; NEW 0; exit_flush: ~/pitest-tools/t1199/A1.txt:# ./bins_dynamic/stdio/exit_flush #  <v6>
+(A3) pi-test rc=0 PASS starts: 0 of 300 failed <v6>
+staged b: build_id = "v0.11.0-dev-159-g298f9f62+xfb3e+o6da5" <v6>
+boot B: redox-rpi v0.11.0-dev-159-g298f9f62+xfb3e+o6da5 (netboot, 2026-12-23T18:25:29Z) <v6>
+(B1) rc=0 SEED=10 RUN=2 BEFORE=0 LEFT=0 AFTER=229 RUN2=2 AFTER2=229  RPI    -250 0  0 RPI    -250 0  0  <v6>
+(B2) pi-test rc=0 PASS starts: 0 of 300 failed <v6>
+serial A: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 <v6>
+serial B: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 <v6>
+power cycle <v6>
+stable: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) <v6>

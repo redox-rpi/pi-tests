@@ -1,0 +1,18 @@
+== desktop
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+== seed
+SEED=10
+== game
+RUN=2
+last key: keyplay: enter
+BEFORE=0
+LEFT=0
+AFTER=229
+RPI    -250 0  0
+AAA   -9000 0  0
+AAA   -9000 0  0
+== second start
+RUN2=2
+AFTER2=229
+RPI    -250 0  0
