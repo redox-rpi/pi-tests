@@ -1,0 +1,24 @@
+start <v6>
+staged build_id = "v0.11.0-dev-152-ga312c58d+x745a+oc98d" img ed8f963771633c93 <v6>
+(A) reboot sent <v6>
+(A) login rc=0; rpi-fbd: EDID 256 bytes, monitor NanoKVM|rpi-fbd: boot framebuffer 1824x984 stride 1824 at 0x3e914000|rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)|vc4d: not chosen (DISPLAY_DRIVER, or rpi-fb by default on this board), display left as it is|ddcd: display driver RpiFb: the default on this board|ddcd: BCM283x BSC2, the bus opens at the first use of /scheme/ddc|ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc| <v6>
+(A) ps:       1 ddcd       1 rpi-fbd  <v6>
+(A) env:  <v6>
+(A) ddc detect: ddc: no DDC/CI: write: I/O error (os error 5) (no monitor, or no DDC/CI)  <v6>
+(A) desktop: Redox desktop (beta) Super+F2   back to the text console desktop    on the console: back to the desktop Super+T    a terminal Exit (launcher menu): back to the console, the desktop ends Known limits: - Slow: everything draws in software; dragging a window costs much of a core. - Exit (in the launche <v6>
+(A) ps with desktop:       1 ddcd       1 launcher       2 orbital       1 rpi-fbd  <v6>
+(A) desktop ended (pkill launcher, orbital) <v6>
+(A) ps after desktop:       1 ddcd       1 rpi-fbd  <v6>
+(B) menu rc=0: menu seen, e sent <v6> line added, booting <v6>  <v6>
+(B) login rc=0; DISPLAY_DRIVER DTB_ADDR=000000003ce63000 |DISPLAY_DRIVER= DTB_ADDR=000000003ce63000 |DISPLAY_DRIVER=v DTB_ADDR=000000003ce63000 |DISPLAY_DRIVER=vc DTB_ADDR=000000003ce63000 |DISPLAY_DRIVER=vc4 DTB_ADDR=000000003ce63000 |DISPLAY_DRIVER=vc4d --- Redox Bootloader Environment Editor ---|DISPLAY_DRIVER=vc4d |rpi-fbd: off (DISPLAY_DRIVER=vc4d)|vc4d: display driver Vc4d: DISPLAY_DRIVER=vc4d|vc4d: taking over channel 1 at 1920x1080|vc4d: check: back on the firmware list 1636; 11 passed, 0 failed|vc4d: check: PASSED|ddcd: display driver RpiFb: the default on this board|ddcd: /scheme/ddc is there already (vc4d), nothing to do| <v6>
+(B) ps:       3 vc4d  <v6>
+(B) env: DISPLAY_DRIVER=vc4d  <v6>
+(B) ddc detect: ddc: no DDC/CI: write: I/O error (os error 5) (no monitor, or no DDC/CI)  <v6>
+(B) desktop: Redox desktop (beta) Super+F2   back to the text console desktop    on the console: back to the desktop Super+T    a terminal Exit (launcher menu): back to the console, the desktop ends Known limits: - Slow: everything draws in software; dragging a window costs much of a core. - Exit (in the launche <v6>
+(B) ps with desktop:       1 launcher       2 orbital       3 vc4d  <v6>
+shot B-desktop: ### fetched B-desktop: 6220817 bytes, stats (1920, 1080, 0.5623757295875825, 820) <v6>
+(B) desktop ended (pkill launcher, orbital) <v6>
+(B) ps after desktop:       3 vc4d  <v6>
+flip lines 1, deferred 0, check FAILED 0, check PASS 12, KERNEL PANIC 0 <v6>
+serial: panic 0 panicked 0 UNHANDLED 0 page fault 0 boots 2 <v6>
+stable back build_id = "v0.11.0-dev-145-gbb010034+x8a34+oc98d"; DISPLAY_DRIVER lines 0;  <v6>
