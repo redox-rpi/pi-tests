@@ -1,0 +1,10 @@
+start <v6>
+(1) booted by the person before the agent was ready: first boot 'growfs: partition 2 from 990 MiB to 30372 MiB (the whole card), then restart', second boot 'RedoxFS ... from 990 MiB to 30372 MiB', redox login: at about 16:54 UTC; power-on time not measured
+(2) df -h /: 29.7G size, 141.6M used (over serial); pkg source pi400-min <v6>
+person: installed only sopwith; started desktop; says the console window after starting desktop is not needed here (that was for the external release) <v6>
+(3) after the person's install: df used 150.7M (was 141.6M); desktop running (launcher/orbital 3) <v6>
+(4) person: did not install all; only sopwith installed (apps: terminal, viewer, sopwith; df used 163.2M); person: 'NetSurf is still a pain, but that's how it is' <v6>
+person: 'no HDMI hotplug' text shows when desktop starts on the Pi 400 <v6>
+person: no power-off (or restart) icon after the install; no package in pi400-min provides 98_restart/99_poweroff (grep of the repo tomls) <v6>
+(5) person: sudo reboot works, Sopwith still there after restart; (6) sudo shutdown works <v6>
+boots 2, panicked 0, KERNEL PANIC 0, UNHANDLED 0, rootcheck 0, EXCEPTION 0, error: 0, kstop 1
