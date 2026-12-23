@@ -1,0 +1,70 @@
+start 21:51:48
+power on 21:52:01
+P12 rbc-load rc=0: ok chain 38784 bytes, start 0x80000200, SDRAM running chained monitor open  21:52:09
+P12 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:52:15
+P12 g 80002ef0 88000000 0 4000000: ok 1.40 | ok ret 88000000 21:52:17
+P12 g 80002f0c 88000000 82000000 2000000: ok 7.72 | ok ret 88000000 21:52:25
+P12 rc=0 21:52:25
+L4 reset sent 21:52:25
+L4 rbc-load rc=0: ok chain 38816 bytes, start 0x80000200, SDRAM running chained monitor open  21:52:34
+L4 fl START.ELF c2000000: ok 4.08 | ok START.ELF 3023104 bytes crc32 893A6167 21:52:40
+L4 g 80002ef4 88000000 0 4000000: ok 1.66 | ok ret 88000000 21:52:42
+L4 g 80002f10 88000000 82000000 2000000: ok 7.74 | ok ret 88000000 21:52:50
+L4 rc=0 21:52:50
+L8 reset sent 21:52:50
+L8 rbc-load rc=0: ok chain 38816 bytes, start 0x80000200, SDRAM running chained monitor open  21:52:59
+L8 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:53:05
+L8 g 80002ef8 88000000 0 4000000: ok 1.41 | ok ret 88000000 21:53:07
+L8 g 80002f14 88000000 82000000 2000000: ok 7.73 | ok ret 88000000 21:53:15
+L8 rc=0 21:53:15
+L12 reset sent 21:53:15
+L12 rbc-load rc=0: ok chain 38816 bytes, start 0x80000200, SDRAM running chained monitor open  21:53:24
+L12 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:53:30
+L12 g 80002efc 88000000 0 4000000: ok 1.40 | ok ret 88000000 21:53:32
+L12 g 80002f18 88000000 82000000 2000000: ok 7.72 | ok ret 88000000 21:53:40
+L12 rc=0 21:53:40
+L16 reset sent 21:53:40
+L16 rbc-load rc=0: ok chain 38816 bytes, start 0x80000200, SDRAM running chained monitor open  21:53:49
+L16 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:53:54
+L16 g 80002f00 88000000 0 4000000: ok 1.40 | ok ret 88000000 21:53:56
+L16 g 80002f1c 88000000 82000000 2000000: ok 7.72 | ok ret 88000000 21:54:05
+L16 rc=0 21:54:05
+L20 reset sent 21:54:05
+L20 rbc-load rc=0: ok chain 38816 bytes, start 0x80000200, SDRAM running chained monitor open  21:54:14
+L20 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:54:19
+L20 g 80002f04 88000000 0 4000000: ok 1.40 | ok ret 88000000 21:54:21
+L20 g 80002f20 88000000 82000000 2000000: ok 7.72 | ok ret 88000000 21:54:30
+L20 rc=0 21:54:30
+L24 reset sent 21:54:30
+L24 rbc-load rc=0: ok chain 38816 bytes, start 0x80000200, SDRAM running chained monitor open  21:54:39
+L24 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:54:44
+L24 g 80002f08 88000000 0 4000000: ok 1.40 | ok ret 88000000 21:54:46
+L24 g 80002f24 88000000 82000000 2000000: ok 7.72 | ok ret 88000000 21:54:55
+L24 rc=0 21:54:55
+L28 reset sent 21:54:55
+L28 rbc-load rc=0: ok chain 38816 bytes, start 0x80000200, SDRAM running chained monitor open  21:55:03
+L28 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:55:09
+L28 g 80002f0c 88000000 0 4000000: ok 1.40 | ok ret 88000000 21:55:11
+L28 g 80002f28 88000000 82000000 2000000: ok 7.72 | ok ret 88000000 21:55:20
+L28 rc=0 21:55:20
+TE reset sent 21:55:20
+TE rbc-load rc=0: ok chain 39300 bytes, start 0x80000200, SDRAM running chained monitor open  21:55:28
+TE fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:55:34
+TE g 80002fa6 88000000 0 4000000: ok 1.40 | ok ret 88000000 21:55:36
+TE g 80002fe0 88000000 82000000 2000000: ok 7.72 | ok ret 88000000 21:55:44
+TE rc=0 21:55:44
+T reset sent 21:55:44
+T rbc-load rc=0: ok chain 40262 bytes, start 0x80000200, SDRAM running chained monitor open  21:55:53
+T fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:55:59
+T g 8000318c 88000000 0 4000000: ok 1.40 | ok ret 88000000 21:56:01
+T g 800031a8 88000000 82000000 2000000: ok 7.72 | ok ret 88000000 21:56:09
+T rc=0 21:56:10
+P12B reset sent 21:56:10
+P12B rbc-load rc=0: ok chain 38784 bytes, start 0x80000200, SDRAM running chained monitor open  21:56:18
+P12B fl START.ELF c2000000: ok 4.08 | ok START.ELF 3023104 bytes crc32 893A6167 21:56:24
+P12B g 80002ef0 88000000 0 4000000: ok 1.40 | ok ret 88000000 21:56:26
+P12B g 80002f0c 88000000 82000000 2000000: ok 7.72 | ok ret 88000000 21:56:34
+P12B rc=0 21:56:34
+power on 21:56:46
+found after 29 s
+stable up: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) 21:57:21

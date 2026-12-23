@@ -1,0 +1,37 @@
+
+
+redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector)
+VPU cpuid 0x4000140
+from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 318754 us
+rbc> monitor: press Enter within 5 s
+[sdram] SD_CS 0x794200 at start
+[sdram] controller up, SD_CS 0x218E42
+[sdram] cpuid 0x4000140, DQ slew 2
+[sdram] Elpida 1 GB LPDDR2 (MR5 0x3, MR8 0x58)
+[sdram] DDR PLL locked, 398400 kHz
+[sdram] addressing: bank 3 row 3 col 3, SB 0xFF
+[sdram] self test passed, 1024 MB, 32 regions, 28088 us
+SDRAM ready after 50956 us
+ok monitor
+rbc> l c1000000 9780 43AB276D
+ok send 38784 bytes as hex
+ok crc32 43AB276D
+rbc> chain c1000000 9780
+ok chain 38784 bytes, start 0x80000200, SDRAM running
+
+
+redox-rpi bootcode tcc (M1, monitor, test build)
+VPU cpuid 0x4000140
+from the Boot ROM: CM_VPUCTL 0x245 CM_VPUDIV 0x4000 PLLC_CTRL 0x21034 PLLC_FRAC 0x15554 SD_CS 0x21CE43 timer 7893695 us
+[sdram] already up (SD_CS 0x21CE43), kept as it is
+SDRAM ready after 4506 us
+rbc> monitor: press Enter within 5 s
+ok monitor
+rbc> fl START.ELF c2000000
+fat: partition type 0C at sector 2048, FAT32, 1 sectors per cluster
+ok START.ELF 3023104 bytes crc32 893A6167
+rbc> g 80002ef0 88000000 0 4000000
+ok ret 88000000
+rbc> g 80002f0c 88000000 82000000 2000000
+ok ret 88000000
+rbc> 
