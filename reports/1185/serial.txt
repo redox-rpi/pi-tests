@@ -1,0 +1,224 @@
+������rpi-boot-stub: devicetree at 0x1e3cf700
+rpi-boot-stub: devicetree 34824 bytes, copied from 0x1e3cf700 to 0x24a000 (34824 bytes for the kernel)
+rpi-boot-stub: initramfs 0x1e3d8000..0x1efef228, 12380 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x1f203000
+rpi-boot-stub: from the command line: REDOXFS_UUID=9207a9d4-979e-46a1-aa1a-46ef4144dc90
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: area 0x271000..0x1e3cf000 free
+rpi-boot-stub: area 0x1eff0000..0x1f000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: starting the kernel at 0xffffff000003a040
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 482 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 1064 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x1e026000, idmap=0x1e027000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0x3f104000 (1 ms)
+rpi-firmwared: mailbox at 0x3f00b880, revision 0x00902120, model Raspberry Pi Zero 2 W
+rpi-firmwared: ARM clock 600 -> 1000 MHz
+vesad: 1920x1080 stride 1920 at 0x1F203000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhostd: controller at 0x3f202000
+bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200849 GPFSEL5 0x00000924
+bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+bcm2835-sdhostd: SDHC/SDXC card, 30436 MiB, 4-bit bus, high speed, up to 50 MHz
+bcm2835-sdhostd: serving /scheme/disk.mmc
+rpi-fbd: EDID 256 bytes, monitor HP 27 FHD
+rpi-fbd: boot framebuffer 1920x1080 stride 1920 at 0x1f203000
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+Finished graphical debug
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+growfs: partition 2 from 251 MiB to 30372 MiB (the whole card), then restart
+kreset
+rpi-boot-stub: devicetree at 0x1e3cf700
+rpi-boot-stub: devicetree 34824 bytes, copied from 0x1e3cf700 to 0x24a000 (34824 bytes for the kernel)
+rpi-boot-stub: initramfs 0x1e3d8000..0x1efef228, 12380 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x1f203000
+rpi-boot-stub: from the command line: REDOXFS_UUID=9207a9d4-979e-46a1-aa1a-46ef4144dc90
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: area 0x271000..0x1e3cf000 free
+rpi-boot-stub: area 0x1eff0000..0x1f000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: starting the kernel at 0xffffff000003a040
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 482 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 1064 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x1e026000, idmap=0x1e027000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0x3f104000 (1 ms)
+rpi-firmwared: mailbox at 0x3f00b880, revision 0x00902120, model Raspberry Pi Zero 2 W
+rpi-firmwared: ARM clock 600 -> 1000 MHz
+vesad: 1920x1080 stride 1920 at 0x1F203000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhostd: controller at 0x3f202000
+bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200849 GPFSEL5 0x00000924
+bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+bcm2835-sdhostd: SDHC/SDXC card, 30436 MiB, 4-bit bus, high speed, up to 50 MHz
+bcm2835-sdhostd: serving /scheme/disk.mmc
+rpi-fbd: EDID 256 bytes, monitor HP 27 FHD
+rpi-fbd: boot framebuffer 1920x1080 stride 1920 at 0x1f203000
+rpi-fbd: blits with the CPU (DMA only with RPI_FB_DMA=on)
+Finished graphical debug
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+growfs: RedoxFS on /scheme/disk.mmc/0p1 from 251 MiB to 30372 MiB
+removing handle: id: 2, Some(Disk(0))
+minimum size: 128.32 MB (122.38 MiB)
+maximum size: 31.85 GB (29.66 GiB)
+new size: 31.85 GB (29.66 GiB)
+growing by 31584681984
+redoxfs-resize: resized filesystem on /scheme/disk.mmc/0p1
+	uuid: 9207a9d4-979e-46a1-aa1a-46ef4144dc90
+	size: 31.85 GB (29.66 GiB)
+	used: 128.00 MB (122.07 MiB)
+	free: 31.72 GB (29.54 GiB)
+removing handle: id: 3, Some(Partition(0, 1))
+removing handle: id: 5, Some(Disk(0))
+removing handle: id: 6, Some(Partition(0, 0))
+removing handle: id: 4, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+init: switchroot to /usr /etc
+inputd: keyboard layout de from the command line
+dwc2d: board address <v6> from the serial number (devicetree)
+dwc2d: controller at 0x3f980000, core id 0x4f54280a
+dwc2d: at start HPRT0 0x0 PCGCCTL 0x0
+dwc2d: host mode, 8 channels
+vc4d: display driver RpiFb: the default on this board
+vc4d: not chosen (DISPLAY_DRIVER, or rpi-fb by default on this board), display left as it is
+1970-01-01T01-00-18.844+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+dwc2d: nothing on the USB socket
+dwc2d: devices ready after 351 ms
+dwc2d: network address <v6>
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+bcm2835-gpiod: 54 pins at 0x3f200000
+bcm2835-i2cd: bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
+bcm2835-spid: bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
+bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+bcm2835-sdiod: wifi.wlan0 registered
+ddcd: display driver RpiFb: the default on this board
+ddcd: BCM283x BSC2, the bus opens at the first use of /scheme/ddc
+ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
+bcm2835-audiohwd: no headphone jack on this board (raspberrypi,model-zero-2-w), HDMI only
+bcm2835-audiohwd: hdmi: no pixel clock from rpi-firmwared (no pixel line in the clocks file), using pllh
+bcm2835-audiohwd: hdmi: HDMI vc4 at 0x3f902000, hotplug no, HDMI mode, pixel clock 148.500 MHz (pllh), sample clock from 163.683 MHz (cprman), N 5644 CTS 148478, DMA channel 0 (DREQ 17), 8 x 512 frames
+bcm2835-audiohwd: outputs hdmi, playing on hdmi (built-in)
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.11.0-dev-145-gbb010034+x7c81+oe40d (direct, 2026-12-23T<v6>Z)
+experiments: cosmic-apps-source(pkg) desktop(pkg) desktop-via-pkg orbital(pkg) orbital-apps(pkg) pkg-hold pkg-repo rpi-fb sound tcc wifi
+
+⏎                                                                                redox login: redox login: timesync: clock set to 2026-12-23 <v6> UTC from the build time
+fbbootlogd: another VT is active, display released
+bootstrap: initfs released, 12132 KiB back to the kernel
+init: initfs released
+logsink: writing the system log to /var/log/boot.log
+startup-sound: played (hdmi)
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Desktop: `pkg install rpi-desktop`, then type `desktop`.
+Games for it: `pkg install sopwith` (7 MB) or `pkg install ri-li` (140 MB).
+
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# p]0;root: /home/rootroot:~# pr]0;root: /home/rootroot:~# pri]0;root: /home/rootroot:~# prin]0;root: /home/rootroot:~# print]0;root: /home/rootroot:~# printf]0;root: /home/rootroot:~# printf ]0;root: /home/rootroot:~# printf ']0;root: /home/rootroot:~# printf '\]0;root: /home/rootroot:~# printf '\n]0;root: /home/rootroot:~# printf '\n\]0;root: /home/rootroot:~# printf '\n\x]0;root: /home/rootroot:~# printf '\n\x1]0;root: /home/rootroot:~# printf '\n\x1bbcm2835-audiohwd: hdmi: measured 44056 frames/s
+]0;root: /home/rootroot:~# printf '\n\x1b[]0;root: /home/rootroot:~# printf '\n\x1b[4]0;root: /home/rootroot:~# printf '\n\x1b[41]0;root: /home/rootroot:~# printf '\n\x1b[41m]0;root: /home/rootroot:~# printf '\n\x1b[41m dwc2d: device on root port, High speed
+dwc2d: address 1: 05e3:0610, USB 2.00, class 0x09, High speed
+dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d: hub at address 1: 4 ports, power switching ganged
+]0;root: /home/rootroot:~# printf '\n\x1b[41m  dwc2d: hub 1 port 1: device connected
+dwc2d:   address 2: 04d9:0006, USB 2.00, class 0x00, Low speed
+dwc2d:     interface 0 alt 0: class 0x03 subclass 0x01 protocol 0x01
+dwc2d:       HID country code 0
+dwc2d:       endpoint 0x81: interrupt max packet 8
+dwc2d:     interface 1 alt 0: class 0x03 subclass 0x00 protocol 0x00
+dwc2d:       HID country code 0
+dwc2d:       endpoint 0x82: interrupt max packet 5
+dwc2d: hub 1 port 4: device connected
+dwc2d:   address 3: 093a:2510, USB 1.10, class 0x00, Low speed
+dwc2d:     interface 0 alt 0: class 0x03 subclass 0x01 protocol 0x02
+dwc2d:       HID country code 0
+dwc2d:       endpoint 0x81: interrupt max packet 4
+]0;root: /home/rootroot:~# printf '\n\x1b[41m  Rdwc2d: keyboard at address 2
+dwc2d: keyboard at address 2 polls on channel 3
+dwc2d: mouse at address 3: relative, 3 button(s), wheel
+dwc2d: mouse at address 3 polls on channel 4
+]0;root: /home/rootroot:~# printf '\n\x1b[41m  RE]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED  ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[4]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m G]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GR]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GRE]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREE]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[4]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  B]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BL]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLU]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[4]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m Y]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YE]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YEL]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELL]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLO
+]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[4]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  C]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CY]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYA]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n']0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' >]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > ]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /s]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /sc]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /sch]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /sche]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /schem]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /scheme]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /scheme/]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /scheme/f]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /scheme/fb]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /scheme/fbc]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /scheme/fbco]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /scheme/fbcon]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /scheme/fbcon.]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /scheme/fbcon.2]0;root: /home/rootroot:~# printf '\n\x1b[41m  RED   \x1b[42m GREEN  \x1b[44m  BLUE  \x1b[43m YELLOW \x1b[46m  CYAN  \x1b[0m\n' > /scheme/fbcon.2
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# e]0;root: /home/rootroot:~# ec]0;root: /home/rootroot:~# ech]0;root: /home/rootroot:~# echo]0;root: /home/rootroot:~# echo ]0;root: /home/rootroot:~# echo R]0;root: /home/rootroot:~# echo RC]0;root: /home/rootroot:~# echo RC ]0;root: /home/rootroot:~# echo RC $]0;root: /home/rootroot:~# echo RC $?]0;root: /home/rootroot:~# echo RC $?
+RC 0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
