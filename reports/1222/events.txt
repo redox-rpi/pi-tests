@@ -1,0 +1,19 @@
+start <v6>
+staged build_id = "v0.11.0-dev-153-g4c9d124c+xde79+o6da5" <v6>
+(1) boot: redox-rpi v0.11.0-dev-153-g4c9d124c+xde79+o6da5 (netboot, 2026-12-23T23:27:17Z); usbmountd: /scheme/disk.usb-dwc2+2-scsi/0p0 (FAT) on /scheme/usb0 <v6>
+(2) entries on the stick: 1 <v6>
+(2) sha256 lines: 2, same: 2; times: real    1m9.016624451s real    5.293381691s  <v6>
+(3) copy: CURL 
+CURL 
+CURL 
+CURL 
+CURL 
+CURL 0; image sha matches: 1 <v6>
+(3) mount: root:~# fatfsdroot:~# fatfsd root:~# fatfsd /root:~# fatfsd /s]0;root: /hom; ls: 205 410  <v6>
+(3) file sums matching: 5 of 5 <v6>
+(3) write: error: failed to redirect stdout to file '/scheme/exftest/new.txt': Read-only file system (os error 30) <v6>
+(4) counts after: 0 1 0  (fatfsd grep count incl. grep, entries, t-exfat) <v6>
+(5) pi-test rc=0 PASS starts: 0 of 100 failed <v6>
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 <v6>
+power cycle <v6>
+stable: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) <v6>
