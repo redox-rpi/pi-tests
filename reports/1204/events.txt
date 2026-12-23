@@ -1,0 +1,25 @@
+start 20:39:37
+power on 20:39:51
+G rbc-load rc=0: ok chain 32032 bytes, start 0x80000200, S chained monitor open  20:39:58
+G sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 20:40:00
+G fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 20:40:05
+G fb 780 438 20 1: ok 3.06 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 20:40:08
+G fb 400 300 10 0: ok 0.65 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern read 20:40:10
+G rc=0 20:40:10
+T reset sent 20:40:10
+T rbc-load rc=0: ok chain 40262 bytes, start 0x80000200, SDRAM running chained monitor open  20:40:18
+T sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 20:40:20
+T fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 20:40:25
+T fb 780 438 20 1: ok 3.11 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern rea 20:40:29
+T fb 400 300 10 0: ok 0.70 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 20:40:30
+T rc=0 20:40:30
+T38 reset sent 20:40:30
+T38 rbc-load rc=0: ok chain 38772 bytes, start 0x80000200, SDRAM running chained monitor open  20:40:38
+T38 sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 20:40:40
+T38 fl START.ELF c2000000: ok 4.21 | ok START.ELF 3023104 bytes crc32 893A6167 20:40:45
+T38 fb 780 438 20 1: ok 3.51 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 20:40:49
+T38 fb 400 300 10 0: ok 0.75 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 20:40:50
+T38 rc=0 20:40:50
+power on 20:41:03
+found after 28 s
+stable up: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) 20:41:36
