@@ -1,0 +1,5 @@
+### /usr/share/relibc-tests/bins_dynamic/signals/pending_after_handler  (0.3 s)
+ok got1 == 1 && got2_inside == 0 && got2 == 1
+ok got1 == 1 && got2_inside == 0 && got2 == 1
+ok before == 0 && got2 == 1
+ok !sigismember(&pending, SIGUSR1) && !sigismember(&pending, SIGUSR2)
