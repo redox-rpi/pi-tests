@@ -1,0 +1,32 @@
+start 21:49:18
+power on 21:49:31
+T rbc-load rc=0: ok chain 40262 bytes, start 0x80000200, SDRAM running chained monitor open  21:49:40
+T sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 21:49:41
+T fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:49:46
+T fb 780 438 20 1: ok 3.11 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern rea 21:49:50
+T fb 400 300 10 0: ok 0.70 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 21:49:51
+T rc=0 21:49:51
+P12 reset sent 21:49:51
+P12 rbc-load rc=0: ok chain 38784 bytes, start 0x80000200, SDRAM running chained monitor open  21:50:00
+P12 sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 21:50:01
+P12 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:50:06
+P12 fb 780 438 20 1: ok 3.11 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern rea 21:50:10
+P12 fb 400 300 10 0: ok 0.70 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 21:50:11
+P12 rc=0 21:50:11
+TE reset sent 21:50:11
+TE rbc-load rc=0: ok chain 39300 bytes, start 0x80000200, SDRAM running chained monitor open  21:50:20
+TE sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 21:50:22
+TE fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:50:26
+TE fb 780 438 20 1: ok 3.16 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 21:50:30
+TE fb 400 300 10 0: ok 0.70 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 21:50:32
+TE rc=0 21:50:32
+TE2 reset sent 21:50:32
+TE2 rbc-load rc=0: ok chain 39300 bytes, start 0x80000200, SDRAM running chained monitor open  21:50:40
+TE2 sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 8 21:50:42
+TE2 fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 21:50:47
+TE2 fb 780 438 20 1: ok 3.11 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern rea 21:50:50
+TE2 fb 400 300 10 0: ok 0.70 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 21:50:52
+TE2 rc=0 21:50:52
+power on 21:51:04
+found after 28 s
+stable up: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) 21:51:38
