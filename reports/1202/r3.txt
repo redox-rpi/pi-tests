@@ -1,0 +1,14 @@
+### /usr/share/relibc-tests/bins_dynamic/stdio/printf_hhd  (0.3 s)
+ok strcmp(buf, "-31") == 0
+ok strcmp(buf, "-1 -56") == 0
+ok strcmp(buf, "127 -128") == 0
+ok strcmp(buf, "+5|   -5|-5   |") == 0
+ok strcmp(buf, "255 ff 377") == 0
+### echo ---  (0.2 s)
+---
+### /usr/share/relibc-tests/bins_dynamic/signals/siglongjmp  (0.3 s)
+ok sizeof(sigjmp_buf) >= 200
+ok seen[1] == 1 && r == 66 + 7
+ok r == 42 && sigismember(&old, SIGUSR1)
+ok r == 1 && !sigismember(&old, SIGUSR1)
+ok done && r == SIGUSR2 && !sigismember(&old, SIGUSR2)
