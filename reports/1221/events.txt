@@ -1,0 +1,10 @@
+start <v6>
+staged build_id = "v0.11.0-dev-158-gaa68757e+xde79+o6da5-dirty.3c488be7e23a" <v6>
+power cycle <v6>
+(1) boot: redox-rpi v0.11.0-dev-158-gaa68757e+xde79+o6da5-dirty.3c488be7e23a (netboot, 2026-12-23T23:22:12Z) <v6>
+(2) regression-set rc=0 12 pass, 0 fail, 19 skip in 81 s; FAIL:  <v6>
+(3) handled: 1; rc line: 0; SIGTRAP end: 1 <v6>
+(3) serial: EXCEPTION brktest 2, FATAL 0, Not an SVC 0, FAR_EL1 0, ESR_EL1 0, UNHANDLED 0 <v6>
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, FATAL 0 <v6>
+power cycle <v6>
+stable: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) <v6>
