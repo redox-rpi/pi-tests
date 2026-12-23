@@ -1,0 +1,21 @@
+start 13:55:07; maintainer OK to write the card typed in Pi Tests (OK 1183)
+prep power-on (person) 13:55:31
+prep: desktop (launcher 1), growfs 990->30372 MiB with one restart, Sopwith table LA..LJ seeded, df / 29.7G 13:58:23
+prep: shutdown over serial 14:01:05
+(1) now: plugged in (person) 14:02:28
+(1) now: bar with icons (person) 14:03:16
+(1) person: start sound played correctly 14:03:28
+(2) person: Super+Q does not close NetSurf (not a native app) 14:10:50
+(2) person: NetSurf cannot be closed (Super+Q, window close) either; agent killed it over serial 14:11:37
+(2) person: all other programs started from their icons and quit; (2c) no flicker in Ri-li and Tux Typing 14:18:03
+(2d) person: z y ä @ appear as typed in NetSurf 16:06:59
+(2b) person: mouse ok, no pointer stop of 1 s or more 16:08:09
+(3) person: typed STV (thinks) 16:15:27
+(3) person: about 50 or 75 points; hiscores.txt is 0 bytes, mtime 17:13 local (Sopwith rewrote it empty) 16:15:58
+(3) person photo: title screen shows the built-in default table (DLC 6500 … SDH 2000), not the seeded LA..LJ; score 50/75 below 2000, so no name prompt. Seed format not accepted; file now 0 bytes 16:18:21
+(3) correction from person: the name prompt DID come; the table shown at that moment was empty; typed STV. Afterwards hiscores.txt 0 bytes and the title screen shows the default table, so STV was not saved 16:18:58
+(6 early) person pressed power off by mistake: Pi 400 shut down. Feedback: the confirm in a terminal window looks bad; a COSMIC-style dialog would be nicer 16:20:54
+person: switched on with the F10 key 16:21:26
+(4) person: restart from the icon works, desktop back 16:22:13
+(5) skipped by person: power cut with Tux Paint was tested yesterday (1161, older card) 16:23:13
+boots 4, panicked 0, KERNEL PANIC 0, UNHANDLED 0, rootcheck 0, check FAILED 0
