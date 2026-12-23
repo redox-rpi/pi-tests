@@ -1,0 +1,13 @@
+start 22:18:47
+staged build_id = "v0.11.0-dev-69-gfc682e0f+xab94+o6da5" 22:18:47
+boot: redox-rpi v0.11.0-dev-69-gfc682e0f+xab94+o6da5 (netboot, 2026-12-23T21:56:03Z) 22:19:32
+(1) status: chip off firmware 0  22:19:38
+(2) hubs: 0 S2 0  bt scan lines: 3 22:20:16
+(3) legotrain: no LEGO train hub found: press the button on the hub so that its light flashes S3 1  (sercmd 15 s) 22:20:31
+(4) busy lines 0; hubs: 0 S4 0  22:21:36
+(5) Invalid argument 22:21:42
+(6) status: chip on  22:21:46
+(6) pi-test rc=0 PASS starts: 0 of 100 failed 22:21:58
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 22:22:01
+power cycle 22:22:13
+stable: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) 22:22:46
