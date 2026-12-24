@@ -1,0 +1,7 @@
+### unzip --help; echo RC:$?  (0.2 s)
+Usage: unzip <filename>
+Extracts every file of the zip archive into the current directory.
+RC:0
+### resize; echo RC:$?  (0.3 s)
+[999;999Hresize: the terminal did not report its size: Cursor position detection timed out.
+RC:1

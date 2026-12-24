@@ -1,0 +1,18 @@
+### inputd --version; echo RC:$?  (0.2 s)
+inputd: invalid argument: --version
+inputd [-K keymap|--keymap-file file|--keymap-boot [file]|--keymap|-A vt|--keymaps|--help]
+(no argument: run the input daemon)
+-A vt       : set current virtual display
+-K keymap   : set keyboard mapping
+--keymap-file file
+: set the keyboard mapping named in file (e.g. /etc/keymap);
+nothing if the file does not exist
+--keymap-boot [file]
+: set the keyboard mapping from KEYMAP= in the environment or
+on the kernel command line (on a Raspberry Pi: cmdline.txt
+on the card's FAT partition), else from file (default
+/etc/keymap), else from the firmware's rpi-country-code
+(Pi 400); nothing if none names one
+--keymap    : print the active keyboard mapping
+--keymaps   : list available keyboard mappings
+RC:1
