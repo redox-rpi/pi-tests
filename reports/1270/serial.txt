@@ -1,0 +1,1038 @@
+T18-34-29.658Z [smolnetd@netstack::router:55 WARN] No route found for destination: <v6>
+vc4d: vblank: 60 interrupts; flips shown on the interrupt 41, on the timer 1
+vc4d: flip: 12736 copies, 4521 MB, 11 deferred, 0 changed before flush
+kstop
+kstop: halting through the BCM2835 watchdog�rpi-boot-stub: devicetree at 0x2e34de00
+rpi-boot-stub: peripherals at 0xfe000000 (devicetree /soc)
+rpi-boot-stub: devicetree 57852 bytes, copied from 0x2e34de00 to 0x258000 (57856 bytes for the kernel)
+rpi-boot-stub: initramfs 0x2e35c000..0x2efff264, 12940 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x3e302000
+rpi-boot-stub: from the command line: REDOXFS_UUID=c51e09b7-7d2d-41c5-a1ac-eff22f4a3a1e
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: from the command line: quiet, QUIET=1
+rpi-boot-stub: from the command line: VC4D_CHECK=off
+rpi-boot-stub: area 0x27f000..0x2e34d000 free
+rpi-boot-stub: area 0x2f000000..0x3b300000 free
+rpi-boot-stub: area 0x40000000..0xfc000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: boot screen drawn (26369 us)
+rpi-boot-stub: starting the kernel at 0xffffff0000063960
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3940 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 8000 KB
+kernel::memory::dma_zone:INFO -- DMA zone: 262144 KiB below 0x40000000 for DMA buffers (RAM up to 0xfc000000)
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3b2b8000, idmap=0x3b2b9000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+rpi-firmwared: SD card slot power cycled, on at 3.3 V
+rpi-firmwared: the firmware draws no boot steps (tag 0x000f0002: firmware error 0x80000001), none sent in this boot
+vesad: 1920x1080 stride 1920 at 0x3E302000
+fbbootlogd: mapped display
+bcm2835-sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100
+bcm2835-sdhcid: EMMC2 clock 100 MHz
+bcm2835-sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz
+bcm2835-sdhcid: card of 30436 MiB, 4 bit at 25000 kHz, init attempt 1
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+rpi-fbd: off (vc4d is the default on the BCM2711 with a monitor at boot; DISPLAY_DRIVER=rpi-fb keeps rpi-fbd)
+growfs: partition 2 from 357 MiB to 30372 MiB (the whole card), then restart
+kreset�rpi-boot-stub: devicetree at 0x2e34de00
+rpi-boot-stub: peripherals at 0xfe000000 (devicetree /soc)
+rpi-boot-stub: devicetree 57852 bytes, copied from 0x2e34de00 to 0x258000 (57856 bytes for the kernel)
+rpi-boot-stub: initramfs 0x2e35c000..0x2efff264, 12940 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x3e302000
+rpi-boot-stub: from the command line: REDOXFS_UUID=c51e09b7-7d2d-41c5-a1ac-eff22f4a3a1e
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: from the command line: quiet, QUIET=1
+rpi-boot-stub: from the command line: VC4D_CHECK=off
+rpi-boot-stub: area 0x27f000..0x2e34d000 free
+rpi-boot-stub: area 0x2f000000..0x3b300000 free
+rpi-boot-stub: area 0x40000000..0xfc000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: boot screen drawn (26365 us)
+rpi-boot-stub: starting the kernel at 0xffffff0000063960
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3940 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 8000 KB
+kernel::memory::dma_zone:INFO -- DMA zone: 262144 KiB below 0x40000000 for DMA buffers (RAM up to 0xfc000000)
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3b2b8000, idmap=0x3b2b9000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+rpi-firmwared: SD card slot power cycled, on at 3.3 V
+rpi-firmwared: the firmware draws no boot steps (tag 0x000f0002: firmware error 0x80000001), none sent in this boot
+vesad: 1920x1080 stride 1920 at 0x3E302000
+fbbootlogd: mapped display
+bcm2835-sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100
+bcm2835-sdhcid: EMMC2 clock 100 MHz
+bcm2835-sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz
+bcm2835-sdhcid: card of 30436 MiB, 4 bit at 25000 kHz, init attempt 1
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+rpi-fbd: off (vc4d is the default on the BCM2711 with a monitor at boot; DISPLAY_DRIVER=rpi-fb keeps rpi-fbd)
+growfs: RedoxFS on /scheme/disk.mmc/0p1 from 357 MiB to 30372 MiB
+removing handle: id: 2, Some(Disk(0))
+minimum size: 239.11 MB (228.03 MiB)
+maximum size: 31.85 GB (29.66 GiB)
+new size: 31.85 GB (29.66 GiB)
+growing by 31473532928
+redoxfs-resize: resized filesystem on /scheme/disk.mmc/0p1
+	uuid: c51e09b7-7d2d-41c5-a1ac-eff22f4a3a1e
+	size: 31.85 GB (29.66 GiB)
+	used: 238.87 MB (227.80 MiB)
+	free: 31.61 GB (29.44 GiB)
+removing handle: id: 3, Some(Partition(0, 1))
+removing handle: id: 5, Some(Disk(0))
+removing handle: id: 6, Some(Partition(0, 0))
+removing handle: id: 4, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+init: switchroot to /usr /etc
+1970-01-01T01-00-06.191+01:00 [@hwd:18 INFO] using devicetree backend
+1970-01-01T01-00-06.252+01:00 [@pcid::cfg_access::brcmstb:109 INFO] pcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)
+1970-01-01T01-00-06.253+01:00 [@pcid::cfg_access::brcmstb:160 INFO] pcid: PCIe bridge reset 0x3 (bridge in reset)
+1970-01-01T01-00-06.257+01:00 [@pcid::cfg_access::brcmstb:171 INFO] pcid: PCIe bridge out of reset, revision 0x304
+1970-01-01T01-00-06.258+01:00 [@pcid::cfg_access::brcmstb:186 INFO] pcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead
+1970-01-01T01-00-06.359+01:00 [@pcid::cfg_access::brcmstb:232 INFO] pcid: PCIe link up (status 0xb0)
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+1970-01-01T01-00-06.450+01:00 [@pcid::cfg_access::brcmstb:393 INFO] pcid: firmware loaded the VL805 firmware
+1970-01-01T01-00-06.461+01:00 [@pcid::cfg_access::brcmstb:323 INFO] pcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)
+1970-01-01T01-00-06.462+01:00 [@pcid::cfg_access::brcmstb:262 INFO] pcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)
+1970-01-01T01-00-06.463+01:00 [@pcid::cfg_access::brcmstb:267 INFO] pcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)
+1970-01-01T01-00-06.464+01:00 [@pcid:251 INFO] PCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV
+1970-01-01T01-00-06.465+01:00 [@pcid:348 INFO] PCI <v6>.0 14E4:2711 <addr> PciPciBridge
+1970-01-01T01-00-06.466+01:00 [@pcid:348 INFO] PCI <v6>.0 1106:3483 0C.03.30.01 UsbController Xhci
+inputd: keyboard layout de from the command line
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC <mac> from the devicetree
+bcmgenetd: port select
+bcmgenetd: MAC reset
+bcmgenetd: MAC reset done
+bcmgenetd: link up, Mbit1000
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+vc4d: display driver Vc4d: the default on the BCM2711 with a monitor at boot
+vc4d: BCM2711, HVS5: the firmware's mode, no mode registers, no EDID (VC4D_EDID=on or /etc/vc4d-edid-on reads it)
+vc4d: ddc: /scheme/ddc opens HDMI0's DDC bus at its first use
+vc4d: ddc: DDC/CI at 0x37 on /scheme/ddc
+vc4d: HVS at 0xfe400000, id 0x64647276, enabled
+vc4d: dispctrl 0x9a0ddfff dispstat 0x00000000
+vc4d: channel 0: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x119b0000 (mode 0, frame 0)
+vc4d: channel 1: ctrl 0x87800438 bkgnd 0x81000000 list 1636 active 1636 stat 0xc0014438 (mode 3, frame 20)
+vc4d: channel 1: 1920x1080, list [4800d807, 00000000, 4000fff0, 04380780, 04370000, fe302000, feae9200, 00001e00, 80000000]
+vc4d: channel 2: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x10300000 (mode 0, frame 0)
+vc4d: taking over channel 1 at 1920x1080
+unexpected irq num 1023
+unexpected irq num 1023
+vc4d: irq probe: hvs at 0xfe400000, DISPCTRL DISPSTAT DISPSTAT before [9a0ddfff, 00200000, 00200000] after [9a0ddfff, 00200000, 00200000], /scheme/irq/phandle-1/0,97,4: 123 interrupts in 1000 ms
+vc4d: irq probe: pv2 at 0xfe20a000, CONTROL INTEN INTSTAT before [07174001, 00000000, 00000000] after [07174001, 00000000, 00000000], /scheme/irq/phandle-1/0,101,4: 0 interrupts in 1000 ms
+vc4d: flip: two scanout buffers, damage copied
+vc4d: vblank: pixel valve 2, /scheme/irq/phandle-1/0,101,4
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+bcm2835-gpiod: 54 pins at 0xfe200000
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+bcm2835-sdiod: wifi.wlan0 registered
+1970-01-01T01-00-09.564+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-09.775+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+1970-01-01T01-00-09.837+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+1970-01-01T01-00-10.041+01:00 [@xhcid::xhci::device::enumerator:115 INFO] Device on port 1 was attached
+Super+F1: boot messages
+⏎                                                                                redox login: redox login: 1970-01-01T01-00-10.077+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-10.090+01:00 [@usbhubd:252 INFO] power on port 2
+1970-01-01T01-00-10.112+01:00 [@usbhubd:252 INFO] power on port 3
+1970-01-01T01-00-10.129+01:00 [@usbhubd:252 INFO] power on port 4
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+ddcd: display driver Vc4d: the default on the BCM2711 with a monitor at boot
+ddcd: vc4d is the display driver (DISPLAY_DRIVER=vc4d), it serves /scheme/ddc
+bcm2835-audiohwd: no headphone jack on this board (raspberrypi,400), HDMI only
+dvp sw_init=0x00000000 misc_config=0x00000000
+bcm2835-audiohwd: hdmi: HDMI hdmi0 at 0xfef00700, hotplug yes, HDMI mode, pixel clock 148.500 MHz (phy), sample clock from 108.000 MHz (dvp), N 5644 CTS 148478, DMA channel 0 (DREQ 10), 8 x 512 frames
+bcm2835-audiohwd: outputs hdmi, playing on hdmi (built-in)
+timesync: clock set to 2026-12-24 14:37:52 UTC from the build time
+timesync: clock set to 2026-12-24 18:38:38 UTC, offset +14446.631 s (pool.ntp.org (<addr>) +14446.668 s, pool.ntp.org (<addr>) +14446.631 s, pool.ntp.org (<addr>) +14446.631 s)
+Finished graphical debug
+vc4d: no primary plane, firmware list again
+fbbootlogd: another VT is active, display released
+2026-12-24T19-38-38.885+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+2026-12-24T19-38-38.893+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-24T19-38-38.894+01:00 [@usbhubd:295 INFO] reset port 1
+vc4d: no primary plane, firmware list again
+2026-12-24T19-38-38.900+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-38-38.904+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-38-38.906+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+vc4d: list 1 at 1792: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+vc4d: list 2 at 2048: [Plane { bus: 3255832576, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c2101000, c0c0c0c0, 00001e00, 80000000]
+vc4d: list 3 at 2304: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+vc4d: list 4 at 1792: [Plane { bus: 3255832576, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c2101000, c0c0c0c0, 00001e00, 80000000]
+bootstrap: initfs released, 12692 KiB back to the kernel
+init: initfs released
+2026-12-24T19-38-39.909+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-38-39.930+01:00 [@usbhubd:150 INFO] attach port 1.1 at xHCI speed 3
+2026-12-24T19-38-39.931+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-24T19-38-39.933+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-24T19-38-39.958+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-24T19-38-40.556+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T19-38-40.609+01:00 [@usbhubd:252 INFO] power on port 1
+2026-12-24T19-38-40.630+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-24T19-38-40.663+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-24T19-38-40.668+01:00 [@usbhubd:252 INFO] power on port 4
+logsink: writing the system log to /var/log/boot.log
+2026-12-24T19-38-41.567+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-38-41.588+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-24T19-38-41.589+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T19-38-41.591+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-38-41.592+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-24T19-38-41.662+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-sdcard-104f23
+2026-12-24T19-38-42.151+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T19-38-42.173+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-24T19-38-42.185+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T19-38-42.186+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T19-38-42.190+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-24T19-38-42.192+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-24T19-38-42.194+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-24T19-38-42.192+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-24T19-38-42.195+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-38-42.197+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-38-42.201+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-24T19-38-42.203+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-38-42.208+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-24T19-38-42.228+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T19-38-42.270+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+startup-sound: played (hdmi)
+2026-12-24T19-38-43.232+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-38-43.253+01:00 [@usbhubd:150 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-24T19-38-43.254+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-24T19-38-43.257+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-38-43.258+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 2 parent_port_num 1
+2026-12-24T19-38-43.320+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+2026-12-24T19-38-43.381+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+failed to load icon None
+2026-12-24T19-38-43.392+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 0
+2026-12-24T19-38-43.402+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-24T19-38-43.403+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-38-43.403+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 1
+2026-12-24T19-38-43.405+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T19-38-43.411+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-24T19-38-43.412+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-24T19-38-43.415+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-24T19-38-43.415+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-24T19-38-43.470+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-24T19-38-44.421+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-38-44.442+01:00 [@usbhubd:150 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-24T19-38-44.443+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T19-38-44.445+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-38-44.446+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-24T19-38-44.472+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-24T19-38-44.485+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.4, interface 0
+2026-12-24T19-38-44.486+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-24T19-38-44.487+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-38-44.492+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+bcm2835-audiohwd: hdmi: measured 44081 frames/s
+vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+vc4d: no primary plane, firmware list again
+fbbootlogd: mapped display
+fbbootlogd: another VT is active, display released
+vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+fbbootlogd: another VT is active, display released
+vc4d: vblank: 60 interrupts; flips shown on the interrupt 48, on the timer 0
+vc4d: flip: 154 copies, 210 MB, 15 deferred, 0 changed before flush
+pipeline execution error: process (72) ended by signal SIGTERM
+bcm2835-audiohwd: stopped, hdmi output off
+kreset�rpi-boot-stub: devicetree at 0x2e34de00
+rpi-boot-stub: peripherals at 0xfe000000 (devicetree /soc)
+rpi-boot-stub: devicetree 57852 bytes, copied from 0x2e34de00 to 0x258000 (57856 bytes for the kernel)
+rpi-boot-stub: initramfs 0x2e35c000..0x2efff264, 12940 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x3e302000
+rpi-boot-stub: from the command line: REDOXFS_UUID=c51e09b7-7d2d-41c5-a1ac-eff22f4a3a1e
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: from the command line: quiet, QUIET=1
+rpi-boot-stub: from the command line: VC4D_CHECK=off
+rpi-boot-stub: area 0x27f000..0x2e34d000 free
+rpi-boot-stub: area 0x2f000000..0x3b300000 free
+rpi-boot-stub: area 0x40000000..0xfc000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: boot screen drawn (27035 us)
+rpi-boot-stub: starting the kernel at 0xffffff0000063960
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3940 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 8000 KB
+kernel::memory::dma_zone:INFO -- DMA zone: 262144 KiB below 0x40000000 for DMA buffers (RAM up to 0xfc000000)
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3b2b8000, idmap=0x3b2b9000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+rpi-firmwared: SD card slot power cycled, on at 3.3 V
+rpi-firmwared: the firmware draws no boot steps (tag 0x000f0002: firmware error 0x80000001), none sent in this boot
+vesad: 1920x1080 stride 1920 at 0x3E302000
+fbbootlogd: mapped display
+bcm2835-sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100
+bcm2835-sdhcid: EMMC2 clock 100 MHz
+bcm2835-sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz
+bcm2835-sdhcid: card of 30436 MiB, 4 bit at 25000 kHz, init attempt 1
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+rpi-fbd: off (vc4d is the default on the BCM2711 with a monitor at boot; DISPLAY_DRIVER=rpi-fb keeps rpi-fbd)
+removing handle: id: 2, Some(Disk(0))
+removing handle: id: 4, Some(Disk(0))
+removing handle: id: 5, Some(Partition(0, 0))
+removing handle: id: 3, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+init: switchroot to /usr /etc
+1970-01-01T01-00-02.161+01:00 [@hwd:18 INFO] using devicetree backend
+1970-01-01T01-00-02.223+01:00 [@pcid::cfg_access::brcmstb:109 INFO] pcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)
+1970-01-01T01-00-02.224+01:00 [@pcid::cfg_access::brcmstb:160 INFO] pcid: PCIe bridge reset 0x3 (bridge in reset)
+1970-01-01T01-00-02.228+01:00 [@pcid::cfg_access::brcmstb:171 INFO] pcid: PCIe bridge out of reset, revision 0x304
+1970-01-01T01-00-02.229+01:00 [@pcid::cfg_access::brcmstb:186 INFO] pcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead
+1970-01-01T01-00-02.330+01:00 [@pcid::cfg_access::brcmstb:232 INFO] pcid: PCIe link up (status 0xb0)
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+1970-01-01T01-00-02.422+01:00 [@pcid::cfg_access::brcmstb:393 INFO] pcid: firmware loaded the VL805 firmware
+1970-01-01T01-00-02.433+01:00 [@pcid::cfg_access::brcmstb:323 INFO] pcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)
+1970-01-01T01-00-02.434+01:00 [@pcid::cfg_access::brcmstb:262 INFO] pcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)
+1970-01-01T01-00-02.435+01:00 [@pcid::cfg_access::brcmstb:267 INFO] pcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)
+1970-01-01T01-00-02.436+01:00 [@pcid:251 INFO] PCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV
+1970-01-01T01-00-02.437+01:00 [@pcid:348 INFO] PCI <v6>.0 14E4:2711 <addr> PciPciBridge
+1970-01-01T01-00-02.438+01:00 [@pcid:348 INFO] PCI <v6>.0 1106:3483 0C.03.30.01 UsbController Xhci
+inputd: keyboard layout de from the command line
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC <mac> from the devicetree
+bcmgenetd: port select
+bcmgenetd: MAC reset
+bcmgenetd: MAC reset done
+bcmgenetd: link up, Mbit1000
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+vc4d: display driver Vc4d: the default on the BCM2711 with a monitor at boot
+vc4d: BCM2711, HVS5: the firmware's mode, no mode registers, no EDID (VC4D_EDID=on or /etc/vc4d-edid-on reads it)
+vc4d: ddc: /scheme/ddc opens HDMI0's DDC bus at its first use
+vc4d: ddc: DDC/CI at 0x37 on /scheme/ddc
+vc4d: HVS at 0xfe400000, id 0x64647276, enabled
+vc4d: dispctrl 0x9a0ddfff dispstat 0x00000000
+vc4d: channel 0: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x119b0000 (mode 0, frame 1)
+vc4d: channel 1: ctrl 0x87800438 bkgnd 0x81000000 list 1636 active 1636 stat 0xa005832a (mode 2, frame 24)
+vc4d: channel 1: 1920x1080, list [4800d807, 00000000, 4000fff0, 04380780, 032c0000, fe302000, fe8f4800, 00001e00, 80000000]
+vc4d: channel 2: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x10300000 (mode 0, frame 0)
+vc4d: taking over channel 1 at 1920x1080
+vc4d: irq probe: hvs at 0xfe400000, DISPCTRL DISPSTAT DISPSTAT before [9a0ddfff, 00000000, 00000000] after [9a0ddfff, 00000000, 00000000], /scheme/irq/phandle-1/0,97,4: 124 interrupts in 1000 ms
+vc4d: irq probe: pv2 at 0xfe20a000, CONTROL INTEN INTSTAT before [07174001, 00000000, 00000000] after [07174001, 00000000, 00000000], /scheme/irq/phandle-1/0,101,4: 0 interrupts in 1000 ms
+vc4d: flip: two scanout buffers, damage copied
+fbbootlogd: handoff requested
+vc4d: vblank: pixel valve 2, /scheme/irq/phandle-1/0,101,4
+fbbootlogd: mapped display
+bcm2835-gpiod: 54 pins at 0xfe200000
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+bcm2835-sdiod: wifi.wlan0 registered
+1970-01-01T01-00-05.570+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-05.781+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+1970-01-01T01-00-05.842+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+1970-01-01T01-00-06.054+01:00 [@xhcid::xhci::device::enumerator:115 INFO] Device on port 1 was attached
+Super+F1: boot messages
+⏎                                                                                redox login: redox login: 1970-01-01T01-00-06.082+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-06.088+01:00 [@usbhubd:252 INFO] power on port 2
+1970-01-01T01-00-06.094+01:00 [@usbhubd:252 INFO] power on port 3
+1970-01-01T01-00-06.100+01:00 [@usbhubd:252 INFO] power on port 4
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+ddcd: display driver Vc4d: the default on the BCM2711 with a monitor at boot
+ddcd: vc4d is the display driver (DISPLAY_DRIVER=vc4d), it serves /scheme/ddc
+bcm2835-audiohwd: no headphone jack on this board (raspberrypi,400), HDMI only
+dvp sw_init=0x00000000 misc_config=0x00000000
+bcm2835-audiohwd: hdmi: HDMI hdmi0 at 0xfef00700, hotplug yes, HDMI mode, pixel clock 148.500 MHz (phy), sample clock from 108.000 MHz (dvp), N 5644 CTS 148478, DMA channel 0 (DREQ 10), 8 x 512 frames
+bcm2835-audiohwd: outputs hdmi, playing on hdmi (built-in)
+timesync: clock set to 2026-12-24 18:38:38 UTC from the saved time
+timesync: clock set to 2026-12-24 18:43:30 UTC, offset +292.884 s (pool.ntp.org (<addr>) +292.888 s, pool.ntp.org (<addr>) +292.884 s, pool.ntp.org (<addr>) +292.884 s)
+Finished graphical debug
+vc4d: no primary plane, firmware list again
+2026-12-24T19-43-31.107+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+vc4d: no primary plane, firmware list again
+vc4d: list 1 at 1792: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+2026-12-24T19-43-31.151+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-24T19-43-31.153+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T19-43-31.159+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-43-31.164+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-43-31.168+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+vc4d: list 2 at 2048: [Plane { bus: 3255832576, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c2101000, c0c0c0c0, 00001e00, 80000000]
+fbbootlogd: another VT is active, display released
+vc4d: list 3 at 2304: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+vc4d: list 4 at 1792: [Plane { bus: 3255832576, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c2101000, c0c0c0c0, 00001e00, 80000000]
+bootstrap: initfs released, 12692 KiB back to the kernel
+init: initfs released
+2026-12-24T19-43-32.171+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-43-32.192+01:00 [@usbhubd:150 INFO] attach port 1.1 at xHCI speed 3
+2026-12-24T19-43-32.193+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-24T19-43-32.195+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-24T19-43-32.212+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-24T19-43-32.885+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T19-43-33.028+01:00 [@usbhubd:252 INFO] power on port 1
+2026-12-24T19-43-33.033+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-24T19-43-33.037+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-24T19-43-33.041+01:00 [@usbhubd:252 INFO] power on port 4
+logsink: writing the system log to /var/log/boot.log
+2026-12-24T19-43-33.895+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-43-33.916+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-24T19-43-33.917+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T19-43-33.920+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-43-33.921+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-24T19-43-34.010+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+2026-12-24T19-43-34.091+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T19-43-34.096+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-24T19-43-34.107+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-24T19-43-34.108+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-43-34.111+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-24T19-43-34.118+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T19-43-34.119+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T19-43-34.120+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-24T19-43-34.142+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-24T19-43-34.143+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-24T19-43-34.144+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-24T19-43-34.144+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-sdcard-104f23
+2026-12-24T19-43-34.175+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-43-34.177+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T19-43-34.198+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+startup-sound: played (hdmi)
+failed to load icon None
+2026-12-24T19-43-35.179+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-43-35.200+01:00 [@usbhubd:150 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-24T19-43-35.201+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-24T19-43-35.203+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-43-35.204+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 2 parent_port_num 1
+2026-12-24T19-43-35.264+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+2026-12-24T19-43-35.279+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T19-43-35.288+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 0
+2026-12-24T19-43-35.297+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-24T19-43-35.298+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-43-35.299+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 1
+2026-12-24T19-43-35.301+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T19-43-35.311+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-24T19-43-35.311+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-24T19-43-35.312+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-24T19-43-35.329+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-24T19-43-35.360+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-24T19-43-36.317+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-43-36.338+01:00 [@usbhubd:150 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-24T19-43-36.339+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T19-43-36.342+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-43-36.342+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-24T19-43-36.368+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-24T19-43-36.382+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.4, interface 0
+2026-12-24T19-43-36.383+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-24T19-43-36.384+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-43-36.389+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+bcm2835-audiohwd: hdmi: measured 44031 frames/s
+2026-12-24T18-44-29.634Z [smolnetd@netstack::router:62 WARN] No route found for destination: <v6>
+vc4d: edid: BCM2711 HDMI0 DDC controller at 0xfef04500, auto-i2c at 0xfef00b00, released
+vc4d: vblank: 60 interrupts; flips shown on the interrupt 58, on the timer 1
+vc4d: flip: 228 copies, 783 MB, 84 deferred, 0 changed before flush
+vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+vc4d: no primary plane, firmware list again
+fbbootlogd: mapped display
+fbbootlogd: another VT is active, display released
+vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+fbbootlogd: another VT is active, display released
+vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+fbbootlogd: another VT is active, display released
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Type `desktop` to start the graphical desktop (beta).
+
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# p]0;root: /home/rootroot:~# pk]0;root: /home/rootroot:~# pkg]0;root: /home/rootroot:~# pkg ]0;root: /home/rootroot:~# pkg -]0;root: /home/rootroot:~# pkg --]0;root: /home/rootroot:~# pkg --y]0;root: /home/rootroot:~# pkg --ye]0;root: /home/rootroot:~# pkg --yes]0;root: /home/rootroot:~# pkg --yes ]0;root: /home/rootroot:~# pkg --yes u]0;root: /home/rootroot:~# pkg --yes up]0;root: /home/rootroot:~# pkg --yes upd]0;root: /home/rootroot:~# pkg --yes upda]0;root: /home/rootroot:~# pkg --yes updat]0;root: /home/rootroot:~# pkg --yes update]0;root: /home/rootroot:~# pkg --yes update;]0;root: /home/rootroot:~# pkg --yes update; ]0;root: /home/rootroot:~# pkg --yes update; e]0;root: /home/rootroot:~# pkg --yes update; ec]0;root: /home/rootroot:~# pkg --yes update; ech]0;root: /home/rootroot:~# pkg --yes update; echo]0;root: /home/rootroot:~# pkg --yes update; echo ]0;root: /home/rootroot:~# pkg --yes update; echo P]0;root: /home/rootroot:~# pkg --yes update; echo PK]0;root: /home/rootroot:~# pkg --yes update; echo PKG]0;root: /home/rootroot:~# pkg --yes update; echo PKGR]0;root: /home/rootroot:~# pkg --yes update; echo PKGRC]0;root: /home/rootroot:~# pkg --yes update; echo PKGRC ]0;root: /home/rootroot:~# pkg --yes update; echo PKGRC $]0;root: /home/rootroot:~# pkg --yes update; echo PKGRC $?]0;root: /home/rootroot:~# pkg --yes update; echo PKGRC $?
+    Fetching  [  0%] [00:00:00] [                                     ] 0/5 (0s)    Fetching metadata [  0%] [00:00:00] [                             ] 0/5 (0s)    Fetching orbutils [  0%] [00:00:00] [                             ] 0/5 (0s)    Fetching orbutils [ 20%] [00:00:00] [=====>                       ] 1/5 (0s)    Fetching rpi-desktop [ 20%] [00:00:00] [=====>                    ] 1/5 (0s)    Fetching rpi-desktop [ 40%] [00:00:00] [==========>               ] 2/5 (0s)    Fetching sdl1 [ 40%] [00:00:00] [=============>                   ] 2/5 (0s)    Fetching sdl1 [ 60%] [00:00:00] [===================>             ] 3/5 (0s)    Fetching sdl2 [ 60%] [00:00:00] [===================>             ] 3/5 (0s)    Fetching sdl2 [ 80%] [00:00:00] [==========================>      ] 4/5 (0s)    Fetching sopwith [ 80%] [00:00:00] [========================>     ] 4/5 (0s)    Fetching sopwith [100%] [00:00:00] [==============================] 5/5 (0s)Fetch complete.
+
+Packages to update:
+  ~ orbutils
+  ~ rpi-desktop
+  ~ sdl1
+  ~ sdl2
+  ~ sopwith
+
+  Download size:  12.7 MB
+  Install size:   12.7 MB
+  Uninstall size: 12.7 MB
+
+ Downloading  [  0%] [00:00:00] [                     ] 0 B/7.38 MiB (0 B/s, 0s) Downloading orbutils.pkgar [  0%] [00:00:00] [       ] 0 B/7.38 MiB (0 B/s, 0s) Downloading orbutils.pkgar [  0%] [00:00:00] [] 8.00 KiB/7.38 MiB (580.69 KiB/s, 13s)                                                                           Downloading orbutils.pkgar [  0%] [00:00:00] [] 16.00 KiB/7.38 MiB (599.60 KiB/s, 13s)                                                                          Downloading orbutils.pkgar [  0%] [00:00:00] [] 24.00 KiB/7.38 MiB (622.45 KiB/s, 12s)                                                                          Downloading orbutils.pkgar [  0%] [00:00:00] [] 32.00 KiB/7.38 MiB (654.33 KiB/s, 12s)                                                                          Downloading orbutils.pkgar [  1%] [00:00:00] [] 38.52 KiB/7.38 MiB (692.39 KiB/s, 11s)                                                                          Downloading orbutils.pkgar [  1%] [00:00:00] [] 46.52 KiB/7.38 MiB (760.27 KiB/s, 10s)                                                                          Downloading orbutils.pkgar [  1%] [00:00:00] [] 54.52 KiB/7.38 MiB (807.41 KiB/s, 9s)                                                                           Downloading orbutils.pkgar [  1%] [00:00:00] [] 62.52 KiB/7.38 MiB (858.77 KiB/s, 9s)                                                                           Downloading orbutils.pkgar [  1%] [00:00:00] [] 70.52 KiB/7.38 MiB (914.96 KiB/s, 8s)                                                                           Downloading orbutils.pkgar [  1%] [00:00:00] [] 78.52 KiB/7.38 MiB (986.21 KiB/s, 8s)                                                                           Downloading orbutils.pkgar [  1%] [00:00:00] [] 86.52 KiB/7.38 MiB (1.03 MiB/s, 7s)                                                                             Downloading orbutils.pkgar [  1%] [00:00:00] [] 94.52 KiB/7.38 MiB (1.10 MiB/s, 7s)                                                                             Downloading orbutils.pkgar [  1%] [00:00:00] [] 102.51 KiB/7.38 MiB (1.17 MiB/s, 6s)                                                                            Downloading orbutils.pkgar [  1%] [00:00:00] [] 110.51 KiB/7.38 MiB (1.75 MiB/s, 4s)                                                                            Downloading orbutils.pkgar [  2%] [00:00:00] [] 118.51 KiB/7.38 MiB (1.81 MiB/s, 4s)                                                                            Downloading orbutils.pkgar [  2%] [00:00:00] [] 126.51 KiB/7.38 MiB (1.86 MiB/s, 4s)                                                                            Downloading orbutils.pkgar [  2%] [00:00:00] [] 134.51 KiB/7.38 MiB (1.92 MiB/s, 4s)                                                                            Downloading orbutils.pkgar [  2%] [00:00:00] [] 142.51 KiB/7.38 MiB (2.01 MiB/s, 4s)                                                                            Downloading orbutils.pkgar [  7%] [00:00:00] [] 558.51 KiB/7.38 MiB (6.20 MiB/s, 1s)                                                                            Downloading orbutils.pkgar [ 14%] [00:00:00] [] 1.01 MiB/7.38 MiB (5.60 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 14%] [00:00:00] [] 1.02 MiB/7.38 MiB (5.59 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 14%] [00:00:00] [] 1.03 MiB/7.38 MiB (5.59 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 17%] [00:00:00] [] 1.23 MiB/7.38 MiB (5.52 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 25%] [00:00:00] [] 1.86 MiB/7.38 MiB (5.53 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 27%] [00:00:00] [] 2.02 MiB/7.38 MiB (5.06 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 27%] [00:00:00] [] 2.03 MiB/7.38 MiB (5.06 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 28%] [00:00:00] [] 2.04 MiB/7.38 MiB (5.06 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 31%] [00:00:00] [] 2.30 MiB/7.38 MiB (5.03 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 41%] [00:00:00] [] 3.03 MiB/7.38 MiB (4.92 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 41%] [00:00:00] [] 3.04 MiB/7.38 MiB (4.92 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 41%] [00:00:00] [] 3.05 MiB/7.38 MiB (4.92 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 45%] [00:00:00] [] 3.36 MiB/7.38 MiB (4.91 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 54%] [00:00:00] [] 3.98 MiB/7.38 MiB (4.92 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 55%] [00:00:00] [] 4.04 MiB/7.38 MiB (4.89 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 55%] [00:00:00] [] 4.05 MiB/7.38 MiB (4.89 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 61%] [00:00:00] [] 4.48 MiB/7.38 MiB (4.88 MiB/s, 1s)                                                                              Downloading orbutils.pkgar [ 68%] [00:00:01] [] 5.05 MiB/7.38 MiB (4.87 MiB/s, 0s)                                                                              Downloading orbutils.pkgar [ 68%] [00:00:01] [] 5.05 MiB/7.38 MiB (4.87 MiB/s, 0s)                                                                              Downloading orbutils.pkgar [ 69%] [00:00:01] [] 5.06 MiB/7.38 MiB (4.87 MiB/s, 0s)                                                                              Downloading orbutils.pkgar [ 73%] [00:00:01] [] 5.42 MiB/7.38 MiB (4.87 MiB/s, 0s)                                                                              Downloading orbutils.pkgar [ 82%] [00:00:01] [] 6.05 MiB/7.38 MiB (4.88 MiB/s, 0s)                                                                              Downloading orbutils.pkgar [ 82%] [00:00:01] [] 6.05 MiB/7.38 MiB (4.87 MiB/s, 0s)                                                                              Downloading orbutils.pkgar [ 82%] [00:00:01] [] 6.06 MiB/7.38 MiB (4.87 MiB/s, 0s)                                                                              Downloading orbutils.pkgar [ 90%] [00:00:01] [] 6.67 MiB/7.38 MiB (4.87 MiB/s, 0s)                                                                              Downloading orbutils.pkgar [ 96%] [00:00:01] [] 7.06 MiB/7.38 MiB (4.88 MiB/s, 0s)                                                                              Downloading orbutils.pkgar [ 96%] [00:00:01] [] 7.07 MiB/7.38 MiB (4.88 MiB/s, 0s)                                                                              Downloading orbutils.pkgar [ 97%] [00:00:01] [] 7.17 MiB/7.38 MiB (4.88 MiB/s, 0s)                                                                                 Checking  [100%] [00:00:00] [=====================================] 0/0 (0s)    Checking orbutils [100%] [00:00:00] [=============================] 0/0 (0s)  Extracting  [100%] [00:00:00] [=====================================] 0/0 (0s)  Extracting orbutils [100%] [00:00:00] [=============================] 0/0 (0s)  Extracting  [  0%] [00:00:00] [                                     ] 0/1 (0s)  Extracting orbutils [  0%] [00:00:00] [                             ] 0/1 (0s)  Extracting orbutils [100%] [00:00:00] [=============================] 1/1 (0s) Downloading  [  0%] [00:00:00] [                     ] 0 B/5.99 KiB (0 B/s, 0s) Downloading rpi-desktop.pkgar [  0%] [00:00:00] [    ] 0 B/5.99 KiB (0 B/s, 0s) Downloading rpi-desktop.pkgar [100%] [00:00:00] [] 5.99 KiB/5.99 KiB (488.06 KiB/s, 0s)                                                                            Checking  [100%] [00:00:00] [=====================================] 0/0 (0s)    Checking rpi-desktop [100%] [00:00:00] [==========================] 0/0 (0s)  Extracting  [100%] [00:00:00] [=====================================] 0/0 (0s)  Extracting rpi-desktop [100%] [00:00:00] [==========================] 0/0 (0s)  Extracting  [  0%] [00:00:00] [                                     ] 0/1 (0s)  Extracting rpi-desktop [  0%] [00:00:00] [                          ] 0/1 (0s)  Extracting rpi-desktop [100%] [00:00:00] [==========================] 1/1 (0s) Downloading  [  0%] [00:00:00] [                  ] 0 B/1010.96 KiB (0 B/s, 0s) Downloading sdl1.pkgar [  0%] [00:00:00] [        ] 0 B/1010.96 KiB (0 B/s, 0s) Downloading sdl1.pkgar [  1%] [00:00:00] [] 8.00 KiB/1010.96 KiB (565.99 KiB/s, 2s)                                                                             Downloading sdl1.pkgar [  2%] [00:00:00] [] 16.00 KiB/1010.96 KiB (583.65 KiB/s, 2s)                                                                            Downloading sdl1.pkgar [  2%] [00:00:00] [] 24.00 KiB/1010.96 KiB (607.13 KiB/s, 2s)                                                                            Downloading sdl1.pkgar [  3%] [00:00:00] [] 32.00 KiB/1010.96 KiB (638.36 KiB/s, 2s)                                                                            Downloading sdl1.pkgar [  4%] [00:00:00] [] 38.52 KiB/1010.96 KiB (673.12 KiB/s, 1s)                                                                            Downloading sdl1.pkgar [  5%] [00:00:00] [] 46.52 KiB/1010.96 KiB (743.21 KiB/s, 1s)                                                                            Downloading sdl1.pkgar [  5%] [00:00:00] [] 54.52 KiB/1010.96 KiB (792.36 KiB/s, 1s)                                                                            Downloading sdl1.pkgar [  6%] [00:00:00] [] 62.52 KiB/1010.96 KiB (845.47 KiB/s, 1s)                                                                            Downloading sdl1.pkgar [  7%] [00:00:00] [] 70.52 KiB/1010.96 KiB (903.95 KiB/s, 1s)                                                                            Downloading sdl1.pkgar [  8%] [00:00:00] [] 78.52 KiB/1010.96 KiB (976.09 KiB/s, 1s)                                                                            Downloading sdl1.pkgar [  9%] [00:00:00] [] 86.52 KiB/1010.96 KiB (1.02 MiB/s, 1s)                                                                              Downloading sdl1.pkgar [  9%] [00:00:00] [] 94.52 KiB/1010.96 KiB (1.09 MiB/s, 1s)                                                                              Downloading sdl1.pkgar [ 10%] [00:00:00] [] 102.51 KiB/1010.96 KiB (1.16 MiB/s, 1s)                                                                             Downloading sdl1.pkgar [ 11%] [00:00:00] [] 110.51 KiB/1010.96 KiB (2.10 MiB/s, 0s)                                                                             Downloading sdl1.pkgar [ 12%] [00:00:00] [] 118.51 KiB/1010.96 KiB (2.13 MiB/s, 0s)                                                                             Downloading sdl1.pkgar [ 13%] [00:00:00] [] 126.51 KiB/1010.96 KiB (2.15 MiB/s, 0s)                                                                             Downloading sdl1.pkgar [ 13%] [00:00:00] [] 134.51 KiB/1010.96 KiB (2.18 MiB/s, 0s)                                                                             Downloading sdl1.pkgar [ 14%] [00:00:00] [] 142.51 KiB/1010.96 KiB (2.22 MiB/s, 0s)                                                                             Downloading sdl1.pkgar [ 49%] [00:00:00] [] 494.51 KiB/1010.96 KiB (4.84 MiB/s, 0s)                                                                                Checking  [100%] [00:00:00] [=====================================] 0/0 (0s)    Checking sdl1 [100%] [00:00:00] [=================================] 0/0 (0s)  Extracting  [100%] [00:00:00] [=====================================] 0/0 (0s)  Extracting sdl1 [100%] [00:00:00] [=================================] 0/0 (0s)  Extracting  [  0%] [00:00:00] [                                     ] 0/2 (0s)  Extracting sdl1 [  0%] [00:00:00] [                                 ] 0/2 (0s)  Extracting sdl1 [ 50%] [00:00:00] [================>                ] 1/2 (0s)  Extracting sdl1 [100%] [00:00:00] [=================================] 2/2 (0s) Downloading  [  0%] [00:00:00] [                     ] 0 B/4.19 MiB (0 B/s, 0s) Downloading sdl2.pkgar [  0%] [00:00:00] [           ] 0 B/4.19 MiB (0 B/s, 0s) Downloading sdl2.pkgar [  0%] [00:00:00] [] 8.00 KiB/4.19 MiB (611.78 KiB/s, 7s)                                                                                Downloading sdl2.pkgar [  0%] [00:00:00] [] 16.00 KiB/4.19 MiB (632.31 KiB/s, 7s)                                                                               Downloading sdl2.pkgar [  1%] [00:00:00] [] 24.00 KiB/4.19 MiB (660.09 KiB/s, 6s)                                                                               Downloading sdl2.pkgar [  1%] [00:00:00] [] 32.00 KiB/4.19 MiB (696.02 KiB/s, 6s)                                                                               Downloading sdl2.pkgar [  1%] [00:00:00] [] 38.52 KiB/4.19 MiB (735.92 KiB/s, 6s)                                                                               Downloading sdl2.pkgar [  1%] [00:00:00] [] 46.52 KiB/4.19 MiB (839.43 KiB/s, 5s)                                                                               Downloading sdl2.pkgar [  1%] [00:00:00] [] 54.52 KiB/4.19 MiB (894.08 KiB/s, 5s)                                                                               Downloading sdl2.pkgar [  1%] [00:00:00] [] 62.52 KiB/4.19 MiB (953.00 KiB/s, 4s)                                                                               Downloading sdl2.pkgar [  2%] [00:00:00] [] 70.52 KiB/4.19 MiB (1016.44 KiB/s, 4s)                                                                              Downloading sdl2.pkgar [  2%] [00:00:00] [] 78.52 KiB/4.19 MiB (1.08 MiB/s, 4s) Downloading sdl2.pkgar [  2%] [00:00:00] [] 86.52 KiB/4.19 MiB (1.15 MiB/s, 4s) Downloading sdl2.pkgar [  2%] [00:00:00] [] 94.52 KiB/4.19 MiB (1.22 MiB/s, 3s) Downloading sdl2.pkgar [  2%] [00:00:00] [] 102.51 KiB/4.19 MiB (1.30 MiB/s, 3s)                                                                                Downloading sdl2.pkgar [  3%] [00:00:00] [] 110.51 KiB/4.19 MiB (2.26 MiB/s, 2s)                                                                                Downloading sdl2.pkgar [  3%] [00:00:00] [] 118.51 KiB/4.19 MiB (2.28 MiB/s, 2s)                                                                                Downloading sdl2.pkgar [  3%] [00:00:00] [] 126.51 KiB/4.19 MiB (2.31 MiB/s, 2s)                                                                                Downloading sdl2.pkgar [  3%] [00:00:00] [] 134.51 KiB/4.19 MiB (2.34 MiB/s, 2s)                                                                                Downloading sdl2.pkgar [  3%] [00:00:00] [] 142.51 KiB/4.19 MiB (2.39 MiB/s, 2s)                                                                                Downloading sdl2.pkgar [ 13%] [00:00:00] [] 558.51 KiB/4.19 MiB (5.53 MiB/s, 1s)                                                                                Downloading sdl2.pkgar [ 24%] [00:00:00] [>] 1.01 MiB/4.19 MiB (6.96 MiB/s, 0s) Downloading sdl2.pkgar [ 24%] [00:00:00] [>] 1.02 MiB/4.19 MiB (6.96 MiB/s, 0s) Downloading sdl2.pkgar [ 35%] [00:00:00] [>] 1.48 MiB/4.19 MiB (6.94 MiB/s, 0s) Downloading sdl2.pkgar [ 48%] [00:00:00] [>] 2.02 MiB/4.19 MiB (6.99 MiB/s, 0s) Downloading sdl2.pkgar [ 48%] [00:00:00] [>] 2.03 MiB/4.19 MiB (6.99 MiB/s, 0s) Downloading sdl2.pkgar [ 62%] [00:00:00] [>] 2.61 MiB/4.19 MiB (7.00 MiB/s, 0s) Downloading sdl2.pkgar [ 72%] [00:00:00] [>] 3.03 MiB/4.19 MiB (6.86 MiB/s, 0s) Downloading sdl2.pkgar [ 72%] [00:00:00] [>] 3.04 MiB/4.19 MiB (6.86 MiB/s, 0s) Downloading sdl2.pkgar [ 77%] [00:00:00] [>] 3.23 MiB/4.19 MiB (6.83 MiB/s, 0s) Downloading sdl2.pkgar [ 92%] [00:00:00] [>] 3.86 MiB/4.19 MiB (6.82 MiB/s, 0s) Downloading sdl2.pkgar [ 96%] [00:00:00] [>] 4.04 MiB/4.19 MiB (6.68 MiB/s, 0s) Downloading sdl2.pkgar [ 97%] [00:00:00] [>] 4.05 MiB/4.19 MiB (6.68 MiB/s, 0s)    Checking  [100%] [00:00:00] [=====================================] 0/0 (0s)    Checking sdl2 [100%] [00:00:00] [=================================] 0/0 (0s)  Extracting  [100%] [00:00:00] [=====================================] 0/0 (0s)  Extracting sdl2 [100%] [00:00:00] [=================================] 0/0 (0s)  Extracting  [  0%] [00:00:00] [                                     ] 0/1 (0s)  Extracting sdl2 [  0%] [00:00:00] [                                 ] 0/1 (0s)  Extracting sdl2 [100%] [00:00:00] [=================================] 1/1 (0s) Downloading  [  0%] [00:00:00] [                   ] 0 B/212.49 KiB (0 B/s, 0s) Downloading sopwith.pkgar [  0%] [00:00:00] [      ] 0 B/212.49 KiB (0 B/s, 0s) Downloading sopwith.pkgar [  4%] [00:00:00] [] 8.00 KiB/212.49 KiB (516.77 KiB/s, 0s)                                                                           Downloading sopwith.pkgar [  6%] [00:00:00] [] 11.95 KiB/212.49 KiB (523.18 KiB/s, 0s)                                                                          Downloading sopwith.pkgar [  9%] [00:00:00] [] 19.95 KiB/212.49 KiB (545.13 KiB/s, 0s)                                                                          Downloading sopwith.pkgar [ 13%] [00:00:00] [] 27.95 KiB/212.49 KiB (566.29 KiB/s, 0s)                                                                          Downloading sopwith.pkgar [ 17%] [00:00:00] [] 35.95 KiB/212.49 KiB (593.02 KiB/s, 0s)                                                                          Downloading sopwith.pkgar [ 21%] [00:00:00] [] 43.95 KiB/212.49 KiB (625.08 KiB/s, 0s)                                                                          Downloading sopwith.pkgar [ 24%] [00:00:00] [] 51.95 KiB/212.49 KiB (662.57 KiB/s, 0s)                                                                          Downloading sopwith.pkgar [ 28%] [00:00:00] [] 59.95 KiB/212.49 KiB (709.38 KiB/s, 0s)                                                                          Downloading sopwith.pkgar [ 32%] [00:00:00] [] 67.95 KiB/212.49 KiB (756.01 KiB/s, 0s)                                                                          Downloading sopwith.pkgar [ 36%] [00:00:00] [] 75.95 KiB/212.49 KiB (807.37 KiB/s, 0s)                                                                          Downloading sopwith.pkgar [ 40%] [00:00:00] [] 83.95 KiB/212.49 KiB (1.52 MiB/s, 0s)                                                                            Downloading sopwith.pkgar [ 43%] [00:00:00] [] 91.95 KiB/212.49 KiB (1.54 MiB/s, 0s)                                                                            Downloading sopwith.pkgar [ 47%] [00:00:00] [] 99.95 KiB/212.49 KiB (1.56 MiB/s, 0s)                                                                            Downloading sopwith.pkgar [ 51%] [00:00:00] [] 107.95 KiB/212.49 KiB (1.59 MiB/s, 0s)                                                                           Downloading sopwith.pkgar [ 55%] [00:00:00] [] 115.95 KiB/212.49 KiB (1.61 MiB/s, 0s)                                                                           Downloading sopwith.pkgar [ 58%] [00:00:00] [] 123.95 KiB/212.49 KiB (1.64 MiB/s, 0s)                                                                           Downloading sopwith.pkgar [ 62%] [00:00:00] [] 131.95 KiB/212.49 KiB (1.66 MiB/s, 0s)                                                                           Downloading sopwith.pkgar [ 66%] [00:00:00] [] 139.95 KiB/212.49 KiB (1.69 MiB/s, 0s)                                                                              Checking  [100%] [00:00:00] [=====================================] 0/0 (0s)    Checking sopwith [100%] [00:00:00] [==============================] 0/0 (0s)  Extracting  [100%] [00:00:00] [=====================================] 0/0 (0s)  Extracting sopwith [100%] [00:00:00] [==============================] 0/0 (0s)  Extracting  [  0%] [00:00:00] [                                     ] 0/1 (0s)  Extracting sopwith [  0%] [00:00:00] [                              ] 0/1 (0s)  Extracting sopwith [100%] [00:00:00] [==============================] 1/1 (0s)Download complete.
+  Committing  [  0%] [00:00:00] [                                     ] 0/6 (0s)  Committing changes [  0%] [00:00:00] [                              ] 0/6 (0s)  Committing changes [ 17%] [00:00:00] [=====>                        ] 1/6 (0s)  Committing changes [ 33%] [00:00:00] [==========>                   ] 2/6 (0s)  Committing changes [ 50%] [00:00:00] [===============>              ] 3/6 (0s)  Committing changes [ 67%] [00:00:00] [====================>         ] 4/6 (0s)  Committing changes [ 83%] [00:00:00] [=========================>    ] 5/6 (0s)  Committing changes [100%] [00:00:00] [==============================] 6/6 (0s)Commit complete.
+PKGRC 0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# l]0;root: /home/rootroot:~# ls]0;root: /home/rootroot:~# ls ]0;root: /home/rootroot:~# ls -]0;root: /home/rootroot:~# ls -l]0;root: /home/rootroot:~# ls -l ]0;root: /home/rootroot:~# ls -l /]0;root: /home/rootroot:~# ls -l /u]0;root: /home/rootroot:~# ls -l /us]0;root: /home/rootroot:~# ls -l /usr]0;root: /home/rootroot:~# ls -l /usr/]0;root: /home/rootroot:~# ls -l /usr/l]0;root: /home/rootroot:~# ls -l /usr/li]0;root: /home/rootroot:~# ls -l /usr/lib]0;root: /home/rootroot:~# ls -l /usr/lib/]0;root: /home/rootroot:~# ls -l /usr/lib/i]0;root: /home/rootroot:~# ls -l /usr/lib/in]0;root: /home/rootroot:~# ls -l /usr/lib/ini]0;root: /home/rootroot:~# ls -l /usr/lib/init]0;root: /home/rootroot:~# ls -l /usr/lib/init.]0;root: /home/rootroot:~# ls -l /usr/lib/init.d]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/2]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_o]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_or]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orb]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbi]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbit]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbita]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital ]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /u]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /us]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/l]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/li]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/i]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/in]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/ini]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/1]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_v]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.s]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.se]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.ser]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.serv]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.servi]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.servic]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service ]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /u]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /us]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/b]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bi
+]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/d]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/de]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/des]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desk]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/deskt]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/deskto]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-a]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-au]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-aut]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-auto]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-autol]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-autolo]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-autolog]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-autologi]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-autologin]0;root: /home/rootroot:~# ls -l /usr/lib/init.d/20_orbital /usr/lib/init.d/15_vc4d.service /usr/bin/desktop-autologin
+-rwxr-xr-x 1 root root 1038 Dec 24 15:42 /usr/bin/desktop-autologin
+-rw-rw-r-- 1 root root  341 Dec 24 15:42 /usr/lib/init.d/15_vc4d.service
+-rw-r--r-- 1 root root   98 Dec 24 15:42 /usr/lib/init.d/20_orbital
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# pkg --yes update; echo PKGRC $?]0;root: /home/rootroot:~# pkg --yes update; echo PKGRC $?]0;root: /home/rootroot:~# pkg --yes update; echo PKGRC $?]0;root: /home/rootroot:~# pkg --yes update; echo PKGRC $?]0;root: /home/rootroot:~# pkg l]0;root: /home/rootroot:~# pkg li]0;root: /home/rootroot:~# pkg lis]0;root: /home/rootroot:~# pkg list]0;root: /home/rootroot:~# pkg list ]0;root: /home/rootroot:~# pkg list |]0;root: /home/rootroot:~# pkg list | ]0;root: /home/rootroot:~# pkg list | g]0;root: /home/rootroot:~# pkg list | gr]0;root: /home/rootroot:~# pkg list | gre]0;root: /home/rootroot:~# pkg list | grep]0;root: /home/rootroot:~# pkg list | grep ]0;root: /home/rootroot:~# pkg list | grep -]0;root: /home/rootroot:~# pkg list | grep -E]0;root: /home/rootroot:~# pkg list | grep -E ]0;root: /home/rootroot:~# pkg list | grep -E "]0;root: /home/rootroot:~# pkg list | grep -E "o]0;root: /home/rootroot:~# pkg list | grep -E "or]0;root: /home/rootroot:~# pkg list | grep -E "orb]0;root: /home/rootroot:~# pkg list | grep -E "orbu]0;root: /home/rootroot:~# pkg list | grep -E "orbut]0;root: /home/rootroot:~# pkg list | grep -E "orbuti]0;root: /home/rootroot:~# pkg list | grep -E "orbutil]0;root: /home/rootroot:~# pkg list | grep -E "orbutils]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|r]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rp]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi-]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi-d]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi-de]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi-des]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi-desk]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi-deskt]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi-deskto]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi-desktop]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi-desktop"]0;root: /home/rootroot:~# pkg list | grep -E "orbutils|rpi-desktop"
+42: orbutils
+48: rpi-desktop
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# r]0;root: /home/rootroot:~# re]0;root: /home/rootroot:~# reb]0;root: /home/rootroot:~# rebo]0;root: /home/rootroot:~# reboo]0;root: /home/rootroot:~# reboot]0;root: /home/rootroot:~# reboot
+bcm2835-audiohwd: stopped, hdmi output off
+kreset�rpi-boot-stub: devicetree at 0x2e34de00
+rpi-boot-stub: peripherals at 0xfe000000 (devicetree /soc)
+rpi-boot-stub: devicetree 57852 bytes, copied from 0x2e34de00 to 0x258000 (57856 bytes for the kernel)
+rpi-boot-stub: initramfs 0x2e35c000..0x2efff264, 12940 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x3e302000
+rpi-boot-stub: from the command line: REDOXFS_UUID=c51e09b7-7d2d-41c5-a1ac-eff22f4a3a1e
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: from the command line: quiet, QUIET=1
+rpi-boot-stub: from the command line: VC4D_CHECK=off
+rpi-boot-stub: area 0x27f000..0x2e34d000 free
+rpi-boot-stub: area 0x2f000000..0x3b300000 free
+rpi-boot-stub: area 0x40000000..0xfc000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: boot screen drawn (27041 us)
+rpi-boot-stub: starting the kernel at 0xffffff0000063960
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3940 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 8000 KB
+kernel::memory::dma_zone:INFO -- DMA zone: 262144 KiB below 0x40000000 for DMA buffers (RAM up to 0xfc000000)
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3b2b8000, idmap=0x3b2b9000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+rpi-firmwared: SD card slot power cycled, on at 3.3 V
+rpi-firmwared: the firmware draws no boot steps (tag 0x000f0002: firmware error 0x80000001), none sent in this boot
+vesad: 1920x1080 stride 1920 at 0x3E302000
+fbbootlogd: mapped display
+bcm2835-sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100
+bcm2835-sdhcid: EMMC2 clock 100 MHz
+bcm2835-sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz
+bcm2835-sdhcid: card of 30436 MiB, 4 bit at 25000 kHz, init attempt 1
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+rpi-fbd: off (vc4d is the default on the BCM2711 with a monitor at boot; DISPLAY_DRIVER=rpi-fb keeps rpi-fbd)
+removing handle: id: 2, Some(Disk(0))
+removing handle: id: 4, Some(Disk(0))
+removing handle: id: 5, Some(Partition(0, 0))
+removing handle: id: 3, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+init: switchroot to /usr /etc
+1970-01-01T01-00-02.184+01:00 [@hwd:18 INFO] using devicetree backend
+1970-01-01T01-00-02.246+01:00 [@pcid::cfg_access::brcmstb:109 INFO] pcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)
+1970-01-01T01-00-02.247+01:00 [@pcid::cfg_access::brcmstb:160 INFO] pcid: PCIe bridge reset 0x3 (bridge in reset)
+1970-01-01T01-00-02.251+01:00 [@pcid::cfg_access::brcmstb:171 INFO] pcid: PCIe bridge out of reset, revision 0x304
+1970-01-01T01-00-02.252+01:00 [@pcid::cfg_access::brcmstb:186 INFO] pcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead
+1970-01-01T01-00-02.352+01:00 [@pcid::cfg_access::brcmstb:232 INFO] pcid: PCIe link up (status 0xb0)
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+1970-01-01T01-00-02.444+01:00 [@pcid::cfg_access::brcmstb:393 INFO] pcid: firmware loaded the VL805 firmware
+1970-01-01T01-00-02.455+01:00 [@pcid::cfg_access::brcmstb:323 INFO] pcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)
+1970-01-01T01-00-02.457+01:00 [@pcid::cfg_access::brcmstb:262 INFO] pcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)
+1970-01-01T01-00-02.458+01:00 [@pcid::cfg_access::brcmstb:267 INFO] pcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)
+1970-01-01T01-00-02.459+01:00 [@pcid:251 INFO] PCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV
+1970-01-01T01-00-02.459+01:00 [@pcid:348 INFO] PCI <v6>.0 14E4:2711 <addr> PciPciBridge
+1970-01-01T01-00-02.461+01:00 [@pcid:348 INFO] PCI <v6>.0 1106:3483 0C.03.30.01 UsbController Xhci
+inputd: keyboard layout de from the command line
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC <mac> from the devicetree
+bcmgenetd: port select
+bcmgenetd: MAC reset
+bcmgenetd: MAC reset done
+bcmgenetd: link up, Mbit1000
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+vc4d: display driver Vc4d: the default on the BCM2711 with a monitor at boot
+vc4d: BCM2711, HVS5: the firmware's mode, no mode registers, no EDID (VC4D_EDID=on or /etc/vc4d-edid-on reads it)
+vc4d: ddc: /scheme/ddc opens HDMI0's DDC bus at its first use
+vc4d: HVS at 0xfe400000, id 0x64647276, enabled
+vc4d: dispctrl 0x9a0ddfff dispstat 0x00000000
+vc4d: channel 0: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x119b0000 (mode 0, frame 1)
+vc4d: ddc: DDC/CI at 0x37 on /scheme/ddc
+vc4d: channel 1: ctrl 0x87800438 bkgnd 0x81000000 list 1636 active 1636 stat 0x80074244 (mode 2, frame 52)
+vc4d: channel 1: 1920x1080, list [4800d807, 00000000, 4000fff0, 04380780, 024b0000, fe302000, fe74ea00, 00001e00, 80000000]
+vc4d: channel 2: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x10300000 (mode 0, frame 0)
+vc4d: taking over channel 1 at 1920x1080
+vc4d: irq probe: hvs at 0xfe400000, DISPCTRL DISPSTAT DISPSTAT before [9a0ddfff, 00000000, 00000000] after [9a0ddfff, 00000000, 00000000], /scheme/irq/phandle-1/0,97,4: 124 interrupts in 1000 ms
+vc4d: irq probe: pv2 at 0xfe20a000, CONTROL INTEN INTSTAT before [07174001, 00000000, 00000000] after [07174001, 00000000, 00000000], /scheme/irq/phandle-1/0,101,4: 0 interrupts in 1000 ms
+vc4d: flip: two scanout buffers, damage copied
+fbbootlogd: handoff requested
+vc4d: vblank: pixel valve 2, /scheme/irq/phandle-1/0,101,4
+fbbootlogd: mapped display
+bcm2835-gpiod: 54 pins at 0xfe200000
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+bcm2835-sdiod: wifi.wlan0 registered
+1970-01-01T01-00-05.688+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-05.899+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+1970-01-01T01-00-05.962+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+1970-01-01T01-00-06.171+01:00 [@xhcid::xhci::device::enumerator:115 INFO] Device on port 1 was attached
+Super+F1: boot messages
+⏎                                                                                redox login: redox login: 1970-01-01T01-00-06.212+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-06.218+01:00 [@usbhubd:252 INFO] power on port 2
+1970-01-01T01-00-06.226+01:00 [@usbhubd:252 INFO] power on port 3
+1970-01-01T01-00-06.240+01:00 [@usbhubd:252 INFO] power on port 4
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+ddcd: display driver Vc4d: the default on the BCM2711 with a monitor at boot
+ddcd: vc4d is the display driver (DISPLAY_DRIVER=vc4d), it serves /scheme/ddc
+bcm2835-audiohwd: no headphone jack on this board (raspberrypi,400), HDMI only
+dvp sw_init=0x00000000 misc_config=0x00000000
+bcm2835-audiohwd: hdmi: HDMI hdmi0 at 0xfef00700, hotplug yes, HDMI mode, pixel clock 148.500 MHz (phy), sample clock from 108.000 MHz (dvp), N 5644 CTS 148478, DMA channel 0 (DREQ 10), 8 x 512 frames
+bcm2835-audiohwd: outputs hdmi, playing on hdmi (built-in)
+timesync: clock set to 2026-12-24 18:43:31 UTC from the saved time
+Finished graphical debug
+vc4d: no primary plane, firmware list again
+2026-12-24T19-43-31.150+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+vc4d: no primary plane, firmware list again
+vc4d: list 1 at 1792: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+fbbootlogd: another VT is active, display released
+vc4d: list 2 at 2048: [Plane { bus: 3255832576, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c2101000, c0c0c0c0, 00001e00, 80000000]
+timesync: clock set to 2026-12-24 18:48:08 UTC, offset +277.159 s (pool.ntp.org (<addr>) +277.159 s, pool.ntp.org (<addr>) +277.158 s, pool.ntp.org (<addr>) +277.160 s)
+vc4d: list 3 at 2304: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+2026-12-24T19-48-08.415+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-24T19-48-08.416+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T19-48-08.421+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-48-08.423+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+vc4d: list 4 at 1792: [Plane { bus: 3255832576, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c2101000, c0c0c0c0, 00001e00, 80000000]
+2026-12-24T19-48-08.427+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+bootstrap: initfs released, 12692 KiB back to the kernel
+init: initfs released
+2026-12-24T19-48-09.429+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-48-09.450+01:00 [@usbhubd:150 INFO] attach port 1.1 at xHCI speed 3
+2026-12-24T19-48-09.451+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-24T19-48-09.454+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-24T19-48-09.470+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-24T19-48-09.965+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T19-48-09.970+01:00 [@usbhubd:252 INFO] power on port 1
+2026-12-24T19-48-09.974+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-24T19-48-09.978+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-24T19-48-09.983+01:00 [@usbhubd:252 INFO] power on port 4
+logsink: writing the system log to /var/log/boot.log
+2026-12-24T19-48-10.976+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-48-10.986+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T19-48-10.987+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T19-48-10.992+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-48-10.994+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-48-10.996+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T19-48-10.997+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-24T19-48-10.998+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T19-48-11.000+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-48-11.001+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-24T19-48-11.073+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+2026-12-24T19-48-11.339+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T19-48-11.346+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-24T19-48-11.353+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-24T19-48-11.355+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-48-11.359+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-24T19-48-11.365+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-24T19-48-11.365+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-24T19-48-11.367+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-24T19-48-11.400+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-sdcard-104f23
+2026-12-24T19-48-11.428+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-24T19-48-11.998+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-48-12.019+01:00 [@usbhubd:150 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-24T19-48-12.020+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-24T19-48-12.023+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-48-12.024+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 2 parent_port_num 1
+2026-12-24T19-48-12.084+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+startup-sound: played (hdmi)
+2026-12-24T19-48-12.352+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T19-48-12.371+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 0
+failed to load icon None
+2026-12-24T19-48-12.383+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 1
+2026-12-24T19-48-12.384+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-24T19-48-12.385+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-48-12.388+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-24T19-48-12.389+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-24T19-48-12.397+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T19-48-12.397+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-24T19-48-12.401+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-24T19-48-12.451+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-24T19-48-13.415+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-48-13.436+01:00 [@usbhubd:150 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-24T19-48-13.437+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T19-48-13.439+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-48-13.440+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-24T19-48-13.465+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-24T19-48-13.492+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.4, interface 0
+2026-12-24T19-48-13.493+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-24T19-48-13.494+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-48-13.498+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+bcm2835-audiohwd: hdmi: measured 44031 frames/s
+vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+vc4d: no primary plane, firmware list again
+fbbootlogd: mapped display
+fbbootlogd: another VT is active, display released
+vc4d: vblank: 60 interrupts; flips shown on the interrupt 48, on the timer 0
+vc4d: flip: 62 copies, 149 MB, 16 deferred, 0 changed before flush
+ptyd: pty 13 hangup, SIGHUP to groups [83, 86]
+ptyd: pty 9 hangup, SIGHUP to groups [80]
+2026-12-24T19-49-50.427+01:00 [launcher@fontdb:466 WARN] Fallback to loading from known font dir paths.
+kernel::syscall::fs:WARN -- funmap passed length 0xc800 instead of 0xd000
+pipeline execution error: process (71) ended by signal SIGTERM
+vc4d: no primary plane, firmware list again
+bcm2835-audiohwd: stopped, hdmi output off
+kreset�rpi-boot-stub: devicetree at 0x2e34de00
+rpi-boot-stub: peripherals at 0xfe000000 (devicetree /soc)
+rpi-boot-stub: devicetree 57852 bytes, copied from 0x2e34de00 to 0x258000 (57856 bytes for the kernel)
+rpi-boot-stub: initramfs 0x2e35c000..0x2efff264, 12940 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x3e302000
+rpi-boot-stub: from the command line: REDOXFS_UUID=c51e09b7-7d2d-41c5-a1ac-eff22f4a3a1e
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: from the command line: quiet, QUIET=1
+rpi-boot-stub: from the command line: VC4D_CHECK=off
+rpi-boot-stub: area 0x27f000..0x2e34d000 free
+rpi-boot-stub: area 0x2f000000..0x3b300000 free
+rpi-boot-stub: area 0x40000000..0xfc000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: boot screen drawn (27079 us)
+rpi-boot-stub: starting the kernel at 0xffffff0000063960
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3940 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 8000 KB
+kernel::memory::dma_zone:INFO -- DMA zone: 262144 KiB below 0x40000000 for DMA buffers (RAM up to 0xfc000000)
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3b2b8000, idmap=0x3b2b9000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+rpi-firmwared: SD card slot power cycled, on at 3.3 V
+rpi-firmwared: the firmware draws no boot steps (tag 0x000f0002: firmware error 0x80000001), none sent in this boot
+vesad: 1920x1080 stride 1920 at 0x3E302000
+fbbootlogd: mapped display
+bcm2835-sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100
+bcm2835-sdhcid: EMMC2 clock 100 MHz
+bcm2835-sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz
+bcm2835-sdhcid: card of 30436 MiB, 4 bit at 25000 kHz, init attempt 1
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+rpi-fbd: off (vc4d is the default on the BCM2711 with a monitor at boot; DISPLAY_DRIVER=rpi-fb keeps rpi-fbd)
+removing handle: id: 2, Some(Disk(0))
+removing handle: id: 4, Some(Disk(0))
+removing handle: id: 5, Some(Partition(0, 0))
+removing handle: id: 3, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+init: switchroot to /usr /etc
+1970-01-01T01-00-02.186+01:00 [@hwd:18 INFO] using devicetree backend
+1970-01-01T01-00-02.249+01:00 [@pcid::cfg_access::brcmstb:109 INFO] pcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)
+1970-01-01T01-00-02.249+01:00 [@pcid::cfg_access::brcmstb:160 INFO] pcid: PCIe bridge reset 0x3 (bridge in reset)
+1970-01-01T01-00-02.253+01:00 [@pcid::cfg_access::brcmstb:171 INFO] pcid: PCIe bridge out of reset, revision 0x304
+1970-01-01T01-00-02.254+01:00 [@pcid::cfg_access::brcmstb:186 INFO] pcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead
+1970-01-01T01-00-02.355+01:00 [@pcid::cfg_access::brcmstb:232 INFO] pcid: PCIe link up (status 0xb0)
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+1970-01-01T01-00-02.447+01:00 [@pcid::cfg_access::brcmstb:393 INFO] pcid: firmware loaded the VL805 firmware
+1970-01-01T01-00-02.458+01:00 [@pcid::cfg_access::brcmstb:323 INFO] pcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)
+1970-01-01T01-00-02.459+01:00 [@pcid::cfg_access::brcmstb:262 INFO] pcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)
+1970-01-01T01-00-02.460+01:00 [@pcid::cfg_access::brcmstb:267 INFO] pcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)
+1970-01-01T01-00-02.461+01:00 [@pcid:251 INFO] PCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV
+1970-01-01T01-00-02.462+01:00 [@pcid:348 INFO] PCI <v6>.0 14E4:2711 <addr> PciPciBridge
+1970-01-01T01-00-02.463+01:00 [@pcid:348 INFO] PCI <v6>.0 1106:3483 0C.03.30.01 UsbController Xhci
+inputd: keyboard layout de from the command line
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC <mac> from the devicetree
+bcmgenetd: port select
+bcmgenetd: MAC reset
+bcmgenetd: MAC reset done
+bcmgenetd: link up, Mbit1000
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+vc4d: display driver Vc4d: the default on the BCM2711 with a monitor at boot
+vc4d: BCM2711, HVS5: the firmware's mode, no mode registers, no EDID (VC4D_EDID=on or /etc/vc4d-edid-on reads it)
+vc4d: ddc: /scheme/ddc opens HDMI0's DDC bus at its first use
+vc4d: HVS at 0xfe400000, id 0x64647276, enabled
+vc4d: ddc: DDC/CI at 0x37 on /scheme/ddc
+vc4d: dispctrl 0x9a0ddfff dispstat 0x00000000
+vc4d: channel 0: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x119b0000 (mode 0, frame 1)
+vc4d: channel 1: ctrl 0x87800438 bkgnd 0x81000000 list 1636 active 1636 stat 0xa007c007 (mode 2, frame 60)
+vc4d: channel 1: 1920x1080, list [4800d807, 00000000, 4000fff0, 04380780, 00060000, fe302000, fe30d400, 00001e00, 80000000]
+vc4d: channel 2: ctrl 0x00000000 bkgnd 0x00000000 list 0 active 0 stat 0x10300000 (mode 0, frame 0)
+vc4d: taking over channel 1 at 1920x1080
+vc4d: irq probe: hvs at 0xfe400000, DISPCTRL DISPSTAT DISPSTAT before [9a0ddfff, 00200000, 00200000] after [9a0ddfff, 00200000, 00200000], /scheme/irq/phandle-1/0,97,4: 124 interrupts in 1000 ms
+vc4d: irq probe: pv2 at 0xfe20a000, CONTROL INTEN INTSTAT before [07174001, 00000000, 00000000] after [07174001, 00000000, 00000000], /scheme/irq/phandle-1/0,101,4: 0 interrupts in 1000 ms
+vc4d: flip: two scanout buffers, damage copied
+fbbootlogd: handoff requested
+vc4d: vblank: pixel valve 2, /scheme/irq/phandle-1/0,101,4
+fbbootlogd: mapped display
+bcm2835-gpiod: 54 pins at 0xfe200000
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+bcm2835-sdiod: wifi.wlan0 registered
+1970-01-01T01-00-05.700+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-05.911+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+1970-01-01T01-00-05.975+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+1970-01-01T01-00-06.180+01:00 [@xhcid::xhci::device::enumerator:115 INFO] Device on port 1 was attached
+Super+F1: boot messages
+⏎                                                                                redox login: redox login: 1970-01-01T01-00-06.211+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-06.217+01:00 [@usbhubd:252 INFO] power on port 2
+1970-01-01T01-00-06.223+01:00 [@usbhubd:252 INFO] power on port 3
+1970-01-01T01-00-06.229+01:00 [@usbhubd:252 INFO] power on port 4
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+ddcd: display driver Vc4d: the default on the BCM2711 with a monitor at boot
+ddcd: vc4d is the display driver (DISPLAY_DRIVER=vc4d), it serves /scheme/ddc
+bcm2835-audiohwd: no headphone jack on this board (raspberrypi,400), HDMI only
+dvp sw_init=0x00000000 misc_config=0x00000000
+bcm2835-audiohwd: hdmi: HDMI hdmi0 at 0xfef00700, hotplug yes, HDMI mode, pixel clock 148.500 MHz (phy), sample clock from 108.000 MHz (dvp), N 5644 CTS 148478, DMA channel 0 (DREQ 10), 8 x 512 frames
+bcm2835-audiohwd: outputs hdmi, playing on hdmi (built-in)
+timesync: clock set to 2026-12-24 18:48:08 UTC from the saved time
+Finished graphical debug
+vc4d: no primary plane, firmware list again
+2026-12-24T19-48-08.034+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+vc4d: no primary plane, firmware list again
+vc4d: list 1 at 1792: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+fbbootlogd: another VT is active, display released
+2026-12-24T19-48-08.101+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-24T19-48-08.102+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T19-48-08.109+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-48-08.113+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+timesync: clock set to 2026-12-24 18:50:12 UTC, offset +124.218 s (pool.ntp.org (<addr>) +124.212 s, pool.ntp.org (<addr>) +124.219 s, pool.ntp.org (<addr>) +124.218 s)
+vc4d: list 2 at 2048: [Plane { bus: 3255832576, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c2101000, c0c0c0c0, 00001e00, 80000000]
+2026-12-24T19-50-12.336+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+vc4d: list 3 at 2304: [Plane { bus: 3271557120, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c3000000, c0c0c0c0, 00001e00, 80000000]
+vc4d: list 4 at 1792: [Plane { bus: 3255832576, pitch: 7680, x: 0, y: 0, width: 1920, height: 1080, alpha: false, scale: None, yuv: None }] [4800d807, 00000000, 4000fff0, 04380780, c0c0c0c0, c2101000, c0c0c0c0, 00001e00, 80000000]
+bootstrap: initfs released, 12692 KiB back to the kernel
+init: initfs released
+2026-12-24T19-50-13.338+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-50-13.359+01:00 [@usbhubd:150 INFO] attach port 1.1 at xHCI speed 3
+2026-12-24T19-50-13.360+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-24T19-50-13.362+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-24T19-50-13.379+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-24T19-50-13.883+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T19-50-14.036+01:00 [@usbhubd:252 INFO] power on port 1
+2026-12-24T19-50-14.041+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-24T19-50-14.045+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-24T19-50-14.049+01:00 [@usbhubd:252 INFO] power on port 4
+logsink: writing the system log to /var/log/boot.log
+2026-12-24T19-50-14.893+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-50-14.914+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-24T19-50-14.915+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T19-50-14.918+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-50-14.918+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-24T19-50-14.986+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+2026-12-24T19-50-15.247+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T19-50-15.262+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-24T19-50-15.282+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T19-50-15.282+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-24T19-50-15.285+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-50-15.285+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T19-50-15.285+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-24T19-50-15.301+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-24T19-50-15.301+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-24T19-50-15.302+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-24T19-50-15.304+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T19-50-15.305+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-24T19-50-15.326+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-sdcard-104f23
+2026-12-24T19-50-15.348+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T19-50-15.360+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+startup-sound: played (hdmi)
+failed to load icon None
+2026-12-24T19-50-16.351+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-50-16.372+01:00 [@usbhubd:150 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-24T19-50-16.373+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-24T19-50-16.375+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-50-16.376+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 2 parent_port_num 1
+2026-12-24T19-50-16.436+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+2026-12-24T19-50-16.452+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T19-50-16.461+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 0
+2026-12-24T19-50-16.472+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 1
+2026-12-24T19-50-16.473+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T19-50-16.473+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-24T19-50-16.473+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-24T19-50-16.475+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-50-16.475+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-24T19-50-16.483+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-24T19-50-16.485+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-24T19-50-16.534+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-24T19-50-17.485+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T19-50-17.506+01:00 [@usbhubd:150 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-24T19-50-17.507+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T19-50-17.509+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T19-50-17.510+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-24T19-50-17.536+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-24T19-50-17.549+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.4, interface 0
+2026-12-24T19-50-17.550+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-24T19-50-17.551+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-24T19-50-17.556+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+bcm2835-audiohwd: hdmi: measured 44031 frames/s
+vc4d: vblank: 60 interrupts; flips shown on the interrupt 49, on the timer 0
+vc4d: flip: 42 copies, 90 MB, 13 deferred, 0 changed before flush
+pipeline execution error: process (71) ended by signal SIGTERM
+vc4d: no primary plane, firmware list again
+bcm2835-audiohwd: stopped, hdmi output off
+kstop
+kstop: halting through the BCM2835 watchdog�
