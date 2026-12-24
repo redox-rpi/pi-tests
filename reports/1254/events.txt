@@ -1,0 +1,31 @@
+start 10:29:00
+sha ok 10:29:00
+staged ~/redox-rpi-graphics/keep/gr-0036 (build_id = "v0.11.0-dev-153-gcfa0abe0+xb5d8+oc98d") 10:29:00
+reboot from the console 10:29:00
+U-Boot banner seen 10:29:14
+boot: login, banner: redox-rpi v0.11.0-dev-153-gcfa0abe0+xb5d8+oc98d (netboot, 2026-12-24T09:47:48Z) 10:29:53
+(1) order: 10:29:00.652 
+redox login: 
+
+|10:29:01.554 ⏎                                                                               
+ 
+redox login: 
+|10:29:18.550 DHCP client bound to address <addr> (4 ms)
+|10:29:41.776 init: switchroot to /scheme/initfs /scheme/initfs/etc
+|10:29:42.585 init: switchroot to /usr /etc
+|10:29:43.043 bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+|10:29:43.063 bcmgenetd: MAC <mac> from the devicetree
+|10:29:43.072 bcmgenetd: link up, Mbit1000
+|10:29:45.740 DHCP: eth0 got <addr>/24
+|10:29:45.751 DHCP: default route via <addr> (eth0)
+|10:29:45.874 redoxfs: no RedoxFS on /scheme/disk.mmc/0p1, data not mounted
+|10:29:46.873 ⏎                                                                               
+ 
+redox login: 
+| 10:29:56
+(2) 0|### ping -c 3 <addr>; echo R-ping $?  (typing 6.2 s, total 8.6 s)|PING <addr> (<addr>) 40(68) bytes of data.|From <addr> icmp_seq=0 time=0.931ms|From <addr> icmp_seq=1 time=0.75ms|From <addr> icmp_seq=2 time=0.763ms|--- <addr> ping statistics ---|3 packets transmitted, 3 packets received, 0.00% packet loss|rtt min/avg/max = 0.750/0.815/0.931 ms|R-ping 0| 10:30:19
+(3) pitest rc=1: PASS version: v0.11.0-dev-153-gcfa0abe0+xb5d8+oc98d|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 69 processes (piped)|PASS ps-tty: 69 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to file '/scheme|PASS starts: 0 of 100 failed|PASS serial: 420 lines of this boot: no panic, out of memory or program crash| 10:30:34
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, Unhandled exception 0 10:30:37
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 10:30:37
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 10:31:24
+usual setup boot: login, redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 10:31:24
