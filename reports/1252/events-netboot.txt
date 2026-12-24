@@ -1,0 +1,11 @@
+start part 2 10:06:52
+sha ok 10:06:52
+staged ~/redox-rpi-graphics/keep/gd2-1471 (build_id = "v0.11.0-dev-158-gf2925a0f+xb5d8+oc98d") 10:06:52
+waiting for the person: card out, power on 10:06:52
+U-Boot banner seen 10:07:24
+boot: fault, banner: redox-rpi v0.11.0-dev-158-gf2925a0f+xb5d8+oc98d (netboot, 2026-12-24T09:19:03Z) 10:08:27
+(2) bcmgenetd: bcmgenetd: GENET at 0xfd580000, revision 0x06000000|bcmgenetd: port select|bcmgenetd: link up, Mbit1000| 10:08:27
+not the 1252 build at login, stop 10:08:27
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 10:08:27
+(2) ping: 3 packets transmitted, 3 packets received, 0.00% packet loss | R-ping 0 | banner redox-rpi v0.11.0-dev-158-gf2925a0f+xb5d8+oc98d (netboot) 10:08:57
+(2) pitest rc=1: PASS version: v0.11.0-dev-158-gf2925a0f+xb5d8+oc98d|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 54 processes (piped)|PASS ps-tty: 54 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to file '/scheme|PASS starts: 0 of 100 failed|PASS serial: 369 lines of this boot: no panic, out of memory or program crash| 10:09:12
