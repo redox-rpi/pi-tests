@@ -1,0 +1,57 @@
+rpi-boot-stub: devicetree at 0x2e2dee00
+rpi-boot-stub: peripherals at 0xfe000000 (devicetree /soc)
+rpi-boot-stub: devicetree 57832 bytes, copied from 0x2e2dee00 to 0x256000 (57832 bytes for the kernel)
+rpi-boot-stub: initramfs 0x2e2ed000..0x2efff258, 13384 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x3e302000
+rpi-boot-stub: from the command line: REDOXFS_UUID=0e514aa4-88d4-43fe-87ca-c3c37234d48a
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: area 0x27d000..0x2e2de000 free
+rpi-boot-stub: area 0x2f000000..0x3b300000 free
+rpi-boot-stub: area 0x40000000..0xfc000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: starting the kernel at 0xffffff0000099df8
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3940 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 8000 KB
+kernel::memory::dma_zone:INFO -- DMA zone: 262144 KiB below 0x40000000 for DMA buffers (RAM up to 0xfc000000)
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x2e027000, idmap=0x2e028000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+rpi-firmwared: SD card slot power cycled, on at 3.3 V
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC <mac> from the 
