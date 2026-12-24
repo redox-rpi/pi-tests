@@ -1,0 +1,98 @@
+== lockf
+rc 0
+== ofd-getlk-rd
+F_UNLCK
+rc 0
+== ofd-getlk-un
+F_UNLCK
+rc 0
+== ofd-getlk-wr
+F_UNLCK
+rc 0
+== ofd-setlk-rd
+F_UNLCK
+rc 0
+== ofd-setlk-rd-dup
+F_UNLCK
+rc 0
+== ofd-setlk-rd-dup-rd
+F_RDLCK
+rc 0
+== ofd-setlk-rd-dup-wr
+F_WRLCK
+rc 0
+== ofd-setlk-rd-reopen
+F_RDLCK
+rc 0
+== ofd-setlk-rd-reopen-rd
+F_RDLCK
+rc 0
+== ofd-setlk-rd-reopen-wr
+F_OFD_SETLK: EAGAIN
+rc 1
+== ofd-setlk-rd-un
+F_UNLCK
+rc 0
+== ofd-setlk-rd-un-dup
+F_UNLCK
+rc 0
+== ofd-setlk-rd-un-dup-rd
+F_RDLCK
+rc 0
+== ofd-setlk-rd-un-dup-wr
+F_WRLCK
+rc 0
+== ofd-setlk-rd-un-reopen
+F_UNLCK
+rc 0
+== ofd-setlk-rd-un-reopen-rd
+F_RDLCK
+rc 0
+== ofd-setlk-rd-un-reopen-wr
+F_WRLCK
+rc 0
+== ofd-setlk-un
+F_UNLCK
+rc 0
+== ofd-setlk-wr
+F_UNLCK
+rc 0
+== ofd-setlk-wr-dup
+F_UNLCK
+rc 0
+== ofd-setlk-wr-dup-rd
+F_RDLCK
+rc 0
+== ofd-setlk-wr-dup-wr
+F_WRLCK
+rc 0
+== ofd-setlk-wr-reopen
+F_WRLCK
+rc 0
+== ofd-setlk-wr-reopen-rd
+F_OFD_SETLK: EAGAIN
+rc 1
+== ofd-setlk-wr-reopen-wr
+F_OFD_SETLK: EAGAIN
+rc 1
+== ofd-setlk-wr-un
+F_UNLCK
+rc 0
+== ofd-setlk-wr-un-dup
+F_UNLCK
+rc 0
+== ofd-setlk-wr-un-dup-rd
+F_RDLCK
+rc 0
+== ofd-setlk-wr-un-dup-wr
+F_WRLCK
+rc 0
+== ofd-setlk-wr-un-reopen
+F_UNLCK
+rc 0
+== ofd-setlk-wr-un-reopen-rd
+F_RDLCK
+rc 0
+== ofd-setlk-wr-un-reopen-wr
+F_WRLCK
+rc 0
