@@ -1,5 +1,5 @@
 # Experiments that do not apply
 
-Nightly 2026-12-23, `scripts/check-patches.sh --report` on the pinned commits at bb010034.
+Nightly 2026-12-24, `scripts/check-patches.sh --report` on the pinned commits at bf45de04.
 
 Experiments that do not apply and are not in patches/experiments/parked.txt: 0
