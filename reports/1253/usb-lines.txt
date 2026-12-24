@@ -1,0 +1,632 @@
+1970-01-01T01-00-31.482+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-31.519+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+1970-01-01T01-00-31.582+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+1970-01-01T01-00-31.613+01:00 [@xhcid::xhci::device::enumerator:133 INFO] Device on port 1 was attached
+1970-01-01T01-00-31.646+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-31.652+01:00 [@usbhubd:252 INFO] power on port 2
+1970-01-01T01-00-31.657+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "SCSI over USB" for port 3 iface 0 alternate 0 class 8.6 proto 80
+1970-01-01T01-00-31.659+01:00 [@usbhubd:252 INFO] power on port 3
+1970-01-01T01-00-31.665+01:00 [@usbhubd:252 INFO] power on port 4
+1970-01-01T01-00-31.681+01:00 [@xhcid::xhci::device::enumerator:133 INFO] Device on port 3 was attached
+usbscsid: port 3: 240253440 blocks of 512 bytes (117311 MiB)
+usbmountd: watching for USB disks
+⏎                                                                                redox login: redox login: 2026-12-24T10-46-31.056+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-24T10-46-31.057+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T10-46-31.060+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T10-46-31.062+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-24T10-46-31.064+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+usbmountd: /scheme/disk.usb-usb.pci-0000-01-00.0_xhci+3-scsi/0p0 (FAT) on /scheme/usb0
+2026-12-24T10-46-32.066+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T10-46-32.087+01:00 [@usbhubd:150 INFO] attach port 1.1 at xHCI speed 3
+2026-12-24T10-46-32.088+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-24T10-46-32.090+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-24T10-46-32.106+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-24T10-46-32.120+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T10-46-32.130+01:00 [@usbhubd:252 INFO] power on port 1
+2026-12-24T10-46-32.135+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-24T10-46-32.139+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-24T10-46-32.143+01:00 [@usbhubd:252 INFO] power on port 4
+2026-12-24T10-46-33.132+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T10-46-33.146+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T10-46-33.147+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T10-46-33.150+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T10-46-33.152+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-24T10-46-33.153+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-24T10-46-33.154+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T10-46-33.154+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T10-46-33.156+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T10-46-33.157+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-24T10-46-33.224+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+2026-12-24T10-46-33.235+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T10-46-34.156+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T10-46-34.177+01:00 [@usbhubd:150 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-24T10-46-34.178+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-24T10-46-34.180+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T10-46-34.181+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 3 parent_port_num 1
+2026-12-24T10-46-34.242+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+2026-12-24T10-46-34.252+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T10-46-34.320+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T10-46-35.329+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T10-46-35.350+01:00 [@usbhubd:150 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-24T10-46-35.351+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T10-46-35.353+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T10-46-35.354+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 3 parent_port_num 4
+2026-12-24T10-46-35.380+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-24T10-47-45.980+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-46.874+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#1)
+2026-12-24T10-47-46.876+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-46.991+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#2)
+2026-12-24T10-47-46.993+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-47.888+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#3)
+2026-12-24T10-47-47.890+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-48.902+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#4)
+2026-12-24T10-47-49.007+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#5)
+2026-12-24T10-47-49.009+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-49.913+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#6)
+2026-12-24T10-47-49.915+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-50.020+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#7)
+2026-12-24T10-47-50.023+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-51.034+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#8)
+2026-12-24T10-47-51.928+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#9)
+2026-12-24T10-47-51.931+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-52.046+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#10)
+2026-12-24T10-47-52.048+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-52.942+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-54.061+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-54.964+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-55.074+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-56.977+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-57.097+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-57.989+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-47-59.110+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-00.011+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-00.122+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-02.024+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-02.143+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-03.036+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-04.156+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-05.057+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-05.168+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-07.070+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-07.190+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-08.082+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-09.203+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-10.103+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-10.214+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-12.116+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-12.235+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-13.128+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-14.248+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-15.149+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-15.260+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-17.162+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-17.281+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-18.173+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-19.294+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-20.195+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-20.306+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-22.208+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-22.327+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-23.219+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-24.340+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-25.241+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-25.352+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-27.253+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-27.373+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-28.265+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-29.386+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-30.286+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-30.398+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-32.299+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-32.419+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-33.311+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-34.432+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-35.332+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-35.443+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-37.345+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-37.465+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-38.357+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-39.478+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-40.379+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-40.490+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-42.392+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-42.512+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-43.404+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-44.525+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-45.426+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-45.537+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-47.439+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-47.559+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-48.451+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-49.572+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-50.472+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-50.583+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-52.485+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-52.604+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-53.497+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-54.617+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-55.518+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-55.629+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-57.530+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-57.649+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-58.541+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-48-59.662+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-00.562+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-00.673+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-02.575+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-02.694+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-03.586+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-04.706+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-05.607+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-05.718+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-07.619+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-07.739+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-08.631+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-09.751+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-10.651+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-10.762+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-12.664+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-12.783+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-13.675+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-14.796+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-15.696+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-15.807+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-17.708+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-17.828+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-18.720+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-19.840+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-20.741+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-20.852+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-22.753+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-22.872+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-23.764+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-24.885+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-25.785+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-25.896+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-27.797+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-27.917+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-28.809+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-29.929+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-30.830+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-30.941+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-32.842+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-32.961+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-33.853+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-34.974+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-35.874+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-35.985+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-37.886+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-38.006+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-38.898+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-40.018+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-40.919+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-41.030+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-42.931+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-43.050+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-43.942+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-45.063+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-45.963+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-46.075+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-47.974+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-48.094+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-48.987+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-50.108+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-51.009+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-51.144+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-53.021+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-53.167+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-54.053+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-55.178+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-56.075+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-56.227+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-58.087+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-58.250+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-49-59.100+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-00.262+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-01.122+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-01.294+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-03.134+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-03.345+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-04.146+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-05.356+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-06.168+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-06.403+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-08.182+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-08.441+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-09.215+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-10.453+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-11.237+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-11.466+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-13.249+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-13.488+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-14.261+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-15.500+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-16.284+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-16.512+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-18.295+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-18.534+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-19.308+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-20.548+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-21.330+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-21.560+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-23.341+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-23.582+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-24.354+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-25.594+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-26.376+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-26.606+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-28.388+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-28.629+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-29.400+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-30.642+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-31.422+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-31.655+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-33.434+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-33.677+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-34.446+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-35.689+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-36.468+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-36.701+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-38.480+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-38.724+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-39.493+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-40.737+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-41.515+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-41.749+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-43.526+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-43.771+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-44.539+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-45.783+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-46.561+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-46.796+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+tim2026-12-24T10-50-48.573+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+e2026-12-24T10-50-48.818+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-49.585+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-50.830+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-51.608+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-51.842+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-53.619+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-53.864+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-54.632+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-55.876+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-56.654+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-56.889+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-58.667+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-58.910+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-50-59.679+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-00.923+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-01.701+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-01.935+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-03.713+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-03.958+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-04.726+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-05.970+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-06.748+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-06.983+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-08.760+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-09.005+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-09.773+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-11.017+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-11.795+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-12.030+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-13.807+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-14.052+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-14.820+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-16.064+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-16.842+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-17.076+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-18.853+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-19.098+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-19.866+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-21.110+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-21.888+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-22.122+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-23.900+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-24.145+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-24.912+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-26.157+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-26.935+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-27.170+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-28.947+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-29.192+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-29.960+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-31.204+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-31.982+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-32.216+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-33.994+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-34.239+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-35.006+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-36.250+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-37.028+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-37.263+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-39.040+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-39.285+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-40.052+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-41.297+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-42.075+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-42.309+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-44.087+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-44.332+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-45.099+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-46.344+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-47.121+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-47.356+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-49.133+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-49.378+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-50.146+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-51.390+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-52.168+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-52.403+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-54.180+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-54.425+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-55.193+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-56.438+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-57.216+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-57.451+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-59.228+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-51-59.473+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-00.240+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-01.486+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-02.262+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-02.498+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-04.273+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-04.520+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-05.285+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-06.532+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-07.308+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-07.545+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-09.321+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-09.569+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-10.332+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-11.581+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-12.355+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-12.594+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-14.367+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-14.617+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-15.380+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-16.628+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-17.402+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-17.641+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-19.414+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-19.663+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-20.426+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-21.677+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-22.449+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-22.690+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-24.461+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-24.712+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-25.474+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-26.724+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-27.496+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-27.737+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-29.508+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-29.759+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-30.521+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-31.771+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-32.543+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-32.783+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-34.555+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-34.806+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-35.568+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-36.818+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-37.590+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-37.831+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-39.602+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-39.853+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-40.615+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-41.865+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-42.637+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-42.878+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-44.649+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-44.900+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-45.661+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-46.913+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-47.683+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-47.926+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-49.695+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-49.948+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-50.707+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-51.959+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-52.729+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-52.972+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-54.740+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-54.993+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-55.753+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-57.007+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-57.775+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-58.019+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-52-59.786+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-00.041+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-00.799+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-02.053+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-02.821+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-03.066+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-04.833+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-05.088+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-05.845+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-07.100+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-07.868+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-08.112+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-09.879+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-10.134+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-10.891+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-12.148+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-12.913+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-13.160+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-14.927+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-15.182+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-15.939+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-17.195+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-17.961+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-18.208+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-19.973+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-20.230+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-20.985+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-22.241+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-23.007+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-23.254+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-25.019+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-25.276+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-26.031+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-27.288+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-28.053+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-28.300+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-30.065+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-30.322+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-31.077+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-32.336+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-33.099+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-33.348+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-35.111+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-35.370+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-36.123+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-37.384+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-38.151+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-38.396+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-40.163+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-40.418+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-41.176+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-42.430+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-43.198+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-43.443+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-45.210+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-45.465+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-46.223+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-47.479+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-48.245+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-48.491+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-50.256+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-50.513+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-51.269+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-52.527+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-53.291+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-53.539+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-55.304+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-55.561+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-56.317+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-57.574+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-58.340+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-53-58.587+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-00.352+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-00.609+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-01.364+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-02.623+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-03.386+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-03.635+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-05.398+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-05.657+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-06.411+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-07.670+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-08.433+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-08.682+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+sha252026-12-24T10-54-10.445+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+6s2026-12-24T10-54-10.704+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+um /s2026-12-24T10-54-11.458+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+cheme/us2026-12-24T10-54-12.718+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+b0/t12026-12-24T10-54-13.480+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+252026-12-24T10-54-13.730+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-15.493+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-15.752+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-16.505+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-17.766+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-18.527+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-18.778+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-20.539+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-20.800+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-21.552+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-22.812+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-23.574+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-23.824+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-25.587+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-25.847+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-26.600+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-27.858+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-28.622+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-28.871+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-30.634+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-30.893+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-31.646+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-32.905+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-33.668+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-33.917+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-35.680+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-35.939+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-36.693+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-37.952+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-38.714+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-38.965+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-40.726+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-40.987+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-41.739+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-43.000+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-43.761+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-44.012+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-45.773+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-46.035+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-46.786+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-48.047+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-48.809+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-49.060+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-50.820+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-51.082+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-51.833+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-53.093+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-53.855+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-54.105+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-55.866+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-56.128+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-56.880+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-58.140+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-58.902+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-54-59.153+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-00.914+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-01.176+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-01.927+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-03.188+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-03.950+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-04.200+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-05.962+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-06.223+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-06.974+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-08.235+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-08.996+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-09.247+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-11.009+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-11.270+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-12.021+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-13.283+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-14.043+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-14.296+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-16.055+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-16.318+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-17.066+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-18.331+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-19.088+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-19.343+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-21.100+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-21.365+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-22.113+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-23.377+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-24.135+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-24.389+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-26.148+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-26.411+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-27.160+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-28.425+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-29.183+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-29.437+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-31.194+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-31.459+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-32.206+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-33.471+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-34.229+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-34.484+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-36.242+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-36.507+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-37.254+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-38.521+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-39.276+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-24T10-55-39.533+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
