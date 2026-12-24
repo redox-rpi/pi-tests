@@ -1,0 +1,493 @@
+    1.20  root:~# e
+    1.35  root:~# ec
+    1.50  root:~# ech
+    1.65  root:~# echo
+    1.80  root:~# echo
+    1.95  root:~# echo r
+    2.05  root:~# echo re
+    2.20  root:~# echo res
+    2.35  root:~# echo rese
+    2.50  root:~# echo reset
+    2.66  root:~# echo reset
+    2.81  root:~# echo reset >
+    2.96  root:~# echo reset >
+    3.11  root:~# echo reset > /
+    3.26  root:~# echo reset > /s
+    3.41  root:~# echo reset > /sc
+    3.56  root:~# echo reset > /sch
+    3.71  root:~# echo reset > /sche
+    3.86  root:~# echo reset > /schem
+    4.01  root:~# echo reset > /scheme
+    4.16  root:~# echo reset > /scheme/
+    4.31  root:~# echo reset > /scheme/s
+    4.46  root:~# echo reset > /scheme/sy
+    4.61  root:~# echo reset > /scheme/sys
+    4.76  root:~# echo reset > /scheme/sys/
+    4.91  root:~# echo reset > /scheme/sys/k
+    5.06  root:~# echo reset > /scheme/sys/ks
+    5.21  root:~# echo reset > /scheme/sys/kst
+    5.36  root:~# echo reset > /scheme/sys/ksto
+    5.51  root:~# echo reset > /scheme/sys/kstop
+    5.56  root:~# echo reset > /scheme/sys/kstop
+    5.56  kreset
+    5.76  redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector)
+    5.76  VPU cpuid 0x4000140
+    5.76  from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 214426 us
+    5.76  rbc> monitor: press Enter within 5 s
+   10.77  rbc> no input, normal boot
+   10.77  rbc> chain built-in bootcode.bin, 52624 bytes, crc32 53C9B136
+   10.82  ok chain 52624 bytes, start 0x80000200, SDRAM untouched
+   12.92  U-Boot 2026.10 (Dec 03 2026 - <v6> +0000)
+   12.97  DRAM:  998 MiB
+   13.02  RPI 3 Model B+ (0xa020d3)
+   13.52  Core:  85 devices, 14 uclasses, devicetree: board
+   13.52  MMC:   mmc@7e300000: 2
+   13.52  Loading Environment from FAT...
+   13.62  Unable to read "uboot.env" from mmc2:1...
+   13.62  In:    serial,usbkbd
+   13.62  Out:   serial,vidconsole
+   13.62  Err:   serial,vidconsole
+   13.62  Net:   No ethernet found.
+   13.67  starting USB...
+   14.83  USB DWC2
+   16.28  Bus usb@7e980000: 5 USB Device(s) found
+   16.28  scanning usb for storage devices... 1 Storage Device(s) found
+   16.33  Hit any key to stop autoboot: 0
+   16.33  ** Booting bootflow 'mmc@7e300000.bootdev.part_1' with script
+   19.33  lan78xx_eth Waiting for PHY auto negotiation to complete...... done
+   19.33  DHCP client bound to address <addr> (4 ms)
+   19.33  Using lan78xx_eth device
+   19.33  TFTP from server <addr>; our IP address is <addr>
+   19.33  Filename 'redox/netboot.scr'.
+   19.33  Load address: 0x5400000
+   19.33  Loading: ##################################################  8 KiB
+   19.33  1.6 MiB/s
+   19.33  done
+   19.33  Bytes transferred = 8219 (201b hex)
+   19.33  ## Executing script at 05400000
+   19.38  redox-rpi: boot net redox/
+   19.38  redox-rpi: network boot from <addr>
+   21.74  ##################################################
+   21.74  56666290 bytes transferred in 2327 ms (23.2 MiB/s)
+   21.74  Bytes transferred = 56666290 (360a8b2 hex)
+   21.74  redox-rpi: image loaded over HTTP
+   23.44  Uncompressed size: 268435456 = 0x10000000
+   23.44  Created "redox"
+   23.44  Block 0x0+0x80000 mapped to 0x10000000
+   23.44  Partition Map for blkmap device 0  --   Partition Type: EFI
+   23.44  Part	Start LBA	End LBA		Name
+   23.44  Attributes
+   23.44  Type GUID
+   23.44  Partition GUID
+   23.44  1	0x00000022	0x000007ff	"BIOS"
+   23.44  attrs:	0x0000000000000000
+   23.44  type:	21686148-6449-6e6f-744e-656564454649
+   23.49  guid:	9ec168f6-53d3-4b88-a4dd-06ef17135191
+   23.49  2	0x00000800	0x00000fff	"EFI"
+   23.49  attrs:	0x0000000000000000
+   23.49  type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+   23.49  guid:	901d3b03-c166-4d10-9ebb-f5560e86d40c
+   23.49  3	0x00001000	0x0007f7ff	"REDOX"
+   23.49  attrs:	0x0000000000000000
+   23.49  type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+   23.49  guid:	0968e124-f5af-468a-b134-4f957565b0c2
+   23.49  ##################################################
+   23.49  166400 bytes transferred in 7 ms (22.7 MiB/s)
+   23.49  Bytes transferred = 166400 (28a00 hex)
+   23.59  78No EFI variables loaded
+   23.64  Missing RNG device for EFI_RNG_PROTOCOL
+   23.64  Booting /\redox\bootloader-live.efi
+   23.64  INFO - Failed to get EFI EDID from handle Handle(1039382480): Status(0x8000000000000003) "unsupported"
+   23.64  INFO - Currently in EL2
+   23.64  Redox OS Bootloader 1.0.0 on aarch64/UEFI
+   23.64  Hardware descriptor: DeviceTree(3ce63000, 9000)
+   23.64  Looking for RedoxFS:
+   23.64  INFO - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+   24.44  RedoxFS on Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 0, 0, 0, 0, 0, 0, 0, 0]/Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 72, 0, 0, 0, 0, 0, 0, 0]/Messaging 0x1A [2]/Messaging 0x1A [0]/HD(0x2,MBR,0x5F2953C5) has no kernel, skipping
+   24.44  RedoxFS e748bb3b-c906-459c-b843-aff703a81dbe: 253 MiB
+   24.44  Output 0, best resolution: 656x416
+   24.44  Arrow keys and enter select mode
+   24.44  Press l to disable live mode
+   24.44  Press e to edit boot environment
+   24.44  Continuing with the selected mode in 5 seconds
+   29.45  656x416   41:26
+   29.60  live: 0/253 MiB
+   29.60  live: 0/253 MiB
+   29.60  live: 1/253 MiB
+   29.60  live: 2/253 MiB
+   29.60  live: 3/253 MiB
+   29.60  live: 4/253 MiB
+   29.60  live: 5/253 MiB
+   29.60  live: 6/253 MiB
+   29.60  live: 7/253 MiB
+   29.60  live: 8/253 MiB
+   29.60  live: 9/253 MiB
+   29.60  live: 10/253 MiB
+   29.65  live: 11/253 MiB
+   29.65  live: 12/253 MiB
+   29.65  live: 13/253 MiB
+   29.65  live: 14/253 MiB
+   29.65  live: 15/253 MiB
+   29.65  live: 16/253 MiB
+   29.65  live: 17/253 MiB
+   29.65  live: 18/253 MiB
+   29.65  live: 19/253 MiB
+   29.65  live: 20/253 MiB
+   29.65  live: 21/253 MiB
+   29.65  live: 22/253 MiB
+   29.65  live: 23/253 MiB
+   29.65  live: 24/253 MiB
+   29.65  live: 25/253 MiB
+   29.65  live: 26/253 MiB
+   29.65  live: 27/253 MiB
+   29.65  live: 28/253 MiB
+   29.65  live: 29/253 MiB
+   29.65  live: 30/253 MiB
+   29.65  live: 31/253 MiB
+   29.65  live: 32/253 MiB
+   29.65  live: 33/253 MiB
+   29.65  live: 34/253 MiB
+   29.65  live: 35/253 MiB
+   29.65  live: 36/253 MiB
+   29.65  live: 37/253 MiB
+   29.65  live: 38/253 MiB
+   29.65  live: 39/253 MiB
+   29.65  live: 40/253 MiB
+   29.65  live: 41/253 MiB
+   29.65  live: 42/253 MiB
+   29.65  live: 43/253 MiB
+   29.65  live: 44/253 MiB
+   29.65  live: 45/253 MiB
+   29.65  live: 46/253 MiB
+   29.70  live: 47/253 MiB
+   29.70  live: 48/253 MiB
+   29.70  live: 49/253 MiB
+   29.70  live: 50/253 MiB
+   29.70  live: 51/253 MiB
+   29.70  live: 52/253 MiB
+   29.70  live: 53/253 MiB
+   29.70  live: 54/253 MiB
+   29.70  live: 55/253 MiB
+   29.70  live: 56/253 MiB
+   29.70  live: 57/253 MiB
+   29.70  live: 58/253 MiB
+   29.70  live: 59/253 MiB
+   29.70  live: 60/253 MiB
+   29.70  live: 61/253 MiB
+   29.70  live: 62/253 MiB
+   29.70  live: 63/253 MiB
+   29.70  live: 64/253 MiB
+   29.70  live: 65/253 MiB
+   29.70  live: 66/253 MiB
+   29.70  live: 67/253 MiB
+   29.70  live: 68/253 MiB
+   29.70  live: 69/253 MiB
+   29.70  live: 70/253 MiB
+   29.70  live: 71/253 MiB
+   29.70  live: 72/253 MiB
+   29.70  live: 73/253 MiB
+   29.70  live: 74/253 MiB
+   29.70  live: 75/253 MiB
+   29.70  live: 76/253 MiB
+   29.70  live: 77/253 MiB
+   29.70  live: 78/253 MiB
+   29.70  live: 79/253 MiB
+   29.75  live: 80/253 MiB
+   29.75  live: 81/253 MiB
+   29.75  live: 82/253 MiB
+   29.75  live: 83/253 MiB
+   29.75  live: 84/253 MiB
+   29.75  live: 85/253 MiB
+   29.75  live: 86/253 MiB
+   29.75  live: 87/253 MiB
+   29.75  live: 88/253 MiB
+   29.75  live: 89/253 MiB
+   29.75  live: 90/253 MiB
+   29.75  live: 91/253 MiB
+   29.75  live: 92/253 MiB
+   29.75  live: 93/253 MiB
+   29.75  live: 94/253 MiB
+   29.75  live: 95/253 MiB
+   29.75  live: 96/253 MiB
+   29.75  live: 97/253 MiB
+   29.75  live: 98/253 MiB
+   29.75  live: 99/253 MiB
+   29.75  live: 100/253 MiB
+   29.75  live: 101/253 MiB
+   29.75  live: 102/253 MiB
+   29.75  live: 103/253 MiB
+   29.75  live: 104/253 MiB
+   29.75  live: 105/253 MiB
+   29.75  live: 106/253 MiB
+   29.75  live: 107/253 MiB
+   29.75  live: 108/253 MiB
+   29.75  live: 109/253 MiB
+   29.75  live: 110/253 MiB
+   29.75  live: 111/253 MiB
+   29.80  live: 112/253 MiB
+   29.80  live: 113/253 MiB
+   29.80  live: 114/253 MiB
+   29.80  live: 115/253 MiB
+   29.80  live: 116/253 MiB
+   29.80  live: 117/253 MiB
+   29.80  live: 118/253 MiB
+   29.80  live: 119/253 MiB
+   29.80  live: 120/253 MiB
+   29.80  live: 121/253 MiB
+   29.80  live: 122/253 MiB
+   29.80  live: 123/253 MiB
+   29.80  live: 124/253 MiB
+   29.80  live: 125/253 MiB
+   29.80  live: 126/253 MiB
+   29.80  live: 127/253 MiB
+   29.80  live: 128/253 MiB
+   29.80  live: 129/253 MiB
+   29.80  live: 130/253 MiB
+   29.80  live: 131/253 MiB
+   29.80  live: 132/253 MiB
+   29.80  live: 133/253 MiB
+   29.80  live: 134/253 MiB
+   29.80  live: 135/253 MiB
+   29.80  live: 136/253 MiB
+   29.80  live: 137/253 MiB
+   29.80  live: 138/253 MiB
+   29.80  live: 139/253 MiB
+   29.80  live: 140/253 MiB
+   29.80  live: 141/253 MiB
+   29.80  live: 142/253 MiB
+   29.80  live: 143/253 MiB
+   29.80  live: 144/253 MiB
+   29.80  live: 145/253 MiB
+   29.80  live: 146/253 MiB
+   29.86  live: 147/253 MiB
+   29.86  live: 148/253 MiB
+   29.86  live: 149/253 MiB
+   29.86  live: 150/253 MiB
+   29.86  live: 151/253 MiB
+   29.86  live: 152/253 MiB
+   29.86  live: 153/253 MiB
+   29.86  live: 154/253 MiB
+   29.86  live: 155/253 MiB
+   29.86  live: 156/253 MiB
+   29.86  live: 157/253 MiB
+   29.86  live: 158/253 MiB
+   29.86  live: 159/253 MiB
+   29.86  live: 160/253 MiB
+   29.86  live: 161/253 MiB
+   29.86  live: 162/253 MiB
+   29.86  live: 163/253 MiB
+   29.86  live: 164/253 MiB
+   29.86  live: 165/253 MiB
+   29.86  live: 166/253 MiB
+   29.86  live: 167/253 MiB
+   29.86  live: 168/253 MiB
+   29.86  live: 169/253 MiB
+   29.86  live: 170/253 MiB
+   29.86  live: 171/253 MiB
+   29.86  live: 172/253 MiB
+   29.86  live: 173/253 MiB
+   29.86  live: 174/253 MiB
+   29.86  live: 175/253 MiB
+   29.86  live: 176/253 MiB
+   29.86  live: 177/253 MiB
+   29.91  live: 178/253 MiB
+   29.91  live: 179/253 MiB
+   29.91  live: 180/253 MiB
+   29.91  live: 181/253 MiB
+   29.91  live: 182/253 MiB
+   29.91  live: 183/253 MiB
+   29.91  live: 184/253 MiB
+   29.91  live: 185/253 MiB
+   29.91  live: 186/253 MiB
+   29.91  live: 187/253 MiB
+   29.91  live: 188/253 MiB
+   29.91  live: 189/253 MiB
+   29.91  live: 190/253 MiB
+   29.91  live: 191/253 MiB
+   29.91  live: 192/253 MiB
+   29.91  live: 193/253 MiB
+   29.91  live: 194/253 MiB
+   29.91  live: 195/253 MiB
+   29.91  live: 196/253 MiB
+   29.91  live: 197/253 MiB
+   29.91  live: 198/253 MiB
+   29.91  live: 199/253 MiB
+   29.91  live: 200/253 MiB
+   29.91  live: 201/253 MiB
+   29.91  live: 202/253 MiB
+   29.91  live: 203/253 MiB
+   29.91  live: 204/253 MiB
+   29.91  live: 205/253 MiB
+   29.91  live: 206/253 MiB
+   29.91  live: 207/253 MiB
+   29.91  live: 208/253 MiB
+   29.96  live: 209/253 MiB
+   29.96  live: 210/253 MiB
+   29.96  live: 211/253 MiB
+   29.96  live: 212/253 MiB
+   29.96  live: 213/253 MiB
+   29.96  live: 214/253 MiB
+   29.96  live: 215/253 MiB
+   29.96  live: 216/253 MiB
+   29.96  live: 217/253 MiB
+   29.96  live: 218/253 MiB
+   29.96  live: 219/253 MiB
+   29.96  live: 220/253 MiB
+   29.96  live: 221/253 MiB
+   29.96  live: 222/253 MiB
+   29.96  live: 223/253 MiB
+   29.96  live: 224/253 MiB
+   29.96  live: 225/253 MiB
+   29.96  live: 226/253 MiB
+   29.96  live: 227/253 MiB
+   29.96  live: 228/253 MiB
+   29.96  live: 229/253 MiB
+   29.96  live: 230/253 MiB
+   29.96  live: 231/253 MiB
+   29.96  live: 232/253 MiB
+   29.96  live: 233/253 MiB
+   29.96  live: 234/253 MiB
+   29.96  live: 235/253 MiB
+   29.96  live: 236/253 MiB
+   29.96  live: 237/253 MiB
+   29.96  live: 238/253 MiB
+   29.96  live: 239/253 MiB
+   29.96  live: 240/253 MiB
+   29.96  live: 241/253 MiB
+   29.96  live: 242/253 MiB
+   30.01  live: 243/253 MiB
+   30.01  live: 244/253 MiB
+   30.01  live: 245/253 MiB
+   30.01  live: 246/253 MiB
+   30.01  live: 247/253 MiB
+   30.01  live: 248/253 MiB
+   30.01  live: 249/253 MiB
+   30.01  live: 250/253 MiB
+   30.01  live: 251/253 MiB
+   30.01  live: 252/253 MiB
+   30.01  live: 253/253 MiB
+   30.01  Switching to live disk
+   30.01  usr/lib/boot/kernel: 0/1 MiB
+   30.01  usr/lib/boot/kernel: 0/1 MiB
+   30.01  usr/lib/boot/kernel: 1/1 MiB
+   30.01  usr/lib/boot/kernel: 1/1 MiB
+   30.01  usr/lib/boot/initfs: 0/11 MiB
+   30.01  usr/lib/boot/initfs: 0/11 MiB
+   30.01  usr/lib/boot/initfs: 1/11 MiB
+   30.06  usr/lib/boot/initfs: 2/11 MiB
+   30.06  usr/lib/boot/initfs: 3/11 MiB
+   30.06  usr/lib/boot/initfs: 4/11 MiB
+   30.06  usr/lib/boot/initfs: 5/11 MiB
+   30.06  usr/lib/boot/initfs: 6/11 MiB
+   30.06  usr/lib/boot/initfs: 7/11 MiB
+   30.06  usr/lib/boot/initfs: 8/11 MiB
+   30.06  usr/lib/boot/initfs: 9/11 MiB
+   30.06  usr/lib/boot/initfs: 10/11 MiB
+   30.06  usr/lib/boot/initfs: 11/11 MiB
+   30.06  usr/lib/boot/initfs: 11/11 MiB
+   30.11  kernel_entry(0x3ce72000, 0xffff80003cd1b000, 0xffffff000003a038, 0x3df00df0)
+   30.11  KernelArgs {
+   30.11  kernel_base: 0x2cd7b000,
+   30.11  kernel_size: 0x184090,
+   30.11  stack_base: 0x3ccfb000,
+   30.11  stack_size: 0x20000,
+   30.11  env_base: 0x3cceb000,
+   30.11  env_size: 0x174,
+   30.11  acpi_rsdp_base: 0x3ce63000,
+   30.11  acpi_rsdp_size: 0x9000,
+   30.11  areas_base: 0x3cea5030,
+   30.11  areas_size: 0x6000,
+   30.11  bootstrap_base: 0x2b6d9000,
+   30.11  bootstrap_size: 0xb51000,
+   30.11  }
+   30.16  kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+   30.16  kernel::arch::aarch64::start:INFO -- Redox OS starting...
+   30.16  kernel::startup::memory:INFO -- Memory: 720 MB
+   30.16  kernel::startup::memory:INFO -- Highest huge page level: 0
+   30.16  kernel::startup::memory:INFO -- Permanently used: 1532 KB
+   30.16  kernel::arch::aarch64::device:INFO -- PSCI INIT
+   30.21  kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+   30.21  kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+   30.21  kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+   30.21  kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+   30.21  kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+   30.26  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3cca4000, idmap=0x3cca5000
+   30.26  kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+   30.26  kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+   30.26  kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+   30.26  kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+   30.26  kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+   30.31  kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+   30.31  kernel::arch::aarch64::device:INFO -- GIT INIT
+   30.31  kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+   30.31  kernel::arch::aarch64::device:INFO -- SERIAL INIT
+   30.31  kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+   30.31  kernel::arch::aarch64::device:INFO -- RTC INIT
+   30.41  kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+   30.41  kernel::startup:INFO -- SECONDARY CPU INIT
+   30.41  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+   30.41  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+   30.41  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+   30.41  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+   30.46  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+   30.46  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+   30.46  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+   30.46  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+   30.46  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+   30.46  kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+   30.46  init: switchroot to /scheme/initfs /scheme/initfs/etc
+   30.51  randd: seeded from the hardware RNG at 0x3f104000 (1 ms)
+   30.51  rpi-firmwared: mailbox at 0x3f00b880, revision 0x00a020d3, model Raspberry Pi 3 Model B+
+   30.51  rpi-firmwared: ARM clock 600 -> 1400 MHz
+   30.51  vesad: 656x416 stride 656 at 0x3EEF1000
+   30.51  Finished graphical debug
+   30.51  fbbootlogd: mapped display
+   30.51  bcm2835-sdhostd: controller at 0x3f202000
+   30.51  bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200924 GPFSEL5 0x00000924
+   30.51  bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+   30.61  bcm2835-sdhostd: SDHC/SDXC card, 15193 MiB, 4-bit bus, high speed, up to 50 MHz
+   30.61  bcm2835-sdhostd: serving /scheme/disk.mmc
+   30.71  removing handle: id: 2, Some(Disk(0))
+   30.71  removing handle: id: 2, Some(List([48, 10]))
+   30.71  init: switchroot to /usr /etc
+   30.91  inputd: keyboard layout de from /etc/keymap
+   30.96  dwc2d: board address <v6> from the serial number (devicetree)
+   30.96  dwc2d: controller at 0x3f980000, core id 0x4f54280a
+   30.96  dwc2d: at start HPRT0 0x100d PCGCCTL 0x0
+   30.96  dwc2d: root port working at start, no core reset
+   30.96  dwc2d: host mode, 8 channels
+   31.01  1970-01-01T01-00-18.191+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+   31.06  bcm2835-gpiod: 54 pins at 0x3f200000
+   31.06  bcm2835-i2cd: bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
+   31.11  bcm2835-spid: bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
+   31.11  logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+   31.16  dwc2d: device on root port, High speed
+   31.16  dwc2d: address 1: 0424:2514, USB 2.00, class 0x09, High speed
+   31.16  dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+   31.16  dwc2d:     endpoint 0x81: interrupt max packet 1
+   31.16  dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+   31.16  dwc2d:     endpoint 0x81: interrupt max packet 1
+   31.16  dwc2d: hub at address 1: 4 ports, power switching per port
+   31.16  ddcd: display driver RpiFb: the default on this board
+   31.21  ddcd: BCM283x BSC2, the bus opens at the first use of /scheme/ddc
+   31.21  ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
+   31.21  bcm2835-audiohwd: jack: PWM at 0x3f20c000, clock 250 MHz (PLLD/2), range 2834 (44107 Hz), DMA channel 2 at 0x3f007000, 8 x 512 frames
+   31.21  bcm2835-audiohwd: hdmi: no pixel clock from rpi-firmwared (no pixel line in the clocks file) nor pllh (pllh ctrl=0x0002102d frac=0x00000000 ana1=0x0000000c pix=0x00000100; cm_hsm ctl=0x000002d6 div=0x000030e0), assuming 148.5 MHz
+   31.26  bcm2835-audiohwd: hdmi: HDMI vc4 at 0x3f902000, hotplug no, DVI mode, pixel clock 148.500 MHz (default), sample clock from 163.683 MHz (cprman), N 5644 CTS 148478, DMA channel 0 (DREQ 17), 8 x 512 frames
+   31.31  dwc2d: hub 1 port 1: device connected
+   31.31  dwc2d:   address 2: 0424:2514, USB 2.00, class 0x09, High speed
+   31.31  dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+   31.31  dwc2d:       endpoint 0x81: interrupt max packet 1
+   31.31  dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+   31.31  dwc2d:       endpoint 0x81: interrupt max packet 1
+   31.31  dwc2d:   hub at address 2: 3 ports, power switching per port
+   31.41  dwc2d: 2 device(s) enumerated
+   31.56  ########## Redox OS ##########
+   31.56  # Login with the following:  #
+   31.56  # `user`                     #
+   31.56  # `root`:`password`          #
+   31.56  ##############################
+   31.61  redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z)
+   31.61  experiments: ddc gamepad-test kerncheck netstack-watch oom-test service-sleep sound
+   31.61  ⏎
+   31.61  redox login:
