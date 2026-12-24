@@ -1,0 +1,42 @@
+### serial login done
+### cat /scheme/rpi-firmware/bt_power /scheme/rpi-firmware/wifi_power /scheme/btuart/status /scheme/btuart/clock  (typing 16.2 s, total 16.5 s)
+0
+1
+cts_line 1
+rts_status 0
+tx_fifo 0
+rx_fifo 0
+tx_done 1
+lsr 0x60
+msr 0x00
+cntl 0xff
+stat 0x0000038e
+lost 0
+events 0
+empty_reads 0
+500000992
+firmware
+### cat /scheme/gpio/30/pull /scheme/gpio/33/pull  (typing 6.8 s, total 7.1 s)
+up
+up
+### cat /scheme/bt/status  (typing 3.2 s, total 3.5 s)
+chip off
+firmware 0
+connected 0
+starts 0
+### bt up; echo R-up $?  (typing 2.9 s, total 6.2 s)
+power: cycled
+uart: core clock 500000992 Hz set by firmware (firmware measures 500000992), 115101 baud, flow auto-low
+reset: answered on try 1
+bt: no answer to HCI command 1001
+R-up 1
+### cat /scheme/bt/status  (typing 3.2 s, total 3.5 s)
+chip off
+firmware 0
+connected 0
+starts 0
+### bt info | grep -aiv addr  (typing 3.6 s, total 5.7 s)
+bt: no answer to HCI command 1001
+### bt scan 20 | grep "^scan:"  (typing 3.9 s, total 7.2 s)
+scan: LE for 20 s, through btd
+bt: no answer to HCI command 1001
