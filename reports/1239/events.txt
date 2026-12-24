@@ -1,0 +1,11 @@
+start 04:51:11
+staged build_id = "v0.11.0-dev-158-gaa68757e+xde79+o6da5-dirty.44516d4607d0" 04:51:11
+power cycle 04:51:23
+(1) boot: redox-rpi v0.11.0-dev-158-gaa68757e+xde79+o6da5-dirty.44516d4607d0 (netboot, 2026-12-24T04:44:57Z) 04:52:12
+(2) regression-set rc=0 12 pass, 0 fail, 19 skip in 61 s; FAIL:  04:53:14
+(3) PKG 0 GET 0  wasmtime 51.0.2 (7c785f924 2026-12-22) 04:54:53
+(4) WTS 2 END 1 04:55:02
+(5) WTS 72 END 1 04:56:48
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED EXCEPTION 0, FATAL 0 04:56:51
+power cycle 04:57:03
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 04:57:37

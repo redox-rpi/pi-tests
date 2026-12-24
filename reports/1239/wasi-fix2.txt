@@ -1,0 +1,6 @@
+### wasibench runall /tmp/list-fix2.txt  (typing 5.3 s, total 8.3 s)
+WTS assemblyscript/environ_get-multiple-variables rc 0 exp 0 672 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_link rc 0 exp 0 2204 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS-END

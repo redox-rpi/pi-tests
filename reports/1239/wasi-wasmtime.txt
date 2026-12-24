@@ -1,0 +1,146 @@
+### wasibench runall /tmp/list-wasmtime.txt  (typing 5.9 s, total 105.3 s)
+WTS assemblyscript/args_get-multiple-arguments rc 0 exp 0 520 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/args_sizes_get-multiple-arguments rc 0 exp 0 402 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/args_sizes_get-no-arguments rc 0 exp 0 497 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/environ_get-multiple-variables rc 0 exp 0 397 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/environ_sizes_get-multiple-variables rc 0 exp 0 403 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/environ_sizes_get-no-variables rc 0 exp 0 498 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/fd_write-to-invalid-fd rc 0 exp 0 496 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/fd_write-to-stdout rc 0 exp 0 499 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/proc_exit-failure rc 33 exp 33 397 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/proc_exit-success rc 0 exp 0 396 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/random_get-non-zero-length rc 0 exp 0 498 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS assemblyscript/random_get-zero-length rc 0 exp 0 499 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/clock_getres-monotonic rc 0 exp 0 699 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/clock_getres-realtime rc 0 exp 0 698 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/clock_gettime-monotonic rc 0 exp 0 698 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/clock_gettime-realtime rc 0 exp 0 697 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/fdopendir-with-access rc 0 exp 0 1002 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/fopen-with-access rc 0 exp 0 901 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/fopen-with-no-access rc 0 exp 0 898 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/lseek rc 0 exp 0 899 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/pread-with-access rc 0 exp 0 897 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/pwrite-with-access rc 0 exp 0 898 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/pwrite-with-append rc 0 exp 0 902 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/sock_shutdown-invalid_fd rc 0 exp 0 696 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/sock_shutdown-not_sock rc 0 exp 0 698 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS c/stat-dev-ino rc 0 exp 0 901 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/big_random_buf rc 0 exp 0 1401 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/clock_time_get rc 0 exp 0 1298 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/close_preopen rc 0 exp 0 1598 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/dangling_fd rc 0 exp 0 1799 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/dangling_symlink rc 0 exp 0 1801 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/dir_fd_op_failures rc 0 exp 0 1998 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/directory_seek rc 0 exp 0 1598 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/fd_advise rc 0 exp 0 1598 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/fd_fdstat_set_rights rc 0 exp 0 1699 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/fd_filestat_set rc 0 exp 0 1600 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/fd_flags_set rc 0 exp 0 1699 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/fd_readdir rc 0 exp 0 4810 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/file_allocate rc 0 exp 0 1605 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/file_pread_pwrite rc 0 exp 0 1699 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/file_seek_tell rc 0 exp 0 1702 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/file_truncation rc 0 exp 0 1599 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/file_unbuffered_write rc 0 exp 0 1599 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/fstflags_validate rc 0 exp 0 1604 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/interesting_paths rc 0 exp 0 1799 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/isatty rc 0 exp 0 1600 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/nofollow_errors rc 0 exp 0 1702 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/overwrite_preopen rc 0 exp 0 1700 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_exists rc 0 exp 0 1702 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_filestat rc 0 exp 0 1702 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_link rc 0 exp 0 497 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_open_create_existing rc 0 exp 0 1599 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_open_dirfd_not_dir rc 0 exp 0 1603 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_open_missing rc 0 exp 0 1604 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_open_nonblock rc 0 exp 0 1499 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_open_preopen rc 0 exp 0 2000 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_open_read_write rc 0 exp 0 1700 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_rename rc 0 exp 0 2100 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_rename_dir_trailing_slashes rc 0 exp 0 1599 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/path_symlink_trailing_slashes rc 0 exp 0 2102 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/poll_oneoff_stdio rc 0 exp 0 2300 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/readlink rc 0 exp 0 1599 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/remove_directory_trailing_slashes rc 0 exp 0 1899 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/remove_nonempty_directory rc 0 exp 0 1599 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/renumber rc 0 exp 0 1706 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/sched_yield rc 0 exp 0 1300 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/stdio rc 0 exp 0 1598 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 0 => 6 | 1 => 0 | 2 => 1 | 
+WTS rust/symlink_create rc 0 exp 0 1599 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/symlink_filestat rc 0 exp 0 1601 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/symlink_loop rc 0 exp 0 1798 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS rust/truncation_rights rc 0 exp 0 1699 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | implementation doesn't support setting file sizes, skipping | 
+WTS rust/unlink_file_trailing_slashes rc 0 exp 0 2000 ms
+ERR [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | [WARN wasmtime@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58 | 
+WTS-END
