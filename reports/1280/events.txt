@@ -1,0 +1,14 @@
+start 19:29:53 (network boot, no card)
+sha ok 19:29:53
+staged ~/zrtl-q/keep/bt400-bcaa3d11/pi400 (build_id = "v0.11.0-dev-157-gbcaa3d11+x8942+o6da5") 19:29:53
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-157-gbcaa3d11+x8942+o6da5 (netboot, 2026-12-23T15:47:39Z) 19:30:52
+build up: login 19:30:52
+(1) 0|1|bt: no answer to HCI command 0c03|A 1|bt: no answer to HCI command 0c03|A 1|bt: Connection timed out (os error 110)|A 1|cts_line 1|tx_fifo 8|lost 0| 19:31:48
+(2) 00|B 0|00|B 0|00|B 0|bt: no answer to HCI command 1001|C 1| 19:32:14
+(3) rpi-firmwared: Wi-Fi power 0, tag not marked answered|netstack-watch: alive at 120 s, idle for 0 s, 4094 events (2917 network), 2942 frames in|rpi-firmwared: Wi-Fi power 1, tag not marked answered|00|D 0|00|D 0|00|D 0|bt: no answer to HCI command 1001|E 1|power: cycled|uart: core clock 500000992 Hz set by firmware (firmware measures 500000992), 115101 baud, flow auto-low|reset: answered on try 1|bt: no answer to HCI command 1001|R 1| 19:33:12
+(4) cts_line 0|tx_fifo 0|lsr 0x60|lost 0| 19:33:21
+(4) btuartd/sdiod lines: 3 19:33:24
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 19:33:24
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 19:33:24
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 19:34:12
+usual image back: login 19:34:12
