@@ -1,0 +1,9 @@
+### cd /tmp  (0.2 s)
+
+### curl -s -o available_parallelism http://<addr>:8080/pkg-test/t1237/available_parallelism; echo CURL $?  (0.5 s)
+CURL 0
+### chmod +x available_parallelism  (0.3 s)
+
+### ./available_parallelism; echo rc=$?  (0.3 s)
+available_parallelism: 4
+rc=0

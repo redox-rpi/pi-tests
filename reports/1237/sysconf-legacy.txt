@@ -1,0 +1,7 @@
+### /usr/share/relibc-tests/bins_dynamic/unistd/sysconf_legacy; echo rc=$?  (0.3 s)
+_SC_NPROCESSORS_ONLN > 0: ok
+_SC_NPROCESSORS_CONF >= ONLN: ok
+sysconf(58) == _SC_NPROCESSORS_ONLN: ok
+sysconf(57) == _SC_NPROCESSORS_CONF: ok
+unknown name: -1, EINVAL: ok
+rc=0
