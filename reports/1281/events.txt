@@ -1,0 +1,16 @@
+start 19:54:02 (network boot, no card)
+sha ok 19:54:02
+staged ~/zrtl-q/keep/bt2a-41d47182/pi400 (build_id = "v0.11.0-dev-220-g41d47182+x8942+o6da5") 19:54:02
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-220-g41d47182+x8942+o6da5 (netboot, 2026-12-24T19:49:31Z) 19:54:52
+build up: login 19:54:52
+(1) transport bcm-uart|ready no|starts 0|speed -|firmware 0|chip off|firmware 0|adapter |baud |connected 0|starts 0| 19:55:21
+(2) power: cycled|uart: core clock 500000992 Hz set by firmware (firmware measures 500000992), 115101 baud, flow auto-low|reset: answered on try 1|version: no answer (autobaud mode?), loading the board's BCM4345C5|firmware: /usr/lib/firmware/brcm/BCM4345C5.hcd, 235 records in 5094 ms|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 15 (Broadcom), subversion 6606, firmware build 1108|uart: 919119 baud (asked for 921600)|up|R 0|transport bcm-uart|ready yes|starts 1|speed 919119|firmware 1108|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 15 (Broadcom), subversion 6606, firmware build 1108|adapter: hci0, bcm-uart, speed 919119|cts_line 0|rts_status 0|tx_fifo 0|rx_fifo 0|tx_done 1|lsr 0x60|msr 0x10|cntl 0xff|stat 0x0000030e|lost 0|events 1580|empty_reads 1174|netstack-watch: alive at 60 s, idle for 0 s, 2474 events (1405 network), 1414 frames in| 19:55:46
+(3)   (event 03 ignored: 00 06 00 <bdaddr> 01 00)|  (event 03 ignored: 00 01 00 <bdaddr> 00 00)|  (event 05 ignored: 00 01 00 16)|  (event 05 ignored: 00 06 00 16)|bt: no ACL link in loopback mode|L 1| 19:55:52
+(4) runs 50, devices-lines 50, with >=1 device 50, errors 0 | lost before lost 0| | netstack-watch: alive at 120 s, idle for 0 s, 4142 events (2950 network), 2976 frames in|netstack-watch: alive at 180 s, idle for 0 s, 5300 events (3986 network), 4018 frames in|⏎                                                                                root:~# root:~# |chip on|firmware 1108|adapter hci0|baud 919119|connected 0|starts 1|transport bcm-uart|ready yes|starts 1|speed 919119|firmw 19:58:03
+(5) netstack-watch: alive at 240 s, idle for 0 s, 6307 events (4870 network), 4911 frames in|scan: LE for 5 s, through btd|scan: 102 reports|scan: 45 devices|transport bcm-uart|ready yes|starts 2|speed 919119|firmware 1108| 19:59:41
+(6) sdiod lines after (2): 0, FAILED 0, wlan0 lease 0 19:59:41
+(7) pitest rc=1: PASS version: v0.11.0-dev-220-g41d47182+x8942+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 76 processes (piped)|PASS ps-tty: 76 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to fil|PASS starts: 0 of 100 failed|PASS serial: 884 lines of this boot: no panic, out of memory or program crash| 0 of 100 failed 19:59:55
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 19:59:58
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 19:59:58
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 20:00:46
+usual image back: login 20:00:46

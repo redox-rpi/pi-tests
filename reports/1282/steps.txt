@@ -1,0 +1,127 @@
+### bt up | tail -n 3; echo R $?  (8.1 s)
+version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382
+uart: 925925 baud (asked for 921600)
+up
+R 0
+### bt scan 3 | grep ^scan:  (3.4 s)
+scan: LE for 3 s, through btd
+scan: 48 reports
+scan: 30 devices
+### cat /scheme/hci0/ctl  (0.3 s)
+transport bcm-uart
+ready yes
+starts 1
+speed 925925
+firmware 382
+### echo power off > /scheme/hci0/ctl; echo P $?  (0.5 s)
+P 0
+### cat /scheme/hci0/ctl  (0.3 s)
+transport bcm-uart
+ready no
+starts 1
+speed -
+firmware 0
+### sleep 2  (2.3 s)
+### bt scan 3 | grep ^scan:  (11.1 s)
+scan: LE for 3 s, through btd
+scan: 42 reports
+scan: 25 devices
+### cat /scheme/hci0/ctl  (0.3 s)
+transport bcm-uart
+ready yes
+starts 2
+speed 925925
+firmware 382
+### echo 0 > /scheme/rpi-firmware/bt_power; echo 0 > /scheme/rpi-firmware/wifi_power; sleep 3; echo 1 > /scheme/rpi-firmware/wifi_power; echo 1 > /scheme/rpi-firmware/bt_power; sleep 2  (5.4 s)
+### bt scan 3 | grep ^scan:  (11.0 s)
+scan: LE for 3 s, through btd
+scan: 44 reports
+scan: 27 devices
+### cat /scheme/hci0/ctl /scheme/bt/status  (0.3 s)
+transport bcm-uart
+ready yes
+starts 3
+speed 925923
+firmware 382
+chip on
+firmware 382
+adapter hci0
+baud 925923
+connected 0
+starts 3
+### sleep 75  (75.3 s)
+### bt scan 3 | grep ^scan:  (11.0 s)
+scan: LE for 3 s, through btd
+scan: 41 reports
+scan: 26 devices
+### cat /scheme/hci0/ctl  (0.3 s)
+transport bcm-uart
+ready yes
+starts 4
+speed 925925
+firmware 382
+### grep lost /scheme/btuart/status  (0.3 s)
+lost 0
+### for i in 1...20; bt scan 2 | grep ^scan: ; end  (43.6 s)
+scan: LE for 2 s, through btd
+scan: 37 reports
+scan: 21 devices
+scan: LE for 2 s, through btd
+scan: 32 reports
+scan: 20 devices
+scan: LE for 2 s, through btd
+scan: 29 reports
+scan: 19 devices
+scan: LE for 2 s, through btd
+scan: 42 reports
+scan: 25 devices
+scan: LE for 2 s, through btd
+scan: 39 reports
+scan: 24 devices
+scan: LE for 2 s, through btd
+scan: 44 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 41 reports
+scan: 26 devices
+scan: LE for 2 s, through btd
+scan: 42 reports
+scan: 26 devices
+scan: LE for 2 s, through btd
+scan: 35 reports
+scan: 22 devices
+scan: LE for 2 s, through btd
+scan: 43 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 35 reports
+scan: 22 devices
+scan: LE for 2 s, through btd
+scan: 37 reports
+scan: 21 devices
+scan: LE for 2 s, through btd
+scan: 32 reports
+scan: 19 devices
+scan: LE for 2 s, through btd
+scan: 42 reports
+scan: 24 devices
+scan: LE for 2 s, through btd
+scan: 42 reports
+scan: 26 devices
+scan: LE for 2 s, through btd
+scan: 45 reports
+scan: 25 devices
+scan: LE for 2 s, through btd
+scan: 45 reports
+scan: 28 devices
+scan: LE for 2 s, through btd
+scan: 46 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 43 reports
+scan: 24 devices
+scan: LE for 2 s, through btd
+scan: 37 reports
+scan: 23 devices
+### grep lost /scheme/btuart/status  (0.3 s)
+lost 0

@@ -1,0 +1,12 @@
+start 19:54:02
+sha ok 19:54:02
+staged build_id = "v0.11.0-dev-220-g41d47182+x6944+o6da5" 19:54:02
+boot: redox-rpi v0.11.0-dev-220-g41d47182+x6944+o6da5 (netboot, 2026-12-24T19:38:25Z) 19:54:50
+(1) version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|uart: 925925 baud (asked for 921600)|up|R 0|scan: LE for 3 s, through btd|scan: 48 reports|scan: 30 devices|transport bcm-uart|ready yes|starts 1|speed 925925|firmware 382| 19:55:18
+(2) P 0|transport bcm-uart|ready no|starts 1|speed -|firmware 0|scan: LE for 3 s, through btd|scan: 42 reports|scan: 25 devices|transport bcm-uart|ready yes|starts 2|speed 925925|firmware 382| 19:55:33
+(3) scan: LE for 3 s, through btd|scan: 44 reports|scan: 27 devices|transport bcm-uart|ready yes|starts 3|speed 925923|firmware 382|chip on|firmware 382|adapter hci0|baud 925923|connected 0|starts 3| | lost-power lines since (3) 1 | bt lines since (2): 3 19:55:53
+(4) scan: LE for 3 s, through btd|scan: 41 reports|scan: 26 devices|transport bcm-uart|ready yes|starts 4|speed 925925|firmware 382| 19:57:21
+(5) runs 20, errors 0 | lost before lost 0| | lost 0 19:58:07
+(6) pi-test rc=0 PASS version: v0.11.0-dev-220-g41d47182+x6944+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 66 processes (piped)|PASS ps-tty: 66 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed| 0 of 100 failed 19:58:17
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 19:58:20
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 19:58:58

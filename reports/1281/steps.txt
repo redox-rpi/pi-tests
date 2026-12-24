@@ -1,0 +1,234 @@
+### serial login done
+### cat /scheme/hci0/ctl /scheme/bt/status  (typing 5.7 s, total 6.0 s)
+transport bcm-uart
+ready no
+starts 0
+speed -
+firmware 0
+chip off
+firmware 0
+adapter 
+baud 
+connected 0
+starts 0
+### bt up; echo R $?  (typing 2.4 s, total 11.4 s)
+power: cycled
+uart: core clock 500000992 Hz set by firmware (firmware measures 500000992), 115101 baud, flow auto-low
+reset: answered on try 1
+version: no answer (autobaud mode?), loading the board's BCM4345C5
+firmware: /usr/lib/firmware/brcm/BCM4345C5.hcd, 235 records in 5094 ms
+version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 15 (Broadcom), subversion 6606, firmware build 1108
+uart: 919119 baud (asked for 921600)
+up
+R 0
+### cat /scheme/hci0/ctl  (typing 3.0 s, total 3.3 s)
+transport bcm-uart
+ready yes
+starts 1
+speed 919119
+firmware 1108
+### bt info | grep -v -e address -e name  (typing 5.4 s, total 5.7 s)
+version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 15 (Broadcom), subversion 6606, firmware build 1108
+adapter: hci0, bcm-uart, speed 919119
+### cat /scheme/btuart/status  (typing 3.8 s, total 4.1 s)
+cts_line 0
+rts_status 0
+tx_fifo 0
+rx_fifo 0
+tx_done 1
+lsr 0x60
+msr 0x10
+cntl 0xff
+stat 0x0000030e
+lost 0
+events 1580
+empty_reads 1174
+netstack-watch: alive at 60 s, idle for 0 s, 2474 events (1405 network), 1414 frames in
+### bt loopback; echo L $?  (typing 3.3 s, total 5.7 s)
+  (event 03 ignored: 00 06 00 <bdaddr> 01 00)
+  (event 03 ignored: 00 01 00 <bdaddr> 00 00)
+  (event 05 ignored: 00 01 00 16)
+  (event 05 ignored: 00 06 00 16)
+bt: no ACL link in loopback mode
+L 1
+### for i in 1...50; bt scan 2 | grep ^scan: ; end  (typing 6.9 s, total 115.0 s)
+scan: LE for 2 s, through btd
+scan: 42 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 44 reports
+scan: 26 devices
+scan: LE for 2 s, through btd
+scan: 43 reports
+scan: 26 devices
+scan: LE for 2 s, through btd
+scan: 47 reports
+scan: 28 devices
+scan: LE for 2 s, through btd
+scan: 35 reports
+scan: 20 devices
+scan: LE for 2 s, through btd
+scan: 38 reports
+scan: 23 devices
+scan: LE for 2 s, through btd
+scan: 41 reports
+scan: 25 devices
+scan: LE for 2 s, through btd
+scan: 49 reports
+scan: 29 devices
+scan: LE for 2 s, through btd
+scan: 36 reports
+scan: 22 devices
+scan: LE for 2 s, through btd
+scan: 47 reports
+scan: 30 devices
+scan: LE for 2 s, through btd
+scan: 50 reports
+scan: 29 devices
+scan: LE for 2 s, through btd
+scan: 50 reports
+scan: 29 devices
+scan: LE for 2 s, through btd
+scan: 52 reports
+scan: 32 devices
+scan: LE for 2 s, through btd
+scan: 43 reports
+scan: 26 devices
+scan: LE for 2 s, through btd
+scan: 43 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 43 reports
+scan: 24 devices
+scan: LE for 2 s, through btd
+scan: 37 reports
+scan: 22 devices
+scan: LE for 2 s, through btd
+scan: 41 reports
+scan: 24 devices
+scan: LE for 2 s, through btd
+scan: 45 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+netstack-watch: alive at 120 s, idle for 0 s, 4142 events (2950 network), 2976 frames in
+scan: 36 reports
+scan: 22 devices
+scan: LE for 2 s, through btd
+scan: 45 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 46 reports
+scan: 28 devices
+scan: LE for 2 s, through btd
+scan: 45 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 45 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 43 reports
+scan: 25 devices
+scan: LE for 2 s, through btd
+scan: 42 reports
+scan: 24 devices
+scan: LE for 2 s, through btd
+scan: 46 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 45 reports
+scan: 26 devices
+scan: LE for 2 s, through btd
+scan: 47 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 46 reports
+scan: 28 devices
+scan: LE for 2 s, through btd
+scan: 44 reports
+scan: 26 devices
+scan: LE for 2 s, through btd
+scan: 43 reports
+scan: 28 devices
+scan: LE for 2 s, through btd
+scan: 46 reports
+scan: 28 devices
+scan: LE for 2 s, through btd
+scan: 50 reports
+scan: 29 devices
+scan: LE for 2 s, through btd
+scan: 45 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 46 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 48 reports
+scan: 28 devices
+scan: LE for 2 s, through btd
+scan: 51 reports
+scan: 31 devices
+scan: LE for 2 s, through btd
+scan: 41 reports
+scan: 24 devices
+scan: LE for 2 s, through btd
+scan: 46 reports
+scan: 29 devices
+scan: LE for 2 s, through btd
+scan: 56 reports
+scan: 33 devices
+scan: LE for 2 s, through btd
+scan: 52 reports
+scan: 32 devices
+scan: LE for 2 s, through btd
+scan: 48 reports
+scan: 29 devices
+scan: LE for 2 s, through btd
+scan: 50 reports
+scan: 31 devices
+scan: LE for 2 s, through btd
+scan: 46 reports
+scan: 28 devices
+scan: LE for 2 s, through btd
+scan: 40 reports
+scan: 23 devices
+scan: LE for 2 s, through btd
+netstack-watch: alive at 180 s, idle for 0 s, 5300 events (3986 network), 4018 frames in
+scan: 41 reports
+scan: 27 devices
+scan: LE for 2 s, through btd
+scan: 49 reports
+scan: 31 devices
+scan: LE for 2 s, through btd
+scan: 49 reports
+scan: 30 devices
+scan: LE for 2 s, through btd
+scan: 51 reports
+scan: 30 devices
+### cat /scheme/bt/status /scheme/hci0/ctl  (typing 5.7 s, total 6.0 s)
+chip on
+firmware 1108
+adapter hci0
+baud 919119
+connected 0
+starts 1
+transport bcm-uart
+ready yes
+starts 1
+speed 919119
+firmware 1108
+### grep lost /scheme/btuart/status  (typing 4.7 s, total 5.0 s)
+lost 0
+### grep lost /scheme/btuart/status  (typing 4.7 s, total 5.0 s)
+lost 0
+### sleep 75  (typing 1.2 s, total 76.3 s)
+netstack-watch: alive at 240 s, idle for 0 s, 6307 events (4870 network), 4911 frames in
+### bt scan 5 | grep ^scan:  (typing 3.5 s, total 17.6 s)
+scan: LE for 5 s, through btd
+scan: 102 reports
+scan: 45 devices
+### cat /scheme/hci0/ctl  (typing 3.0 s, total 3.3 s)
+transport bcm-uart
+ready yes
+starts 2
+speed 919119
+firmware 1108
