@@ -1,0 +1,975 @@
+1970-01-01T01-00-31.634+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-31.669+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+1970-01-01T01-00-31.730+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+1970-01-01T01-00-31.770+01:00 [@xhcid::xhci::device::enumerator:115 INFO] Device on port 1 was attached
+1970-01-01T01-00-31.826+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-31.832+01:00 [@usbhubd:252 INFO] power on port 2
+1970-01-01T01-00-31.839+01:00 [@usbhubd:252 INFO] power on port 3
+1970-01-01T01-00-31.856+01:00 [@usbhubd:252 INFO] power on port 4
+usbmountd: watching for USB disks
+⏎                                                                                redox login: redox login: 2026-12-24T10-08-07.442+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-24T10-08-07.443+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T10-08-07.446+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T10-08-07.448+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-24T10-08-07.450+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T10-08-08.454+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T10-08-08.475+01:00 [@usbhubd:150 INFO] attach port 1.1 at xHCI speed 3
+2026-12-24T10-08-08.475+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-24T10-08-08.478+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-24T10-08-08.494+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-24T10-08-08.510+01:00 [@usbhubd:295 INFO] reset port 3
+2026-12-24T10-08-08.521+01:00 [@usbhubd:252 INFO] power on port 1
+2026-12-24T10-08-08.525+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-24T10-08-08.529+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-24T10-08-08.533+01:00 [@usbhubd:252 INFO] power on port 4
+2026-12-24T10-08-09.524+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T10-08-09.537+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T10-08-09.537+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-24T10-08-09.541+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-24T10-08-09.543+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER))
+2026-12-24T10-08-09.545+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-24T10-08-09.545+01:00 [@usbhubd:150 INFO] attach port 1.3 at xHCI speed 3
+2026-12-24T10-08-09.546+01:00 [@xhcid::xhci::device:115 INFO] port 1.3: speed 3 from its hub (root port speed 3)
+2026-12-24T10-08-09.549+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.3 parent_hub_slot_id 0 parent_port_num 0
+2026-12-24T10-08-09.569+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "SCSI over USB" for port 1.3 iface 0 alternate 0 class 8.6 proto 80
+[ERROR usbscsid@src/header/stdlib/mod.rs:118] Abort
+kernel::context::signal:INFO -- EXCEPTION RAISED, CPU #2, PID 53, NAME /usr/lib/drivers/usbscsid, CONTEXT 72
+2026-12-24T10-08-09.582+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T10-08-10.547+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T10-08-10.568+01:00 [@usbhubd:150 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-24T10-08-10.569+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-24T10-08-10.571+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T10-08-10.572+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 2 parent_port_num 1
+2026-12-24T10-08-10.632+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+2026-12-24T10-08-10.642+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T10-08-10.671+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-24T10-08-10.697+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T10-08-10.718+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-24T10-08-10.719+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T10-08-10.721+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T10-08-10.722+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-24T10-08-10.790+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+2026-12-24T10-08-10.799+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-24T10-08-11.682+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T10-08-11.703+01:00 [@usbhubd:150 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-24T10-08-11.704+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-24T10-08-11.706+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-24T10-08-11.707+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-24T10-08-11.733+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 2026-12-24T10-10-15.950+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-24T10-10-15.953+01:00 [@xhcid::xhci::device:262 INFO] killing driver process 53 for port 1.3
+2026-12-24T10-10-15.955+01:00 [@xhcid::xhci::device:265 INFO] killed driver process 53 for port 1.3
+thread '<unnamed>' (3) panicked at drivers/usb/xhcid/src/xhci/device/enumerator.rs:73:25:
+[ERROR xhcid@src/header/stdlib/mod.rs:118] Abort
+kernel::context::signal:INFO -- EXCEPTION RAISED, CPU #2, PID 36, NAME /usr/lib/drivers/xhcid, CONTEXT 51
+2026-12-24T10-10-23.006+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-23.009+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-23.012+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-23.015+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-23.765+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-23.768+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-23.771+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-23.774+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-24.018+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-24.021+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-24.024+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-24.027+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-24.777+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-24.780+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-24.783+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-24.786+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-25.030+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-25.033+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-25.036+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-25.039+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-25.789+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-25.792+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-25.796+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-25.799+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-26.042+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-26.045+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-26.048+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-26.051+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-26.802+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-26.805+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-26.808+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-26.811+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-27.055+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-27.058+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-27.061+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-27.064+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-27.814+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-27.817+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-27.820+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-27.823+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-28.067+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-28.070+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-28.073+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-28.076+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-28.826+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-28.829+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-28.832+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-28.835+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-29.079+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-29.082+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-29.085+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-29.088+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-29.838+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-29.841+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-29.844+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-29.847+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-30.091+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-30.094+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-30.097+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-30.100+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-30.850+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-30.854+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-30.857+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-30.860+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-31.103+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-31.106+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-31.109+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-31.112+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-31.863+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-31.866+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-31.869+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-31.872+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-32.115+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-32.118+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-32.121+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-32.124+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-32.875+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-32.878+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-32.881+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-32.884+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-33.127+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-33.130+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-33.133+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-33.136+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-33.887+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-33.890+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-33.895+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-33.898+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-34.139+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-34.143+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-34.146+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-34.148+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-34.901+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-34.904+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-34.907+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-34.910+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-35.152+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-35.155+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-35.158+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-35.160+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-35.913+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-35.916+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-35.919+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-35.922+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-36.164+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-36.167+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-36.170+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-36.173+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-36.925+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-36.928+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-36.931+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-36.934+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-37.176+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-37.179+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-37.182+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-37.185+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-37.937+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-37.940+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-37.943+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-37.946+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-38.188+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-38.191+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-38.194+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-38.197+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 2026-12-24T10-10-38.949+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-38.952+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-38.955+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-38.958+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-39.200+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-39.203+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-39.206+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-39.209+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-39.961+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-39.964+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-39.967+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-39.970+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-40.212+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-40.215+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-40.218+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-40.221+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-40.973+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-40.976+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-40.979+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-40.982+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-41.224+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-41.227+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-41.230+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-41.233+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-41.986+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-41.989+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-41.992+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-41.995+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-42.236+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-42.239+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-42.242+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-42.245+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-42.998+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-43.001+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-43.004+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-43.007+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-43.248+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-43.251+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-43.254+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-43.257+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-44.010+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-44.013+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-44.016+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-44.019+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-44.260+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-44.263+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-44.266+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-44.269+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-45.022+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-45.025+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-45.028+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-45.031+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-45.272+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-45.275+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-45.278+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-45.281+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-46.034+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-46.037+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-46.040+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-46.043+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-46.284+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-46.287+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-46.290+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-46.293+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-47.046+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-47.049+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-47.053+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-47.055+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-47.296+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-47.299+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-47.302+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-47.305+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-48.059+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-48.062+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-48.065+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-48.068+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-48.308+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-48.311+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-48.314+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-48.317+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-49.071+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-49.074+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-49.077+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-49.080+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-49.320+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-49.323+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-49.326+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-49.328+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-50.083+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-50.086+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-50.089+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-50.092+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-50.331+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-50.334+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-50.337+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-50.340+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-51.095+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-51.098+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-51.101+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-51.104+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-51.343+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-51.346+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-51.349+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-51.352+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-52.107+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-52.111+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-52.114+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-52.117+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-52.355+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-52.358+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-52.361+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-52.364+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-53.120+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-53.123+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-53.126+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-53.129+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-53.367+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-53.370+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-53.372+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-53.375+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l2026-12-24T10-10-54.132+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-54.135+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-54.138+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-54.141+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l2026-12-24T10-10-54.378+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-54.381+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-54.384+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-54.387+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l2026-12-24T10-10-55.144+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-55.147+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-55.150+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-55.153+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme | grep usb2026-12-24T10-10-55.390+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-55.393+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-55.396+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-55.399+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb2026-12-24T10-10-56.156+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-56.159+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-56.162+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-56.165+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb2026-12-24T10-10-56.402+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-56.405+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-56.408+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-56.411+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 2026-12-24T10-10-57.168+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-57.169+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-57.170+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-57.171+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-57.414+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-57.415+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-57.416+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-57.417+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-58.172+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-58.173+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-58.174+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-58.175+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-58.418+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-58.419+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-58.420+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-58.421+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-59.176+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-59.180+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-59.183+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-59.186+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-59.422+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-59.425+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-59.428+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-10-59.431+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-00.189+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-00.192+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-00.195+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-00.198+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-00.434+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-00.438+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-00.441+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-00.444+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-01.201+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-01.204+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-01.207+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-01.210+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-01.447+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-01.450+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-01.453+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-01.456+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-02.214+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-02.217+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-02.220+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-02.223+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-02.459+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-02.462+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-02.465+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-02.468+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-03.226+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-03.229+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-03.232+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-03.235+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-03.471+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-03.474+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-03.477+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-03.480+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-04.238+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-04.242+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-04.245+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-04.248+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-04.483+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-04.486+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-04.491+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-04.494+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-05.251+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-05.254+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-05.259+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-05.262+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-05.497+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-05.500+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-05.503+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-05.506+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-06.265+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-06.268+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-06.271+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-06.274+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-06.509+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-06.512+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-06.515+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-06.518+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-07.277+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-07.280+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-07.283+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-07.286+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-07.521+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-07.525+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-07.528+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-07.531+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-08.289+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-08.292+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-08.295+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-08.298+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-08.534+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-08.537+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-08.540+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-08.543+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-09.301+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-09.304+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-09.308+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-09.311+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-09.546+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-09.549+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-09.552+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-09.555+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-10.314+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-10.317+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-10.320+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-10.323+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-10.558+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-10.561+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-10.564+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-10.567+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-11.326+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-11.329+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-11.332+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-11.335+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-11.570+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-11.573+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-11.576+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-11.579+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-12.338+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-12.341+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-12.344+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-12.347+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-12.582+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-12.585+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-12.588+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-12.591+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-13.350+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-13.353+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-13.356+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-13.359+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-13.594+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-13.597+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-13.600+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-13.603+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-14.362+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-14.366+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-14.369+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-14.372+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-14.606+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-14.609+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-14.612+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-14.615+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-15.375+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-15.378+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-15.381+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-15.384+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-15.618+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-15.621+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-15.624+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-15.627+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-16.387+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-16.390+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-16.393+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-16.396+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-16.630+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-16.633+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-16.636+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-16.639+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-17.399+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-17.402+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-17.405+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-17.408+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-17.642+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-17.645+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-17.648+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-17.651+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-18.411+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-18.414+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-18.417+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-18.420+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-18.654+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-18.657+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-18.660+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-18.663+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-19.423+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-19.426+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-19.429+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-19.432+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-19.666+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-19.669+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-19.672+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-19.675+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-20.435+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-20.438+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-20.441+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-20.444+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-20.678+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-20.681+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-20.684+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-20.687+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-21.447+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-21.450+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-21.453+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-21.456+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-21.690+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-21.693+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-21.696+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-21.699+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-22.459+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-22.462+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-22.465+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-22.468+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-22.702+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-22.705+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-22.708+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-22.711+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-23.471+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-23.474+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-23.477+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-23.480+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-23.714+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-23.717+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-23.720+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-23.723+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-24.483+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-24.486+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-24.489+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-24.492+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-24.726+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-24.729+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-24.732+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-24.735+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-25.495+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-25.499+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-25.501+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-25.504+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-25.738+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-25.741+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-25.744+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-25.747+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-26.507+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-26.511+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-26.514+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-26.517+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-26.750+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-26.753+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-26.756+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-26.759+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb2026-12-24T10-11-27.520+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-27.523+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-27.526+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-27.529+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb2026-12-24T10-11-27.762+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-27.765+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-27.768+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-27.771+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme | grep usb]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l2026-12-24T10-11-28.532+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-28.535+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-28.538+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-28.541+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l2026-12-24T10-11-28.774+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-28.777+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-28.780+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-28.783+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l2026-12-24T10-11-29.544+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l2026-12-24T10-11-29.547+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-29.550+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-29.553+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# ls /scheme/usb0 | wc -l2026-12-24T10-11-29.786+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-29.789+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-29.792+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-29.794+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-30.556+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-30.557+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-30.558+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-30.559+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 2026-12-24T10-11-30.797+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-30.799+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-30.799+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-30.800+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-31.560+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-31.561+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-31.562+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-31.563+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-31.801+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-31.802+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-31.803+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-31.804+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-32.564+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-32.565+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-32.566+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-32.567+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-32.805+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-32.809+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-32.811+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-32.814+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-33.568+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-33.572+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-33.575+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-33.578+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-33.817+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-33.820+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-33.823+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-33.826+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-34.581+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-34.584+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-34.587+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-34.590+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-34.829+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-34.832+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-34.835+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-34.838+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-35.593+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-35.596+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-35.599+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-35.602+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-35.841+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-35.844+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-35.847+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-35.850+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-36.605+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-36.608+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-36.611+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-36.614+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-36.853+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-36.856+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-36.859+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-36.862+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-37.617+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-37.620+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-37.623+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-37.626+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-37.865+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-37.868+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-37.871+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-37.874+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-38.629+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-38.632+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-38.635+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-38.638+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-38.877+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-38.880+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-38.883+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-38.886+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-39.641+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-39.644+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-39.647+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-39.650+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-39.889+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-39.893+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-39.896+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-39.899+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-40.653+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-40.657+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-40.660+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-40.663+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-40.902+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-40.905+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-40.908+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-40.911+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-41.666+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-41.669+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-41.672+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-41.675+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-41.914+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-41.917+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-41.920+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-41.923+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-42.678+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-42.681+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-42.684+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-42.687+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-42.926+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-42.929+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-42.932+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-42.935+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-43.690+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-43.693+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-43.696+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-43.699+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-43.938+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-43.941+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-43.944+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-43.947+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-44.702+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-44.705+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-44.708+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-44.711+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-44.950+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-44.953+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-44.956+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-44.959+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-45.714+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-45.718+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-45.721+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-45.724+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# c]0;root: /home/rootroot:~# ca2026-12-24T10-11-45.962+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-45.965+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-45.968+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-45.971+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat]0;root: /home/rootroot:~# cat ]0;root: /home/rootroot:~# cat /]0;root: /home/rootroot:~# cat /s]0;root: /home/rootroot:~# cat /sc2026-12-24T10-11-46.727+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-46.730+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-46.733+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-46.736+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat /sch2026-12-24T10-11-46.974+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-46.977+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-46.980+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-46.983+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat /sche]0;root: /home/rootroot:~# cat /schem]0;root: /home/rootroot:~# cat /scheme]0;root: /home/rootroot:~# cat /scheme/]0;root: /home/rootroot:~# cat /scheme/n2026-12-24T10-11-47.739+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-47.742+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-47.745+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-47.748+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat /scheme/ne]0;root: /home/rootroot:~# cat /scheme/net2026-12-24T10-11-47.986+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-47.989+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-47.992+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-47.995+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat /scheme/netc]0;root: /home/rootroot:~# cat /scheme/netcf]0;root: /home/rootroot:~# cat /scheme/netcfg]0;root: /home/rootroot:~# cat /scheme/netcfg/]0;root: /home/rootroot:~# cat /scheme/netcfg/i2026-12-24T10-11-48.751+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-48.754+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-48.757+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-48.760+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat /scheme/netcfg/if]0;root: /home/rootroot:~# cat /scheme/netcfg/ifa2026-12-24T10-11-48.998+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-49.001+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-49.004+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-49.007+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat /scheme/netcfg/ifac]0;root: /home/rootroot:~# cat /scheme/netcfg/iface]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/e2026-12-24T10-11-49.763+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-49.766+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-49.769+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-49.772+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/et2026-12-24T10-11-50.010+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-50.013+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-50.016+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-50.019+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/a]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/ad]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/add2026-12-24T10-11-50.775+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-50.778+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-50.781+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-50.784+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr2026-12-24T10-11-51.022+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-51.025+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-51.028+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-51.031+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/l]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/li]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/lis]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/list2026-12-24T10-11-51.787+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-51.791+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-51.794+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-51.797+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 2026-12-24T10-11-52.033+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-52.035+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-52.036+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-52.037+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-52.800+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-52.801+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-52.802+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-52.803+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-53.038+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-53.039+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-53.040+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-53.041+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-53.804+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-53.805+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-53.806+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-53.807+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-54.042+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-54.045+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-54.048+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-54.051+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-54.808+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-54.811+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-54.814+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-54.817+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-55.054+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-55.057+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-55.060+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-55.063+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-55.820+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-55.823+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-55.826+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-55.829+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-56.066+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-56.069+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-56.072+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-56.075+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-56.832+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-56.835+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-56.838+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-56.841+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-57.078+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-57.081+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-57.084+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-57.087+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-57.844+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-57.847+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-57.850+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-57.853+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-58.090+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-58.093+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-58.096+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-58.098+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-58.857+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-58.860+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-58.863+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-58.866+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-59.101+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-59.105+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-59.107+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-59.110+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-59.869+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-59.872+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-59.875+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-11-59.878+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-00.113+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-00.117+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-00.120+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-00.122+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-00.881+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-00.884+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-00.887+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-00.890+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-01.125+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-01.129+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-01.131+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-01.134+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-01.893+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-01.896+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-01.899+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-01.902+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-02.137+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-02.140+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-02.143+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-02.146+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-02.905+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-02.908+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-02.911+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-02.914+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-03.149+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-03.152+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-03.155+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-03.158+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-03.917+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-03.920+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-03.923+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-03.926+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-04.161+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-04.164+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-04.167+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-04.170+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-04.929+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-04.932+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-04.935+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-04.938+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-05.173+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-05.176+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-05.179+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-05.182+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-05.941+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-05.944+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-05.947+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-05.950+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-06.185+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-06.188+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-06.191+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-06.194+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-06.953+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-06.957+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-06.960+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-06.962+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-07.197+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-07.200+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-07.203+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-07.206+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-07.965+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-07.967+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-07.968+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-07.968+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-08.209+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-08.210+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-08.211+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-08.212+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-08.969+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-08.971+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-08.972+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-08.973+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-09.213+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-09.214+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-09.215+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-09.216+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-09.974+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-09.975+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-09.976+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-09.977+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-10.217+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-10.219+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-10.220+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-10.221+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-10.978+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-10.979+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-10.980+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-10.982+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-11.222+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-11.223+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-11.224+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-11.225+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-11.983+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-11.984+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-11.985+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-11.986+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-12.227+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-12.228+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-12.229+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-12.230+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-12.987+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-12.989+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-12.990+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-12.991+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-13.231+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-13.232+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-13.233+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-13.234+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-13.992+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-13.993+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-13.994+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-13.995+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-14.235+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-14.237+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-14.238+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-14.239+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-14.996+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-14.998+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-14.999+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-15.000+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-15.240+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-15.241+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-15.242+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-15.243+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-16.001+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-16.002+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-16.003+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-16.004+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-16.244+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-16.245+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-16.246+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-16.247+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-17.005+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-17.008+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-17.011+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-17.014+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-17.248+01:00 [@usbhubd:240 WARN] port 1: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-17.251+01:00 [@usbhubd:240 WARN] port 2: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-17.254+01:00 [@usbhubd:240 WARN] port 3: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
+2026-12-24T10-12-17.257+01:00 [@usbhubd:240 WARN] port 4: status not read: IoError(Os { code: 3, kind: Uncategorized, message: "No such process" }), trying again
