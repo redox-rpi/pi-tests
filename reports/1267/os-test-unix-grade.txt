@@ -1,0 +1,6 @@
+bind-stat: got [socket has wrong mode (777 instead of 644 or 755, umask 22)] want [0777 & ~umask | 0666 & ~umask]
+socketpair-send-fill-poll: got [exit: timeout] want [poll returned 0]
+socketpair-send-fill-recv-poll: got [exit: timeout] want [0 | POLLOUT]
+socketpair-send-fill-recv: got [exit: timeout] want [exit: 0]
+socketpair-shutdown-w-client-recv: got [client recv: EAGAIN] want [client recv: EWOULDBLOCK]
+bad 5 good 158

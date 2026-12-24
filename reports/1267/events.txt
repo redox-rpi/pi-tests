@@ -1,0 +1,13 @@
+start 15:21:37
+sha ok 15:21:37
+staged build_id = "v0.11.0-dev-188-gea075bb9+xbaf2+o6da5" 15:21:37
+boot: redox-rpi v0.11.0-dev-188-gea075bb9+xbaf2+o6da5 (netboot, 2026-12-24T15:08:01Z) 15:22:12
+(1) RELIBC-TESTS rc=1 15:23:06
+(1) compare rc=0; NEW 0; 330 tests, 5 failed (5 known, 0 flaky, 0 new), 2 fixed 15:23:06
+(2) CURL 0 TAR 0 RUN 0  |  | outs 163 15:24:14
+(2) outputs kept: 163 15:24:27
+(2) graded: bad 5 good 158 15:24:34
+(3) pi-test rc=0 PASS starts: 0 of 300 failed 15:25:01
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 15:25:04
+power cycle 15:25:16
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 15:25:50
