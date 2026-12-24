@@ -1,0 +1,13 @@
+start 19:16:08
+sha ok 19:16:08
+staged build_id = "v0.11.0-dev-214-gce1b61ce+x6944+o6da5" 19:16:08
+boot: redox-rpi v0.11.0-dev-214-gce1b61ce+x6944+o6da5 (netboot, 2026-12-24T19:00:51Z) 19:16:45
+(1) ### ls /scheme/hci0  (0.3 s)|ctl  data  log|### cat /scheme/hci0/ctl  (0.3 s)|transport bcm-uart|ready no|starts 0|speed -|firmware 0|### cat /scheme/bt/status  (0.3 s)|chip off|firmware 0|adapter|baud|connected 0|starts 0| 19:17:02
+(2) ### bt up; echo R $?  (8.0 s)|power: wifi_power was 0, switched on|power: cycled|uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low|reset: answered on try 1|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 6119, firmware build 0|firmware: /usr/lib/firmware/brcm/BCM4345C0.hcd, 323 records in 5863 ms|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|uart: 925925 baud (asked for 921600)|up|R 0|### cat /scheme/hci0/ctl  (0.3 s)|transport bcm-uart|ready yes|starts 1|speed 925925|firmware 382|### bt info | grep -v -e address -e name  (0.3 s)|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|adapter: hci0, bcm-uart, speed 925925| 19:17:12
+(3) ### bt scan 5 | grep ^scan:  (5.4 s)|scan: LE for 5 s, through btd|scan: 64 reports|scan: 35 devices|### cat /scheme/bt/status  (0.3 s)|chip on|firmware 382|adapter hci0|baud 925925|connected 0|starts 1|### cat /scheme/hci0/ctl  (0.3 s)|transport bcm-uart|ready yes|starts 1|speed 925925|firmware 382| 19:17:19
+(4) ### echo 0 > /scheme/rpi-firmware/bt_power; sleep 1; echo 1 > /scheme/rpi-firmware/bt_power; echo P $?  (1.3 s)|P 0|### bt scan 5 | grep ^scan:  (5.4 s)|scan: LE for 5 s, through btd|scan: 66 reports|scan: 35 devices|### cat /scheme/hci0/ctl /scheme/bt/status  (0.3 s)|transport bcm-uart|ready yes|starts 1|speed 925925|firmware 382|chip on|firmware 382|adapter hci0|baud 925925|connected 0|starts 1| | reset line: 0 19:17:27
+(5) lost before ### grep lost /scheme/btuart/status  (0.3 s)|lost 0| | scan lines 60 | lost 0 19:18:13
+(6) sdiod lines after (2): 0, FAILED 0, wlan0 lease 0 19:18:13
+(7) pi-test rc=0 PASS version: v0.11.0-dev-214-gce1b61ce+x6944+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 65 processes (piped)|PASS ps-tty: 65 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed| 0 of 100 failed 19:18:23
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 19:18:26
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 19:19:16
