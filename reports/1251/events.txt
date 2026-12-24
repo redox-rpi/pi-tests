@@ -1,0 +1,11 @@
+start 09:21:07 (network boot, no card)
+sha ok 09:21:07
+staged ~/redox-rpi-usb/keep/p1197b-pi400-dcb2f671 (build_id = "v0.11.0-dev-154-gdcb2f671+x576a+oc98d") 09:21:07
+reboot from the console (no card: EEPROM network boot, menu default pi400/) 09:21:07
+U-Boot banner seen 09:21:24
+boot: login, banner: redox-rpi v0.11.0-dev-154-gdcb2f671+x576a+oc98d (netboot, 2026-12-24T09:12:52Z) 09:21:59
+(1) usbscsid: usbscsid: port 3: 240253440 blocks of 512 bytes (117311 MiB)| count 1, left alone 0 09:22:19
+(2) removing handle: id: 6, Some(List([48, 10, 48, 112, 48, 10]))|2026-12-24T09-22-25.513Z [@inputd:348 ERROR] invalid path ''|removing handle: id: 4, Some(List([48, 10]))|disk.usb-usb.pci-0000-01-00.0_xhci+3-scsi|usb.pci-0000-01-00.0_xhci|usb0|### ls /scheme/usb0 | wc -l  (typing 3.5 s, total 3.8 s)|1| 09:22:29
+(3) cp /tmp/big to /scheme/usb0 hangs from 09:22:50 UTC; from 09:23:25 usbhubd: status not read I/O error on ports 1-4 (815 lines), xhcid: transfer event before its waiter, matched late (11); serial shell blocked, run stopped at 09:33 09:34:49
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, EXCEPTION RAISED 1 09:34:49
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 09:34:50

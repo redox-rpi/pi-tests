@@ -1,0 +1,30 @@
+### dd if=/dev/urandom of=/tmp/big bs=1M count=100  (typing 6.9 s, total 8.7 s)
+100+0 records in
+100+0 records out
+104857600 bytes (105 MB, 100 MiB) copied, 1.43757 s, 73 MB/s
+⏎                                                                               
+### sha256sum /tmp/big  (typing 2.7 s, total 4.5 s)
+30028bd695a2785d8485d60b93db40238dffb800e9a8158da9086c5c2bbf1f7c  /tmp/big
+⏎                                                                               
+### date; time cp /tmp/big /scheme/usb0/t1251.bin; date  (typing 7.7 s, total 407.8 s, NO PROMPT)
+Thu Dec 24 10:22:50 CET 2026
+vc4d: check: after 60 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2176 active 2176 stat 0xa00c02df (mode 2, frame 0)
+netstack-watch: alive at 60 s, idle for 0 s, 2304 events (1008 network), 1018 frames in
+2026-12-24T10-23-26.337+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#1)
+2026-12-24T10-23-27.350+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#2)
+2026-12-24T10-23-27.514+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#3)
+2026-12-24T10-23-28.362+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#4)
+2026-12-24T10-23-28.528+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#5)
+2026-12-24T10-23-29.542+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#6)
+2026-12-24T10-23-30.378+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#7)
+2026-12-24T10-23-30.554+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#8)
+2026-12-24T10-23-31.391+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#9)
+2026-12-24T10-23-32.405+01:00 [@xhcid::xhci::transfer::irq_reactor:411 INFO] xhcid: transfer event before its waiter, matched late (#10)
+vc4d: check: after 120 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2176 active 2176 stat 0xa000401c (mode 2, frame 4)
+netstack-watch: alive at 120 s, idle for 0 s, 3593 events (2048 network), 2000 frames in
+netstack-watch: alive at 180 s, idle for 0 s, 5033 events (3148 network), 3064 frames in
+netstack-watch: alive at 240 s, idle for 0 s, 6520 events (4301 network), 4258 frames in
+netstack-watch: alive at 300 s, idle for 0 s, 8081 events (5525 network), 5487 frames in
+netstack-watch: alive at 360 s, idle for 0 s, 9588 events (6701 network), 6649 frames in
+netstack-watch: alive at 420 s, idle for 0 s, 10972 events (7748 network), 7711 frames in
+(lines with "status not read" removed; 815 of them in the serial log)
