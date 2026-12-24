@@ -1,0 +1,15 @@
+### cd /tmp  (0.2 s)
+
+### curl -s -o ovf http://<addr>:8080/pkg-test/t1247/ovf; echo CURL $?  (0.5 s)
+CURL 0
+### chmod +x /tmp/ovf  (0.3 s)
+
+### mkdir -p /ovft  (0.3 s)
+
+### /tmp/ovf /ovft; echo rc=$?  (0.3 s)
+ovf r=-1 errno=22
+ovf still alive
+rc=0
+### ls / | wc -l; echo LS $?  (0.4 s)
+13
+LS 0
