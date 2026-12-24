@@ -1,0 +1,14 @@
+start <v6>
+staged build_id = "v0.11.0-dev-156-g77017aa0+xde79+o6da5" <v6>
+(1) boot: redox-rpi v0.11.0-dev-156-g77017aa0+xde79+o6da5 (netboot, 2026-12-24T00:00:30Z); usbmountd: /scheme/disk.usb-dwc2+2-scsi/0p0 (FAT) on /scheme/usb0 <v6>
+(1) entries: 1 <v6>
+(2) new 1M: real    8.241147995s  104857600 bytes (105 MB, 100 MiB) copied, 8.09891 s, 13 MB/s <v6>
+(3) rewrite 1M: real    8.431150436s  104857600 bytes (105 MB, 100 MiB) copied, 8.26029 s, 13 MB/s <v6>
+(4) new 8k: real    26.600673676s  104857600 bytes (105 MB, 100 MiB) copied, 26.4008 s, 4.0 MB/s <v6>
+(8) ps lines fatfsd/dwc2d: 23 0 0 UB #1 F <v6>.63 <v6>.04 1.07 MB 160 KB 2.06 MB /usr/bin/dwc2d|23 0 0 US #0 F <v6>.02 <v6>.12 1.07 MB 160 KB 2.06 MB /usr/bin/dwc2d|43 0 0 UB #0 F <v6>.36 <v6>.95 5.49 MB; top:  <v6>
+(5) cp: real    27.135345459s  <v6>
+(6) read 1M: real    4.041230202s  104857600 bytes (105 MB, 100 MiB) copied, 3.84159 s, 27 MB/s; sha lines 4, distinct 1 <v6>
+(7) 1 0  (entries, t- files); errors: 0 <v6>
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 <v6>
+power cycle <v6>
+stable: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) <v6>
