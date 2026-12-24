@@ -1,0 +1,34 @@
+### serial login done
+### df  (typing 0.3 s, total 0.6 s)
+Path            Size      Used      Free Use%
+/scheme/data    983040     86292    896748   8%
+removing handle: id: 6, Some(List([48, 10, 48, 112, 48, 10]))
+/scheme/file    259072    111444    147628  43%
+removing handle: id: 6, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+removing handle: id: 4, Some(List([48, 10]))
+2026-12-24T06-28-13.160Z [@inputd:348 ERROR] invalid path ''
+/scheme/logging    734848     72904    661944   9%
+/scheme/memory    734848     72904    661944   9%
+ 
+### df -h  (typing 0.8 s, total 1.1 s)
+Path            Size      Used      Free Use%
+/scheme/data    960.0M     84.3M    875.7M   8%
+removing handle: id: 5, Some(List([48, 10]))
+removing handle: id: 7, Some(List([48, 10, 48, 112, 48, 10]))
+/scheme/file    253.0M    108.8M    144.2M  43%
+removing handle: id: 7, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+2026-12-24T06-28-14.542Z [@inputd:348 ERROR] invalid path ''
+/scheme/logging    717.6M     71.2M    646.4M   9%
+/scheme/memory    717.6M     71.2M    646.4M   9%
+ 
+### df /scheme/file  (typing 2.3 s, total 2.6 s)
+Path            Size      Used      Free Use%
+/scheme/file    259072    111444    147628  43%
+ 
+### df /nonexistent  (typing 2.3 s, total 2.6 s)
+Path            Size      Used      Free Use%
+Error: No such file or directory
+ 
+### echo rc=$?  (typing 1.5 s, total 1.8 s)
+rc=1
+ 
