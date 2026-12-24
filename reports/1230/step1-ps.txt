@@ -1,0 +1,6 @@
+### ps | grep sshd  (0.3 s)
+54    0     0     UB    #0    F          <v6>.22 <v6>.34 12.6 MB 108 KB  13.7 MB /usr/bin/sshd
+### cat /home/root/.ssh/authorized_keys  (0.3 s)
+cat: /home/root/.ssh/authorized_keys: No such file or directory
+### cat /scheme/data/home/root/.ssh/authorized_keys  (0.3 s)
+cat: /scheme/data/home/root/.ssh/authorized_keys: No such file or directory

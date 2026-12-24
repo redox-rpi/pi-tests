@@ -1,0 +1,5 @@
+sftp> put ~/pitest-tools/t1230/scp/up.bin /tmp/t-sftp.bin
+sftp> ls -l /tmp/t-sftp.bin
+-rw-r--r--    ? root     root      1048576 Dec 24 01:49 /tmp/t-sftp.bin
+sftp> get /tmp/t-sftp.bin ~/pitest-tools/t1230/scp/sftp.bin
+sftp> rm /tmp/t-sftp.bin
