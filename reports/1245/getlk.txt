@@ -1,0 +1,21 @@
+### cd /usr/share/relibc-tests  (0.2 s)
+
+### ./bins_dynamic/fcntl/getlk; echo rc=$?  (0.3 s)
+ok write 100 bytes
+ok no lock: F_UNLCK
+ok lock 10..19
+ok conflict is a write lock
+ok conflict starts at 10
+ok OFD lock: l_pid -1
+conflict length 9
+ok read lock SEEK_END -10, 10 bytes
+ok SEEK_END: read lock at 90
+ok offset 50
+ok lock SEEK_CUR +5, 5 bytes
+ok SEEK_CUR: lock at 55
+ok lock 30 with length -10
+ok negative length: lock at 20
+ok start before 0: EINVAL
+ok bad l_whence: EINVAL
+ok all unlocked: F_UNLCK
+rc=0
