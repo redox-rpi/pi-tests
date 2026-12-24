@@ -1,0 +1,9 @@
+### cd /usr/share/relibc-tests  (0.2 s)
+
+### ./bins_dynamic/math_fenv_ldbl; echo rc=$?  (0.3 s)
+1.0L / 0.0L raises FE_DIVBYZERO: ok
+0.0L / 0.0L raises FE_INVALID: ok
+sqrtl(-1) raises FE_INVALID: ok
+acosl(inf) raises FE_INVALID: ok
+nextafterl(0, 1) raises FE_UNDERFLOW: ok
+rc=0
