@@ -1,0 +1,54 @@
+### bt up | tail -n 3; echo R $?  (8.0 s)
+version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382
+uart: 925925 baud (asked for 921600)
+up
+R 0
+### bt scan 3 | grep ^scan:  (3.4 s)
+scan: LE for 3 s, through btd
+scan: 47 reports
+scan: 29 devices
+### cat /scheme/hci0/ctl  (0.3 s)
+transport bcm-uart
+ready yes
+starts 1
+speed 925925
+firmware 382
+### echo 0 > /scheme/rpi-firmware/bt_power; echo W $?; cat /scheme/rpi-firmware/bt_power  (0.3 s)
+W 0
+0
+### sleep 3  (3.3 s)
+### echo 1 > /scheme/rpi-firmware/bt_power; cat /scheme/rpi-firmware/bt_power  (0.3 s)
+1
+### sleep 2  (2.3 s)
+### bt scan 3 | grep ^scan:  (3.4 s)
+scan: LE for 3 s, through btd
+scan: 46 reports
+scan: 27 devices
+### cat /scheme/hci0/ctl  (0.3 s)
+transport bcm-uart
+ready yes
+starts 1
+speed 925925
+firmware 382
+### echo 0 > /scheme/rpi-firmware/bt_power; echo 0 > /scheme/rpi-firmware/wifi_power; cat /scheme/rpi-firmware/bt_power /scheme/rpi-firmware/wifi_power  (0.4 s)
+0
+0
+### sleep 3  (3.3 s)
+### echo 1 > /scheme/rpi-firmware/wifi_power; echo 1 > /scheme/rpi-firmware/bt_power  (0.3 s)
+### sleep 2  (2.3 s)
+### bt scan 3 | grep ^scan:  (20.3 s)
+scan: LE for 3 s, through btd
+bt: hci0: power on: I/O error (os error 5) (no answer to HCI command 0c03)
+### cat /scheme/hci0/ctl /scheme/bt/status  (0.3 s)
+transport bcm-uart
+ready no
+starts 3
+speed -
+firmware 0
+error no answer to HCI command 0c03
+chip failed
+firmware 0
+adapter hci0
+baud 925925
+connected 0
+starts 1

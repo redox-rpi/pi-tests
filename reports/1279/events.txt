@@ -1,0 +1,10 @@
+start 19:20:59
+sha ok 19:20:59
+staged build_id = "v0.11.0-dev-214-gce1b61ce+x6944+o6da5" 19:20:59
+boot: redox-rpi v0.11.0-dev-214-gce1b61ce+x6944+o6da5 (netboot, 2026-12-24T19:00:51Z) 19:21:37
+(1) ### bt up | tail -n 3; echo R $?  (8.0 s)|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 305, subversion 6119, firmware build 382|uart: 925925 baud (asked for 921600)|up|R 0|### bt scan 3 | grep ^scan:  (3.4 s)|scan: LE for 3 s, through btd|scan: 47 reports|scan: 29 devices|### cat /scheme/hci0/ctl  (0.3 s)|transport bcm-uart|ready yes|starts 1|speed 925925|firmware 382| 19:22:04
+(2) ### echo 0 > /scheme/rpi-firmware/bt_power; echo W $?; cat /scheme/rpi-firmware/bt_power  (0.3 s)|W 0|0|### sleep 3  (3.3 s)|### echo 1 > /scheme/rpi-firmware/bt_power; cat /scheme/rpi-firmware/bt_power  (0.3 s)|1|### sleep 2  (2.3 s)|### bt scan 3 | grep ^scan:  (3.4 s)|scan: LE for 3 s, through btd|scan: 46 reports|scan: 27 devices|### cat /scheme/hci0/ctl  (0.3 s)|transport bcm-uart|ready yes|starts 1|speed 925925|firmware 382| | reset lines 0 19:22:15
+(3) ### echo 0 > /scheme/rpi-firmware/bt_power; echo 0 > /scheme/rpi-firmware/wifi_power; cat /scheme/rpi-firmware/bt_power /scheme/rpi-firmware/wifi_power  (0.4 s)|0|0|### sleep 3  (3.3 s)|### echo 1 > /scheme/rpi-firmware/wifi_power; echo 1 > /scheme/rpi-firmware/bt_power  (0.3 s)|### sleep 2  (2.3 s)|### bt scan 3 | grep ^scan:  (20.3 s)|scan: LE for 3 s, through btd|bt: hci0: power on: I/O error (os error 5) (no answer to HCI command 0c03)|### cat /scheme/hci0/ctl /scheme/bt/status  (0.3 s)|transport bcm-uart|ready no|starts 3|speed -|firmware 0|error no answer to HCI command 0c03|chip failed|firmware 0|adapter hci0|baud 925925|connected 0|starts 1| | reset lines since (3) 1 19:22:43
+(3) bcm-uart/btd lines since (2): 4 19:22:46
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 19:22:46
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 19:23:21
