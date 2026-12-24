@@ -1,0 +1,16 @@
+start 21:40:49 (network boot, no card)
+sha ok 21:40:49
+staged ~/zrtl-q/keep/bt2b-d2b81110/pi400 (build_id = "v0.11.0-dev-225-gd2b81110+x8942+o6da5") 21:40:49
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-225-gd2b81110+x8942+o6da5 (netboot, 2026-12-24T21:36:51Z) 21:41:48
+build up: login 21:41:48
+(1) version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 15 (Broadcom), subversion 6606, firmware build 1108|uart: 919119 baud (asked for 921600)|up|R 0| 21:42:24
+(2) bredr lines 0, last: inquiry: 0 devices, I 0 21:42:40
+(3) scan: LE for 5 s, through btd|scan: 119 reports|scan: 45 devices| | btd classic:  21:42:50
+(4) listed lines 0 P: P 1 | non-device lines: Put the device in pairing mode. Looking for devices ...|btd: classic: eir,ssp,class,page_scan; ACL buffers 1021x8, LE buffers 251x15|bt: no keyboard, mouse or game controller found; put the device in pairing mode first|P 1| 21:43:03
+(5)   (event 13 ignored: 01 06 00 01 00)|  (event 05 ignored: 00 01 00 16)|  (event 05 ignored: 00 06 00 16)|loopback: 257 of 257 packets of 1021 bytes back, 0 wrong, 0 lost, 262397 bytes good in 2931 ms, 716 kbit/s each way, 919119 baud, uart lost 0|L 0| 21:43:10
+(6) chip on|firmware 1108|adapter hci0|baud 919119|connected 0|starts 1|transport bcm-uart|ready yes|starts 1|speed 919119|firmware 1108| 21:43:16
+(7) pitest rc=1: PASS version: v0.11.0-dev-225-gd2b81110+x8942+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 77 processes (piped)|PASS ps-tty: 77 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to fil|PASS starts: 0 of 100 failed|PASS serial: 483 lines of this boot: no panic, out of memory or program crash| 0 of 100 failed 21:43:31
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 21:43:34
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 21:43:34
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 21:44:28
+usual image back: login 21:44:28
