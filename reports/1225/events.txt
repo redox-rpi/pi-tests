@@ -1,0 +1,11 @@
+start <v6>
+staged build_id = "v0.11.0-dev-156-g77017aa0+xde79+o6da5" <v6>
+(1) boot: redox-rpi v0.11.0-dev-156-g77017aa0+xde79+o6da5 (netboot, 2026-12-24T00:00:30Z); usbmountd: /scheme/disk.usb-dwc2+2-scsi/0p0 (FAT) on /scheme/usb0 <v6>
+(1) entries: 1 <v6>
+(2) /tmp to null 8k, 1M: real    5.778838634s real    0.676412225s  | 104857600 bytes (105 MB, 100 MiB) copied, 5.61191 s, 19 MB/s|104857600 bytes (105 MB, 100 MiB) copied, 0.499326 s, 210 MB/s| <v6>
+(3) zero to stick 1M, 8k: real    8.789443016s real    19.185781479s  | 104857600 bytes (105 MB, 100 MiB) copied, 8.62736 s, 12 MB/s|104857600 bytes (105 MB, 100 MiB) copied, 19.0339 s, 5.5 MB/s| <v6>
+(4) stick to null 8k: real    4.579673290s  | 104857600 bytes (105 MB, 100 MiB) copied, 4.46873 s, 23 MB/s <v6>
+(5) 1 0  (entries, t- files); errors: 0 <v6>
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 <v6>
+power cycle <v6>
+stable: redox-rpi v0.11.0-dev-145-gbb010034+x8a34+oc98d (netboot, 2026-12-23T03:32:53Z) <v6>
