@@ -1,0 +1,13 @@
+start part 2 09:17:36
+sha ok 09:17:36
+staged ~/redox-rpi-graphics/keep/gd-1471 (build_id = "v0.11.0-dev-157-g32a997bb+xb5d8+oc98d") 09:17:36
+waiting for the person: card out, power on 09:17:36
+U-Boot banner seen 09:18:06
+boot: login, banner: redox-rpi v0.11.0-dev-157-g32a997bb+xb5d8+oc98d (netboot, 2026-12-24T08:57:50Z) 09:18:42
+(2) bcmgenetd: bcmgenetd: GENET at 0xfd580000, revision 0x06000000|bcmgenetd: link up, Mbit1000| 09:18:42
+(2) ping: From <addr> icmp_seq=2 time=0.319ms|--- <addr> ping statistics ---|3 packets transmitted, 3 packets received, 0.00% packet loss|rtt min/avg/max = 0.319/0.337/0.356 ms|R-ping 0| 09:18:53
+(2) pitest rc=1: PASS version: v0.11.0-dev-157-g32a997bb+xb5d8+oc98d|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 69 processes (piped)|PASS ps-tty: 69 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to fil|PASS starts: 0 of 100 failed|PASS serial: 331 lines of this boot: no panic, out of memory or program crash| 09:19:07
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, Unhandled exception 0 09:19:10
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 09:19:10
+boot: fault, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 09:20:20
+usual setup boot: fault, redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 09:20:20
