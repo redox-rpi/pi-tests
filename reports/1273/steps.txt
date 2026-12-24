@@ -1,0 +1,128 @@
+### curl -s -o /tmp/pkg http://<addr>:8080/pkg-test/pkg-0005-1382/pkg; echo CURL $?  (1.1 s)
+CURL 0
+### chmod +x /tmp/pkg; sha256sum /tmp/pkg  (0.6 s)
+47df7f699752dff38ecc4da6cd6418238ff0aeffb2b6a5a761f4f4110c584efd  /tmp/pkg
+### ls -l /etc/pkg.d  (0.3 s)
+total 4
+-rw-r--r-- 1 root root 31 Dec 24 04:34 50_redox
+### for f in /etc/pkg.d/*; echo "== $f"; cat $f; end  (0.3 s)
+== /etc/pkg.d/50_redox
+https://static.redox-os.org/pkg
+### mkdir -p /tmp/pd  (0.3 s)
+
+### mv /etc/pkg.d/* /tmp/pd/; echo MV $?  (0.3 s)
+MV 0
+### ls /etc/pkg.d | wc -l  (0.4 s)
+0
+### echo 'flat http://<addr>:8080/pkg/pi400-min' > /etc/pkg.d/10-board  (5.0 s)
+
+### echo 'http://<addr>:8080/pkg' > /etc/pkg.d/50-shared  (0.2 s)
+
+### ls /etc/pkg.d  (0.3 s)
+10-board  50-shared
+### cat /etc/pkg.d/10-board /etc/pkg.d/50-shared  (0.3 s)
+flat http://<addr>:8080/pkg/pi400-min
+http://<addr>:8080/pkg
+### /tmp/pkg --yes info sopwith; echo RC $?  (0.3 s)
+status:        not installed
+name:          sopwith
+version:       2.9.0
+remote:        <addr>
+remote_path:   http://<addr>:8080/pkg/pi400-min
+target:        aarch64-unknown-redox
+storage_size:  217593 bytes
+network_size:  217593 bytes
+blake3:        5619158942eccdacd2a8a321095667ebefd6cbe8cba779047dba468a78f3f5df
+source_id:     f06a6d0c826b42989c58074f85ed8e19fbfd5fe53a357ba356bc1109bcf91ef3
+build_id:      e079d707b82e3581ad910843c26d5b2d595f2de8
+build_time:    2026-12-23T17:11:52Z
+depends:       sdl2
+RC 0
+### /tmp/pkg --yes info terminfo; echo RC $?  (0.3 s)
+status:        not installed
+name:          terminfo
+version:       TODO
+remote:        <addr>-8080-pkg
+remote_path:   http://<addr>:8080/pkg/aarch64-unknown-redox
+target:        aarch64-unknown-redox
+storage_size:  239157 bytes
+network_size:  239157 bytes
+blake3:        25026df79207a704cd2d247b3552c5c620ec8e4e8befc3e4b423b07c5fd2ae4a
+source_id:     dc5712b13b4a4058ffca1f077167994b1764828a
+build_id:      e079d707b82e3581ad910843c26d5b2d595f2de8
+build_time:    2026-12-06T20:02:14Z
+depends:       [none]
+RC 0
+### /tmp/pkg --yes install terminfo; echo RC $?  (1.8 s)
+Fetch complete.
+Packages to install:
++ terminfo
+Download size:  233 KB
+Install size:   233 KB
+Download complete.
+Commit complete.
+RC 0
+### /tmp/pkg --yes install sopwith; echo RC $?  (2.8 s)
+Fetch complete.
+Packages to install:
++ liborbital
++ sdl2
++ sopwith
+Download size:  6.75 MB
+Install size:   6.75 MB
+Download complete.
+Commit complete.
+RC 0
+### /tmp/pkg --yes info terminfo; echo RC $?  (0.3 s)
+status:        installed
+name:          terminfo
+version:       TODO
+remote:        <addr>-8080-pkg
+remote_path:   http://<addr>:8080/pkg/aarch64-unknown-redox
+target:        aarch64-unknown-redox
+storage_size:  239157 bytes
+network_size:  239157 bytes
+blake3:        25026df79207a704cd2d247b3552c5c620ec8e4e8befc3e4b423b07c5fd2ae4a
+source_id:     dc5712b13b4a4058ffca1f077167994b1764828a
+build_id:      e079d707b82e3581ad910843c26d5b2d595f2de8
+build_time:    2026-12-06T20:02:14Z
+depends:       [none]
+RC 0
+### /tmp/pkg --yes info sopwith; echo RC $?  (0.3 s)
+status:        installed
+name:          sopwith
+version:       2.9.0
+remote:        <addr>
+remote_path:   http://<addr>:8080/pkg/pi400-min
+target:        aarch64-unknown-redox
+storage_size:  217593 bytes
+network_size:  217593 bytes
+blake3:        5619158942eccdacd2a8a321095667ebefd6cbe8cba779047dba468a78f3f5df
+source_id:     f06a6d0c826b42989c58074f85ed8e19fbfd5fe53a357ba356bc1109bcf91ef3
+build_id:      e079d707b82e3581ad910843c26d5b2d595f2de8
+build_time:    2026-12-23T17:11:52Z
+depends:       sdl2
+RC 0
+### /tmp/pkg --yes remove terminfo; echo RC $?  (1.1 s)
+Packages to uninstall:
+- terminfo
+Uninstall size: 233 KB
+Commit complete.
+RC 0
+### /tmp/pkg --yes remove sopwith; echo RC $?  (1.3 s)
+Packages to uninstall:
+- liborbital
+- sdl2
+- sopwith
+Uninstall size: 6.75 MB
+Commit complete.
+RC 0
+### /tmp/pkg --yes install nosuchpackage; echo RC $?  (0.3 s)
+error: Package PackageName("nosuchpackage") not found
+RC 1
+### rm -f /etc/pkg.d/10-board /etc/pkg.d/50-shared  (0.3 s)
+
+### mv /tmp/pd/* /etc/pkg.d/; echo MV $?  (0.3 s)
+MV 0
+### ls /etc/pkg.d  (0.3 s)
+50_redox
