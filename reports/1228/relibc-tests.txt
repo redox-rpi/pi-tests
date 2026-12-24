@@ -1,0 +1,481 @@
+### export COMMAND_TIMEOUT=60  (0.2 s)
+
+### ion /usr/share/relibc-tests/run.ion  (51.6 s)
+kernel version: 85743b65
+# ./bins_dynamic/tls_probe #
+# ./bins_dynamic/dirent/main #
+# ./bins_dynamic/dirent/posix_getdents #
+# ./bins_dynamic/includes #
+# ./bins_dynamic/kill-waitpid #
+# ./bins_dynamic/limits #
+# ./bins_dynamic/limits_cpp #
+# ./bins_dynamic/pthread/timedwait #
+# ./bins_dynamic/pty/forkpty #
+# ./bins_dynamic/psignal #
+# ./bins_dynamic/time/localtime_cache #
+# ./bins_dynamic/pwd #
+# ./bins_dynamic/sa_restart #
+# ./bins_dynamic/signals/kill-self #
+# ./bins_dynamic/signals/kill0-self #
+# ./bins_dynamic/signals/kill-invalid #
+# ./bins_dynamic/signals/kill-permission #
+# ./bins_dynamic/signals/killpg-esrch #
+# ./bins_dynamic/signals/killpg-invalid #
+# ./bins_dynamic/signals/killpg0-self #
+# ./bins_dynamic/signals/kill-group #
+# ./bins_dynamic/signals/kill-child #
+# waiting 1005ms
+# waiting 1505ms
+# waiting 2005ms
+# waiting 2505ms
+# waiting 3006ms
+test exection took too long: 3006ms
+# ./bins_dynamic/signals/killpg-child #
+# waiting 1004ms
+# waiting 1504ms
+# waiting 2004ms
+# waiting 2505ms
+# waiting 3005ms
+test exection took too long: 3005ms
+# ./bins_dynamic/signals/killpg-self #
+# ./bins_dynamic/signals/pthread_kill-invalid #
+# ./bins_dynamic/signals/pthread_kill-self #
+# ./bins_dynamic/signals/pthread_kill0-self #
+# ./bins_dynamic/signals/raise-compliance #
+# ./bins_dynamic/signals/sigismember-invalid #
+# ./bins_dynamic/signals/sigismember-valid #
+# ./bins_dynamic/signals/sigaddset-add #
+# ./bins_dynamic/signals/sigdelset-delete #
+# ./bins_dynamic/signals/signal-h #
+# ./bins_dynamic/signals/signal-h-2 #
+# ./bins_dynamic/signals/signal-handle_return #
+# ./bins_dynamic/signals/signal-handler #
+# ./bins_dynamic/signals/signal-handler2 #
+# ./bins_dynamic/signals/signal-ignore #
+# ./bins_dynamic/signals/signal-invalid #
+# ./bins_dynamic/signals/signal-uncatchable #
+# ./bins_dynamic/signals/sigprocmask-3 #
+# ./bins_dynamic/signals/sigprocmask-4 #
+# ./bins_dynamic/signals/sigprocmask-5 #
+# ./bins_dynamic/signals/sigprocmask-6 #
+# ./bins_dynamic/signals/sigprocmask-7 #
+# ./bins_dynamic/signals/sigprocmask-8 #
+# ./bins_dynamic/signals/sigprocmask-9 #
+# ./bins_dynamic/signals/sigprocmask-10 #
+# ./bins_dynamic/signals/sigprocmask-11 #
+# ./bins_dynamic/signals/sigpause-invalid #
+# ./bins_dynamic/signals/sigpause-revert #
+# waiting 1004ms
+# waiting 1504ms
+# waiting 2004ms
+# waiting 2504ms
+# waiting 3004ms
+test exection took too long: 3005ms
+# ./bins_dynamic/signals/sigpause-suspend #
+# waiting 1004ms
+# waiting 1504ms
+# waiting 2004ms
+# waiting 2504ms
+# waiting 3004ms
+test exection took too long: 3005ms
+# ./bins_dynamic/signals/sigprocmask-blocksingle #
+# ./bins_dynamic/signals/sigrelse-1 #
+# ./bins_dynamic/signals/sigrelse-2 #
+# ./bins_dynamic/signals/sigrelse-3 #
+# ./bins_dynamic/signals/sigsegv #
+# ./bins_dynamic/signals/sigset-1 #
+# ./bins_dynamic/signals/sigset-10 #
+# ./bins_dynamic/signals/sigset-2 #
+# ./bins_dynamic/signals/sigset-3 #
+# ./bins_dynamic/signals/sigset-4 #
+# ./bins_dynamic/signals/sigset-5 #
+# ./bins_dynamic/signals/sigset-9 #
+# ./bins_dynamic/signals/stackoverflow #
+# ./bins_dynamic/stdio/ctermid #
+# ./bins_dynamic/stdio/exit_flush #
+# ./bins_dynamic/stdio/fmemopen #
+# ./bins_dynamic/stdio/open_memstream #
+# ./bins_dynamic/stdio/tempnam #
+# ./bins_dynamic/stdio/tmpnam #
+# ./bins_dynamic/stdlib/bsearch #
+# ./bins_dynamic/stdlib/mktemp #
+# ./bins_dynamic/stdio/scanf_sign #
+# ./bins_dynamic/stdlib/realpath #
+# ./bins_dynamic/sys_epoll/epoll #
+# ./bins_dynamic/sys_epoll/epoll_del #
+# waiting 1004ms
+# waiting 1504ms
+test exection took too long: 1504ms
+# ./bins_dynamic/sys_mman/mmap #
+# ./bins_dynamic/sys_mman/posix_madvise #
+# ./bins_dynamic/sys_resource/constants #
+# ./bins_dynamic/sys_socket/getpeername #
+# ./bins_dynamic/sys_socket/msg_nosignal #
+# ./bins_dynamic/sys_stat/stat #
+# ./bins_dynamic/sys_statvfs/statvfs #
+# ./bins_dynamic/sys_time/utimes #
+# ./bins_dynamic/sys_utsname/uname #
+# ./bins_dynamic/time/gettimeofday #
+# ./bins_dynamic/time/tz_iana #
+# ./bins_dynamic/unistd/chdir #
+# ./bins_dynamic/unistd/getcwd #
+# ./bins_dynamic/unistd/gethostname #
+# ./bins_dynamic/unistd/getid #
+# ./bins_dynamic/unistd/getpagesize #
+# ./bins_dynamic/unistd/pathconf #
+# ./bins_dynamic/unistd/setid #
+# ./bins_dynamic/unistd/setuid-drop #
+# ./bins_dynamic/unistd/sysconf #
+# ./bins_dynamic/pthread/main #
+# ./bins_dynamic/pthread/cleanup #
+# ./bins_dynamic/pthread/exit #
+# ./bins_dynamic/pthread/extjoin #
+# ./bins_dynamic/pthread/once #
+# ./bins_dynamic/pthread/barrier #
+# ./bins_dynamic/pthread/rwlock_trylock #
+# ./bins_dynamic/pthread/rwlock_randtest #
+# waiting 1005ms
+# waiting 1535ms
+# waiting 2036ms
+test exection took too long: 2036ms
+# ./bins_dynamic/pthread/mutex_recursive #
+# ./bins_dynamic/pthread/timeout #
+# ./bins_dynamic/pthread/tls #
+# ./bins_dynamic/grp/getgrouplist #
+# ./bins_dynamic/grp/getgroups #
+# ./bins_dynamic/grp/getgrgid_r #
+# ./bins_dynamic/grp/getgrnam_r #
+# ./bins_dynamic/grp/gr_iter #
+# ./bins_dynamic/net/if #
+# ./bins_dynamic/netdb/getaddrinfo #
+# ./bins_dynamic/netdb/getaddrinfo_null #
+# ./bins_dynamic/netdb/getnameinfo #
+# ./bins_dynamic/waitpid #
+# ./bins_dynamic/waitpid_multiple #
+# ./bins_dynamic/redox_ring_ramfs #
+# waiting 1008ms
+# waiting 1508ms
+# waiting 2009ms
+# waiting 2509ms
+test exection took too long: 2509ms
+# ./bins_dynamic/locale/setlocale-env #
+# ./bins_dynamic/stdio/printf-wide #
+# ./bins_static/args #
+# ./bins_static/constructor #
+# ./bins_static/destructor #
+# ./bins_static/pthread/init #
+# ./bins_static/pthread/init_cpp #
+# ./bins_static/stdlib/env #
+# ./bins_static/unistd/brk #
+# ./bins_static/tls #
+# ./bins_static/tls_align #
+# ./bins_static/tls_align: stdout: expected #
+main: small 5, big[0] 7, after 9, big aligned 1
+thread: small 5, big[0] 7, after 9, big aligned 1
+main: small 2, big[0] 3, after 9, big aligned 1
+# ./bins_static/tls_align: stdout: generated #
+main: small 0, big[0] 0, after 0, big aligned 1
+thread: small 0, big[0] 0, after 0, big aligned 1
+main: small 2, big[0] 3, after 0, big aligned 1
+./bins_static/tls_align failed - retcode exit status: 0, stdout mismatch
+# ./bins_dynamic/alloca #
+# ./bins_dynamic/arpa_inet/inet_addr #
+# ./bins_dynamic/arpainet #
+# ./bins_dynamic/assert #
+# ./bins_dynamic/ctype #
+# ./bins_dynamic/crypt/blowfish #
+# ./bins_dynamic/crypt/md5 #
+# ./bins_dynamic/crypt/pbkdf2 #
+# ./bins_dynamic/crypt/scrypt #
+# ./bins_dynamic/crypt/sha256 #
+# ./bins_dynamic/crypt/sha512 #
+# ./bins_dynamic/dirent/fdopendir #
+# ./bins_dynamic/dirent/scandir #
+# ./bins_dynamic/endian #
+# ./bins_dynamic/err #
+# ./bins_dynamic/errno #
+# ./bins_dynamic/error #
+# ./bins_dynamic/fcntl/create #
+# ./bins_dynamic/fcntl/fcntl #
+# ./bins_dynamic/fcntl/open #
+# ./bins_dynamic/fcntl/openat #
+# ./bins_dynamic/fcntl/posix_fallocate #
+# ./bins_dynamic/features #
+# ./bins_dynamic/fnmatch #
+# ./bins_dynamic/glob #
+# ./bins_dynamic/iso646 #
+# ./bins_dynamic/libgen #
+# ./bins_dynamic/locale/duplocale #
+# ./bins_dynamic/locale/newlocale #
+# ./bins_dynamic/locale/setlocale #
+# ./bins_dynamic/malloc/usable_size #
+# ./bins_dynamic/math #
+# ./bins_dynamic/regex #
+# ./bins_dynamic/semaphore/lock #
+# ./bins_dynamic/setjmp #
+# ./bins_dynamic/sigaction #
+# ./bins_dynamic/sigaltstack #
+# ./bins_dynamic/signal #
+# ./bins_dynamic/sigsetjmp #
+# ./bins_dynamic/stdio/all #
+# ./bins_dynamic/stdio/buffer #
+# ./bins_dynamic/stdio/dprintf #
+# ./bins_dynamic/stdio/fgets #
+# ./bins_dynamic/stdio/fputs #
+# ./bins_dynamic/stdio/fread #
+# ./bins_dynamic/stdio/freopen #
+# ./bins_dynamic/stdio/fseek #
+# ./bins_dynamic/stdio/fwrite #
+# ./bins_dynamic/stdio/getc_unget #
+# ./bins_dynamic/stdio/getline #
+# ./bins_dynamic/stdio/mutex #
+# ./bins_dynamic/stdio/popen #
+# ./bins_dynamic/stdio/printf #
+# ./bins_dynamic/stdio/putc_unlocked #
+# ./bins_dynamic/stdio/rename #
+# ./bins_dynamic/stdio/renameat #
+# ./bins_dynamic/stdio/scanf #
+# ./bins_dynamic/stdio/setvbuf #
+# ./bins_dynamic/stdio/sprintf #
+# ./bins_dynamic/stdio/printf_space_pad #
+# ./bins_dynamic/stdio/ungetc_ftell #
+# ./bins_dynamic/stdio/ungetc_ftell: stdout: expected #
+#, 0
+i, 1
+n, 2
+h, -9
+e, -8
+l, -7
+l, -6
+o, -5
+, -4
+w, -3
+o, -2
+r, -1
+l, 0
+d, 1
+, 2
+c, 3
+l, 4
+u, 5
+d, 6
+e, 7
+, 8
+<, 9
+s, 10
+t, 11
+d, 12
+i, 13
+o, 14
+# ./bins_dynamic/stdio/ungetc_ftell: stdout: generated #
+#, 1
+i, 2
+n, 3
+h, -8
+e, -7
+l, -6
+l, -5
+o, -4
+, -3
+w, -2
+o, -1
+r, 0
+l, 1
+d, 2
+, 3
+c, 4
+l, 5
+u, 6
+d, 7
+e, 8
+, 9
+<, 10
+s, 11
+t, 12
+d, 13
+i, 14
+o, 15
+./bins_dynamic/stdio/ungetc_ftell failed - retcode exit status: 0, stdout mismatch
+# ./bins_dynamic/stdio/ungetc_multiple #
+# ./bins_dynamic/stdio/fscanf_offby1 #
+# ./bins_dynamic/stdio/fscanf_offby1: stdout: expected #
+1234, 7, 32
+# ./bins_dynamic/stdio/fscanf_offby1: stdout: generated #
+1234, 6, 32
+./bins_dynamic/stdio/fscanf_offby1 failed - retcode exit status: 0, stdout mismatch
+# ./bins_dynamic/stdio/fscanf #
+# ./bins_dynamic/stdio/printf_neg_pad #
+# ./bins_dynamic/stdlib/a64l #
+# ./bins_dynamic/stdlib/alloc #
+# ./bins_dynamic/stdlib/atof #
+# ./bins_dynamic/stdlib/atoi #
+# ./bins_dynamic/stdlib/div #
+# ./bins_dynamic/stdlib/getsubopt #
+# ./bins_dynamic/stdlib/mkostemps #
+# ./bins_dynamic/stdlib/qsort #
+# ./bins_dynamic/stdlib/rand #
+# ./bins_dynamic/stdlib/rand48 #
+# ./bins_dynamic/stdlib/random #
+# ./bins_dynamic/stdlib/strtod #
+# ./bins_dynamic/stdlib/strtol #
+# ./bins_dynamic/stdlib/strtoul #
+# ./bins_dynamic/stdlib/system #
+# ./bins_dynamic/string/mem #
+# ./bins_dynamic/string/memcpy #
+# ./bins_dynamic/string/memmem #
+# ./bins_dynamic/string/strcat #
+# ./bins_dynamic/string/strchr #
+# ./bins_dynamic/string/strchrnul #
+# ./bins_dynamic/string/strcpy #
+# ./bins_dynamic/string/strcspn #
+# ./bins_dynamic/string/strlen #
+# ./bins_dynamic/string/strncmp #
+# ./bins_dynamic/string/strpbrk #
+# ./bins_dynamic/string/strrchr #
+# ./bins_dynamic/string/strspn #
+# ./bins_dynamic/string/strstr #
+# ./bins_dynamic/string/strtok #
+# ./bins_dynamic/string/strtok_r #
+# ./bins_dynamic/string/strsep #
+# ./bins_dynamic/string/strsignal #
+# ./bins_dynamic/string/stpcpy #
+# ./bins_dynamic/string/stpncpy #
+# ./bins_dynamic/strings #
+# ./bins_dynamic/sys_select/select #
+# ./bins_dynamic/sys_select/select_timed #
+# ./bins_dynamic/sys_select/pselect #
+# ./bins_dynamic/sys_shm/shm #
+# ./bins_dynamic/sys_socket/getsockname_unbound #
+# ./bins_dynamic/sys_socket/getsockopt #
+# ./bins_dynamic/sys_socket/recv #
+# ./bins_dynamic/sys_socket/recvfrom #
+# ./bins_dynamic/sys_socket/unixnonblock #
+# ./bins_dynamic/sys_socket/unixrecv #
+# ./bins_dynamic/sys_socket/unixrecvfrom #
+# ./bins_dynamic/sys_socket/unixsocketpair #
+# ./bins_dynamic/sys_stat/chmod #
+# ./bins_dynamic/sys_stat/lstat #
+# ./bins_dynamic/sys_stat/fstatat #
+# ./bins_dynamic/sys_stat/umask #
+# ./bins_dynamic/sys_stat/utimensat #
+# ./bins_dynamic/sys_syslog/syslog #
+# ./bins_dynamic/sys_uio/basic #
+# ./bins_dynamic/time/asctime #
+# ./bins_dynamic/time/constants #
+# ./bins_dynamic/time/gmtime #
+# ./bins_dynamic/time/localtime #
+# ./bins_dynamic/time/localtime_r #
+# ./bins_dynamic/time/macros #
+# ./bins_dynamic/time/mktime #
+# ./bins_dynamic/time/strftime #
+# ./bins_dynamic/time/strptime #
+# ./bins_dynamic/time/time #
+# ./bins_dynamic/time/timegm #
+# ./bins_dynamic/time/timer #
+# ./bins_dynamic/time/tzset #
+# ./bins_dynamic/unistd/access #
+# ./bins_dynamic/unistd/alarm #
+# waiting 1004ms
+# waiting 1504ms
+# waiting 2004ms
+# waiting 2504ms
+# waiting 3005ms
+# waiting 3505ms
+# waiting 4005ms
+# waiting 4506ms
+test exection took too long: 4528ms
+# ./bins_dynamic/unistd/alarm_fn #
+# waiting 1008ms
+# waiting 1508ms
+test exection took too long: 1517ms
+# ./bins_dynamic/unistd/constants #
+# ./bins_dynamic/unistd/confstr #
+# ./bins_dynamic/unistd/dup #
+# ./bins_dynamic/unistd/exec #
+# ./bins_dynamic/unistd/fchdir #
+# ./bins_dynamic/unistd/fork #
+# ./bins_dynamic/unistd/fsync #
+# ./bins_dynamic/unistd/ftruncate #
+# ./bins_dynamic/unistd/getopt #
+# ./bins_dynamic/unistd/getopt_long #
+# ./bins_dynamic/unistd/nice #
+# ./bins_dynamic/unistd/pipe #
+# ./bins_dynamic/unistd/readlinkat #
+# ./bins_dynamic/unistd/rmdir #
+# ./bins_dynamic/unistd/sleep #
+# waiting 1004ms
+# waiting 1504ms
+test exection took too long: 1514ms
+# ./bins_dynamic/unistd/symlinkat #
+# ./bins_dynamic/unistd/swab #
+# ./bins_dynamic/unistd/write #
+# ./bins_dynamic/wchar/fgetwc #
+# ./bins_dynamic/wchar/fwide #
+# ./bins_dynamic/wchar/mbrtowc #
+# ./bins_dynamic/wchar/mbsrtowcs #
+# ./bins_dynamic/wchar/printf-on-wchars #
+# ./bins_dynamic/wchar/putwchar #
+# ./bins_dynamic/wchar/wscanf #
+# ./bins_dynamic/wchar/ungetwc #
+# ./bins_dynamic/wchar/wprintf #
+# ./bins_dynamic/wchar/wcrtomb #
+# ./bins_dynamic/wchar/wcpcpy #
+# ./bins_dynamic/wchar/wcpncpy #
+# ./bins_dynamic/wchar/wcschr #
+# ./bins_dynamic/wchar/wcscspn #
+# ./bins_dynamic/wchar/wcsdup #
+# ./bins_dynamic/wchar/wcsrchr #
+# ./bins_dynamic/wchar/wcsrtombs #
+# ./bins_dynamic/wchar/wcsstr #
+# ./bins_dynamic/wchar/wcstod #
+# ./bins_dynamic/wchar/wcstok #
+# ./bins_dynamic/wchar/wcstol #
+# ./bins_dynamic/wchar/wcstoimax #
+# ./bins_dynamic/wchar/wcstoumax #
+# ./bins_dynamic/wchar/wcscasecmp #
+# ./bins_dynamic/wchar/wcsncasecmp #
+# ./bins_dynamic/wchar/wcsnlen #
+# ./bins_dynamic/wchar/wcsnrtombs #
+# ./bins_dynamic/wchar/wcswidth #
+# ./bins_dynamic/wctype/towlower #
+# ./bins_dynamic/wctype/towupper #
+# ./bins_dynamic/mknod #
+# ./bins_dynamic/mknodat #
+# ./bins_dynamic/fmtmsg #
+# ./bins_dynamic/args #
+# ./bins_dynamic/constructor #
+# ./bins_dynamic/destructor #
+# ./bins_dynamic/pthread/init #
+# ./bins_dynamic/pthread/init_cpp #
+# ./bins_dynamic/stdlib/env #
+# ./bins_dynamic/unistd/brk #
+# ./bins_dynamic/tls #
+# ./bins_dynamic/tls_align #
+# ./bins_dynamic/tls_align: stdout: expected #
+main: small 5, big[0] 7, after 9, big aligned 1
+thread: small 5, big[0] 7, after 9, big aligned 1
+main: small 2, big[0] 3, after 9, big aligned 1
+# ./bins_dynamic/tls_align: stdout: generated #
+main: small 0, big[0] 0, after 0, big aligned 1
+thread: small 0, big[0] 0, after 0, big aligned 1
+main: small 2, big[0] 3, after 0, big aligned 1
+./bins_dynamic/tls_align failed - retcode exit status: 0, stdout mismatch
+# ./bins_dynamic/dlfcn #
+# ./bins_dynamic/dlopen_scopes #
+# ./bins_dynamic/tls_shared #
+# ./bins_dynamic/tls_shared: stdout: expected #
+main: gd 11 11, ie 22 22, same address 1 1
+thread: gd 11 11, ie 22 22, same address 1 1
+main: gd 2 2, ie 3 3, same address 1 1
+# ./bins_dynamic/tls_shared: stdout: generated #
+main: gd 0 0, ie 0 0, same address 0 1
+thread: gd 0 0, ie 0 0, same address 0 1
+main: gd 2 0, ie 3 3, same address 0 1
+./bins_dynamic/tls_shared failed - retcode exit status: 0, stdout mismatch
+# FAILURES #
+./bins_static/tls_align failed - retcode exit status: 0, stdout mismatch
+./bins_dynamic/stdio/ungetc_ftell failed - retcode exit status: 0, stdout mismatch
+./bins_dynamic/stdio/fscanf_offby1 failed - retcode exit status: 0, stdout mismatch
+./bins_dynamic/tls_align failed - retcode exit status: 0, stdout mismatch
+./bins_dynamic/tls_shared failed - retcode exit status: 0, stdout mismatch
+RELIBC-TESTS rc=1

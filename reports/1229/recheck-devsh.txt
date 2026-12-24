@@ -1,0 +1,11 @@
+### /usr/share/relibc-tests/bins_dynamic/math_fma; echo rc=$?  (0.3 s)
+fma(2, 3, 4) = 10 ok
+fmaf(2, 3, 4) = 10 ok
+rc=0
+### /usr/share/relibc-tests/bins_dynamic/math_fma > /tmp/fma.txt; echo rc=$?  (0.3 s)
+rc=0
+### cat /tmp/fma.txt  (0.3 s)
+fma(2, 3, 4) = 10 ok
+fmaf(2, 3, 4) = 10 ok
+### wc -l /tmp/fma.txt  (0.3 s)
+2 /tmp/fma.txt

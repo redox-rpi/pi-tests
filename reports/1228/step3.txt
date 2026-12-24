@@ -1,0 +1,22 @@
+### cd /usr/share/relibc-tests  (0.2 s)
+
+### ./bins_dynamic/time/localtime_cache  (0.3 s)
+2000 localtime_r + mktime: ok
+per pair: 4.0 us
+TZ=UTC: ok
+TZ=Europe/Berlin: ok
+mktime in Europe/Berlin: ok
+### ./bins_dynamic/time/localtime_cache  (0.3 s)
+2000 localtime_r + mktime: ok
+per pair: 4.0 us
+TZ=UTC: ok
+TZ=Europe/Berlin: ok
+mktime in Europe/Berlin: ok
+### ./bins_dynamic/time/localtime_cache  (0.3 s)
+2000 localtime_r + mktime: ok
+per pair: 4.0 us
+TZ=UTC: ok
+TZ=Europe/Berlin: ok
+mktime in Europe/Berlin: ok
+### ls -la /etc/localtime  (0.3 s)
+lrwxr-xr-x 1 root root 27 Dec 24 01:18 /etc/localtime -> /usr/share/zoneinfo/Etc/UTC
