@@ -1,0 +1,6 @@
+### ls -l /usr/bin/sync  (0.3 s)
+lrwxrwxrwx 1 root root 9 Dec 24 05:30 /usr/bin/sync -> coreutils
+### time sync  (0.3 s)
+real    0.083008386s
+### echo rc=$?  (5.0 s)
+rc=0

@@ -1,0 +1,13 @@
+start 05:34:29
+staged build_id = "v0.11.0-dev-155-gdb7f6dcc+xbaf2+o6da5" 05:34:29
+boot: redox-rpi v0.11.0-dev-155-gdb7f6dcc+xbaf2+o6da5 (netboot, 2026-12-24T05:29:15Z) 05:35:04
+(1) CURL 0; usb0 open 0.000 statvfs 1.729 fs=1 opendir 0.000 fsync 0.001 total 1.730; ALL 1.742 s 05:35:08
+(2) RELIBC-TESTS rc=1 05:36:06
+(2) compare rc=0; NEW 0; 328 tests, 5 failed (5 known, 0 flaky, 0 new), 2 fixed 05:36:06
+(3) ok 6, FAIL 0, rc=0; sync took 0.012 s 05:36:07
+(4) lrwxrwxrwx 1 root root 9 Dec 24 05:30 /usr/bin/sync -> coreutils; real    0.083008386s; rc=0 05:36:14
+(5, count only) entries 1; rc=0 05:36:15
+(6) pi-test rc=0 PASS starts: 0 of 300 failed 05:36:42
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 05:36:45
+power cycle 05:36:57
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 05:37:32
