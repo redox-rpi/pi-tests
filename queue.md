@@ -206,7 +206,7 @@ waited for.
 
 | Date | Test | Build ID | Result |
 |---|---|---|---|
-| 2026-12-24 | 1246 record locks on redoxfs with patched redox-scheme (#1457, PR #1460) | v0.11.0-dev-154-gf43cc29c+xbaf2+o6da5 | **pass**: suite 327 tests, 0 new; os-test io/ofd output identical to QEMU (32 ofd-* rc 0, lockf F_SETLKW not implemented in both); pi-test 0/300 failed; 0 panics. [Report](reports/1246.md) |
+| 2026-12-24 | 1246 record locks on redoxfs with patched redox-scheme (#1457, PR #1460) | v0.11.0-dev-154-gf43cc29c+xbaf2+o6da5 | **pass**: suite 327 tests, 0 new; os-test io/ofd output identical to QEMU (29 ofd-* rc 0, 3 reopen conflict cases EWOULDBLOCK rc 1 and lockf F_SETLKW not implemented, in both); pi-test 0/300 failed; 0 panics. [Report](reports/1246.md) |
 | 2026-12-24 | 1245 relibc suite with F_GETLK fixes (#1457, PR #1459) | v0.11.0-dev-154-gb25b8372+xbaf2+o6da5 | **pass**: suite 328 tests, 0 new; fcntl/getlk 16 ok, rc 0 (conflict length 9 as expected); pi-test 0/300 failed; 0 panics. [Report](reports/1245.md) |
 | 2026-12-24 | 1244 df lists the file systems from /scheme (#1455, PR #1456) | v0.11.0-dev-153-g396db49c+xde79+oc98d | **pass**: df shows /scheme/data, file, logging, memory (sorted; data appeared); df -h same 4; df /scheme/file 1 line; df /nonexistent error, exit 1; no USB line (none mounted, expected); 0 panics. [Report](reports/1244.md) |
 | 2026-12-24 | 1243 wasmtime compile ten times on the stable image (#1381) | v0.11.0-dev-152-gbf45de04+x8a34+oc98d | **pass**: 10 of 10 COMPILE 0 (first 1.941 s, mean of the rest 1.957 s); RUN 0; serial: 0 UNHANDLED EXCEPTION, 0 EXCEPTION RAISED, 0 panics. [Report](reports/1243.md) |
