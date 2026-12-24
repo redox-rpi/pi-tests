@@ -1,0 +1,15 @@
+### cd /usr/share/relibc-tests  (0.2 s)
+
+### ./bins_dynamic/math_ldbl; echo rc=$?  (0.3 s)
+LDBL_MANT_DIG matches the compiler: ok
+LDBL_EPSILON is 2^(1 - LDBL_MANT_DIG): ok
+LDBL_MAX_EXP matches the compiler: ok
+rintl(90.01) == 90: ok
+rintl(-12.34) == -12: ok
+rintl(90.5) == 90 (to even): ok
+modfl(90.5) == 0.5, 90: ok
+modfl(-12.34) == -0.34, -12: ok
+cosl(90.01): ok
+sinl(-12.34): ok
+tanl(90.01): ok
+rc=0

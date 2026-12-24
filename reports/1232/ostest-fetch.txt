@@ -1,0 +1,12 @@
+### cd /tmp  (0.2 s)
+
+### curl -s -o n0.tgz http://<addr>:8080/pkg-test/t1232/n0.tgz; echo CURL $?  (0.5 s)
+CURL 0
+### cp n0.tgz n0.tar.gz  (0.3 s)
+
+### gunzip n0.tar.gz  (14.2 s)
+
+### tar xf n0.tar  (0.5 s)
+
+### ls n0 | wc -l  (0.4 s)
+25
