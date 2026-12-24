@@ -1,0 +1,14 @@
+start 04:33:18
+staged build_id = "v0.11.0-dev-158-gaa68757e+xde79+o6da5-dirty.e75937594047" 04:33:18
+(1) boot: redox-rpi v0.11.0-dev-158-gaa68757e+xde79+o6da5-dirty.e75937594047 (netboot, 2026-12-24T04 04:34:02
+(2)  104857600 bytes (105 MB, 100 MiB) copied, 2.42362 s, 43 MB/s  04:34:15
+(3) real    2.859915495s  104857600 bytes (105 MB, 100 MiB) copied, 2.7543 s, 38 MB/s  04:34:24
+(3) real    2.892564774s  104857600 bytes (105 MB, 100 MiB) copied, 2.74684 s, 38 MB/s  04:34:33
+(4) real    0.631944358s  104857600 bytes (105 MB, 100 MiB) copied, 0.491541 s, 214 MB/s  04:34:41
+(5)  44032000 bytes (44 MB, 42 MiB) copied, 1.70828 s, 26 MB/s  04:34:57
+(5) sums 2, distinct 2 04:34:57
+(6)   04:35:05
+(7) regression-set rc=0 12 pass, 0 fail, 19 skip in 56 s; FAIL:  04:36:01
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 04:36:05
+power cycle 04:36:18
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 04:36:58
