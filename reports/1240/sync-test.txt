@@ -1,0 +1,9 @@
+### /usr/share/relibc-tests/bins_dynamic/unistd/sync; echo rc=$?  (0.3 s)
+mkstemp: ok
+write: ok
+close: ok
+errno kept: ok
+sync took 0.012 s
+sync within 10 s: ok
+read back: ok
+rc=0
