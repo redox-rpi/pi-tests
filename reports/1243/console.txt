@@ -1,0 +1,183 @@
+### serial login done
+### echo http://<addr>:8080/pkg-test/wasm-20261224 > /etc/pkg.d/10_wasm  (typing 11.4 s, total 11.7 s)
+⏎                                                                               
+ 
+### pkg --yes install wasits; echo PKG $?  (typing 5.6 s, total 8.3 s)
+    Fetching  [  0%] [00:00:00] [                                     ] 0/1 (0s)
+    Fetching metadata [  0%] [00:00:00] [                             ] 0/1 (0s)
+    Fetching wasits [  0%] [00:00:00] [                               ] 0/1 (0s)
+    Fetching wasits [100%] [00:00:00] [===============================] 1/1 (0s)
+Fetch complete.
+Packages to install:
+  + wasits
+  Download size:  4.49 MB
+  Install size:   4.49 MB
+ Downloading  [  0%] [00:00:00] [                     ] 0 B/4.50 MiB (0 B/s, 0s)
+ Downloading wasits.pkgar [  0%] [00:00:00] [         ] 0 B/4.50 MiB (0 B/s, 0s)
+ Downloading wasits.pkgar [  0%] [00:00:00] [] 8.00 KiB/4.50 MiB (1.76 MiB/s, 3s)                                                                               
+ Downloading wasits.pkgar [  0%] [00:00:00] [] 16.00 KiB/4.50 MiB (1.95 MiB/s, 2s)                                                                              
+ Downloading wasits.pkgar [  1%] [00:00:00] [] 24.00 KiB/4.50 MiB (2.16 MiB/s, 2s)                                                                              
+ Downloading wasits.pkgar [  1%] [00:00:00] [] 32.00 KiB/4.50 MiB (2.42 MiB/s, 2s)                                                                              
+ Downloading wasits.pkgar [  1%] [00:00:00] [] 38.52 KiB/4.50 MiB (2.67 MiB/s, 2s)                                                                              
+ Downloading wasits.pkgar [  1%] [00:00:00] [] 46.52 KiB/4.50 MiB (3.26 MiB/s, 1s)                                                                              
+ Downloading wasits.pkgar [  1%] [00:00:00] [] 54.52 KiB/4.50 MiB (3.32 MiB/s, 1s)                                                                              
+ Downloading wasits.pkgar [  1%] [00:00:00] [] 62.52 KiB/4.50 MiB (3.39 MiB/s, 1s)                                                                              
+ Downloading wasits.pkgar [  2%] [00:00:00] [] 70.52 KiB/4.50 MiB (3.47 MiB/s, 1s)                                                                              
+ Downloading wasits.pkgar [  2%] [00:00:00] [] 78.52 KiB/4.50 MiB (3.57 MiB/s, 1s)                                                                              
+ Downloading wasits.pkgar [  2%] [00:00:00] [] 86.52 KiB/4.50 MiB (3.67 MiB/s, 1s)                                                                              
+ Downloading wasits.pkgar [  2%] [00:00:00] [] 94.52 KiB/4.50 MiB (3.76 MiB/s, 1s)                                                                              
+ Downloading wasits.pkgar [  2%] [00:00:00] [] 102.51 KiB/4.50 MiB (3.87 MiB/s, 1s)                                                                             
+ Downloading wasits.pkgar [  2%] [00:00:00] [] 110.51 KiB/4.50 MiB (4.28 MiB/s, 1s)                                                                             
+ Downloading wasits.pkgar [  3%] [00:00:00] [] 118.51 KiB/4.50 MiB (4.34 MiB/s, 1s)                                                                             
+ Downloading wasits.pkgar [  3%] [00:00:00] [] 126.51 KiB/4.50 MiB (4.40 MiB/s, 1s)                                                                             
+ Downloading wasits.pkgar [  3%] [00:00:00] [] 134.51 KiB/4.50 MiB (4.47 MiB/s, 1s)                                                                             
+ Downloading wasits.pkgar [  3%] [00:00:00] [] 142.51 KiB/4.50 MiB (4.55 MiB/s, 1s)                                                                             
+ Downloading wasits.pkgar [ 11%] [00:00:00] [] 494.51 KiB/4.50 MiB (7.25 MiB/s, 1s)                                                                             
+ Downloading wasits.pkgar [ 22%] [00:00:00] [] 1.01 MiB/4.50 MiB (8.42 MiB/s, 0s)                                                                               
+ Downloading wasits.pkgar [ 31%] [00:00:00] [] 1.39 MiB/4.50 MiB (8.53 MiB/s, 0s)                                                                               
+ Downloading wasits.pkgar [ 43%] [00:00:00] [] 1.92 MiB/4.50 MiB (8.73 MiB/s, 0s)                                                                               
+ Downloading wasits.pkgar [ 50%] [00:00:00] [] 2.23 MiB/4.50 MiB (8.74 MiB/s, 0s)                                                                               
+ Downloading wasits.pkgar [ 61%] [00:00:00] [] 2.75 MiB/4.50 MiB (8.78 MiB/s, 0s)                                                                               
+ Downloading wasits.pkgar [ 69%] [00:00:00] [] 3.08 MiB/4.50 MiB (8.80 MiB/s, 0s)                                                                               
+ Downloading wasits.pkgar [ 80%] [00:00:00] [] 3.61 MiB/4.50 MiB (8.81 MiB/s, 0s)                                                                               
+ Downloading wasits.pkgar [ 90%] [00:00:00] [] 4.03 MiB/4.50 MiB (8.82 MiB/s, 0s)                                                                               
+ Downloading wasits.pkgar [ 97%] [00:00:00] [] 4.35 MiB/4.50 MiB (8.79 MiB/s, 0s)                                                                               
+  Extracting  [  0%] [00:00:00] [                                    ] 0/84 (0s)
+  Extracting wasits [  0%] [00:00:00] [                              ] 0/84 (0s)
+  Extracting wasits [  1%] [00:00:00] [>                             ] 1/84 (2s)
+  Extracting wasits [  2%] [00:00:00] [>                             ] 2/84 (1s)
+  Extracting wasits [  4%] [00:00:00] [=>                            ] 3/84 (1s)
+  Extracting wasits [  5%] [00:00:00] [=>                            ] 4/84 (1s)
+  Extracting wasits [  6%] [00:00:00] [=>                            ] 5/84 (1s)
+  Extracting wasits [  7%] [00:00:00] [==>                           ] 6/84 (1s)
+  Extracting wasits [  8%] [00:00:00] [==>                           ] 7/84 (1s)
+  Extracting wasits [ 10%] [00:00:00] [==>                           ] 8/84 (1s)
+  Extracting wasits [ 11%] [00:00:00] [===>                          ] 9/84 (1s)
+  Extracting wasits [ 12%] [00:00:00] [===>                         ] 10/84 (1s)
+  Extracting wasits [ 13%] [00:00:00] [===>                         ] 11/84 (1s)
+  Extracting wasits [ 14%] [00:00:00] [====>                        ] 12/84 (1s)
+  Extracting wasits [ 15%] [00:00:00] [====>                        ] 13/84 (1s)
+  Extracting wasits [ 17%] [00:00:00] [====>                        ] 14/84 (1s)
+  Extracting wasits [ 18%] [00:00:00] [=====>                       ] 15/84 (1s)
+  Extracting wasits [ 19%] [00:00:00] [=====>                       ] 16/84 (1s)
+  Extracting wasits [ 20%] [00:00:00] [=====>                       ] 17/84 (1s)
+  Extracting wasits [ 21%] [00:00:00] [======>                      ] 18/84 (1s)
+  Extracting wasits [ 23%] [00:00:00] [======>                      ] 19/84 (1s)
+  Extracting wasits [ 24%] [00:00:00] [======>                      ] 20/84 (1s)
+  Extracting wasits [ 25%] [00:00:00] [=======>                     ] 21/84 (1s)
+  Extracting wasits [ 26%] [00:00:00] [=======>                     ] 22/84 (1s)
+  Extracting wasits [ 32%] [00:00:00] [=========>                   ] 27/84 (1s)
+  Extracting wasits [ 38%] [00:00:00] [===========>                 ] 32/84 (1s)
+  Extracting wasits [ 45%] [00:00:00] [=============>               ] 38/84 (0s)
+  Extracting wasits [ 51%] [00:00:00] [==============>              ] 43/84 (0s)
+  Extracting wasits [ 56%] [00:00:00] [================>            ] 47/84 (0s)
+  Extracting wasits [ 62%] [00:00:00] [=================>           ] 52/84 (0s)
+  Extracting wasits [ 68%] [00:00:00] [===================>         ] 57/84 (0s)
+  Extracting wasits [ 74%] [00:00:00] [=====================>       ] 62/84 (0s)
+  Extracting wasits [ 79%] [00:00:00] [======================>      ] 66/84 (0s)
+  Extracting wasits [ 85%] [00:00:00] [========================>    ] 71/84 (0s)
+  Extracting wasits [ 89%] [00:00:00] [=========================>   ] 75/84 (0s)
+  Extracting wasits [ 95%] [00:00:00] [===========================> ] 80/84 (0s)
+Download complete.
+  Committing  [  0%] [00:00:00] [                                    ] 0/84 (0s)
+  Committing changes [  0%] [00:00:00] [                             ] 0/84 (0s)
+  Committing changes [  1%] [00:00:00] [>                            ] 1/84 (0s)
+  Committing changes [  2%] [00:00:00] [>                            ] 2/84 (0s)
+  Committing changes [  4%] [00:00:00] [=>                           ] 3/84 (0s)
+  Committing changes [  5%] [00:00:00] [=>                           ] 4/84 (0s)
+  Committing changes [  6%] [00:00:00] [=>                           ] 5/84 (0s)
+  Committing changes [  7%] [00:00:00] [==>                          ] 6/84 (0s)
+  Committing changes [  8%] [00:00:00] [==>                          ] 7/84 (0s)
+  Committing changes [ 10%] [00:00:00] [==>                          ] 8/84 (0s)
+  Committing changes [ 11%] [00:00:00] [===>                         ] 9/84 (0s)
+  Committing changes [ 12%] [00:00:00] [===>                        ] 10/84 (0s)
+  Committing changes [ 13%] [00:00:00] [===>                        ] 11/84 (0s)
+  Committing changes [ 14%] [00:00:00] [====>                       ] 12/84 (0s)
+  Committing changes [ 15%] [00:00:00] [====>                       ] 13/84 (0s)
+  Committing changes [ 17%] [00:00:00] [====>                       ] 14/84 (0s)
+  Committing changes [ 18%] [00:00:00] [=====>                      ] 15/84 (0s)
+  Committing changes [ 19%] [00:00:00] [=====>                      ] 16/84 (0s)
+  Committing changes [ 20%] [00:00:00] [=====>                      ] 17/84 (0s)
+  Committing changes [ 21%] [00:00:00] [======>                     ] 18/84 (0s)
+  Committing changes [ 23%] [00:00:00] [======>                     ] 19/84 (0s)
+  Committing changes [ 24%] [00:00:00] [======>                     ] 20/84 (0s)
+  Committing changes [ 36%] [00:00:00] [==========>                 ] 30/84 (0s)
+  Committing changes [ 48%] [00:00:00] [=============>              ] 40/84 (0s)
+  Committing changes [ 60%] [00:00:00] [================>           ] 50/84 (0s)
+  Committing changes [ 71%] [00:00:00] [====================>       ] 60/84 (0s)
+  Committing changes [ 83%] [00:00:00] [=======================>    ] 70/84 (0s)
+  Committing changes [ 95%] [00:00:00] [==========================> ] 80/84 (0s)
+Commit complete.
+PKG 0
+⏎                                                                               
+ 
+### curl -s -o /usr/bin/wt2 http://<addr>:8080/pkg-test/wasm-20261224/wasmtime; chmod +x /usr/bin/wt2; echo GET $?  (typing 17.9 s, total 23.0 s)
+GET 0
+⏎                                                                               
+ 
+### time wt2 compile /usr/share/wasi-ts/wasibench.wasm -o /tmp/b.cwasm; echo COMPILE $?  (typing 12.5 s, total 14.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+real    1.941335201s
+COMPILE 0
+⏎                                                                               
+ 
+### time wt2 compile /usr/share/wasi-ts/wasibench.wasm -o /tmp/b.cwasm; echo COMPILE $?  (typing 12.5 s, total 14.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+real    1.962973595s
+COMPILE 0
+⏎                                                                               
+ 
+### time wt2 compile /usr/share/wasi-ts/wasibench.wasm -o /tmp/b.cwasm; echo COMPILE $?  (typing 12.5 s, total 14.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+real    1.968216419s
+COMPILE 0
+⏎                                                                               
+ 
+### time wt2 compile /usr/share/wasi-ts/wasibench.wasm -o /tmp/b.cwasm; echo COMPILE $?  (typing 12.5 s, total 14.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+real    1.944472551s
+COMPILE 0
+⏎                                                                               
+ 
+### time wt2 compile /usr/share/wasi-ts/wasibench.wasm -o /tmp/b.cwasm; echo COMPILE $?  (typing 12.5 s, total 14.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+real    1.946424961s
+COMPILE 0
+⏎                                                                               
+ 
+### time wt2 compile /usr/share/wasi-ts/wasibench.wasm -o /tmp/b.cwasm; echo COMPILE $?  (typing 12.5 s, total 14.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+real    1.947700500s
+COMPILE 0
+⏎                                                                               
+ 
+### time wt2 compile /usr/share/wasi-ts/wasibench.wasm -o /tmp/b.cwasm; echo COMPILE $?  (typing 12.5 s, total 14.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+real    1.965754747s
+COMPILE 0
+⏎                                                                               
+ 
+### time wt2 compile /usr/share/wasi-ts/wasibench.wasm -o /tmp/b.cwasm; echo COMPILE $?  (typing 12.5 s, total 14.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+real    1.941331506s
+COMPILE 0
+⏎                                                                               
+ 
+### time wt2 compile /usr/share/wasi-ts/wasibench.wasm -o /tmp/b.cwasm; echo COMPILE $?  (typing 12.5 s, total 14.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+real    1.976979971s
+COMPILE 0
+⏎                                                                               
+ 
+### time wt2 compile /usr/share/wasi-ts/wasibench.wasm -o /tmp/b.cwasm; echo COMPILE $?  (typing 12.5 s, total 14.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+real    1.960718632s
+COMPILE 0
+⏎                                                                               
+ 
+### wt2 run --allow-precompiled /tmp/b.cwasm; echo RUN $?  (typing 8.0 s, total 8.6 s)
+[WARN wt2@src/header/unistd/sysconf/redox.rs:51] unknown sysconf: 58
+hello from wasibench
+RUN 0
+⏎                                                                               
+ 

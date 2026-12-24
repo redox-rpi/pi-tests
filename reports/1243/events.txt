@@ -1,0 +1,19 @@
+start 05:54:19
+image: build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 05:54:19
+power cycle 05:54:31
+(1) boot: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 05:55:20
+(2) PKG 0 GET 0  05:56:06
+(3) #1 COMPILE 0 real 1.941335201s 05:56:21
+(3) #2 COMPILE 0 real 1.962973595s 05:56:36
+(3) #3 COMPILE 0 real 1.968216419s 05:56:51
+(3) #4 COMPILE 0 real 1.944472551s 05:57:06
+(3) #5 COMPILE 0 real 1.946424961s 05:57:21
+(3) #6 COMPILE 0 real 1.947700500s 05:57:35
+(3) #7 COMPILE 0 real 1.965754747s 05:57:50
+(3) #8 COMPILE 0 real 1.941331506s 05:58:05
+(3) #9 COMPILE 0 real 1.976979971s 05:58:20
+(3) #10 COMPILE 0 real 1.960718632s 05:58:35
+(4) RUN 0; output lines 3 05:58:44
+serial: UNHANDLED EXCEPTION 0, EXCEPTION RAISED 0, wt2 lines 0, panicked 0, KERNEL PANIC 0, RELIBC PANIC 0 05:58:47
+power cycle 05:58:59
+stable (clean reboot): redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 05:59:34
