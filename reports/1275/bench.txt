@@ -1,0 +1,12 @@
+### sbc-encode --bench 120 ; echo RC $?  (typing 5.3 s, total 6.8 s)
+120.0 s of audio (41344 frames, JointStereo, 44100 Hz, 16 blocks, 8 subbands, Loudness, bitpool 53, 327 kbit/s) in 1.243 s: 1.04 % of one core, 97x real time, 4919936 bytes
+RC 0
+### sbc-encode --bench 120 -m mono; echo RC $?  (typing 6.3 s, total 7.2 s)
+120.0 s of audio (41344 frames, Mono, 44100 Hz, 16 blocks, 8 subbands, Loudness, bitpool 53, 314 kbit/s) in 0.755 s: 0.63 % of one core, 159x real time, 4713216 bytes
+RC 0
+### sbc-encode --bench 120 -r 48000; echo RC $?  (typing 6.5 s, total 8.0 s)
+120.0 s of audio (45000 frames, JointStereo, 48000 Hz, 16 blocks, 8 subbands, Loudness, bitpool 53, 357 kbit/s) in 1.371 s: 1.14 % of one core, 88x real time, 5355000 bytes
+RC 0
+### sbc-encode --bench 120 -s 4 -B 4 -b 26; echo RC $?  (typing 7.5 s, total 9.3 s)
+120.0 s of audio (330750 frames, JointStereo, 44100 Hz, 4 blocks, 4 subbands, Loudness, bitpool 26, 485 kbit/s) in 1.626 s: 1.36 % of one core, 74x real time, 7276500 bytes
+RC 0

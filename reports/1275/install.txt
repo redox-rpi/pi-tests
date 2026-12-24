@@ -1,0 +1,25 @@
+### serial login done
+### ls /etc/pkg.d  (typing 2.0 s, total 2.3 s)
+50_redox
+### echo "flat http://<addr>:8080/pkg/pi400-min" > /etc/pkg.d/40_redox-rpi  (typing 11.9 s, total 12.2 s)
+### cat /etc/pkg.d/40_redox-rpi  (typing 4.1 s, total 4.4 s)
+flat http://<addr>:8080/pkg/pi400-min
+### curl -s -o /tmp/pkg http://<addr>:8080/pkg-test/pkg-0005-1382/pkg; echo CURL $?  (typing 13.2 s, total 13.8 s)
+CURL 0
+### chmod +x /tmp/pkg; sha256sum /tmp/pkg  (typing 5.6 s, total 5.9 s)
+47df7f699752dff38ecc4da6cd6418238ff0aeffb2b6a5a761f4f4110c584efd  /tmp/pkg
+### /tmp/pkg --yes install sbc; echo PKGRC $?  (typing 6.2 s, total 7.4 s)
+Packages to install:
+  + sbc
+  Download size:  258 KB
+  Install size:   258 KB
+[INFO pkg@src/platform/redox/socket.rs:1015] TODO: setsockopt(6, 6, 1, [1, 0, 0, 0]) - unknown option
+[INFO pkg@src/platform/redox/socket.rs:1015] TODO: setsockopt(7, 6, 1, [1, 0, 0, 0]) - unknown option
+[INFO pkg@src/platform/redox/socket.rs:1015] TODO: setsockopt(9, 6, 1, [1, 0, 0, 0]) - unknown option
+PKGRC 0
+### which sbc-encode; echo W $?  (typing 4.1 s, total 4.4 s)
+/usr/bin/sbc-encode
+W 0
+### df -h /  (typing 1.1 s, total 1.4 s)
+Path            Size      Used      Free Use%
+/             253.0M    122.5M    130.5M  48%

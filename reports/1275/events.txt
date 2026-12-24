@@ -1,0 +1,15 @@
+start 18:57:53 (network boot, no card)
+sha ok 18:57:53
+staged ~/redox-rpi-usb/keep/p887-pi400-7042f5a3 (build_id = "v0.11.0-dev-153-g7042f5a3+x675e+o6da5") 18:57:53
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-153-g7042f5a3+x675e+o6da5 (netboot, 2026-12-23T21:38:32Z) 18:58:46
+staged build up: login 18:58:46
+(1)       1 CURL 0       1 Commit complete       1 PKGRC 0       1 W 0       1 errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2304 active 2304 stat 0x800d414e (mode 2, frame 20)  19:00:01
+(2) [] 120.0 s of audio (41344 frames, JointStereo, 44100 Hz, 16 blocks, 8 subbands, Loudness, bitpool 53, 327 kbit/s) in 1.243 s: 1.04 % of one core, 97x real time, 4919936 bytes|RC 0| 19:00:08
+(2) [-r 48000] 120.0 s of audio (45000 frames, JointStereo, 48000 Hz, 16 blocks, 8 subbands, Loudness, bitpool 53, 357 kbit/s) in 1.371 s: 1.14 % of one core, 88x real time, 5355000 bytes|RC 0| 19:00:16
+(2) [-m mono] 120.0 s of audio (41344 frames, Mono, 44100 Hz, 16 blocks, 8 subbands, Loudness, bitpool 53, 314 kbit/s) in 0.755 s: 0.63 % of one core, 159x real time, 4713216 bytes|RC 0| 19:00:24
+(2) [-s 4 -B 4 -b 26] 120.0 s of audio (330750 frames, JointStereo, 44100 Hz, 4 blocks, 4 subbands, Loudness, bitpool 26, 485 kbit/s) in 1.626 s: 1.36 % of one core, 74x real time, 7276500 bytes|RC 0| 19:00:33
+(3) pitest rc=1: PASS version: v0.11.0-dev-153-g7042f5a3+x675e+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 71 processes (piped)|PASS ps-tty: 71 lines straight to the terminal, rc=0|FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to fil|PASS starts: 0 of 300 failed|PASS serial: 888 lines of this boot: no panic, out of memory or program crash| 0 of 300 failed 19:00:58
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 19:01:01
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 19:01:01
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 19:01:49
+usual image back: login 19:01:49

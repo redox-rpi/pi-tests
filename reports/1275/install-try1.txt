@@ -1,0 +1,13 @@
+### serial login done
+### ls /etc/pkg.d  (typing 2.0 s, total 2.3 s)
+50_redox
+### echo "flat http://<addr>:8080/pkg/pi400-min" > /etc/pkg.d/40_redox-rpi  (typing 11.9 s, total 12.2 s)
+### cat /etc/pkg.d/40_redox-rpi  (typing 4.1 s, total 4.4 s)
+flat http://<addr>:8080/pkg/pi400-min
+### pkg --yes install sbc; echo PKGRC $?  (typing 5.4 s, total 5.7 s)
+PKGRC 0
+### which sbc-encode; echo W $?  (typing 4.1 s, total 4.4 s)
+W 1
+### df -h /  (typing 1.1 s, total 1.4 s)
+Path            Size      Used      Free Use%
+/             253.0M    118.1M    134.9M  46%
