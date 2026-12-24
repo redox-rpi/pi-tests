@@ -1,0 +1,345 @@
+### cd /tmp/ux  (0.2 s)
+
+### for f in rr/unix/*.out; echo "== $f"; cat $f; echo; end  (12.6 s)
+== rr/unix/accept.out
+accept: EINVAL
+== rr/unix/bind-accept.out
+accept: EINVAL
+== rr/unix/bind-bind-other.out
+second bind: EINVAL
+== rr/unix/bind-bind-same.out
+second bind: EINVAL
+== rr/unix/bind-connect-other.out
+exit: 0
+== rr/unix/bind-connect-same.out
+client bind: EADDRINUSE
+== rr/unix/bind-getpeername.out
+getpeername: ENOTCONN
+== rr/unix/bind-getsockname.out
+socket
+== rr/unix/bind-listen-connect-shutdown-rw-accept-accept.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-connect-shutdown-rw-accept.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-connect-shutdown-rw-poll.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-connect.out
+connect: ENOTSUP
+== rr/unix/bind-listen-getpeername.out
+getpeername: ENOTCONN
+== rr/unix/bind-listen-getsockname.out
+socket
+== rr/unix/bind-listen-listen.out
+exit: 0
+== rr/unix/bind-listen-poll.out
+poll returned 0
+== rr/unix/bind-listen-recv.out
+recv: ENOTCONN
+== rr/unix/bind-listen-send.out
+send: ENOTCONN
+== rr/unix/bind-listen-shutdown-r-connect-accept.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-accept.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-bind-other.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-connect-accept.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-connect.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-getpeername.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-getsockname.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-listen-connect-accept.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-listen.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-poll.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-recv.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw-send.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-rw.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen-shutdown-w-connect-accept.out
+shutdown: ENOTCONN
+== rr/unix/bind-listen.out
+exit: 0
+== rr/unix/bind-poll.out
+0 | POLLERR
+== rr/unix/bind-recv.out
+recv: ENOTCONN
+== rr/unix/bind-send.out
+send: ENOTCONN
+== rr/unix/bind-shutdown-rw-connect-other.out
+shutdown: ENOTCONN
+== rr/unix/bind-shutdown-rw-listen-connect-accept.out
+shutdown: ENOTCONN
+== rr/unix/bind-shutdown-rw-listen.out
+shutdown: ENOTCONN
+== rr/unix/bind-shutdown-rw-poll.out
+shutdown: ENOTCONN
+== rr/unix/bind-shutdown-rw-recv.out
+shutdown: ENOTCONN
+== rr/unix/bind-shutdown-rw-send.out
+shutdown: ENOTCONN
+== rr/unix/bind-shutdown-rw.out
+shutdown: ENOTCONN
+== rr/unix/bind-stat.out
+socket has wrong mode (777 instead of 644 or 755, umask 22)
+== rr/unix/bind.out
+exit: 0
+== rr/unix/client-accept.out
+accept: EINVAL
+== rr/unix/client-getpeername.out
+socket
+== rr/unix/client-getsockname.out
+(pathless)
+== rr/unix/client-listen.out
+client listen: EINVAL
+== rr/unix/client-poll.out
+0 | POLLOUT
+== rr/unix/client-recv.out
+exit: 0
+== rr/unix/client-send.out
+exit: 0
+== rr/unix/client-server-close-getpeername.out
+getpeername: EINVAL
+== rr/unix/client-server-close-getsockname.out
+(pathless)
+== rr/unix/client-shutdown-r-client-getpeername.out
+socket
+== rr/unix/client-shutdown-r-client-getsockname.out
+(pathless)
+== rr/unix/client-shutdown-r-server-getpeername.out
+(pathless)
+== rr/unix/client-shutdown-r-server-getsockname.out
+socket
+== rr/unix/client-shutdown-rw-client-getpeername.out
+getpeername: EINVAL
+== rr/unix/client-shutdown-rw-client-getsockname.out
+(pathless)
+== rr/unix/client-shutdown-rw-server-getpeername.out
+(pathless)
+== rr/unix/client-shutdown-rw-server-getsockname.out
+socket
+== rr/unix/client-shutdown-w-client-getpeername.out
+socket
+== rr/unix/client-shutdown-w-client-getsockname.out
+(pathless)
+== rr/unix/client-shutdown-w-server-getpeername.out
+(pathless)
+== rr/unix/client-shutdown-w-server-getsockname.out
+socket
+== rr/unix/client-shutdown.out
+exit: 0
+== rr/unix/connect.out
+exit: 0
+== rr/unix/getpeername.out
+getpeername: ENOTCONN
+== rr/unix/getsockname.out
+(pathless)
+== rr/unix/listen.out
+listen: EDESTADDRREQ
+== rr/unix/poll.out
+0 | POLLERR
+== rr/unix/pread.out
+pread: ESPIPE
+== rr/unix/pwrite.out
+pwrite: ESPIPE
+== rr/unix/read.out
+read: ENOTCONN
+== rr/unix/readv.out
+readv: ENOTCONN
+== rr/unix/recv.out
+recv: ENOTCONN
+== rr/unix/recvfrom.out
+recvfrom: ENOTCONN
+== rr/unix/recvmsg.out
+recvmsg: ENOTCONN
+== rr/unix/send.out
+send: ENOTCONN
+== rr/unix/sendmsg.out
+sendmsg: ENOTCONN
+== rr/unix/sendto.out
+sendto: ENOTCONN
+== rr/unix/server-accept.out
+accept: EINVAL
+== rr/unix/server-client-close-getpeername.out
+getpeername: EINVAL
+== rr/unix/server-client-close-getsockname.out
+socket
+== rr/unix/server-getpeername.out
+(pathless)
+== rr/unix/server-getsockname.out
+socket
+== rr/unix/server-listen.out
+server listen: EINVAL
+== rr/unix/server-poll.out
+0 | POLLOUT
+== rr/unix/server-recv.out
+exit: 0
+== rr/unix/server-send.out
+exit: 0
+== rr/unix/server-shutdown.out
+exit: 0
+== rr/unix/shutdown-rw-bind-listen-connect-accept.out
+shutdown: ENOTCONN
+== rr/unix/shutdown-rw-bind-listen.out
+shutdown: ENOTCONN
+== rr/unix/shutdown-rw-connect-other.out
+shutdown: ENOTCONN
+== rr/unix/shutdown-rw-poll.out
+shutdown: ENOTCONN
+== rr/unix/shutdown-rw-recv.out
+shutdown: ENOTCONN
+== rr/unix/shutdown-rw-send.out
+shutdown: ENOTCONN
+== rr/unix/shutdown.out
+shutdown: ENOTCONN
+== rr/unix/socketpair-mutual-shutdown-r-client-poll.out
+0 | POLLIN | POLLOUT
+== rr/unix/socketpair-mutual-shutdown-r-client-recv.out
+exit: 0
+== rr/unix/socketpair-mutual-shutdown-r-server-send-client-recv.out
+SIGPIPE
+server send: EPIPE
+client recv == 0
+== rr/unix/socketpair-mutual-shutdown-rw-client-poll.out
+0 | POLLIN | POLLHUP
+== rr/unix/socketpair-mutual-shutdown-rw-client-recv.out
+exit: 0
+== rr/unix/socketpair-mutual-shutdown-rw-server-send-client-recv.out
+SIGPIPE
+server send: EPIPE
+client recv == 0
+== rr/unix/socketpair-mutual-shutdown-w-client-poll.out
+0 | POLLIN | POLLHUP
+== rr/unix/socketpair-mutual-shutdown-w-client-recv.out
+exit: 0
+== rr/unix/socketpair-mutual-shutdown-w-server-send-client-recv.out
+SIGPIPE
+server send: EPIPE
+client recv == 0
+== rr/unix/socketpair-poll.out
+0 | POLLOUT
+== rr/unix/socketpair-pwrite-recv.out
+client pwrite: ESPIPE
+== rr/unix/socketpair-recv.out
+server recv: EAGAIN
+== rr/unix/socketpair-send-fill-poll.out
+exit: timeout
+== rr/unix/socketpair-send-fill-recv-poll.out
+exit: timeout
+== rr/unix/socketpair-send-fill-recv.out
+exit: timeout
+== rr/unix/socketpair-send-poll.out
+0 | POLLIN | POLLOUT
+== rr/unix/socketpair-send-pread.out
+server pread: ESPIPE
+== rr/unix/socketpair-send-read.out
+exit: 0
+== rr/unix/socketpair-send-readv.out
+exit: 0
+== rr/unix/socketpair-send-recv-poll.out
+0 | POLLOUT
+== rr/unix/socketpair-send-recv.out
+exit: 0
+== rr/unix/socketpair-send-recvfrom.out
+exit: 0
+== rr/unix/socketpair-send-recvmsg.out
+exit: 0
+== rr/unix/socketpair-sendmsg-recv.out
+exit: 0
+== rr/unix/socketpair-sendto-recv.out
+exit: 0
+== rr/unix/socketpair-server-close-client-poll.out
+0 | POLLIN | POLLHUP
+== rr/unix/socketpair-server-close-client-recv.out
+exit: 0
+== rr/unix/socketpair-server-close-client-send.out
+SIGPIPE
+client send: EPIPE
+server recv: EBADF
+== rr/unix/socketpair-server-close-client-shutdown-r.out
+exit: 0
+== rr/unix/socketpair-server-close-client-shutdown-rw.out
+exit: 0
+== rr/unix/socketpair-server-close-client-shutdown-w.out
+exit: 0
+== rr/unix/socketpair-server-send-server-close-client-recv.out
+exit: 0
+== rr/unix/socketpair-server-send-shutdown-r-client-recv.out
+exit: 0
+== rr/unix/socketpair-server-send-shutdown-rw-client-recv.out
+exit: 0
+== rr/unix/socketpair-server-send-shutdown-w-client-recv.out
+exit: 0
+== rr/unix/socketpair-shutdown-r-client-poll.out
+0 | POLLIN | POLLOUT
+== rr/unix/socketpair-shutdown-r-client-recv.out
+exit: 0
+== rr/unix/socketpair-shutdown-r-client-send-server-recv.out
+exit: 0
+== rr/unix/socketpair-shutdown-r-r.out
+exit: 0
+== rr/unix/socketpair-shutdown-r-rw.out
+exit: 0
+== rr/unix/socketpair-shutdown-r-server-poll.out
+0 | POLLOUT
+== rr/unix/socketpair-shutdown-r-server-send-client-recv.out
+SIGPIPE
+server send: EPIPE
+client recv == 0
+== rr/unix/socketpair-shutdown-r-w.out
+exit: 0
+== rr/unix/socketpair-shutdown-rw-client-poll.out
+0 | POLLIN | POLLHUP
+== rr/unix/socketpair-shutdown-rw-client-recv.out
+exit: 0
+== rr/unix/socketpair-shutdown-rw-client-send-server-recv.out
+SIGPIPE
+client send: EPIPE
+server recv == 0
+== rr/unix/socketpair-shutdown-rw-r.out
+exit: 0
+== rr/unix/socketpair-shutdown-rw-rw.out
+exit: 0
+== rr/unix/socketpair-shutdown-rw-server-poll.out
+0 | POLLIN | POLLOUT
+== rr/unix/socketpair-shutdown-rw-server-send-client-recv.out
+SIGPIPE
+server send: EPIPE
+client recv == 0
+== rr/unix/socketpair-shutdown-rw-w.out
+exit: 0
+== rr/unix/socketpair-shutdown-w-client-poll.out
+0 | POLLOUT
+== rr/unix/socketpair-shutdown-w-client-recv.out
+client recv: EAGAIN
+== rr/unix/socketpair-shutdown-w-client-send-server-recv.out
+SIGPIPE
+client send: EPIPE
+server recv == 0
+== rr/unix/socketpair-shutdown-w-r.out
+exit: 0
+== rr/unix/socketpair-shutdown-w-rw.out
+exit: 0
+== rr/unix/socketpair-shutdown-w-server-poll.out
+0 | POLLIN | POLLOUT
+== rr/unix/socketpair-shutdown-w-server-send-client-recv.out
+exit: 0
+== rr/unix/socketpair-shutdown-w-w.out
+exit: 0
+== rr/unix/socketpair-write-recv.out
+exit: 0
+== rr/unix/socketpair-writev-recv.out
+exit: 0
+== rr/unix/socketpair.out
+exit: 0
+== rr/unix/write.out
+write: ENOTCONN
+== rr/unix/writev.out
+writev: ENOTCONN
