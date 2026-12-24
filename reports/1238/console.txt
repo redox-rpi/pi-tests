@@ -1,0 +1,37 @@
+### serial login done
+### dd if=/dev/urandom of=/tmp/t.bin bs=1M count=40  (typing 7.1 s, total 8.3 s)
+40+0 records in
+40+0 records out
+41943040 bytes (42 MB, 40 MiB) copied, 0.968204 s, 43 MB/s
+### time dd if=/tmp/t.bin of=/dev/null bs=8k  (typing 6.0 s, total 7.2 s)
+5120+0 records in
+5120+0 records out
+41943040 bytes (42 MB, 40 MiB) copied, 0.77924 s, 54 MB/s
+real    0.908377469s
+### time dd if=/tmp/t.bin of=/dev/null bs=8k  (typing 6.0 s, total 7.2 s)
+5120+0 records in
+5120+0 records out
+41943040 bytes (42 MB, 40 MiB) copied, 0.783275 s, 54 MB/s
+real    0.948510468s
+### time dd if=/tmp/t.bin of=/dev/null bs=1M  (typing 6.0 s, total 6.6 s)
+40+0 records in
+40+0 records out
+41943040 bytes (42 MB, 40 MiB) copied, 0.185636 s, 227 MB/s
+real    0.345084220s
+### dd if=/tmp/t.bin of=/tmp/c.bin bs=8k  (typing 5.4 s, total 7.2 s)
+5120+0 records in
+5120+0 records out
+41943040 bytes (42 MB, 40 MiB) copied, 1.36575 s, 31 MB/s
+### dd if=/tmp/t.bin of=/tmp/d.bin bs=1000  (typing 5.7 s, total 12.6 s)
+41943+1 records in
+41943+1 records out
+41943040 bytes (42 MB, 40 MiB) copied, 6.4519 s, 6.5 MB/s
+### sha256sum /tmp/t.bin /tmp/c.bin /tmp/d.bin  (typing 6.3 s, total 9.3 s)
+21cdcf036287bf62eaa4f9a22b59d5ec0a72c5ef41cbb7c2c624848ad192bb48  /tmp/t.bin
+21cdcf036287bf62eaa4f9a22b59d5ec0a72c5ef41cbb7c2c624848ad192bb48  /tmp/c.bin
+21cdcf036287bf62eaa4f9a22b59d5ec0a72c5ef41cbb7c2c624848ad192bb48  /tmp/d.bin
+### rm /tmp/t.bin /tmp/c.bin /tmp/d.bin  (typing 5.3 s, total 5.6 s)
+### ls /tmp/t.bin /tmp/c.bin /tmp/d.bin  (typing 5.3 s, total 5.6 s)
+ls: cannot access '/tmp/t.bin': No such file or directory
+ls: cannot access '/tmp/c.bin': No such file or directory
+ls: cannot access '/tmp/d.bin': No such file or directory
