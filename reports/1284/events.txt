@@ -1,0 +1,13 @@
+start 20:19:21 (network boot, no card)
+sha ok 20:19:21
+staged ~/zrtl-q/keep/bt2a-75390491/pi400 (build_id = "v0.11.0-dev-222-g75390491+x8942+o6da5") 20:19:21
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-222-g75390491+x8942+o6da5 (netboot, 2026-12-24T20:15:15Z) 20:20:12
+build up: login 20:20:12
+(1) firmware: /usr/lib/firmware/brcm/BCM4345C5.hcd, 235 records in 5091 ms|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 15 (Broadcom), subversion 6606, firmware build 1108|uart: 919119 baud (asked for 921600)|up|R 0| 20:20:47
+(2)   (event 13 ignored: 01 06 00 01 00)|  (event 05 ignored: 00 01 00 16)|  (event 05 ignored: 00 06 00 16)|loopback: 1028 of 1028 packets of 1021 bytes back, 0 wrong, 0 lost, 1049588 bytes good in 11696 ms, 717 kbit/s each way, 919119 baud, uart lost 0|L 0| 20:21:03
+(3) power: cycled|uart: core clock 499987808 Hz set by firmware (firmware measures 499987808), 115098 baud, flow auto-low|reset: answered on try 1|version: no answer (autobaud mode?), loading the board's BCM4345C5|firmware: /usr/lib/firmware/brcm/BCM4345C5.hcd, 235 records in 5092 ms|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 15 (Broadcom), subversion 6606, firmware build 1108|uart: 919095 baud (asked for 921600)|up|netstack-watch: alive at 120 s, idle for 0 s, 2773 events (1581 network), 1579 frames in|  (event 13 ignored: 01 06 00 01 00)|  (event 05 ignored: 00 01 00 16)|  (event 05 ignored: 00 06 00 16)|loopback: 4109 of 4109 packets of 1021 bytes back, 0 wrong, 0 lost, 4195289 bytes good in 46791 ms, 717 kbit/s each way, 919095 baud, uart lost 0|M 0| 20:22:05
+(4) scan: LE for 5 s, through btd|scan: 98 reports|scan: 42 devices|transport bcm-uart|ready yes|starts 2|speed 919095|firmware 1108|lost 0| 20:22:22
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 20:22:25
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 20:22:25
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 20:23:19
+usual image back: login 20:23:19

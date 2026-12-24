@@ -1,0 +1,40 @@
+### serial login done
+### bt up | tail -n 4; echo R $?  (typing 4.2 s, total 13.2 s)
+firmware: /usr/lib/firmware/brcm/BCM4345C5.hcd, 235 records in 5091 ms
+version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 15 (Broadcom), subversion 6606, firmware build 1108
+uart: 919119 baud (asked for 921600)
+up
+R 0
+### bt loopback; echo L $?  (typing 3.3 s, total 15.3 s)
+  (event 13 ignored: 01 06 00 01 00)
+  (event 05 ignored: 00 01 00 16)
+  (event 05 ignored: 00 06 00 16)
+loopback: 1028 of 1028 packets of 1021 bytes back, 0 wrong, 0 lost, 1049588 bytes good in 11696 ms, 717 kbit/s each way, 919119 baud, uart lost 0
+L 0
+### bt up; bt loopback 4096; echo M $?  (typing 5.1 s, total 61.3 s)
+power: cycled
+uart: core clock 499987808 Hz set by firmware (firmware measures 499987808), 115098 baud, flow auto-low
+reset: answered on try 1
+version: no answer (autobaud mode?), loading the board's BCM4345C5
+firmware: /usr/lib/firmware/brcm/BCM4345C5.hcd, 235 records in 5092 ms
+version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 15 (Broadcom), subversion 6606, firmware build 1108
+uart: 919095 baud (asked for 921600)
+up
+netstack-watch: alive at 120 s, idle for 0 s, 2773 events (1581 network), 1579 frames in
+  (event 13 ignored: 01 06 00 01 00)
+  (event 05 ignored: 00 01 00 16)
+  (event 05 ignored: 00 06 00 16)
+loopback: 4109 of 4109 packets of 1021 bytes back, 0 wrong, 0 lost, 4195289 bytes good in 46791 ms, 717 kbit/s each way, 919095 baud, uart lost 0
+M 0
+### bt scan 5 | grep ^scan:  (typing 3.5 s, total 8.9 s)
+scan: LE for 5 s, through btd
+scan: 98 reports
+scan: 42 devices
+### cat /scheme/hci0/ctl  (typing 3.0 s, total 3.3 s)
+transport bcm-uart
+ready yes
+starts 2
+speed 919095
+firmware 1108
+### grep lost /scheme/btuart/status  (typing 4.7 s, total 5.0 s)
+lost 0
