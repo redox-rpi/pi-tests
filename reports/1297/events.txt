@@ -1,0 +1,14 @@
+start 23:27:44
+staged build_id = "v0.11.0-dev-286-g4c0e2412+x6098+o6da5" 23:27:44
+boot: redox-rpi v0.11.0-dev-286-g4c0e2412+x6098+o6da5 (netboot, 2026-12-25T23:21:36Z) 23:28:23
+boot1: last startup-sound line 236, first login line 205 (after); last: startup-sound: played (hdmi); wait30: 0; no-data: 0 23:28:23
+(2) data 1; A 0 23:28:25
+(3) W0 1; host 1.306 s; real    0.046247967s; tone: wait: no RedoxFS on /scheme/disk.mmc/0p0, no /tmp/none to wait for 23:28:27
+(3) W1 1; host 4.267 s; real    3.060037851s; tone: wait: no /tmp/none after 3 s 23:28:32
+(3) W2 1; host 3.251 s; real    2.053721189s; tone: wait: no /tmp/none after 2 s 23:28:35
+(4) T 0; ST 0 23:28:46
+boot2: last startup-sound line 239, first login line 210 (after); last: startup-sound: played (hdmi); wait30: 0; no-data: 0 23:29:33
+(6) pi-test rc=0 PASS starts: 0 of 100 failed; FAIL lines:  23:29:44
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 23:29:47
+power cycle 23:29:59
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 23:30:33
