@@ -1,0 +1,33 @@
+### setenv autoload no
+setenv autoload no
+U-Boot>
+### usb start
+usb start
+U-Boot>
+### dhcp
+dhcp
+lan78xx_eth Waiting for PHY auto negotiation to complete........ done
+DHCP client bound to address <addr> (4 ms)
+U-Boot>
+### wget 0x10000000 http://<addr>:8080/pkg-test/tryboot-1519/tryboot-a.txt
+wget 0x10000000 http://<addr>:8080/pkg-test/tryboot-1519/tryboot-a.txt
+##################################################
+605 bytes transferred in 3 ms (196.3 KiB/s)
+Bytes transferred = 605 (25d hex)
+U-Boot>
+### crc32 0x10000000 ${filesize}
+crc32 0x10000000 ${filesize}
+crc32 for 10000000 ... 1000025c ==> 4bdd7757
+U-Boot>
+### fatwrite mmc 2:1 0x10000000 tryboot.txt ${filesize}
+fatwrite mmc 2:1 0x10000000 tryboot.txt ${filesize}
+605 bytes written in 84 ms (6.8 KiB/s)
+U-Boot>
+### fatload mmc 2:1 0x10000000 tryboot.txt
+fatload mmc 2:1 0x10000000 tryboot.txt
+605 bytes read in 24 ms (24.4 KiB/s)
+U-Boot>
+### crc32 0x10000000 ${filesize}
+crc32 0x10000000 ${filesize}
+crc32 for 10000000 ... 1000025c ==> 4bdd7757
+U-Boot>

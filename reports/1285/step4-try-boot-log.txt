@@ -1,0 +1,117 @@
+12:12:25.31 rpi-firmwared: reboot flags tryboot
+12:12:25.31 2026-12-25T12-12-25.258Z [@inputd:348 ERROR] invalid path ''
+12:12:25.31 kreset
+12:12:25.51 redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector)
+12:12:25.51 VPU cpuid 0x4000140
+12:12:25.61 from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 213987 us
+12:12:25.61 rbc> monitor: press Enter within 5 s
+12:12:30.62 rbc> no input, normal boot
+12:12:30.62 rbc> chain built-in bootcode.bin, 52624 bytes, crc32 53C9B136
+12:12:30.62 ok chain 52624 bytes, start 0x80000200, SDRAM untouched
+12:12:31.62 MESS:00:00:06.249999:0: brfs: File read: /mfs/sd/tryboot.txt
+12:12:31.62 MESS:00:00:06.254395:0: board: boardrev a020d3 otp a020d3
+12:12:31.62 MESS:00:00:06.259180:0: brfs: File read: 697 bytes
+12:12:31.62 MESS:00:00:06.329606:0: brfs: File read: /mfs/sd/tryboot.txt
+12:12:31.92 MESS:00:00:06.562554:0: gpioman: gpioman_get_pin_num: pin DISPLAY_DSI_PORT not defined
+12:12:31.92 MESS:00:00:06.569573:0: gpioman: gpioman_get_pin_num: pin DISPLAY_DSI_PORT not defined
+12:12:31.92 MESS:00:00:06.578153:0: *** Restart logging
+12:12:31.92 MESS:00:00:06.580640:0: brfs: File read: 697 bytes
+12:12:31.92 MESS:00:00:06.611671:0: gpioman: gpioman_get_pin_num: pin EMMC_ENABLE not defined
+12:12:31.92 MESS:00:00:06.624185:0: HDMI0: hdmi_pixel_freq_limit: 162000000
+12:12:32.02 MESS:00:00:06.638718:0: dtb_file 'bcm2710-rpi-3-b-plus.dtb'
+12:12:32.02 MESS:00:00:06.648646:0: brfs: File read: /mfs/sd/bcm2710-rpi-3-b-plus.dtb
+12:12:32.02 MESS:00:00:06.653734:0: Loaded 'bcm2710-rpi-3-b-plus.dtb' to 0x100 size 0x89b4
+12:12:32.02 MESS:00:00:06.706932:0: brfs: File read: 35252 bytes
+12:12:32.02 MESS:00:00:06.712898:0: brfs: File read: /mfs/sd/tryboot.txt
+12:12:32.02 MESS:00:00:06.717037:0: brfs: File read: 697 bytes
+12:12:32.02 MESS:00:00:06.725366:0: brfs: File read: /mfs/sd/overlays/disable-bt.dtbo
+12:12:32.12 MESS:00:00:06.747605:0: Loaded overlay 'disable-bt'
+12:12:32.12 MESS:00:00:06.786112:0: brfs: File read: 1073 bytes
+12:12:32.12 MESS:00:00:06.793085:0: brfs: File read: /mfs/sd/overlays/mmc.dtbo
+12:12:32.12 MESS:00:00:06.812822:0: Loaded overlay 'mmc'
+12:12:32.22 MESS:00:00:06.858078:0: brfs: File read: 1221 bytes
+12:12:32.22 MESS:00:00:06.861708:0: Failed to open command line file 'cmdline.txt'
+12:12:33.02 MESS:00:00:07.641227:0: brfs: File read: /mfs/sd/u-boot.bin
+12:12:33.02 MESS:00:00:07.645098:0: Loaded 'u-boot.bin' to 0x200000 size 0xea1f8
+12:12:33.02 MESS:00:00:07.652445:0: Kernel relocated to 0x80000
+12:12:33.02 MESS:00:00:07.655752:0: Device tree loaded to 0x2eff7100 (size 0x8e54)
+12:12:33.02 MESS:00:00:07.663503:0: uart: Set PL011 baud rate to 103448.300000 Hz
+12:12:33.02 MESS:00:00:07.669741:0: uart: Baud rate change done...
+12:12:33.02 MESS:00:00:07.673153:0: uart: Baud rate change done...
+12:12:33.02 MESS:00:00:07.680991:0: gpioman: gpioman_get_pin_num: pin SDCARD_CONTROL_POWER not defined
+12:12:33.02 MESS:00:00:07.692920:0: arm_loader: Starting ARM with 960MB
+12:12:33.12 U-Boot 2026.10 (Dec 03 2026 - 17:17:06 +0000)
+12:12:33.22 DRAM:  960 MiB
+12:12:33.22 RPI 3 Model B+ (0xa020d3)
+12:12:33.72 Core:  85 devices, 14 uclasses, devicetree: board
+12:12:33.82 MMC:   mmc@7e300000: 2
+12:12:33.82 Loading Environment from FAT...Unable to read "uboot.env" from mmc2:1... 
+12:12:33.92 In:    serial,usbkbd
+12:12:33.92 Out:   serial,vidconsole
+12:12:33.92 Err:   serial,vidconsole
+12:12:33.92 Net:   No ethernet found.
+12:12:33.92 starting USB...
+12:12:35.02 USB DWC2
+12:12:36.53 Bus usb@7e980000: 4 USB Device(s) found
+12:12:36.53        scanning usb for storage devices... 0 Storage Device(s) found
+12:12:36.53 Hit any key to stop autoboot: 0
+12:12:36.53 ** Booting bootflow 'mmc@7e300000.bootdev.part_1' with script
+12:12:39.63 lan78xx_eth Waiting for PHY auto negotiation to complete....... done
+12:12:39.63 DHCP client bound to address <addr> (4 ms)
+12:12:39.63 Using lan78xx_eth device
+12:12:39.63 TFTP from server <addr>; our IP address is <addr>
+12:12:39.63 Filename 'redox/netboot.scr'.
+12:12:39.63 Load address: 0x5400000
+12:12:39.63 Loading: ##################################################  8 KiB
+12:12:39.63 	 1.6 MiB/s
+12:12:39.63 done
+12:12:39.63 Bytes transferred = 8219 (201b hex)
+12:12:39.63 ## Executing script at 05400000
+12:12:39.73 redox-rpi: boot net redox/
+12:12:39.73 redox-rpi: network boot from <addr>
+12:12:42.03 ##################################################
+12:12:42.03 57269832 bytes transferred in 2365 ms (23.1 MiB/s)
+12:12:42.03 Bytes transferred = 57269832 (369de48 hex)
+12:12:42.03 redox-rpi: image loaded over HTTP
+12:12:43.84 Uncompressed size: 268435456 = 0x10000000
+12:12:43.84 Created "redox"
+12:12:43.84 Block 0x0+0x80000 mapped to 0x10000000
+12:12:43.84 Part	Start LBA	End LBA		Name
+12:12:43.84 	Attributes
+12:12:43.84 ##################################################
+12:12:43.84 166400 bytes transferred in 7 ms (22.7 MiB/s)
+12:12:43.84 Bytes transferred = 166400 (28a00 hex)
+12:12:44.04 78No EFI variables loaded
+12:12:44.04 Missing RNG device for EFI_RNG_PROTOCOL
+12:12:44.04 Booting /\redox\bootloader-live.efi
+12:12:44.04 INFO - Currently in EL2
+12:12:44.04 Redox OS Bootloader 1.0.0 on aarch64/UEFI
+12:12:44.04 Hardware descriptor: DeviceTree(3aa67000, 9000)
+12:12:44.04 Looking for RedoxFS:
+12:12:44.04 INFO - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+12:12:44.84 RedoxFS on Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 0, 0, 0, 0, 0, 0, 0, 0]/Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 72, 0, 0, 0, 0, 0, 0, 0]/Messaging 0x1A [2]/Messaging 0x1A [0]/HD(0x2,MBR,0x5F2953C5) has no kernel, skipping
+12:12:44.84 RedoxFS e3f33518-97c0-4490-aef4-7766ca87e04b: 253 MiB
+12:12:44.84 Output 0, best resolution: 1824x984
+12:12:44.84 Arrow keys and enter select mode
+12:12:44.84 Press l to disable live mode
+12:12:44.84 Press e to edit boot environment
+12:12:44.84 Continuing with the selected mode in 5 seconds
+12:12:50.04  1824x984   76:41 
+12:12:50.04 redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector)
+12:12:50.04 VPU cpuid 0x4000140
+12:12:50.04 from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 214186 us
+12:12:50.04 rbc> monitor: press Enter within 5 s
+12:12:55.05 rbc> no input, normal boot
+12:12:55.05 rbc> chain built-in bootcode.bin, 52624 bytes, crc32 53C9B136
+12:12:55.05 ok chain 52624 bytes, start 0x80000200, SDRAM untouched
+12:12:57.15 U-Boot 2026.10 (Dec 03 2026 - 17:17:06 +0000)
+12:12:57.25 DRAM:  998 MiB
+12:12:57.25 RPI 3 Model B+ (0xa020d3)
+12:12:57.85 Core:  85 devices, 14 uclasses, devicetree: board
+12:12:57.85 MMC:   mmc@7e300000: 2
+12:12:57.95 Loading Environment from FAT...Unable to read "uboot.env" from mmc2:1... 
+12:12:57.95 In:    serial,usbkbd
+12:12:57.95 Out:   serial,vidconsole
+12:12:57.95 Err:   serial,vidconsole
+12:12:57.95 Net:   No ethernet found.
+12:12:57.95 starting USB...

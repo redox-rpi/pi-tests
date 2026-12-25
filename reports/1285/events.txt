@@ -1,0 +1,35 @@
+start 12:06:44
+staged build_id = "v0.11.0-dev-228-g6c7ceea1+xde79+o6da5" 12:06:44
+at U-Boot prompt
+config.txt 605 bytes 7ca40350 12:07:10
+write tryboot-a.txt: crc32 for 10000000 ... 1000025c ==> 4bdd7757 605 bytes written in 84 ms (6.8 KiB/s) 605 bytes read in 24 ms (24.4 KiB/s) crc32 for 10000000 ... 1000025c ==> 4bdd7757  12:07:54
+boot setup: redox-rpi v0.11.0-dev-228-g6c7ceea1+xde79+o6da5 (netboot, 2026-12-24T20:52:15Z) 12:08:19
+s1a: ### grep vc_memory /scheme/rpi-firmware/board; echo flags=$(cat /scheme/rpi-firmware/reboot_flags)  (0.4 s) vc_memory 0x3e600000 16777216 flags=none  12:08:20
+boot after reboot --try: redox-rpi v0.11.0-dev-228-g6c7ceea1+xde79+o6da5 (netboot, 2026-12-24T20:52:15Z) 12:08:55
+flags line: rpi-firmwared: reboot flags tryboot  12:08:55
+s1b: ### grep vc_memory /scheme/rpi-firmware/board; echo flags=$(cat /scheme/rpi-firmware/reboot_flags)  (0.4 s) vc_memory 0x3c000000 67108864 flags=none  12:08:57
+boot after reboot: redox-rpi v0.11.0-dev-228-g6c7ceea1+xde79+o6da5 (netboot, 2026-12-24T20:52:15Z) 12:09:34
+s2: ### grep vc_memory /scheme/rpi-firmware/board; echo flags=$(cat /scheme/rpi-firmware/reboot_flags)  (0.4 s) vc_memory 0x3e600000 16777216 flags=none  12:09:35
+boot after reboot --try: redox-rpi v0.11.0-dev-228-g6c7ceea1+xde79+o6da5 (netboot, 2026-12-24T20:52:15Z) 12:10:11
+flags line: rpi-firmwared: reboot flags tryboot  12:10:11
+s3a: ### grep vc_memory /scheme/rpi-firmware/board; echo flags=$(cat /scheme/rpi-firmware/reboot_flags)  (0.4 s) vc_memory 0x3c000000 67108864 flags=none  12:10:12
+power cycle 12:10:24
+boot after power cycle: redox-rpi v0.11.0-dev-228-g6c7ceea1+xde79+o6da5 (netboot, 2026-12-24T20:52:15Z) 12:10:59
+s3b: ### grep vc_memory /scheme/rpi-firmware/board; echo flags=$(cat /scheme/rpi-firmware/reboot_flags)  (0.4 s) vc_memory 0x3e600000 16777216 flags=none  12:11:00
+at U-Boot prompt
+write tryboot-w.txt: crc32 for 10000000 ... 100002b8 ==> bbeebdcd 697 bytes written in 30 ms (22.5 KiB/s) 697 bytes read in 23 ms (29.3 KiB/s) crc32 for 10000000 ... 100002b8 ==> bbeebdcd  12:11:56
+boot (4) normal: redox-rpi v0.11.0-dev-228-g6c7ceea1+xde79+o6da5 (netboot, 2026-12-24T20:52:15Z) 12:12:22
+s4a: ### grep vc_memory /scheme/rpi-firmware/board; echo flags=$(cat /scheme/rpi-firmware/reboot_flags)  (0.4 s) vc_memory 0x3e600000 16777216 flags=none  12:12:24
+(4) reboot --try, then no input 12:12:24
+(4) try boot firmware first line seen 12:12:35
+found after 16 s
+(4) reset seen 12:12:51
+boot after watchdog reset: redox-rpi v0.11.0-dev-228-g6c7ceea1+xde79+o6da5 (netboot, 2026-12-24T20:52:15Z) 12:13:23
+s4b: ### grep vc_memory /scheme/rpi-firmware/board; echo flags=$(cat /scheme/rpi-firmware/reboot_flags)  (0.4 s) vc_memory 0x3e600000 16777216 flags=none  12:13:25
+at U-Boot prompt
+stable staged build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 12:13:37
+fatls same as before 12:13:55
+config.txt after: 605 bytes read in 18 ms (32.2 KiB/s) crc32 for 10000000 ... 1000025c ==> 7ca40350  12:13:55
+boot stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 12:14:19
+s9: ### grep vc_memory /scheme/rpi-firmware/board; echo flags=$(cat /scheme/rpi-firmware/reboot_flags)  (0.4 s) vc_memory 0x3e600000 16777216 flags=  12:14:20
+end 12:14:20
