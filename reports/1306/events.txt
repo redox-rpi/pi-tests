@@ -1,0 +1,13 @@
+start 03:38:51
+staged build_id = "v0.11.0-dev-286-g3a89602e+x8a34+oc98d", efi 3948e12500d7 03:38:53
+power on 03:39:06
+(1) login after 28.19 s; first kernel line: kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF800 03:39:34
+(1) redox-rpi v0.11.0-dev-286-g3a89602e+x8a34+oc98d (netboot, 2026-12-26T02:36:57Z) 03:39:55
+(2) regression-set rc=0 PASS 13 FAIL 0 SKIP 18; FAIL lines:  03:41:32
+(3) pi-test rc=0 PASS starts: 0 of 300 failed 03:41:59
+boot1 serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 03:42:02
+(4) staged stable image + efi 3948e12500d7 03:42:02
+power cycle 03:42:14
+(4) first kernel line: kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF800; login yes; redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 03:42:42
+power cycle 03:42:54
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 03:43:28

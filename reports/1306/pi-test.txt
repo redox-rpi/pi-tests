@@ -1,0 +1,6 @@
+PASS version: v0.11.0-dev-286-g3a89602e+x8a34+oc98d
+PASS manifest: build ID and libc.so hash match manifest.toml
+PASS ps: 63 processes (piped)
+PASS ps-tty: 63 lines straight to the terminal, rc=0
+PASS sdcard: write, read back, delete on /scheme/data
+PASS starts: 0 of 300 failed
