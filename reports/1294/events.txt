@@ -1,0 +1,21 @@
+start 11:59:16 (network boot, no card)
+sha ok 11:59:16
+staged /home/zehrer/zrtl-q/keep/bt12-0fa50598/pi400 (build_id = "v0.11.0-dev-340-g0fa50598+x65a8+o6da5") 11:59:17
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-340-g0fa50598+x65a8+o6da5 (netboot, 2026-12-25T20:57:29Z) 12:00:07
+build up: login 12:00:07
+(1) power: cycled|uart: core clock 500000992 Hz set by firmware (firmware measures 500000992), 115101 baud, flow auto-low|version: no answer (autobaud mode?), loading the board's BCM4345C5|firmware: /usr/lib/firmware/brcm/BCM4345C5.hcd, 235 records in 5094 ms|version: Bluetooth 5.0 (HCI 9, LMP 9), manufacturer 15 (Broadcom), subversion 6606, firmware build 1108|uart: 919119 baud (asked for 921600)|U 0|transport bcm-uart| 12:00:48
+(2) root:~# bt up; echo U $?; cat /scheme/hci0/ctl | grep ^transportroot:~# bt up; echo U $?; cat /scheme/hci0/ctl | grep ^transportroot:~# bt up; echo U $?; cat /scheme/hci0/ctl | grep ^transportroot:~# bt lroot:~# bt loroo|loopback: 1028 of 1028 packets of 1021 bytes back, 0 wrong, 0 lost, 1049588 bytes good in 11734 ms, 715 kbit/s each way, 919119 baud, uart lost 0|L 0|lost 0| 12:01:09
+(3a) S 0|scan: LE for 10 s, through btd|scan: 117 reports|scan: 43 devices| 12:01:28
+(3b) I 0|inquiry: 10 s, through btd|inquiry: 0 devices| 12:01:47
+(4) id: uid=1001(user) gid=1001(user)| | status: chip on|adapter hci0|scan: 82 reports|scan: 38 devices| | A1 0|A2 0|scan: 82 reports|scan: 38 devices|A3 0|inquiry: 0 devices| | ev lines 11 12:03:03
+(5a) bt: 0 of 4 changes in 60 s|netstack-watch: alive at 240 s, idle for 0 s, 4729 events (3260 network), 3263 frames in|chip off|firmware 0|adapter hci0|baud 919119|connected 0|starts 1|audio none|changes 3| 12:04:18
+(5b) S2 0|scan: LE for 3 s, through btd|scan: 49 reports|scan: 30 devices|chip on|firmware 1108|adapter hci0|baud 919119|connected 0|starts 2|audio none|changes 5| 12:04:42
+(6) uart: core clock 500000992 Hz set by firmware (firmware measures 500000992), 115101 baud, flow auto-low|uart: 459559 baud (asked for 460800)|U2 459559|loopback: 257 of 257 packets of 1021 bytes back, 0 wrong, 0 lost, 262397 bytes good in 5841 ms, 359 kbit/s each way, 459559 baud, uart lost 0|L2 0|uart: core clock 500000992 Hz set by firmware (firmware measures 500000992), 115101 baud, flow auto-low|uart: 919119 baud (asked for 921600)|U3 919119| 12:05:25
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-340-g0fa50598+x65a8+o6da5 (netboot, 2026-12-25T20:57:29Z) 12:06:22
+(7) reboot: login 12:06:22
+(7) S3 0|scan: LE for 5 s, through btd|scan: 95 reports|scan: 38 devices| 12:07:07
+(8) pitest rc=1: PASS version: PASS manifest: PASS ps: PASS ps-tty: FAIL sdcard: PASS starts: PASS serial:  12:07:36
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 12:07:39
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 12:07:39
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 12:08:27
+usual image back: login 12:08:27
