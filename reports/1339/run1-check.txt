@@ -1,0 +1,38 @@
+PASS typed sed says how to install it
+PASS typed bash says how to install it
+FAIL typed bash after pkg remove bash says it again
+PASS another unknown name keeps ion's message
+PASS the card has neither bash nor sed
+PASS /usr/bin/sh is sh-hint's (H0)
+PASS wcurl (#!/bin/sh) exits 127 without bash (H0)
+PASS wcurl names the script and the install (H0)
+PASS /usr/bin/sh is sh-hint's (H1)
+PASS wcurl (#!/bin/sh) exits 127 without bash (H1)
+PASS wcurl names the script and the install (H1)
+FAIL /usr/bin/sh is sh-hint's (H2)
+FAIL wcurl (#!/bin/sh) exits 127 without bash (H2)
+FAIL wcurl names the script and the install (H2)
+PASS pkg INSTALL
+FAIL pkg AGAIN
+FAIL pkg BASHGONE
+PASS pkg remove bash ... sed
+PASS /usr/bin/sh is still sh-hint's (U1)
+PASS bash answers (U1)
+PASS sed answers (U1)
+PASS a #!/bin/sh script with sed runs (U1)
+PASS wcurl downloads (U1)
+PASS /usr/bin/sh is still sh-hint's (U2)
+FAIL bash answers (U2)
+FAIL sed answers (U2)
+FAIL a #!/bin/sh script with sed runs (U2)
+FAIL wcurl downloads (U2)
+PASS clear, reset and charset.alias are still the card's (F1)
+PASS clear, reset and charset.alias are still the card's (F2)
+      1   -> usr/bin/clear by "/tmp/pkg_download/buildhost_ncursesw.pkgar" (already exists)
+      1   -> usr/bin/clear by "/var/lib/packages/ncursesw.pkgar_head" (modified locally)
+      1   -> usr/bin/reset by "/tmp/pkg_download/buildhost_ncursesw.pkgar" (already exists)
+      1   -> usr/bin/reset by "/var/lib/packages/ncursesw.pkgar_head" (modified locally)
+      1   -> usr/lib/charset.alias by "/tmp/pkg_download/buildhost_sed.pkgar" (already exists)
+      1   -> usr/lib/charset.alias by "/var/lib/packages/sed.pkgar_head" (modified locally)
+      2 Some transactions are ignored:
+PASS no panics

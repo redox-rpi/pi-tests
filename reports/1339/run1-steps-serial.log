@@ -1,0 +1,111 @@
+]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# i]0;root: /home/rootroot:~# io]0;root: /home/rootroot:~# ion]0;root: /home/rootroot:~# ion ]0;root: /home/rootroot:~# ion /]0;root: /home/rootroot:~# ion /t]0;root: /home/rootroot:~# ion /tm]0;root: /home/rootroot:~# ion /tmp]0;root: /home/rootroot:~# ion /tmp/]0;root: /home/rootroot:~# ion /tmp/s]0;root: /home/rootroot:~# ion /tmp/st]0;root: /home/rootroot:~# ion /tmp/ste]0;root: /home/rootroot:~# ion /tmp/step]0;root: /home/rootroot:~# ion /tmp/steps]0;root: /home/rootroot:~# ion /tmp/steps.]0;root: /home/rootroot:~# ion /tmp/steps.i]0;root: /home/rootroot:~# ion /tmp/steps.io]0;root: /home/rootroot:~# ion /tmp/steps.ion]0;root: /home/rootroot:~# ion /tmp/steps.ion
+TYPED-1
+sed is not installed. Install it with: pkg install bash sed
+TYPED-1-END
+TYPED-B
+bash is not installed. Install it with: pkg install bash sed
+TYPED-B-END
+TYPED-X
+ion: command not found: nosuchprogram
+TYPED-X-END
+BEFORE 0
+H0-SH-OWN 1595680273 399384
+H0-WCURL-STATUS 127
+H0-WCURL-OUT
+sh: cannot run /usr/bin/wcurl: /bin/sh needs bash, which is not installed.
+Install it with: pkg install bash sed
+H0-WCURL-OUT-END
+H0-WCURL 
+F0-FILES
+-rwxrwxr-x 1 root root 198696 Dec 26 14:07 /usr/bin/clear
+-rwxrwxr-x 1 root root 198696 Dec 26 14:07 /usr/bin/reset
+-rw-r--r-- 1 root root    194 Dec 26 14:07 /usr/lib/charset.alias
+F0-FILES-END
+INSTALL-STATUS 0
+Fetch complete.
+
+Packages to install:
+  + bash
+  + ncursesw
+  + readline
+  + sed
+  + terminfo
+
+  Download size:  12.6 MB
+  Install size:   12.6 MB
+
+Some transactions are ignored:
+  -> usr/bin/clear by "/tmp/pkg_download/buildhost_ncursesw.pkgar" (already exists)
+  -> usr/bin/reset by "/tmp/pkg_download/buildhost_ncursesw.pkgar" (already exists)
+  -> usr/lib/charset.alias by "/tmp/pkg_download/buildhost_sed.pkgar" (already exists)
+
+Download complete.
+Commit complete.
+INSTALL-END
+F1-FILES
+-rwxrwxr-x 1 root root 198696 Dec 26 14:07 /usr/bin/clear
+-rwxrwxr-x 1 root root 198696 Dec 26 14:07 /usr/bin/reset
+-rw-r--r-- 1 root root    194 Dec 26 14:07 /usr/lib/charset.alias
+F1-FILES-END
+U1-SH-OWN 1595680273 399384
+U1-BASH GNU bash, version 5.3.0(4)-release (aarch64-unknown-redox)
+U1-SED sed (GNU sed) 4.4
+U1-SCRIPT bar999
+U1-WCURL-STATUS 0
+U1-WCURL-OUT
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100     17 100     17   0      0   1437      0                              0100     17 100     17   0      0   1411      0                              0100     17 100     17   0      0   1394      0                              0
+U1-WCURL-OUT-END
+U1-WCURL fetched-by-wcurl
+REMOVE-STATUS 0
+
+Packages to uninstall:
+  - bash
+  - ncursesw
+  - readline
+  - sed
+  - terminfo
+
+  Uninstall size: 12.6 MB
+
+Some transactions are ignored:
+  -> usr/bin/clear by "/var/lib/packages/ncursesw.pkgar_head" (modified locally)
+  -> usr/bin/reset by "/var/lib/packages/ncursesw.pkgar_head" (modified locally)
+  -> usr/lib/charset.alias by "/var/lib/packages/sed.pkgar_head" (modified locally)
+
+Commit complete.
+REMOVE-END
+REMOVED 0
+H1-SH-OWN 1595680273 399384
+H1-WCURL-STATUS 127
+H1-WCURL-OUT
+sh: cannot run /usr/bin/wcurl: /bin/sh needs bash, which is not installed.
+Install it with: pkg install bash sed
+H1-WCURL-OUT-END
+H1-WCURL 
+AGAIN-STATUS 1
+Fetch complete.
+
+Packages to install:
+  + bash
+  + ncursesw
+  + readline
+  + sed
+  + terminfo
+
+  Download size:  12.6 MB
+  Install size:   12.6 MB
+
+Transaction aborted successfully.
+error: Download error: Other ureq error: io: Transport endpoint is not connected (os error 107)
+AGAIN-END
+F2-FILES
+-rwxrwxr-x 1 root root 198696 Dec 26 14:07 /usr/bin/clear
+-rwxrwxr-x 1 root root 198696 Dec 26 14:07 /usr/bin/reset
+-rw-r--r-- 1 root root    194 Dec 26 14:07 /usr/lib/charset.alias
+F2-FILES-END
+U2-SH-OWN 1595680273 399384
+ion: expansion error: Could not expand subprocess: pipeline execution error: command not found: bash
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 

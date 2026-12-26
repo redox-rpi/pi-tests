@@ -1,0 +1,22 @@
+start 13:22:04
+sha ok 13:22:04
+staged build_id = "v0.11.0-dev-323-g97dff582+x48d5+oe40d" 13:22:04
+power cycle 13:22:16
+boot: redox-rpi v0.11.0-dev-323-g97dff582+x48d5+oe40d (netboot, 2026-12-26T13:05:47Z) 13:23:05
+(1) fetch: C 0 3210 /tmp/steps.ion  13:23:24
+(1) STEPS-END 0 13:23:47
+(2) check rc=1 PASS 21 FAIL 10: FAIL sed answers (U2) FAIL a #!/bin/sh script with sed runs (U2) FAIL wcurl downloads (U2)  13:23:48
+serial: ld.so 0, panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, ignored 2 13:23:51
+power cycle 13:24:03
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 13:24:36
+start 13:25:10
+sha ok 13:25:10
+staged build_id = "v0.11.0-dev-323-g97dff582+x48d5+oe40d" 13:25:10
+power cycle 13:25:22
+boot: redox-rpi v0.11.0-dev-323-g97dff582+x48d5+oe40d (netboot, 2026-12-26T13:05:47Z) 13:26:10
+(1) fetch: C 0 3210 /tmp/steps.ion  13:26:30
+(1) STEPS-END 1 13:26:58
+(2) check rc=0 PASS 31 FAIL 0:  13:26:59
+serial: ld.so 0, panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, ignored 4 13:27:02
+power cycle 13:27:14
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 13:27:47
