@@ -1,0 +1,6 @@
+NEW ./bins_dynamic/fnmatch_posix: ./bins_dynamic/fnmatch_posix expected file not found: fnmatch_posix.stdout
+NEW ./bins_dynamic/regex_posix: ./bins_dynamic/regex_posix expected file not found: regex_posix.stdout
+NEW ./bins_dynamic/sys_socket/unix_listen: ./bins_dynamic/sys_socket/unix_listen expected file not found: unix_listen.stdout
+FIXED ./bins_dynamic/netdb/getaddrinfo: on the list, but passed
+FIXED ./bins_dynamic/pthread/rwlock_randtest: on the list, but passed
+SUMMARY ~/pitest-tools/t1320/r1.txt: 358 tests, 11 failed (8 known, 0 flaky, 3 new), 2 fixed

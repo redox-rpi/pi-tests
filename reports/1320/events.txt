@@ -1,0 +1,13 @@
+start 09:03:48
+sha ok 09:03:48
+staged build_id = "v0.11.0-dev-286-g73e79915+xbaf2+o6da5" 09:03:48
+boot: redox-rpi v0.11.0-dev-286-g73e79915+xbaf2+o6da5 (netboot, 2026-12-26T06:01:08Z) 09:04:29
+(1) RELIBC-TESTS rc=1 09:05:24
+(1) compare rc=1; NEW 3; 358 tests, 11 failed (8 known, 0 flaky, 3 new), 2 fixed 09:05:24
+(1) thread_fork lines: # ./bins_dynamic/pthread/thread_fork #  09:05:24
+(1) NEW/FAIL: NEW ./bins_dynamic/fnmatch_posix: ./bins_dynamic/fnmatch_pos NEW ./bins_dynamic/regex_posix: ./bins_dynamic/regex_posix e NEW ./bins_dynamic/sys_socket/unix_listen: ./bins_dynamic/sy  09:05:24
+(2) exit0 200 other {} hangs 0 09:30:48
+(3) pi-test rc=0 PASS starts: 0 of 300 failed 09:31:14
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 09:31:17
+power cycle 09:31:29
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 09:32:03
