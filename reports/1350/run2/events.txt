@@ -1,0 +1,13 @@
+start 17:12:30
+(1) chip failed|firmware 0|starts 0| 17:12:39
+(2) remove:   - bluetooth|  - bt|  - bt-firmware|RM 0| 17:13:17
+(2) rm: RF 0| 17:14:34
+(2) bcm2835-sdiod: 3098 frames in, 260 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit|Packages to install:|  + bluetooth|  + bt|  + bt-firmware|P 0| already exists 0 17:15:20
+(2) check: ion: command not found: strings|2| 17:15:37
+(3) reboot: redox-rpi v0.11.0-dev-376-g5403f845+xa894+oc98d (direct, 2026-12-26T12:25:59Z) 17:17:07
+(3) ### ls /usr/lib/firmware/brcm  (typing 3.8 s, total 4.7 s)|BCM43430B0.hcd		     brcmfmac43436-sdio.txt|BCM4343A2.hcd		     brcmfmac43436s-sdio.bin|BCM4345C0.hcd		     brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt|BCM4345C5.hcd		     brcmfmac43456-sdio.bin|SYN43430A1.hcd		     cyfmac43455-sdio-minimal.bin|chip off|firmware 0|starts 0| 17:17:18
+(4) power: cycled|uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 2209, firmware build 0|firmware: /usr/lib/firmware/brcm/SYN43430A1.hcd, 184 records in 4291 ms|version: Bluetooth 4.2 (HCI 8, LMP 8), manufacturer 15 (Broadcom), subversion 2209, firmware build 1042|uart: 925925 baud (asked for 921600)|U 0|chip off|firmware 0|starts 0| 17:17:31
+(5) S1 1|scan: LE for 5 s, through btd|bt: the chip was reset twice during the scan|S2 1|scan: LE for 5 s, through btd|I 1|inquiry: 5 s, through btd|chip failed|firmware 0|starts 5| 17:18:49
+(6) starting it again 3, keeping the running build 0, loading it again failed 0, start failed 4, fc4c 5 17:18:52
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 17:18:52
+afterwards: RM 0| 17:19:00
