@@ -1,0 +1,56 @@
+=== start4-otp 0264778: own VPU code running as start4.elf ===
+ST_CLO at entry 0x007aa461
+r0 0xc4000000
+r1 0x00000000
+r2 0x7ee02000
+r3 0x00000000
+r4 0x00000002
+r5 0x00000000
+version (VPU id) 0x04000162
+bsta[0] 0x41545342
+bsta[1] 0x00040000
+bsta[2] 0x00000000
+bsta[3] 0x00000000
+tag BSTE w1 0x000003e8 size 0x0000000c
+tag BVER w1 0x000000a4 size 0x000000a4
+  version 13c4219f16dbe58c5b9946086b474baf572512bb type release date 2026/10/30 23:20:35
+tag BSTS w1 0x00000018 size 0x00000018
+tag BSTN w1 0x000000c8 size 0x000000c8
+tag BSTM w1 0x00000058 size 0x00000058
+  boot mode (0 SD, 1 net, 2 USB MSD, 3 USB dev, 4 BCM MSD) 0x00000001
+tag BUSB w1 0x00000050 size 0x00000050
+tag RDSK w1 0x00000024 size 0x00000024
+tag NVME w1 0x00000014 size 0x00000014
+tag GPSE w1 0x00000010 size 0x00000010
+tag IPV6 w1 0x00000030 size 0x00000030
+tag BPWR w1 0x00000098 size 0x00000098
+CM_VPUCTL 0x00000275
+CM_VPUDIV 0x00001000
+CM_PLLC 0x00000000
+A2W_PLLC_CTRL 0x00021037
+A2W_PLLC_FRAC 0x0008e390
+A2W_PLLC_CORE0 0x00000006
+CM_UARTCTL 0x00000291
+CM_UARTDIV 0x00004000
+--- OTP (read only) ---
+OTP 17 0x000008b0
+OTP 18 0x000008b0
+bootmode bit 14 (new signing scheme, community notes) 0x00000000
+bootmode bit 15 (ROM RSA key 0 revoked = secure boot) 0x00000000
+row 18 matches row 17
+OTP 47 0x00000000
+OTP 48 0x00000000
+OTP 49 0x00000000
+OTP 50 0x00000000
+OTP 51 0x00000000
+OTP 52 0x00000000
+OTP 53 0x00000000
+OTP 54 0x00000000
+signing key rows 19-26 non-zero (values not shown) 0x00000008
+signing key rows 19-22 vs copy 23-26 mismatches 0x00000000
+--- end OTP ---
+blinking the power LED for 40 s, then the watchdog resets the board
+........................................
+stopped feeding the watchdog: reset within 15 s
+
+
