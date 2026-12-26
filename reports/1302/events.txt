@@ -1,0 +1,14 @@
+start 12:08:49 (network boot, no card)
+sha ok 12:08:49
+staged ~/redox-rpi-graphics/keep/gm2-netboot (build_id = "v0.11.0-dev-286-ga99d7b07+x1276+o6da5") 12:08:49
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-286-ga99d7b07+x1276+o6da5 (netboot, 2026-12-26T00:42:32Z) 12:09:40
+build up: login 12:09:40
+(1) gles-probe: GL_RENDERER V3D 4.2.14, GL_VERSION OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)|gles-probe: PASS: V3D 4.2.14, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 0.72 ms per frame|RC-0| 12:10:07
+(2)     GL_RENDERER:    V3D 4.2.14|                                  glmark2 Score: 83 |RC-0| FPS lines 33 12:15:58
+(3) RC-0| Success 2 Failure 25 Unknown 6 12:16:18
+(4)  FPS: 10 FrameTime: 106.254 ms| FPS: 62 FrameTime: 16.146 ms|                                  glmark2 Score: 35 |RC-0| 12:17:04
+(5) gles-probe: GL_RENDERER V3D 4.2.14, GL_VERSION OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)|gles-probe: PASS: V3D 4.2.14, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 0.69 ms per frame|RC-0| 12:17:08
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, v3dd reset/timeout 0, MMU 1, DRM TODO 28326, starts 1 12:17:11
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 12:17:12
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 12:17:47
+usual image back: login 12:17:47
