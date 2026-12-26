@@ -1,0 +1,301 @@
+### serial login done
+### glmark2-es2-null --off-screen; echo RC-$?  (typing 6.2 s, total 356.0 s)
+
+root:~# g
+root:~# gl
+root:~# glm
+root:~# glmadwc2d: link up on the LAN7800 at address 4, flow control on
+
+root:~# glmar
+root:~# glmark
+root:~# glmark2DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+
+root:~# glmark2-
+root:~# glmark2-e
+root:~# glmark2-es
+root:~# glmark2-es2
+root:~# glmark2-es2-
+root:~# glmark2-es2-n
+root:~# glmark2-es2-nutimesync: clock set to 2026-12-26 08:11:36 UTC, offset +68.730 s (pool.ntp.org (<addr>) +68.731 s, pool.ntp.org (<addr>) +68.730 s, pool.ntp.org (<addr>) +68.727 s)
+
+root:~# glmark2-es2-nul
+root:~# glmark2-es2-null
+root:~# glmark2-es2-null 
+root:~# glmark2-es2-null -logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-netboot-08e0aa
+
+root:~# glmark2-es2-null --
+root:~# glmark2-es2-null --o
+root:~# glmark2-es2-null --of
+root:~# glmark2-es2-null --off
+root:~# glmark2-es2-null --off-
+root:~# glmark2-es2-null --off-s
+root:~# glmark2-es2-null --off-sc
+root:~# glmark2-es2-null --off-scr
+root:~# glmark2-es2-null --off-scre
+root:~# glmark2-es2-null --off-scree
+root:~# glmark2-es2-null --off-screen
+root:~# glmark2-es2-null --off-screen;
+root:~# glmark2-es2-null --off-screen; 
+root:~# glmark2-es2-null --off-screen; e
+root:~# glmark2-es2-null --off-screen; ec
+root:~# glmark2-es2-null --off-screen; ech
+root:~# glmark2-es2-null --off-screen; echo
+root:~# glmark2-es2-null --off-screen; echo 
+root:~# glmark2-es2-null --off-screen; echo R
+root:~# glmark2-es2-null --off-screen; echo RC
+root:~# glmark2-es2-null --off-screen; echo RC-
+root:~# glmark2-es2-null --off-screen; echo RC-$
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+
+v3d21d: client 2: closed; 0 BO(s) freed
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+
+
+MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+
+[INFO glmark2-es2-null@src/header/sys_ioctl/redox/drm.rs:178] TODO: unimplemented DRM ioctl(6, 0x49, ReadWrite(0x7fffffffed10, 16))
+
+Warning: Sync objects not supported, falling back to glFinish
+
+=======================================================
+
+    glmark2 2023.01
+
+=======================================================
+
+    OpenGL Information
+
+    GL_VENDOR:      Broadcom
+
+    GL_RENDERER:    VC4 V3D 2.1
+
+    GL_VERSION:     OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a)
+
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+
+    Surface Size:   800x600 windowed
+
+=======================================================
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[build] use-vbo=false:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 210 FrameTime: 4.781 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[build] use-vbo=true:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 245 FrameTime: 4.088 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[texture] texture-filter=nearest:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 269 FrameTime: 3.722 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[texture] texture-filter=linear:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 260 FrameTime: 3.854 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[texture] texture-filter=mipmap:netstack-watch: alive at 60 s, idle for 0 s, 1480 events (425 network), 386 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 236 FrameTime: 4.241 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[shading] shading=gouraud:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 150 FrameTime: 6.694 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[shading] shading=blinn-phong-inf:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 149 FrameTime: 6.724 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[shading] shading=phong:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 144 FrameTime: 6.976 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[shading] shading=cel:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 142 FrameTime: 7.076 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[bump] bump-render=high-poly:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 81 FrameTime: 12.448 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[bump] bump-render=normals:netstack-watch: alive at 120 s, idle for 0 s, 2123 events (947 network), 858 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 281 FrameTime: 3.569 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[bump] bump-render=height:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 270 FrameTime: 3.715 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 138 FrameTime: 7.273 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 94 FrameTime: 10.705 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[pulsar] light=false:quads=5:texture=false:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 274 FrameTime: 3.661 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 33 FrameTime: 30.476 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[desktop] effect=shadow:windows=4:netstack-watch: alive at 180 s, idle for 0 s, 2697 events (1399 network), 1268 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 104 FrameTime: 9.661 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 74 FrameTime: 13.547 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 67 FrameTime: 15.022 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 100 FrameTime: 10.042 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[ideas] speed=duration:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 113 FrameTime: 8.900 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[jellyfish] <default>:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 98 FrameTime: 10.294 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[terrain] <default>:netstack-watch: alive at 240 s, idle for 0 s, 3327 events (1907 network), 1729 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 6 FrameTime: 196.421 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[shadow] <default>:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 47 FrameTime: 21.656 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[refract] <default>:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 14 FrameTime: 72.402 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[conditionals] fragment-steps=0:vertex-steps=0:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 288 FrameTime: 3.478 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[conditionals] fragment-steps=5:vertex-steps=0:netstack-watch: alive at 300 s, idle for 0 s, 3903 events (2361 network), 2141 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 210 FrameTime: 4.779 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[conditionals] fragment-steps=0:vertex-steps=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 297 FrameTime: 3.374 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[function] fragment-complexity=low:fragment-steps=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 259 FrameTime: 3.864 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[function] fragment-complexity=medium:fragment-steps=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 140 FrameTime: 7.156 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 248 FrameTime: 4.041 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 248 FrameTime: 4.039 ms
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5:netstack-watch: alive at 360 s, idle for 0 s, 4483 events (2819 network), 2543 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+
+ FPS: 108 FrameTime: 9.333 ms
+
+=======================================================
+
+                                  glmark2 Score: 162 
+
+=======================================================
+
+RC-0
+
+v3d21d: client 3: closed; 4096 job(s) run: bin 544/630/798 us, render 1793/2042/2381 us (min/median/max); wakeups 8177 interrupt, 0 timer, 1831 stale, 0 spin looks; 3480 with a phase of 2 ms or more; slowest job 10: bin 636 us (1 interrupt, 0 timer, 0 stale wakeups), render 2381 us (1 interrupt, 0 timer, 0 stale wakeups), clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000; ERRSTAT after render: 0x3000 (VCDI VCMRE); 0 BO(s) freed
+⏎                                                                               
+ 
+root:~# 
+root:~# 
