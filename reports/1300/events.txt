@@ -1,0 +1,12 @@
+start 00:08:51
+staged build_id = "v0.11.0-dev-296-g3fad66f2+x7064+oc98d" 00:08:51
+power on 00:09:03
+(1) login prompt after 301.2 s from power-on 00:14:04
+no devsh, serial reset 1 00:16:34
+no devsh, serial reset 2 00:24:03
+power cycle 00:31:44
+(1)  00:35:54
+(1) init ready lines: 0 00:35:54
+(2) regression-set rc=1 PASS 0 FAIL 1 SKIP 0; service-sleep:  00:36:00
+power cycle 00:36:51
+stopped after boot 1; stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 00:37:25
