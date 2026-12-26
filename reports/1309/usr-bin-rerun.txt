@@ -1,0 +1,29 @@
+usr-bin: 256 programs: 229 ok, 27 fail, 0 skipped (26 allowlisted)
+  allowed bzcmp [script] interpreter /bin/sh missing
+  allowed bzdiff [script] interpreter /bin/sh missing
+  allowed bzegrep [script] interpreter /bin/sh missing
+  allowed bzfgrep [script] interpreter /bin/sh missing
+  allowed bzgrep [script] interpreter /bin/sh missing
+  allowed bzless [script] interpreter /bin/sh missing
+  allowed bzmore [script] interpreter /bin/sh missing
+  allowed c_rehash [script] interpreter perl missing
+  allowed curl-config [script] interpreter /bin/sh missing
+  FAIL    ldns-config [script] interpreter /bin/sh missing
+  allowed lzcmp [script] interpreter /bin/bash missing
+  allowed lzdiff [script] interpreter /bin/bash missing
+  allowed lzegrep [script] interpreter /bin/bash missing
+  allowed lzfgrep [script] interpreter /bin/bash missing
+  allowed lzgrep [script] interpreter /bin/bash missing
+  allowed lzless [script] interpreter /bin/bash missing
+  allowed lzmore [script] interpreter /bin/bash missing
+  allowed wcurl [script] interpreter /bin/sh missing
+  allowed xzcmp [script] interpreter /bin/bash missing
+  allowed xzdiff [script] interpreter /bin/bash missing
+  allowed xzegrep [script] interpreter /bin/bash missing
+  allowed xzfgrep [script] interpreter /bin/bash missing
+  allowed xzgrep [script] interpreter /bin/bash missing
+  allowed xzless [script] interpreter /bin/bash missing
+  allowed xzmore [script] interpreter /bin/bash missing
+  allowed zstdgrep [script] interpreter /bin/sh missing
+  allowed zstdless [script] interpreter /bin/sh missing
+FAIL: 1 program(s) cannot start: ldns-config

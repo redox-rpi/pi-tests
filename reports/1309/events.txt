@@ -1,0 +1,20 @@
+start 04:10:59
+staged build_id = "v0.11.0-dev-302-g8a51e198+x7064+oc98d" 04:10:59
+power on 04:11:11
+(1) login prompt after 28.14 s from power-on 04:11:39
+(1) redox-rpi v0.11.0-dev-302-g8a51e198+x7064+oc98d (netboot, 2026-12-26T03:37:11Z) 04:12:00
+(1) init ready lines: 1 04:12:00
+(2) regression-set rc=1 PASS 24 FAIL 1 SKIP 6; service-sleep: PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.1 ms 04:15:21
+(3) status output lines 21 04:15:39
+(4) sshd-keys:  04:20:40
+(4) run 1: 1798258866.370 hi 1798258870.474 bye  04:21:10
+(4) run 2: 1798258871.360 hi 1798258875.462 bye  04:21:15
+(4) run 3: 1798258876.324 hi 1798258880.426 bye  04:21:20
+(4) ssh -tt without key:  |⏎                                                                                root:~# root:~# root:~# | 04:21:32
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED EXCEPTION 0, FATAL 0 04:21:43
+(5) S 0; lines ; scan: LE for 5 s, through btd; Wi-Fi off lines in boot: 1 bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml) 04:22:09
+(5) pi-test rc=0 PASS starts: 0 of 300 failed 04:22:35
+(2) usr-bin/FAIL lines: FAIL usr-bin: could not mount <scratch>/harddrive.img no redoxfs: build an image in this clone (it builds the fstools) or set REDOXFS (raw: /tmp/regression-raw-20261226T041200Z/usr-bin.txt)  04:22:35
+serial all: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, stuck in read 0 04:22:38
+power cycle 04:22:50
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 04:23:25
