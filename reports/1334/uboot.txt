@@ -1,0 +1,22 @@
+### printenv fdt_addr bootcmd
+printenv fdt_addr bootcmd
+fdt_addr=3abfcb90
+bootcmd=usb start; setenv autoload no; setenv redox_ub no; for try in 1 2 3; do if test ${redox_ub} = no; then if dhcp; then setenv redox_ub dhcp; else echo redox-rpi: DHCP failed, try ${try} of 3; sleep 2; fi; fi; done; setenv serverip <addr>; for try in 1 2 3 4; do if test ${redox_ub} != ok; then if wget ${scriptaddr} http://<addr>:8080/pi400/netboot.scr; then setenv redox_ub ok; elif tftpboot ${scriptaddr} pi400/netboot.scr; then setenv redox_ub ok; else echo redox-rpi: netboot.scr load failed, try ${try} of 4; sleep 2; fi; fi; done; if test ${redox_ub} = ok; then source ${scriptaddr}; fi
+U-Boot>
+### fdt addr ${fdt_addr}
+fdt addr ${fdt_addr}
+Working FDT set to 3abfcb90
+U-Boot>
+### fdt print /chosen/bootloader
+fdt print /chosen/bootloader
+bootloader {
+	boot-mode = <0x00000002>;
+	version = "13c4219f16dbe58c5b9946086b474baf572512bb";
+	capabilities = <0x0000007f>;
+	update-timestamp = <0x6ae9b573>;
+	build-timestamp = <0x6ae52643>;
+	tryboot = <0x00000000>;
+	rsts = <0x00000020>;
+	partition = <0x00000000>;
+};
+U-Boot>
