@@ -1,0 +1,17 @@
+### ping -c 5 <addr> > /tmp/dead.txt &; sleep 1; time ping -c 1 <addr>; sleep 8; cat /tmp/dead.txt  (11.7 s)
+ion: bg [0] 73
+PING <addr> (<addr>) 40(68) bytes of data.
+From <addr> icmp_seq=0 time=1985.662ms
+--- <addr> ping statistics ---
+1 packets transmitted, 1 packets received, 0.00% packet loss
+rtt min/avg/max = 1985.662/1985.662/1985.662 ms
+real    2.039051056s
+ion: ([0] 73) exited with 0
+PING <addr> (<addr>) 40(68) bytes of data.
+From <addr> icmp_seq=0 timeout
+From <addr> icmp_seq=1 timeout
+From <addr> icmp_seq=2 timeout
+From <addr> icmp_seq=3 timeout
+From <addr> icmp_seq=4 timeout
+--- <addr> ping statistics ---
+5 packets transmitted, 0 packets received, 100.00% packet loss

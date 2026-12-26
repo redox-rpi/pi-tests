@@ -1,0 +1,18 @@
+start 05:30:04
+scripts at 40801384 05:30:04
+staged build_id = "v0.11.0-dev-286-g40801384+xde79+o6da5" 05:30:04
+(1) login prompt 05:30:35
+(2) live: 1 packets transmitted, 1 packets received, 0.00% packet loss real    0.078996927s  dead timeouts: 4 05:30:51
+(1) boot: redox-rpi v0.11.0-dev-286-g40801384+xde79+o6da5 (netboot, 2026-12-26T05:16:14Z) 05:30:51
+(3) run 1 rc=0 PASS 13 FAIL 0 SKIP 19; FAIL:  05:32:07
+(3) run 2 rc=0 PASS 13 FAIL 0 SKIP 19; FAIL:  05:33:32
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 05:33:36
+power cycle 05:33:48
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 05:34:17
+(4) live: 1 packets transmitted, 1 packets received, 0.00% packet loss real    0.092492759s  dead timeouts: 4 05:34:32
+(2b) staged build_id = "v0.11.0-dev-286-g40801384+xde79+o6da5" 05:35:17
+(2b) redox-rpi v0.11.0-dev-286-g40801384+xde79+o6da5 (netboot, 20 05:35:48
+(2b) live: 1 packets transmitted, 1 packets received, 0.00% packet loss real    0.045419376s 5 packets transmitted, 0 packets received, 100.00% packet loss  dead timeouts: 5 05:36:11
+(2b) serial: panicked 0 KERNEL PANIC 0 RELIBC PANIC 0 UNHANDLED 0 05:36:11
+power cycle 05:36:24
+stable again: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 20 05:36:52
