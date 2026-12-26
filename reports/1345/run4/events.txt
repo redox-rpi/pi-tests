@@ -1,0 +1,9 @@
+start 15:52:51
+sha ok 15:52:51
+staged build_id = "v0.11.0-dev-319-g165e9200+x7980+o6da5" 15:52:51
+power cycle 15:53:03
+boot: redox-rpi v0.11.0-dev-319-g165e9200+x7980+o6da5 (netboot, 2026-12-26T15:49:11Z) 15:53:56
+(2) 1|output hdmi|mode hdmi-dma|port vc4|hdmi 0x3f902000|dma_channel 0|dreq 17|mai_ctl 0x00003229|mai_smp 0x0187761a|mai_thr 0x08080608|mai_fmt 0x00020800|channel_map 0x00000008|crp_cfg 0x0100160c|cts 0x000243fe|ram_packet_config 0x00010015|ram_packet_status 0x00000015|infoframe_active yes|hotplug_now yes|hotplug_core no|hotplug_firmware yes|video_now yes|hotplug yes|hdmi_mode yes|forced_hdmi_mode no| 15:54:09
+serial: played 1, firmware refused 0, panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 15:54:12
+power cycle 15:54:24
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 15:54:58
