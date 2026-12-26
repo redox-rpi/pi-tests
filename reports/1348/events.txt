@@ -1,0 +1,11 @@
+start 16:44:38
+sha ok 16:44:38
+repo http 200 16:44:38
+staged build_id = "v0.11.0-dev-315-g8799aae4+xec2d+oe40d" 16:44:38
+power cycle 16:44:50
+boot: redox-rpi v0.11.0-dev-315-g8799aae4+xec2d+oe40d (netboot, 2026-12-26T16:27:23Z) 16:45:40
+steps rc=0: ### RESULT A 144 B 144 C 144; B-A 0; C-B 0; commit 0; killed: ### tuxtype killed: True ### ri-li killed: True  16:52:51
+(5) log hits: 0 16:52:51
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 16:52:54
+power cycle 16:53:06
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 16:53:41
