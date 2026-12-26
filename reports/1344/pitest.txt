@@ -1,0 +1,12 @@
+PASS version: v0.11.0-dev-165-g9a17ab6d+x0d74+oc98d
+PASS manifest: build ID and libc.so hash match manifest.toml
+PASS ps: 82 processes (piped)
+PASS ps-tty: 82 lines straight to the terminal, rc=0
+FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to file '/scheme/data/pi-test.txt': No such device (os error 19)
+PASS starts: 0 of 300 failed; 1 other crash dump(s) in the serial log
+  starts 151–200: no failed start, ; FAR 0x8590, ELR 0x5e3478, ESR 0xf2000001, LR 0x40a028, SP 0x7fffffffd660
+    serial: kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=111100)
+    serial: FAR_EL1: 0x8590
+    serial: ELR_EL1: 00000000005E3478
+    serial: ESR_EL1: 00000000F2000001
+PASS serial: 770 lines of this boot: no panic, out of memory or program crash
