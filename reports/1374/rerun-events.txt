@@ -1,0 +1,15 @@
+staged ~/redox-rpi-usb/keep/p751-pi400-28e72719 (build_id = "v0.11.0-dev-167-g28e72719+xfb1a+oc98d") 22:24:24
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-167-g28e72719+xfb1a+oc98d (netboot, 2026-12-26T22:08:09Z) 22:25:17
+(1) boot: login 22:25:17
+(1) usbhidd spawned for 1.4 at boot: 2 22:26:28
+(2) round 1: attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 1 s 22:27:04
+(2) round 2: attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 3 s 22:27:30
+(2) round 3: attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 1 s 22:28:06
+(2) round 4: attach 1.4 0, usbhidd spawned 0, status not read 22, still running 0, after 18 s 22:28:43
+round 4 FAILED, stop 22:28:43
+(3) ps usbhidd lines: 0 22:28:46
+(3) pi-test rc=1: FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to file '/scheme/data/pi-test.txt': No such device (os error 19)|PASS starts: 0 of 300 failed| 22:29:11
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, still running 0 22:29:11
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 22:29:11
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 22:30:08
+usual image back: login 22:30:08

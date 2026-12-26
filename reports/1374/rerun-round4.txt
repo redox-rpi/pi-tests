@@ -1,0 +1,118 @@
+]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle2026-12-26T23-28-06.879+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.2 endp EndpNum(1) In 4 bytes slot 3 dci 3 trb 0x2937000 waiting 173.8 s; ctx state 1 trdp 0x2937001 (a 0x60001 b 0x4003e)
+]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cyclenetstack-watch: alive at 180 s, idle for 0 s, 4714 events (2548 network), 2467 frames in
+]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 2026-12-26T23-28-12.881+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 6 dci 5 trb 0x2946000 waiting 33.6 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T23-28-12.883+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 6 dci 3 trb 0x2945010 waiting 33.5 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T23-28-13.613+01:00 [@usbhubd:276 INFO] usb-trace: port 1.4 disable off (test)
+2026-12-26T23-28-13.636+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002947000, status: 00200008, control: 00000425 } failed with event Trb { data: 0000000002945010, status: 24000008, control: 06038000 }
+2026-12-26T23-28-13.640+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 6 dci 3 trb 0x2945010 left after 34.3 s
+2026-12-26T23-28-13.643+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+2026-12-26T23-28-13.643+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002948000, status: 00200005, control: 00000425 } failed with event Trb { data: 0000000002946000, status: 24000005, control: 06058000 }
+2026-12-26T23-28-13.653+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 6 dci 5 trb 0x2946000 left after 34.3 s
+2026-12-26T23-28-13.655+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+2026-12-26T23-28-13.885+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x293c000 waiting 163.9 s; ctx state 1 trdp 0x293c001 (a 0x60001 b 0x5003e)
+2026-12-26T23-28-13.887+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293b010 waiting 163.9 s; ctx state 1 trdp 0x293b001 (a 0x60001 b 0x8003e)
+2026-12-26T23-28-14.625+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T23-28-14.628+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 72 for port 1.4
+2026-12-26T23-28-14.633+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 73 for port 1.4
+2026-12-26T23-28-14.635+01:00 [@xhcid::xhci::device:297 INFO] driver process 72 for port 1.4 ended: exit status: 1
+2026-12-26T23-28-14.637+01:00 [@xhcid::xhci::device:297 INFO] driver process 73 for port 1.4 ended: exit status: 1
+2026-12-26T23-28-14.641+01:00 [@usbhubd:345 INFO] reset port 4
+2026-12-26T23-28-14.649+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 000000000293D000, status: 00200008, control: 00000425 } failed with event Trb { data: 000000000293B010, status: 24000008, control: 04038000 }
+2026-12-26T23-28-14.653+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002938000, status: 00200004, control: 00000425 } failed with event Trb { data: 0000000002937000, status: 24000004, control: 03038000 }
+2026-12-26T23-28-14.657+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 000000000293E000, status: 00200005, control: 00000425 } failed with event Trb { data: 000000000293C000, status: 24000005, control: 04058000 }
+2026-12-26T23-28-14.661+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293b010 left after 164.7 s
+2026-12-26T23-28-14.664+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+2026-12-26T23-28-14.664+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.2 endp EndpNum(1) In 4 bytes slot 3 dci 3 trb 0x2937000 left after 181.6 s
+2026-12-26T23-28-14.668+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+2026-12-26T23-28-14.668+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x293c000 left after 164.7 s
+2026-12-26T23-28-14.672+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+2026-12-26T23-28-15.048+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040001000000A3, status: 00000008, control: 00030841 } failed with event Trb { data: 00000000029320A0, status: 04000008, control: 02018000 }
+2026-12-26T23-28-15.052+01:00 [@usbhubd:251 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-15.056+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040002000000A3, status: 00000008, control: 00030841 } failed with event Trb { data: 00000000029320D0, status: 04000008, control: 02018000 }
+2026-12-26T23-28-15.060+01:00 [@usbhubd:251 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-15.652+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040001000000A3, status: 00000008, control: 00030840 } failed with event Trb { data: 000000000292F0D0, status: 04000008, control: 01018000 }
+2026-12-26T23-28-15.656+01:00 [@usbhubd:251 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-15.660+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040002000000A3, status: 00000008, control: 00030841 } failed with event Trb { data: 000000000292F010, status: 04000008, control: 01018000 }
+2026-12-26T23-28-15.664+01:00 [@usbhubd:251 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-20.090+01:00 [@xhcid::xhci::transfer:156 WARN] port 1.1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-28-20.094+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 02013C01 }) failed with event trb Trb { data: 00000000028EA5B0, status: 13000000, control: 02008400 }
+2026-12-26T23-28-20.098+01:00 [@xhcid::xhci::transfer:168 WARN] port 1.1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T23-28-20.104+01:00 [@usbhubd:251 WARN] port 3: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-28-20.110+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040004000000A3, status: 00000008, control: 00030840 } failed with event Trb { data: 0000000002932040, status: 04000008, control: 02018000 }
+2026-12-26T23-28-20.114+01:00 [@usbhubd:251 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-20.691+01:00 [@xhcid::xhci::transfer:156 WARN] port 1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-28-20.694+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 01013C01 }) failed with event trb Trb { data: 00000000028EA5E0, status: 13000000, control: 01008400 }
+2026-12-26T23-28-20.698+01:00 [@xhcid::xhci::transfer:168 WARN] port 1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T23-28-20.704+01:00 [@usbhubd:251 WARN] port 3: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-28-20.710+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040004000000A3, status: 00000008, control: 00030841 } failed with event Trb { data: 000000000292F070, status: 04000008, control: 01018000 }
+2026-12-26T23-28-20.714+01:00 [@usbhubd:251 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-26.192+01:00 [@xhcid::xhci::transfer:156 WARN] port 1.1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-28-26.196+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 02013C01 }) failed with event trb Trb { data: 00000000028EA610, status: 13000000, control: 02008400 }
+2026-12-26T23-28-26.200+01:00 [@xhcid::xhci::transfer:168 WARN] port 1.1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T23-28-26.206+01:00 [@usbhubd:251 WARN] port 1: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-28-26.212+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040002000000A3, status: 00000008, control: 00030840 } failed with event Trb { data: 00000000029320A0, status: 04000008, control: 02018000 }
+2026-12-26T23-28-26.216+01:00 [@usbhubd:251 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-26.792+01:00 [@xhcid::xhci::transfer:156 WARN] port 1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-28-26.795+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 01013C01 }) failed with event trb Trb { data: 00000000028EA640, status: 13000000, control: 01008400 }
+2026-12-26T23-28-26.800+01:00 [@xhcid::xhci::transfer:168 WARN] port 1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T23-28-26.806+01:00 [@usbhubd:251 WARN] port 1: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-28-26.812+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040002000000A3, status: 00000008, control: 00030841 } failed with event Trb { data: 000000000292F0D0, status: 04000008, control: 01018000 }
+2026-12-26T23-28-26.816+01:00 [@usbhubd:251 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-31.294+01:00 [@xhcid::xhci::transfer:156 WARN] port 1.1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-28-31.298+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 02013C01 }) failed with event trb Trb { data: 00000000028EA670, status: 13000000, control: 02008400 }
+2026-12-26T23-28-31.302+01:00 [@xhcid::xhci::transfer:168 WARN] port 1.1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T23-28-31.308+01:00 [@usbhubd:251 WARN] port 3: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-28-31.894+01:00 [@xhcid::xhci::transfer:156 WARN] port 1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-28-31.898+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 01013C01 }) failed with event trb Trb { data: 00000000028EA6A0, status: 13000000, control: 01008400 }
+2026-12-26T23-28-31.902+01:00 [@xhcid::xhci::transfer:168 WARN] port 1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T23-28-31.908+01:00 [@usbhubd:251 WARN] port 3: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-28-36.395+01:00 [@xhcid::xhci::transfer:156 WARN] port 1.1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-28-36.398+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 02013C01 }) failed with event trb Trb { data: 00000000028EA6D0, status: 13000000, control: 02008400 }
+2026-12-26T23-28-36.402+01:00 [@xhcid::xhci::transfer:168 WARN] port 1.1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T23-28-36.408+01:00 [@usbhubd:251 WARN] port 4: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-28-36.995+01:00 [@xhcid::xhci::transfer:156 WARN] port 1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-28-37.000+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 01013C01 }) failed with event trb Trb { data: 00000000028EA700, status: 13000000, control: 01008400 }
+2026-12-26T23-28-37.004+01:00 [@xhcid::xhci::transfer:168 WARN] port 1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T23-28-37.010+01:00 [@usbhubd:251 WARN] port 4: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-28-37.418+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040001000000A3, status: 00000008, control: 00030841 } failed with event Trb { data: 0000000002932040, status: 04000008, control: 02018000 }
+2026-12-26T23-28-37.422+01:00 [@usbhubd:251 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-38.019+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040001000000A3, status: 00000008, control: 00030840 } failed with event Trb { data: 000000000292F070, status: 04000008, control: 01018000 }
+2026-12-26T23-28-38.024+01:00 [@usbhubd:251 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-42.497+01:00 [@xhcid::xhci::transfer:156 WARN] port 1.1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-28-42.499+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 02013C01 }) failed with event trb Trb { data: 00000000028EA770, status: 13000000, control: 02008400 }
+2026-12-26T23-28-42.504+01:00 [@xhcid::xhci::transfer:168 WARN] port 1.1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T23-28-42.510+01:00 [@usbhubd:251 WARN] port 2: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-28-42.516+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040003000000A3, status: 00000008, control: 00030841 } failed with event Trb { data: 00000000029320A0, status: 04000008, control: 02018000 }
+2026-12-26T23-28-42.520+01:00 [@usbhubd:251 WARN] port 3: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-28-43.097+01:00 [@xhcid::xhci::transfer:156 WARN] port 1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-28-43.099+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 01013C01 }) failed with event trb Trb { data: 00000000028EA7A0, status: 13000000, control: 01008400 }
+2026-12-26T23-28-43.104+01:00 [@xhcid::xhci::transfer:168 WARN] port 1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T23-28-43.110+01:00 [@usbhubd:251 WARN] port 2: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-28-43.116+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040003000000A3, status: 00000008, control: 00030840 } failed with event Trb { data: 000000000292F0D0, status: 04000008, control: 01018000 }
+2026-12-26T23-28-43.120+01:00 [@usbhubd:251 WARN] port 3: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
