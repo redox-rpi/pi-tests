@@ -1,0 +1,24 @@
+start 10:06:44
+power on 10:07:39
+G rbc-load rc=0: ok chain 82132 bytes, start 0x80000200, SDRAM running chained monitor open  10:07:56
+G bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 22965 us 10:07:58
+G fb 780 438 20 1: ok 3.26 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 10:08:02
+G rc=0 10:08:02
+M reset sent 10:08:02
+M rbc-load rc=0: ok chain 88516 bytes, start 0x80000200, SDRAM running chained monitor open  10:08:19
+M bs: ok 0.40 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 93025 us 10:08:22
+M fb 780 438 20 1: ok 3.26 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 10:08:25
+M rc=0 10:08:25
+M2 reset sent 10:08:25
+M2 rbc-load rc=0: ok chain 88452 bytes, start 0x80000200, SDRAM running chained monitor open  10:08:43
+M2 bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 25076 us 10:08:45
+M2 fb 780 438 20 1: ok 3.26 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 10:08:49
+M2 rc=0 10:08:49
+G2 reset sent 10:08:49
+G2 rbc-load rc=0: ok chain 82132 bytes, start 0x80000200,  chained monitor open  10:09:05
+G2 bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 22969 us 10:09:07
+G2 fb 780 438 20 1: ok 3.29 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 10:09:11
+G2 rc=0 10:09:11
+power on 10:09:23
+found after 28 s
+stable up: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 10:09:56
