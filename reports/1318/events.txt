@@ -1,0 +1,23 @@
+start 07:57:27
+staged build_id = "v0.11.0-dev-287-gabcdd8cc+x1ce2+o6da5" 07:57:27
+power cycle 07:57:39
+found after 30 s
+A login 07:58:09
+b1: v3d21client: PASS: triangle with branching fragment shader variant b: job 4, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant a: job 5, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant b: job 6, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant c: job 7, 256x256: 18432 triangle pixels (area 18432) v3d21client: PAS 07:58:23
+found after 18 s
+boot 2 login: redox-rpi v0.11.0-dev-287-gabcdd8cc+x1ce2+o6da5 (netboot, 2026-12-26T0; starts 1 07:59:12
+b2: v3d21client: PASS: triangle with branching fragment shader variant a: job 4, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant a: job 5, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant b: job 6, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant c: job 7, 256x256: 18432 triangle pixels (area 18432) v3d21client: PAS 07:59:26
+found after 18 s
+boot 3 login: redox-rpi v0.11.0-dev-287-gabcdd8cc+x1ce2+o6da5 (netboot, 2026-12-26T0; starts 1 08:00:15
+b3: v3d21client: PASS: triangle with branching fragment shader variant c: job 4, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant a: job 5, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant b: job 6, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant c: job 7, 256x256: 18432 triangle pixels (area 18432) v3d21client: PAS 08:00:29
+found after 18 s
+boot 4 login: redox-rpi v0.11.0-dev-287-gabcdd8cc+x1ce2+o6da5 (netboot, 2026-12-26T0; starts 1 08:01:18
+b4: v3d21client: PASS: triangle with branching fragment shader variant a: job 4, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant a: job 5, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant b: job 6, 256x256: 18432 triangle pixels (area 18432) v3d21client: PASS: triangle with branching fragment shader variant c: job 7, 256x256: 18432 triangle pixels (area 18432) v3d21client: PAS 08:01:32
+b4g: gles-probe: PASS: VC4 V3D 2.1, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 1.99 ms per frame RC-0  08:01:41
+boot 1 serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 refused-v3d21d 1 closed-refused 17 call(s) refused  08:01:44
+boot 2 serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 refused-v3d21d 1 closed-refused 17 call(s) refused  08:01:44
+boot 3 serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 refused-v3d21d 1 closed-refused 17 call(s) refused  08:01:44
+boot 4 serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 refused-v3d21d 1 closed-refused 17 call(s) refused  08:01:44
+power cycle 08:01:57
+found after 28 s
+stable up build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 08:02:30

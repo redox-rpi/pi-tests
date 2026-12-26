@@ -1,0 +1,737 @@
+[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m
+
+⏎                                                                               
+ 
+]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mr[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mre[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mreb[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mrebo[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mreboo[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mreboot[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mreboot
+
+v3d21d: client 4: closed; 0 BO(s) freed
+removing handle: id: 6, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10]))
+removing handle: id: 6, Some(List([48, 10, 48, 112, 48, 10]))
+[3m[38;5;15m2026-12-26T07-59-27.501[m[39m[3m[38;5;7mZ[m[39m [[38;5;7m@inputd[39m:348 [1m[38;5;9mERROR[m[39m] [1m[38;5;15minvalid path ''[m[39m
+removing handle: id: 4, Some(List([48, 10]))
+kreset
+
+
+redox-rpi bootcode 56354b8 (M1, monitor, test build, boot selector)
+VPU cpuid 0x4000140
+from the Boot ROM: CM_VPUCTL 0x241 CM_VPUDIV 0x1000 PLLC_CTRL 0x10000 PLLC_FRAC 0x0 SD_CS 0x794200 timer 214036 us
+rbc> monitor: press Enter within 5 s
+rbc> no input, normal boot
+rbc> chain built-in bootcode.bin, 52624 bytes, crc32 53C9B136
+ok chain 52624 bytes, start 0x80000200, SDRAM untouched
+
+
+U-Boot 2026.10 (Dec 03 2026 - 17:17:06 +0000)
+
+DRAM:  998 MiB
+RPI 3 Model B+ (0xa020d3)
+Core:  85 devices, 14 uclasses, devicetree: board
+MMC:   mmc@7e300000: 2
+Loading Environment from FAT...
+Unable to read "uboot.env" from mmc2:1... 
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   No ethernet found.
+[?25h
+starting USB...
+USB DWC2
+Bus usb@7e980000: 5 USB Device(s) found
+       scanning usb for storage devices... 1 Storage Device(s) found
+[2K
+Hit any key to stop autoboot: 0
+** Booting bootflow 'mmc@7e300000.bootdev.part_1' with script
+lan78xx_eth Waiting for PHY auto negotiation to complete...... done
+DHCP client bound to address <addr> (4 ms)
+Using lan78xx_eth device
+TFTP from server <addr>; our IP address is <addr>
+Filename 'redox/netboot.scr'.
+Load address: 0x5400000
+Loading: ##################################################  8 KiB
+	 1.6 MiB/s
+done
+Bytes transferred = 8219 (201b hex)
+## Executing script at 05400000
+redox-rpi: boot net redox/
+redox-rpi: network boot from <addr>
+##################################################
+83433184 bytes transferred in 3474 ms (22.9 MiB/s)
+Bytes transferred = 83433184 (4f916e0 hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 268435456 = 0x10000000
+Created "redox"
+Block 0x0+0x80000 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000022	0x000007ff	"BIOS"
+	attrs:	0x0000000000000000
+	type:	21686148-6449-6e6f-744e-656564454649
+	guid:	66473639-eb54-4df5-8252-8b674673dded
+  2	0x00000800	0x00000fff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	1e58504e-111c-42fb-acdc-e53a77174490
+  3	0x00001000	0x0007f7ff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	815488c3-a0d9-4a86-845e-4a7c5c06e945
+##################################################
+166400 bytes transferred in 7 ms (22.7 MiB/s)
+Bytes transferred = 166400 (28a00 hex)
+7[r[999;999H[6n8No EFI variables loaded
+Missing RNG device for EFI_RNG_PROTOCOL
+Booting /\redox\bootloader-live.efi
+[2J[1;1HINFO - Failed to get EFI EDID from handle Handle(1039382480): Status(0x8000000000000003) "unsupported"
+
+[?25lINFO - Currently in EL2
+
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+
+Hardware descriptor: DeviceTree(3ce63000, 9000)
+
+Looking for RedoxFS:
+
+INFO - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+
+RedoxFS on Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 0, 0, 0, 0, 0, 0, 0, 0]/Hardware Vendor [B9, 73, 1D, E6, 84, A3, CC, 4A, AE, AB, 82, E8, 28, F3, 62, 8B, 72, 0, 0, 0, 0, 0, 0, 0]/Messaging 0x1A [2]/Messaging 0x1A [0]/HD(0x2,MBR,0x5F2953C5) has no kernel, skipping
+
+RedoxFS d4427f7d-f0d6-4f0a-a65d-aa73c21b2192: 253 MiB
+
+
+
+Output 0, best resolution: 1824x984
+
+Arrow keys and enter select mode
+
+Press l to disable live mode
+
+Press e to edit boot environment
+
+Continuing with the selected mode in 5 seconds
+
+
+
+ [21;2H[0;30;47m1824x984   76:41 [0;37;40m
+
+live: 0/253 MiB
+live: 0/253 MiB
+live: 1/253 MiB
+live: 2/253 MiB
+live: 3/253 MiB
+live: 4/253 MiB
+live: 5/253 MiB
+live: 6/253 MiB
+live: 7/253 MiB
+live: 8/253 MiB
+live: 9/253 MiB
+live: 10/253 MiB
+live: 11/253 MiB
+live: 12/253 MiB
+live: 13/253 MiB
+live: 14/253 MiB
+live: 15/253 MiB
+live: 16/253 MiB
+live: 17/253 MiB
+live: 18/253 MiB
+live: 19/253 MiB
+live: 20/253 MiB
+live: 21/253 MiB
+live: 22/253 MiB
+live: 23/253 MiB
+live: 24/253 MiB
+live: 25/253 MiB
+live: 26/253 MiB
+live: 27/253 MiB
+live: 28/253 MiB
+live: 29/253 MiB
+live: 30/253 MiB
+live: 31/253 MiB
+live: 32/253 MiB
+live: 33/253 MiB
+live: 34/253 MiB
+live: 35/253 MiB
+live: 36/253 MiB
+live: 37/253 MiB
+live: 38/253 MiB
+live: 39/253 MiB
+live: 40/253 MiB
+live: 41/253 MiB
+live: 42/253 MiB
+live: 43/253 MiB
+live: 44/253 MiB
+live: 45/253 MiB
+live: 46/253 MiB
+live: 47/253 MiB
+live: 48/253 MiB
+live: 49/253 MiB
+live: 50/253 MiB
+live: 51/253 MiB
+live: 52/253 MiB
+live: 53/253 MiB
+live: 54/253 MiB
+live: 55/253 MiB
+live: 56/253 MiB
+live: 57/253 MiB
+live: 58/253 MiB
+live: 59/253 MiB
+live: 60/253 MiB
+live: 61/253 MiB
+live: 62/253 MiB
+live: 63/253 MiB
+live: 64/253 MiB
+live: 65/253 MiB
+live: 66/253 MiB
+live: 67/253 MiB
+live: 68/253 MiB
+live: 69/253 MiB
+live: 70/253 MiB
+live: 71/253 MiB
+live: 72/253 MiB
+live: 73/253 MiB
+live: 74/253 MiB
+live: 75/253 MiB
+live: 76/253 MiB
+live: 77/253 MiB
+live: 78/253 MiB
+live: 79/253 MiB
+live: 80/253 MiB
+live: 81/253 MiB
+live: 82/253 MiB
+live: 83/253 MiB
+live: 84/253 MiB
+live: 85/253 MiB
+live: 86/253 MiB
+live: 87/253 MiB
+live: 88/253 MiB
+live: 89/253 MiB
+live: 90/253 MiB
+live: 91/253 MiB
+live: 92/253 MiB
+live: 93/253 MiB
+live: 94/253 MiB
+live: 95/253 MiB
+live: 96/253 MiB
+live: 97/253 MiB
+live: 98/253 MiB
+live: 99/253 MiB
+live: 100/253 MiB
+live: 101/253 MiB
+live: 102/253 MiB
+live: 103/253 MiB
+live: 104/253 MiB
+live: 105/253 MiB
+live: 106/253 MiB
+live: 107/253 MiB
+live: 108/253 MiB
+live: 109/253 MiB
+live: 110/253 MiB
+live: 111/253 MiB
+live: 112/253 MiB
+live: 113/253 MiB
+live: 114/253 MiB
+live: 115/253 MiB
+live: 116/253 MiB
+live: 117/253 MiB
+live: 118/253 MiB
+live: 119/253 MiB
+live: 120/253 MiB
+live: 121/253 MiB
+live: 122/253 MiB
+live: 123/253 MiB
+live: 124/253 MiB
+live: 125/253 MiB
+live: 126/253 MiB
+live: 127/253 MiB
+live: 128/253 MiB
+live: 129/253 MiB
+live: 130/253 MiB
+live: 131/253 MiB
+live: 132/253 MiB
+live: 133/253 MiB
+live: 134/253 MiB
+live: 135/253 MiB
+live: 136/253 MiB
+live: 137/253 MiB
+live: 138/253 MiB
+live: 139/253 MiB
+live: 140/253 MiB
+live: 141/253 MiB
+live: 142/253 MiB
+live: 143/253 MiB
+live: 144/253 MiB
+live: 145/253 MiB
+live: 146/253 MiB
+live: 147/253 MiB
+live: 148/253 MiB
+live: 149/253 MiB
+live: 150/253 MiB
+live: 151/253 MiB
+live: 152/253 MiB
+live: 153/253 MiB
+live: 154/253 MiB
+live: 155/253 MiB
+live: 156/253 MiB
+live: 157/253 MiB
+live: 158/253 MiB
+live: 159/253 MiB
+live: 160/253 MiB
+live: 161/253 MiB
+live: 162/253 MiB
+live: 163/253 MiB
+live: 164/253 MiB
+live: 165/253 MiB
+live: 166/253 MiB
+live: 167/253 MiB
+live: 168/253 MiB
+live: 169/253 MiB
+live: 170/253 MiB
+live: 171/253 MiB
+live: 172/253 MiB
+live: 173/253 MiB
+live: 174/253 MiB
+live: 175/253 MiB
+live: 176/253 MiB
+live: 177/253 MiB
+live: 178/253 MiB
+live: 179/253 MiB
+live: 180/253 MiB
+live: 181/253 MiB
+live: 182/253 MiB
+live: 183/253 MiB
+live: 184/253 MiB
+live: 185/253 MiB
+live: 186/253 MiB
+live: 187/253 MiB
+live: 188/253 MiB
+live: 189/253 MiB
+live: 190/253 MiB
+live: 191/253 MiB
+live: 192/253 MiB
+live: 193/253 MiB
+live: 194/253 MiB
+live: 195/253 MiB
+live: 196/253 MiB
+live: 197/253 MiB
+live: 198/253 MiB
+live: 199/253 MiB
+live: 200/253 MiB
+live: 201/253 MiB
+live: 202/253 MiB
+live: 203/253 MiB
+live: 204/253 MiB
+live: 205/253 MiB
+live: 206/253 MiB
+live: 207/253 MiB
+live: 208/253 MiB
+live: 209/253 MiB
+live: 210/253 MiB
+live: 211/253 MiB
+live: 212/253 MiB
+live: 213/253 MiB
+live: 214/253 MiB
+live: 215/253 MiB
+live: 216/253 MiB
+live: 217/253 MiB
+live: 218/253 MiB
+live: 219/253 MiB
+live: 220/253 MiB
+live: 221/253 MiB
+live: 222/253 MiB
+live: 223/253 MiB
+live: 224/253 MiB
+live: 225/253 MiB
+live: 226/253 MiB
+live: 227/253 MiB
+live: 228/253 MiB
+live: 229/253 MiB
+live: 230/253 MiB
+live: 231/253 MiB
+live: 232/253 MiB
+live: 233/253 MiB
+live: 234/253 MiB
+live: 235/253 MiB
+live: 236/253 MiB
+live: 237/253 MiB
+live: 238/253 MiB
+live: 239/253 MiB
+live: 240/253 MiB
+live: 241/253 MiB
+live: 242/253 MiB
+live: 243/253 MiB
+live: 244/253 MiB
+live: 245/253 MiB
+live: 246/253 MiB
+live: 247/253 MiB
+live: 248/253 MiB
+live: 249/253 MiB
+live: 250/253 MiB
+live: 251/253 MiB
+live: 252/253 MiB
+live: 253/253 MiB
+
+Switching to live disk
+
+usr/lib/boot/kernel: 0/1 MiB
+usr/lib/boot/kernel: 0/1 MiB
+usr/lib/boot/kernel: 1/1 MiB
+usr/lib/boot/kernel: 1/1 MiB
+
+usr/lib/boot/initfs: 0/11 MiB
+usr/lib/boot/initfs: 0/11 MiB
+usr/lib/boot/initfs: 1/11 MiB
+usr/lib/boot/initfs: 2/11 MiB
+usr/lib/boot/initfs: 3/11 MiB
+usr/lib/boot/initfs: 4/11 MiB
+usr/lib/boot/initfs: 5/11 MiB
+usr/lib/boot/initfs: 6/11 MiB
+usr/lib/boot/initfs: 7/11 MiB
+usr/lib/boot/initfs: 8/11 MiB
+usr/lib/boot/initfs: 9/11 MiB
+usr/lib/boot/initfs: 10/11 MiB
+usr/lib/boot/initfs: 11/11 MiB
+usr/lib/boot/initfs: 11/11 MiB
+
+kernel_entry(0x3ce73000, 0xffff80003cd1a000, 0xffffff00000bfb38, 0x3df00df0)
+
+KernelArgs {
+
+    kernel_base: 0x2cd72000,
+
+    kernel_size: 0x18d170,
+
+    stack_base: 0x3ccfa000,
+
+    stack_size: 0x20000,
+
+    env_base: 0x3ccea000,
+
+    env_size: 0x174,
+
+    acpi_rsdp_base: 0x3ce63000,
+
+    acpi_rsdp_size: 0x9000,
+
+    areas_base: 0x3cea5030,
+
+    areas_size: 0x6000,
+
+    bootstrap_base: 0x2b68e000,
+
+    bootstrap_size: 0xb72000,
+
+}
+
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 719 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 1540 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3df6f000, idmap=0x3df70000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0x3f104000 (1 ms)
+rpi-firmwared: mailbox at 0x3f00b880, revision 0x00a020d3, model Raspberry Pi 3 Model B+
+rpi-firmwared: ARM clock 600 -> 1400 MHz
+vesad: 1824x984 stride 1824 at 0x3E914000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhostd: controller at 0x3f202000
+bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200924 GPFSEL5 0x00000924
+bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+bcm2835-sdhostd: SDHC/SDXC card, 15193 MiB, 4-bit bus, high speed, up to 50 MHz
+bcm2835-sdhostd: serving /scheme/disk.mmc
+removing handle: id: 2, Some(Disk(0))
+removing handle: id: 2, Some(List([48, 10]))
+init: switchroot to /usr /etc
+dwc2d: board address <mac> from the serial number (devicetree)
+dwc2d: controller at 0x3f980000, core id 0x4f54280a
+dwc2d: at start HPRT0 0x100d PCGCCTL 0x0
+dwc2d: root port working at start, no core reset
+dwc2d: host mode, 8 channels
+v3d21d: uptime 20.055 s
+v3d21d: map pm at 0x3f100000
+v3d21d: map asb at 0x3f00a000
+v3d21d: map cm at 0x3f101000
+v3d21d: map v3d at 0x3fc00000
+v3d21d: V3D clock from the crystal for the power-up: CM_V3DCTL 0x2d4 -> 0x251, CM_V3DDIV 0x2000 -> 0x1000
+v3d21d: read asb 0x020 (ASB_AXI_BRDG_ID)
+v3d21d:   = 0x62726467
+v3d21d: read asb 0x00c (ASB_V3D_M_CTRL)
+v3d21d:   = 0x00000007
+v3d21d: read asb 0x008 (ASB_V3D_S_CTRL)
+v3d21d:   = 0x00000007
+v3d21d: PM_GRAFX 0x1000: enab true, powup false, powok false, ispow false, mrdone false, isfunc false, V3D reset asserted
+v3d21d: POWUP round 1, inrush step 0: PM_GRAFX 0x1003, power ok true after 2 us
+v3d21d: GRAFX powered: PM_GRAFX 0x103f
+v3d21d: ASB master bridge open: 0x4
+v3d21d: ASB slave bridge open: 0x4
+v3d21d: V3D reset released: PM_GRAFX 0x107f
+v3d21d: V3D clock back: CM_V3DCTL 0x254, CM_V3DDIV 0x2000
+v3d21d: interrupt: /scheme/irq/phandle-1/1,10
+v3d21d: V3D powered up (uptime 20.058 s): IDENT0..2 0x02443356 0xc1102431 0x00000121, ERRSTAT 0x1000 (VCDI), clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000
+v3d21d: ready: /scheme/v3d
+[3m[38;5;15m1970-01-01T01-00-20.100[m[39m[3m[38;5;7m+01:00[m[39m [[38;5;7m@fbcond::text[39m:40 [1m[38;5;12mINFO[m[39m] [1m[38;5;15mfbcond: Performing handoff[m[39m
+dwc2d: device on root port, High speed
+dwc2d: address 1: 0424:2514, USB 2.00, class 0x09, High speed
+dwc2d:   interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d:   interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:     endpoint 0x81: interrupt max packet 1
+dwc2d: hub at address 1: 4 ports, power switching per port
+bcm2835-gpiod: 54 pins at 0x3f200000
+[s[999;999H[6nbcm2835-i2cd: bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
+bcm2835-spid: bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
+logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+dwc2d: hub 1 port 1: device connected
+dwc2d:   address 2: 0424:2514, USB 2.00, class 0x09, High speed
+dwc2d:     interface 0 alt 0: class 0x09 subclass 0x00 protocol 0x01
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:     interface 0 alt 1: class 0x09 subclass 0x00 protocol 0x02
+dwc2d:       endpoint 0x81: interrupt max packet 1
+dwc2d:   hub at address 2: 3 ports, power switching per port
+removing handle: id: 3, Some(Partition(0, 1))
+removing handle: id: 4, Some(Partition(0, 1))
+dwc2d: 2 device(s) enumerated
+timesync: clock set to 2026-12-26 07:58:59 UTC from the saved time
+usbmountd: watching for USB disks
+dwc2d: hub 1 port 2: device connected
+devshd: listening on port 2323
+dwc2d:   address 3: 0781:5583, USB 2.10, class 0x00, High speed
+dwc2d:     interface 0 alt 0: class 0x08 subclass 0x06 protocol 0x50
+dwc2d:       endpoint 0x81: bulk max packet 512
+dwc2d:       endpoint 0x02: bulk max packet 512
+dwc2d:     interface 0 alt 1: class 0x08 subclass 0x06 protocol 0x62
+dwc2d:       endpoint 0x82: bulk max packet 512
+dwc2d:       endpoint 0x03: bulk max packet 512
+dwc2d:       endpoint 0x84: bulk max packet 512
+dwc2d:       endpoint 0x01: bulk max packet 512
+bootstrap: initfs released, 11468 KiB back to the kernel
+init: initfs released
+[ufbbootlogd: another VT is active, display released
+########## Redox OS ##########
+
+# Login with the following:  #
+
+# `user`                     #
+
+# `root`:`password`          #
+
+##############################
+
+redox-rpi v0.11.0-dev-287-gabcdd8cc+x1ce2+o6da5 (netboot, 2026-12-26T07:54:45Z)
+
+experiments: glmark2 kerncheck mesa-vc4 netstack-watch oom-test scanf-pipe service-sleep v3d-vc4 v3d21d vc4-ioctl
+
+
+
+⏎                                                                               
+ 
+[1mredox login:[0m [?1000l[?1l
+[J[1mredox login:[0m dwc2d:   hub 2 port 1: device connected
+dwc2d:     address 4: 0424:7800, USB 2.10, class 0xff, High speed
+dwc2d:       interface 0 alt 0: class 0xff subclass 0x00 protocol 0xff
+dwc2d:         endpoint 0x81: bulk max packet 512
+dwc2d:         endpoint 0x02: bulk max packet 512
+dwc2d:         endpoint 0x83: interrupt max packet 16
+dwc2d: mass storage at address 3
+dwc2d: LAN7800 at address 4
+dwc2d: LAN78xx chip 7800 rev 0002
+dwc2d: devices ready after 1146 ms
+dwc2d: network on the adapter at address 4
+dwc2d: network address <mac>
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+dwc2d: mass storage /scheme/disk.usb-dwc2+2-scsi: USB     SanDisk 3.2Gen1, 117311 MiB, 512-byte blocks
+removing handle: id: 2, Some(List([48, 10, 48, 112, 48, 10]))
+dwc2d: LAN7800 multicast filter: 1 groups
+dwc2d: LAN7800 multicast filter: 3 groups
+removing handle: id: 3, Some(List([48, 10, 48, 112, 48, 10]))
+removing handle: id: 4, Some(Partition(0, 0))
+usbmountd: /scheme/disk.usb-dwc2+2-scsi/0p0 (FAT) on /scheme/usb0
+fatfsd: /scheme/disk.usb-dwc2+2-scsi/0p0 Fat32, label "REDOX", 512 byte blocks
+fatfsd: serving /scheme/usb0 after 3 ms
+dwc2d: link up on the LAN7800 at address 4, flow control on
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+timesync: clock set to 2026-12-26 08:00:01 UTC, offset +56.434 s (pool.ntp.org (<addr>) +56.434 s, pool.ntp.org (<addr>) +56.434 s, pool.ntp.org (<addr>) +56.434 s)
+logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-netboot-08e0aa
+[?1000l[?1l
+[J[1mredox login:[0m 
+
+
+
+⏎                                                                               
+ 
+[1mredox login:[0m [?1000l[?1l
+[J[1mredox login:[0m [?1000l[?1l
+[J[1mredox login:[0m r[?1000l[?1l
+[J[1mredox login:[0m ro[?1000l[?1l
+[J[1mredox login:[0m roo[?1000l[?1l
+[J[1mredox login:[0m root[?1000l[?1l
+[J[1mredox login:[0m root
+
+[1mpassword:[0m 
+
+Welcome to Redox OS!
+
+ 
+
+ion: creating history file at "/home/root/.local/share/ion/history"
+
+⏎                                                                               
+ 
+]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d2[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21c[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21cl[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21cli[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21clie[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21clien[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client [?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client -[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --l[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --le[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lea[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead [?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c;[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; [?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; e[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; ec[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; ech[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; echo[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; echo [?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; echo R[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; echo RC[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; echo RC-[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; echo RC-$[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; echo RC-$?[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0mv3d21client --lead c; echo RC-$?
+
+v3d21client: V3D_IDENT0 0x02443356, threaded fragment shaders 0
+
+v3d21client: PASS: triangle 1 of 1: job 1, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other
+
+v3d21client: PASS: refused a BO handle of another open file (10) in SUBMIT_CL: ENOENT (expected ENOENT)
+
+v3d21d: client 3: closed; 10 BO(s) freed
+v3d21client: PASS: refused MMAP_BO of another file's BO: ENOENT (expected ENOENT)
+
+v3d21client: PASS: refused a writable mapping of a shader BO: EACCES (expected EACCES)
+
+v3d21client: PASS: a shader BO maps for reading, code as created: true
+
+v3d21client: PASS: mprotect of a shader BO mapping to writable refused: EACCES
+
+v3d21client: PASS: refused a shader BO as the render target: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a plain BO as the fragment shader: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a coordinate shader index equal to the handle count: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a shader that writes VPM_ADDR: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a branch in the bin list: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a maximum index past the vertex BO: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a render target smaller than the surface: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a sync object: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a Z/S surface: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a closed BO: ENOENT (expected ENOENT)
+
+v3d21client: PASS: refused GEM_CLOSE of a closed BO: ENOENT (expected ENOENT)
+
+v3d21client: PASS: tile 0,0 only: job 2, pixel 1,1 0xff202020 (clear), pixel 254,254 0xdeadbeef (untouched)
+
+v3d21client: PASS: depth only: job 3, the colour BO untouched: true
+
+v3d21client: PASS: refused a job with neither a colour nor a Z/S write: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a tile past the surface: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a tile range that ends before it starts: EINVAL (expected EINVAL)
+
+v3d21client: PASS: shader branches supported: 1
+
+v3d21client: PASS: triangle with branching fragment shader variant c: job 4, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with branching fragment shader variant a: job 5, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with branching fragment shader variant b: job 6, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with branching fragment shader variant c: job 7, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with a branching fragment shader, colour read 2 after the uniforms address reset: job 8, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with a branching fragment shader, colour read 3 after the uniforms address reset: job 9, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with a branching fragment shader, colour read 4 after the uniforms address reset: job 10, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with a branching fragment shader, colour read 6 after the uniforms address reset: job 11, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with a non-branching fragment shader, colour read 2 after the uniforms address reset: job 12, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21d: client 2: closed; 13 job(s) run: bin 5/7/37 us, render 14/117/128 us (min/median/max); wakeups 15 interrupt, 0 timer, 22 stale, 0 spin looks; 0 with a phase of 2 ms or more; slowest job 1: bin 37 us (1 interrupt, 0 timer, 0 stale wakeups), render 121 us (1 interrupt, 0 timer, 0 stale wakeups), clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000; ERRSTAT after render: 0x1000 (VCDI); 17 call(s) refused (4 ENOENT, 1 EACCES, 12 EINVAL); 6 BO(s) freed
+v3d21client: PASS: triangle after the refused calls: job 13, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other
+
+v3d21client: PASS: all
+
+RC-0
+
+⏎                                                                               
+ 
+]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m[?1000l[?1l
+[J]0;root: /home/root[1;38;5;85mroot[39m:[38;5;75m~[39m# [0m
