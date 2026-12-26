@@ -1,0 +1,36 @@
+start 17:56:26
+power on 17:56:39
+OFF rbc-load rc=0: ok chain 38712 bytes, start 0x80000200, S chained monitor open  17:56:48
+OFF fl START.ELF c2000000: ok 4.18 | ok START.ELF 3023104 bytes crc32 893A6167 17:56:54
+OFF fb 780 438 20 1: ok 3.29 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern rea 17:56:58
+OFF fb 400 300 10 0: ok 0.71 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern read 17:57:00
+OFF g 80002ec0 88000000 0 4000000: ok 1.41 | ok ret 88000000 17:57:02
+OFF g 80002edc 88000000 82000000 2000000: ok 7.93 | ok ret 88000000 17:57:10
+OFF rc=0 17:57:10
+TE reset sent 17:57:10
+TE rbc-load rc=0: ok chain 39064 bytes, start 0x80000200, S chained monitor open  17:57:19
+TE fl START.ELF c2000000: ok 4.11 | ok START.ELF 3023104 bytes crc32 893A6167 17:57:25
+TE fb 780 438 20 1: ok 3.14 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 17:57:28
+TE fb 400 300 10 0: ok 0.71 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 17:57:30
+TE g 80002f26 88000000 0 4000000: ok 1.41 | ok ret 88000000 17:57:32
+TE g 80002f60 88000000 82000000 2000000: ok 7.95 | ok ret 88000000 17:57:41
+TE rc=0 17:57:41
+TG reset sent 17:57:41
+TG rbc-load rc=0: ok chain 38904 bytes, start 0x80000200, SDRAM running chained monitor open  17:57:49
+TG fl START.ELF c2000000: ok 4.09 | ok START.ELF 3023104 bytes crc32 893A6167 17:57:55
+TG fb 780 438 20 1: ok 3.15 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 17:57:59
+TG fb 400 300 10 0: ok 0.71 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 17:58:00
+TG g 80002f00 88000000 0 4000000: ok 1.42 | ok ret 88000000 17:58:02
+TG g 80002f1c 88000000 82000000 2000000: ok 7.94 | ok ret 88000000 17:58:11
+TG rc=0 17:58:11
+TE2 reset sent 17:58:11
+TE2 rbc-load rc=0: ok chain 39064 bytes, start 0x80000200, S chained monitor open  17:58:19
+TE2 fl START.ELF c2000000: ok 4.09 | ok START.ELF 3023104 bytes crc32 893A6167 17:58:25
+TE2 fb 780 438 20 1: ok 3.13 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 E5E7C3AA 17:58:29
+TE2 fb 400 300 10 0: ok 0.71 | ok fb 1024x768 16 bit BGR at FE400000 pitch 2048, pattern readback ok, crc32 8801DC75 17:58:30
+TE2 g 80002f26 88000000 0 4000000: ok 1.42 | ok ret 88000000 17:58:32
+TE2 g 80002f60 88000000 82000000 2000000: ok 7.93 | ok ret 88000000 17:58:41
+TE2 rc=0 17:58:41
+power on 17:58:53
+found after 28 s
+stable up: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 17:59:27
