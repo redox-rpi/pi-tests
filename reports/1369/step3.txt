@@ -1,0 +1,13 @@
+### pkg --yes install openssh; echo P-$?  (0.7 s)
+Fetching  [  0%] [00:00:00] [                                                         ] 0/1 (0s)
+Fetching metadata [  0%] [00:00:00] [                                                 ] 0/1 (0s)
+Fetching openssh [  0%] [00:00:00] [                                                  ] 0/1 (0s)error: Package PackageName("openssh") not found
+P-1
+### ssh-keygen -A; echo K-$?  (1.0 s)
+ion: command not found: ssh-keygen
+### mkdir -p /home/root/.ssh  (0.3 s)
+
+### echo 'ssh-ed25519 <key> t1300' > /home/root/.ssh/authorized_keys  (0.2 s)
+
+### echo A-$?  (0.2 s)
+A-0
