@@ -1,0 +1,32 @@
+start 09:49:58
+power on 09:50:11
+G rbc-load rc=0: ok chain 82132 bytes, start 0x80000200,  chained monitor open  09:50:27
+G help: ok 0.05 | ok 09:50:29
+G v3d: ok 0.05 | ok v3d 249999 kHz 09:50:30
+G v3dpc 0 186A0: ok 0.15 | ok v3dpc 100000 us 09:50:31
+G v3dpc 10 186A0: ok 0.15 | ok v3dpc 100000 us 09:50:32
+G temp: ok 0.05 | ok temp 0 mC, throttled 00000000, ARM 469599 kHz 09:50:32
+G hdmistat: ok 0.05 | ok hdmistat 09:50:33
+G regs: ok 0.55 | ok regs 63 differ 09:50:34
+G bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203200 us, drawing 22969 us 09:50:35
+G sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 3 09:50:36
+G fl START.ELF c2000000: ok 1.06 | ok START.ELF 3023104 bytes crc32 893A6167 09:50:38
+G fb 780 438 20 1: ok 3.28 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 09:50:42
+G rc=0 09:50:42
+M reset sent 09:50:42
+M rbc-load rc=0: ok chain 88516 bytes, start 0x80000200,  chained monitor open  09:50:59
+M help: ok 0.05 | ok 09:51:00
+M v3d: ok 0.05 | ok v3d 249999 kHz 09:51:01
+M v3dpc 0 186A0: ok 0.15 | ok v3dpc 100000 us 09:51:02
+M v3dpc 10 186A0: ok 0.15 | ok v3dpc 100000 us 09:51:03
+M temp: ok 0.05 | ok temp 0 mC, throttled 00000000, ARM 469599 kHz 09:51:03
+M hdmistat: ok 0.05 | ok hdmistat 09:51:04
+M regs: ok 0.55 | ok regs 63 differ 09:51:05
+M bs: ok 0.40 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203200 us, drawing 93026 us 09:51:06
+M sd: ok 0.05 | ok sd SC16G 15193 MB SDHC, SH_CDIV 3 09:51:07
+M fl START.ELF c2000000: ok 1.06 | ok START.ELF 3023104 bytes crc32 893A6167 09:51:09
+M fb 780 438 20 1: ok 3.22 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 09:51:13
+M rc=0 09:51:13
+power on 09:51:25
+found after 28 s
+stable up: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 09:52:00
