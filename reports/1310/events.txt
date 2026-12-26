@@ -1,0 +1,19 @@
+start 12:18:20 (network boot, no card)
+sha ok 12:18:20
+staged /home/zehrer/redox-rpi-graphics/keep/ms5-pi400-netboot (build_id = "v0.11.0-dev-286-g561f7786+x7c9d+oc98d") 12:18:20
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-286-g561f7786+x7c9d+oc98d (netboot, 2026-12-26T04:16:23Z) 12:19:01
+build up: login 12:19:01
+(1) boot:  12:19:26
+(1) vc4mode:  12:19:30
+(2)  | serial:  12:19:39
+(2) shot: vc4shot: vc4d wrote no picture within 15 s (is vc4d running?)|RC-0| 12:20:04
+(3)  | serial:  12:20:14
+(4)  | serial:  12:20:23
+(4) shot: vc4shot: vc4d wrote no picture within 15 s (is vc4d running?)|RC-0| 12:20:48
+(5)  12:20:49
+(6) uid=1001(user) gid=1001(user)|D-1| 12:21:05
+monitor back to Mac: ### ddc set input 15; echo DDC-$?  (typing 4.4 s, total 4.7 s)|root:~# droot:~# ddroot:~# ddcroot:~# ddc root:~# ddc sroot:~# ddc seroot:~# ddc setroot:~# ddc set root:~# ddc set iroot:~# ddc set inroot:~# ddc set inproot:~# ddc set inpuroot:~# ddc set inputroot:|DDC-1| 12:21:10
+serial: check FAILED 0, restore: 0, not set 0, panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 12:21:13
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 12:21:13
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 12:21:49
+usual image back: login 12:21:49
