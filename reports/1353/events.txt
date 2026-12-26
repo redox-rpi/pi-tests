@@ -1,0 +1,9 @@
+start 19:00:37 (first boot from offset 9296075)
+(1) boot 1: login 19:00:43
+(1) bcmgenetd: 1 port select, 1 MAC reset done, 1 link up; banner redox-rpi v0.11.0-dev-328-gbe49c2ce+x022d+o7c69 (direct, 2026-12-26T17:09:30Z) 19:00:43
+(2) PING <addr> (<addr>) 40(68) bytes of data.|3 packets transmitted, 3 packets received, 0.00% packet loss|PING 0|http://<addr>:8080/pkg|https://static.redox-os.org/pkg⏎                                                                                root:~# root:~# |PL 0| 19:01:13
+(3) boot 2: login 19:01:36
+(3) bcmgenetd: 1 port select, 1 MAC reset done, 1 link up 19:01:37
+ip found: yes 19:01:57
+(4) pi-test rc=1:  19:01:58
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 19:01:58

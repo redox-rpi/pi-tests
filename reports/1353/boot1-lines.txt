@@ -1,0 +1,49 @@
+kstop: halting through the BCM2835 watchdog�rpi-boot-stub: devicetree at 0x2e2e3e00
+rpi-boot-stub: peripherals at 0xfe000000 (devicetree /soc)
+rpi-boot-stub: devicetree 57832 bytes, copied from 0x2e2e3e00 to 0x256000 (57832 bytes for the kernel)
+rpi-boot-stub: initramfs 0x2e2f2000..0x2efff240, 13364 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x3e302000
+rpi-boot-stub: from the command line: REDOXFS_UUID=<uuid>
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: area 0x27d000..0x2e2e3000 free
+rpi-boot-stub: area 0x2f000000..0x3b300000 free
+rpi-boot-stub: area 0x40000000..0xfc000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: starting the kernel at 0xffffff00000a5378
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+growfs: partition 3 from 64 MiB to 29961 MiB (the whole card), then restart
+kreset�rpi-boot-stub: devicetree at 0x2e2e3e00
+rpi-boot-stub: peripherals at 0xfe000000 (devicetree /soc)
+rpi-boot-stub: devicetree 57832 bytes, copied from 0x2e2e3e00 to 0x256000 (57832 bytes for the kernel)
+rpi-boot-stub: initramfs 0x2e2f2000..0x2efff240, 13364 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 1920x1080 stride 1920 at 0x3e302000
+rpi-boot-stub: from the command line: REDOXFS_UUID=<uuid>
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: area 0x27d000..0x2e2e3000 free
+rpi-boot-stub: area 0x2f000000..0x3b300000 free
+rpi-boot-stub: area 0x40000000..0xfc000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: starting the kernel at 0xffffff00000a5378
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+growfs: RedoxFS on /scheme/disk.mmc/0p2 from 64 MiB to 29961 MiB
+bcmgenetd: port select
+bcmgenetd: MAC reset
+bcmgenetd: MAC reset done
+bcmgenetd: link up, Mbit1000
+redox-rpi v0.11.0-dev-328-gbe49c2ce+x022d+o7c69 (direct, 2026-12-26T17:09:30Z)
+⏎                                                                                redox login: redox login: 1970-01-01T01-00-07.549+01:00 [@xhcid::xhci::device::enumerator
+DHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+fbbootlogd: another VT is active, display released
+bootstrap: initfs released, 13116 KiB back to the kernel
+init: initfs released
