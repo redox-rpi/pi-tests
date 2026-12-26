@@ -1,0 +1,12 @@
+### cd /usr/share/relibc-tests  (0.2 s)
+
+### ./bins_dynamic/unistd/exec_argv0; echo RC-$?  (0.4 s)
+child: argv[0] = ls
+parent: ls exited 0
+child: argv[0] = -login
+parent: -login exited 0
+child: argv[0] = no-such-program
+parent: no-such-program exited 0
+child: argv[0] = /usr/bin/sh
+parent: /usr/bin/sh exited 0
+RC-0

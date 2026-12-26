@@ -1,0 +1,17 @@
+start 14:06:06
+sha ok 14:06:06
+staged build_id = "v0.11.0-dev-314-g6015d0b4+x7da2+o6da5" 14:06:06
+boot: redox-rpi v0.11.0-dev-314-g6015d0b4+x7da2+o6da5 (netboot, 2026-12-26T13:22:29Z) 14:06:41
+(1) RELIBC-TESTS rc=0 14:07:36
+(1) compare rc=0; NEW 0; 362 tests, 0 failed (0 known, 0 flaky, 0 new), 2 fixed 14:07:36
+(1) exec_argv0 lines: # ./bins_dynamic/unistd/exec_argv0 #  14:07:36
+(1) NEW/FAIL:  14:07:36
+(1) exec_argv0 in FAILURES: 0 14:07:36
+(2) first run: RC-0, child lines 4, parent lines 4 14:07:38
+(2) runs 2-20: RC-0 19, other 0 14:08:05
+(2) serial during runs: ld.so 0, RELIBC PANIC 0 14:08:05
+(3) script ok /tmp/s.sh x|env ok| 14:08:09
+(4) pi-test rc=0 PASS starts: 0 of 300 failed 14:08:34
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 14:08:37
+power cycle 14:08:49
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 14:09:24

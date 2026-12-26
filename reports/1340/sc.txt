@@ -1,0 +1,13 @@
+### echo '#!/usr/bin/sh' > /tmp/s.sh  (0.2 s)
+
+### echo 'echo script ok $0 $1' >> /tmp/s.sh  (0.2 s)
+
+### cat /tmp/s.sh  (0.3 s)
+#!/usr/bin/sh
+echo script ok $0 $1
+### chmod +x /tmp/s.sh  (0.3 s)
+
+### /tmp/s.sh x  (0.3 s)
+script ok /tmp/s.sh x
+### /usr/bin/env sh -c 'echo env ok'  (0.3 s)
+env ok
