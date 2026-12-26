@@ -1,0 +1,12 @@
+start 15:03:26
+sha ok 15:03:26
+staged build_id = "v0.11.0-dev-313-gd3d90251+x9b74+oe40d" 15:03:27
+power cycle 15:03:39
+boot: redox-rpi v0.11.0-dev-313-gd3d90251+x9b74+oe40d (netboot, 2026-12-26T14:37:34Z); pkg trigger failed lines 1 15:04:32
+(1) U1 0 S1 0 scan: LE for 5 s, through btd scan: 46 reports scan: 28 devices ; SYN file 0 15:05:17
+(2)   ~ bluetooth   ~ bt   ~ bt-firmware P 0  15:05:39
+(3) U2 0 ### grep -a "firmware:\|version:" /tmp/u2  (typing 5.6 s, total 5.9 s) root:~# grep "^scan:" /tmp/s1root:~# grep "^scan:" /tmp/s1root:~# grep "^scan:" /tmp/s1root:~# grep "^scan:" /tmp/s1root:~# grep "^scan:" /tmp/s1root:~# grep -c . /tmp/s1root:~# grep -a "firmware:\|version:" /tmp/u1root:~# g; files BCM43430B0.hcd BCM4343A2.hcd	BCM4345C0.hcd BCM4345C0.hcd SYN43430A1.hcd  15:06:39
+(4) pi-test rc=0 PASS starts: 0 of 300 failed 15:07:04
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 15:07:07
+power cycle 15:07:19
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 15:07:54
