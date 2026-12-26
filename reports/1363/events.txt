@@ -1,0 +1,10 @@
+staged ~/redox-rpi-usb/keep/p1344-pi400-desktop-9a17ab6d (build_id = "v0.11.0-dev-165-g9a17ab6d+x0d74+oc98d") 20:46:47
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-165-g9a17ab6d+x0d74+oc98d (netboot, 2026-12-26T19:26:53Z) 20:47:50
+(1) boot: login 20:47:50
+(2)-(4) console driver rc=0 20:49:05
+ip found: yes 20:49:14
+(5) pi-test rc=1: FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to file '/scheme/data/pi-test.txt': No such device (os error 19)|PASS starts: 0 of 300 failed| 20:49:33
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, ptyd hangup 0 20:49:33
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 20:49:33
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 20:50:19
+usual image back: login 20:50:19

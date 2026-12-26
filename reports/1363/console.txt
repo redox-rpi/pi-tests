@@ -1,0 +1,260 @@
+20:48:11 typed 'user': NO MATCH for 'assword: *$'
+O] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 6 dci 5 trb 0x294a000 waiting 3.3 s; ctx state 1 trdp 0x294a001 (a 0x60001 b 0x5003e)
+2026-12-26T21-47-51.872+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 6 dci 3 trb 0x2949010 waiting 3.3 s; ctx state 1 trdp 0x2949001 (a 0x60001 b 0x8003e)
+2026-12-26T21-47-52.399+01:00 [@usbhubd:161 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T21-47-52.400+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T21-47-52.402+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+vc4d: check: after 10 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2048 active 2048 stat 0xa00140e8 (mode 2, frame 20)
+2026-12-26T21-47-54.228+01:00 [@xhcid::xhci::device::slot:241 ERROR] Failed to address device at slot 7 (port 1.1.3), completion code 0x4
+2026-12-26T21-47-54.229+01:00 [@xhcid::xhci::device:161 ERROR] Failed to address device for port 1.1.3: `I/O error`
+2026-12-26T21-47-54.230+01:00 [@usbhubd:167 ERROR] port 1.1.3: attach failed 3 times (i/o error: I/O error (os error 5)), leaving it until the device is unplugged
+2026-12-26T21-47-55.243+01:00 [@usbhubd:258 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T21-47-59.873+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.2 endp EndpNum(1) In 4 bytes slot 3 dci 3 trb 0x2937000 waiting 13.6 s; ctx state 1 trdp 0x2937001 (a 0x60001 b 0x4003e)
+2026-12-26T21-48-00.874+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x293f000 waiting 13.4 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x5003e)
+2026-12-26T21-48-00.875+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x293e010 waiting 13.4 s; ctx state 1 trdp 0x293e001 (a 0x60001 b 0x8003e)
+2026-12-26T21-48-01.875+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 6 dci 5 trb 0x294a000 waiting 13.3 s; ctx state 1 trdp 0x294a001 (a 0x60001 b 0x5003e)
+2026-12-26T21-48-01.876+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 6 dci 3 trb 0x2949010 waiting 13.3 s; ctx state 1 trdp 0x2949001 (a 0x60001 b 0x8003e)
+2026-12-26T21-48-09.877+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.2 endp EndpNum(1) In 4 bytes slot 3 dci 3 trb 0x2937000 waiting 23.7 s; ctx state 1 trdp 0x2937001 (a 0x60001 b 0x4003e)
+2026-12-26T21-48-10.878+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x293f000 waiting 23.5 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x5003e)
+2026-12-26T21-48-10.880+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x293e010 waiting 23.4 s; ctx state 1 trdp 0x293e001 (a 0x60001 b 0x8003e)
+20:48:11 typed '': got '\\$ *$'
+
+user:~$ 
+
+⏎                                                                               
+ 
+user:~$ 
+user:~$ 
+20:48:13 typed 'desktop': got '(\\[sudo\\] password for user: *$|\\$ *$)'
+
+user:~$ d2026-12-26T21-48-11.882+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 6 dci 5 trb 0x294a000 waiting 23.3 s; ctx state 1 trdp 0x294a001 (a 0x60001 b 0x5003e)
+2026-12-26T21-48-11.884+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 6 dci 3 trb 0x2949010 waiting 23.3 s; ctx state 1 trdp 0x2949001 (a 0x60001 b 0x8003e)
+
+user:~$ de
+user:~$ des
+user:~$ desk
+user:~$ deskt
+user:~$ deskto
+user:~$ desktopvc4d: check: after 30 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2048 active 2048 stat 0xa00d8007 (mode 2, frame 24)
+
+user:~$ desktop
+
+[sudo] password for user: 
+20:48:14 typed '': got '\\$ *$'
+
+
+Redox desktop (beta)
+
+
+
+  Super+F2   back to the text console
+
+  desktop    on the console: back to the desktop
+
+  Super+T    a terminal
+
+  Exit (launcher menu): back to the console,
+
+             the desktop ends
+
+
+
+Known limits:
+
+- Slow: everything draws in software; dragging a
+
+  window costs much of a core.
+
+- Exit (in the launcher menu) ends it and gives
+
+  its memory back.
+
+- No browser, one screen resolution, no HDMI hotplug.
+
+
+
+desktop: starting Orbital for user, its log goes to /tmp/desktop.log
+
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+
+⏎                                                                               
+ 
+user:~$ 
+user:~$ 
+20:48:52 typed 'sleep 30; cat /tmp/desktop.log; ps': got '\\n[^\\n]*\\$ *$'
+drivers/xhcid
+
+37    0     0     US    #0    F          00:00:00.01 00:00:00.01 4.08 MB 784 KB  25.2 MB /usr/lib/drivers/xhcid
+
+37    0     0     UB    #3    F          00:00:00.00 00:00:00.00 4.08 MB 784 KB  25.2 MB /usr/lib/drivers/xhcid
+
+37    0     0     UB    #0    F          00:00:00.00 00:00:00.00 4.08 MB 784 KB  25.2 MB /usr/lib/drivers/xhcid
+
+37    0     0     UB    #1    F          00:00:00.00 00:00:00.00 4.08 MB 784 KB  25.2 MB /usr/lib/drivers/xhcid
+
+38    0     0     UB    #1    F          00:00:00.20 00:00:00.25 2.22 MB 316 KB  7.39 MB /usr/bin/netstack
+
+38    0     0     US    #0    F          00:00:00.00 00:00:00.00 2.22 MB 316 KB  7.39 MB /usr/bin/netstack
+
+38    0     0     US    #2    F          00:00:00.00 00:00:00.01 2.22 MB 316 KB  7.39 MB /usr/bin/netstack
+
+39    0     0     UB    #2    F          00:00:00.00 00:00:00.06 793 KB  128 KB  1.86 MB /usr/bin/getty
+
+40    0     0     US    #3    F          00:00:00.06 00:00:00.08 829 KB  84.0 KB 2.81 MB /usr/bin/logsink
+
+41    0     0     UB    #2    F          00:00:00.00 00:00:00.01 1.02 MB 76.0 KB 1.98 MB /usr/bin/dhcpd
+
+42    0     0     UB    #0    F          00:00:00.00 00:00:00.01 1.19 MB 184 KB  2.35 MB /usr/bin/login
+
+43    0     0     UB    #3    F          00:00:00.00 00:00:00.00 665 KB  128 KB  1.74 MB /usr/bin/devshd
+
+44    0     0     US    #0    F          00:00:00.08 00:00:00.28 653 KB  120 KB  1.67 MB /usr/lib/drivers/usbhubd
+
+49    0     0     US    #3    F          00:00:00.00 00:00:00.01 749 KB  128 KB  1.87 MB /usr/bin/timesync
+
+50    0     0     US    #1    F          00:00:00.03 00:00:00.05 653 KB  120 KB  1.68 MB /usr/bin/usbmountd
+
+51    0     0     UB    #0    F          00:00:00.00 00:00:00.01 1.21 MB 160 KB  2.35 MB /usr/bin/login
+
+52    0     0     US    #0    F          00:00:00.08 00:00:00.29 653 KB  120 KB  1.67 MB /usr/lib/drivers/usbhubd
+
+53    0     0     UB    #0    F          00:00:00.00 00:00:00.01 749 KB  116 KB  1.79 MB /usr/lib/drivers/usbhidd
+
+54    0     0     UB    #0    F          00:00:00.00 00:00:00.00 669 KB  132 KB  1.67 MB /usr/lib/drivers/usbscsid
+
+55    0     0     UB    #0    F          00:00:00.00 00:00:00.01 753 KB  112 KB  1.79 MB /usr/lib/drivers/usbhidd
+
+56    0     0     UB    #3    F          00:00:00.00 00:00:00.01 753 KB  112 KB  1.79 MB /usr/lib/drivers/usbhidd
+
+57    0     0     UB    #0    F          00:00:00.00 00:00:00.01 753 KB  112 KB  1.79 MB /usr/lib/drivers/usbhidd
+
+58    0     0     UB    #1    F          00:00:00.00 00:00:00.01 753 KB  112 KB  1.79 MB /usr/lib/drivers/usbhidd
+
+59    0     0     UB    #0    F          00:00:00.00 00:00:00.01 3.96 MB 124 KB  5.19 MB /usr/bin/fatfsd
+
+60    1000  1000  UB    #3    F          00:00:00.03 00:00:00.06 3.01 MB 136 KB  4.13 MB /usr/bin/ion
+
+104   1000  1000  UR+   #1    F          00:00:00.00 00:00:00.02 3.78 MB 120 KB  5.01 MB /usr/bin/ps
+
+⏎                                                                               
+ 
+user:~$ 
+user:~$ 
+20:49:00 typed "ps | grep -E 'orbital|desktop-session|launcher'": got '\\n[^\\n]*\\$ *$'
+
+user:~$ p
+user:~$ ps
+user:~$ ps 
+user:~$ ps |
+user:~$ ps | 
+user:~$ ps | g
+user:~$ ps | gr
+user:~$ ps | gre
+user:~$ ps | grep
+user:~$ ps | grep 
+user:~$ ps | grep -
+user:~$ ps | grep -E
+user:~$ ps | grep -E 
+user:~$ ps | grep -E '
+user:~$ ps | grep -E 'o
+user:~$ ps | grep -E 'or
+user:~$ ps | grep -E 'orb
+user:~$ ps | grep -E 'orbi
+user:~$ ps | grep -E 'orbit
+user:~$ ps | grep -E 'orbita
+user:~$ ps | grep -E 'orbital
+user:~$ ps | grep -E 'orbital|
+user:~$ ps | grep -E 'orbital|d
+user:~$ ps | grep -E 'orbital|de
+user:~$ ps | grep -E 'orbital|des
+user:~$ ps | grep -E 'orbital|desk
+user:~$ ps | grep -E 'orbital|deskt
+user:~$ ps | grep -E 'orbital|deskto
+user:~$ ps | grep -E 'orbital|desktop
+user:~$ ps | grep -E 'orbital|desktop-
+user:~$ ps | grep -E 'orbital|desktop-s
+user:~$ ps | grep -E 'orbital|desktop-se
+user:~$ ps | grep -E 'orbital|desktop-ses
+user:~$ ps | grep -E 'orbital|desktop-sess
+user:~$ ps | grep -E 'orbital|desktop-sessi
+user:~$ ps | grep -E 'orbital|desktop-sessio
+user:~$ ps | grep -E 'orbital|desktop-session
+user:~$ ps | grep -E 'orbital|desktop-session|
+user:~$ ps | grep -E 'orbital|desktop-session|l
+user:~$ ps | grep -E 'orbital|desktop-session|la
+user:~$ ps | grep -E 'orbital|desktop-session|lau
+user:~$ ps | grep -E 'orbital|desktop-session|laun
+user:~$ ps | grep -E 'orbital|desktop-session|launc
+user:~$ ps | grep -E 'orbital|desktop-session|launch
+user:~$ ps | grep -E 'orbital|desktop-session|launche
+user:~$ ps | grep -E 'orbital|desktop-session|launcher2026-12-26T21-48-59.930+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.2 endp EndpNum(1) In 4 bytes slot 3 dci 3 trb 0x2937000 waiting 73.7 s; ctx state 1 trdp 0x2937001 (a 0x60001 b 0x4003e)
+
+user:~$ ps | grep -E 'orbital|desktop-session|launcher'
+user:~$ ps | grep -E 'orbital|desktop-session|launcher'
+
+⏎                                                                               
+ 
+user:~$ 
+user:~$ 
+20:49:03 typed 'sudo desktop-quit': got '(password for user: *$|\\$ *$)'
+
+user:~$ sleep 30; cat /tmp/desktop.log; ps
+user:~$ su
+user:~$ sud
+user:~$ sudo2026-12-26T21-49-00.932+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x293f000 waiting 73.5 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x5003e)
+2026-12-26T21-49-00.933+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x293e010 waiting 73.5 s; ctx state 1 trdp 0x293e001 (a 0x60001 b 0x8003e)
+
+user:~$ sudo 
+user:~$ sudo d
+user:~$ sudo de
+user:~$ sudo des
+user:~$ sudo desk
+user:~$ sudo deskt2026-12-26T21-49-01.934+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 6 dci 5 trb 0x294a000 waiting 73.4 s; ctx state 1 trdp 0x294a001 (a 0x60001 b 0x5003e)
+2026-12-26T21-49-01.934+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 6 dci 3 trb 0x2949010 waiting 73.4 s; ctx state 1 trdp 0x2949001 (a 0x60001 b 0x8003e)
+
+user:~$ sudo deskto
+user:~$ sudo desktop
+user:~$ sudo desktop-
+user:~$ sudo desktop-q
+user:~$ sudo desktop-qu
+user:~$ sudo desktop-qui
+user:~$ sudo desktop-quit
+user:~$ sudo desktop-quit
+
+[sudo] password for user: 
+20:49:04 typed '': got '\\$ *$'
+
+
+⏎                                                                               
+ 
+user:~$ 
+user:~$ 
+20:49:05 typed 'exit': got 'login: '
+
+user:~$ e
+user:~$ ex
+user:~$ exi
+user:~$ exit
+user:~$ exit
+
+########## Redox OS ##########
+
+# Login with the following:  #
+
+# `user`                     #
+
+# `root`:`password`          #
+
+##############################
+
+redox-rpi v0.11.0-dev-165-g9a17ab6d+x0d74+oc98d (netboot, 2026-12-26T19:26:53Z)
+
+experiments: desktop gamepad-test kerncheck netstack-watch oom-test orbital pi400 pi400-mem rpi-fb service-sleep usb-trace
+
+
+
+⏎                                                                               
+ 
+redox login: 
+redox login: 
+20:49:05 done
