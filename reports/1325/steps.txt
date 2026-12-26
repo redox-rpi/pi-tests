@@ -1,0 +1,158 @@
+### 2: desktop --yes  (1.8 s)
+Redox desktop (beta)
+Super+F2   back to the text console
+desktop    on the console: back to the desktop
+Super+T    a terminal
+Exit (launcher menu): back to the console,
+the desktop ends
+Known limits:
+- Slow: everything draws in software; dragging a
+window costs much of a core.
+- Exit (in the launcher menu) ends it and gives
+its memory back.
+- No browser, one screen resolution, no HDMI hotplug.
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+### 2log: grep -a -E 'GL|ERROR' /tmp/desktop.log; echo RC-$?  (0.4 s)
+RC-1
+### 3start: ion -c 'glmark2-es2-redox &> /tmp/gw.txt; echo RC-$? > /tmp/gw.rc' &  (0.3 s)
+ion: bg [0] 83
+ion: ([0] 83) exited with 0
+### 3shot: vc4shot /tmp/gw1.ppm; sleep 20; vc4shot /tmp/gw2.ppm; echo RC-$?  (28.0 s)
+vc4shot: channel 1 1920x1080, list at 1792, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 1792 active 1792 stat 0xa000a1a4 (mode 2, frame 10)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3313500160, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3311009792, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/gw1.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 1792, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 1792 active 1792 stat 0xa001a3a1 (mode 2, frame 26)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3313500160, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3311009792, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/gw2.ppm (6220817 bytes)
+RC-0
+### 3 ended after 364 s
+### 3rc: cat /tmp/gw.rc  (0.3 s)
+RC-0
+### 3out: cat /tmp/gw.txt  (0.3 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO glmark2-es2-redox@src/header/sys_ioctl/redox/drm.rs:201] TODO: unimplemented DRM ioctl(7, 0x49, ReadWrite(0x7fffffffece0, 16))
+=======================================================
+glmark2 2023.01
+=======================================================
+OpenGL Information
+GL_VENDOR:      Broadcom
+GL_RENDERER:    VC4 V3D 2.1
+GL_VERSION:     OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a)
+Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+Surface Size:   800x600 windowed
+=======================================================
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[build] use-vbo=false:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 55 FrameTime: 18.305 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[build] use-vbo=true:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 57 FrameTime: 17.823 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[texture] texture-filter=nearest:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 58 FrameTime: 17.484 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[texture] texture-filter=linear:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 57 FrameTime: 17.614 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[texture] texture-filter=mipmap:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 56 FrameTime: 18.025 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[shading] shading=gouraud:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 53 FrameTime: 18.991 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[shading] shading=blinn-phong-inf:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 52 FrameTime: 19.305 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[shading] shading=phong:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 53 FrameTime: 19.171 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[shading] shading=cel:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 52 FrameTime: 19.466 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[bump] bump-render=high-poly:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 42 FrameTime: 23.886 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[bump] bump-render=normals:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 58 FrameTime: 17.400 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[bump] bump-render=height:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 58 FrameTime: 17.524 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 52 FrameTime: 19.406 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 45 FrameTime: 22.712 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[pulsar] light=false:quads=5:texture=false:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 57 FrameTime: 17.596 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 22 FrameTime: 46.485 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[desktop] effect=shadow:windows=4:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 41 FrameTime: 24.498 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 36 FrameTime: 28.146 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 34 FrameTime: 29.425 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 41 FrameTime: 24.516 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[ideas] speed=duration:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 44 FrameTime: 22.858 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[jellyfish] <default>:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 42 FrameTime: 24.212 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[terrain] <default>:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 5 FrameTime: 218.735 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[shadow] <default>:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 32 FrameTime: 32.156 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[refract] <default>:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 12 FrameTime: 88.055 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[conditionals] fragment-steps=0:vertex-steps=0:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 59 FrameTime: 17.162 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[conditionals] fragment-steps=5:vertex-steps=0:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 54 FrameTime: 18.534 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[conditionals] fragment-steps=0:vertex-steps=5:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 59 FrameTime: 17.188 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[function] fragment-complexity=low:fragment-steps=5:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 57 FrameTime: 17.609 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[function] fragment-complexity=medium:fragment-steps=5:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 52 FrameTime: 19.419 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 57 FrameTime: 17.827 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 57 FrameTime: 17.808 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6d0): not implemented
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5:[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff970): not implemented
+FPS: 47 FrameTime: 21.301 ms
+=======================================================
+glmark2 Score: 46
+=======================================================
+### dlog: cat /tmp/desktop.log  (0.3 s)
+ion: bg [0] 64
+failed to load icon None
+### sum: sha256sum /tmp/gw1.ppm /tmp/gw2.ppm  (0.5 s)
+654452eebb38788ff14e8f6c9b8c22d187e273916418b0dcf91d2e129727bfef  /tmp/gw1.ppm
+ecf66fb10a14ce83d16959e02063a699c8564ae1f3efd7de5975801a13a9e80c  /tmp/gw2.ppm
+### fetched /tmp/gw1.ppm: 6220817 bytes, stats (1920, 1080, 0.46196354847094645, 1700)
+### fetched /tmp/gw2.ppm: 6220817 bytes, stats (1920, 1080, 0.4544929767173369, 395)

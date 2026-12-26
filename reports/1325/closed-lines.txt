@@ -1,0 +1,2 @@
+v3d21d: client 2: closed; 0 BO(s) freed
+v3d21d: client 3: closed; 4096 job(s) run: bin 12/645/30011 us, render 21/1705/31604 us (min/median/max); wakeups 8187 interrupt, 0 timer, 4094 stale, 0 spin looks; 1135 with a phase of 2 ms or more; slowest job 3426: bin 30011 us (1 interrupt, 0 timer, 1 stale wakeups), render 29965 us (1 interrupt, 0 timer, 1 stale wakeups), clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000; ERRSTAT after render: 0x1000 (VCDI), 0x3000 (VCDI VCMRE); 0 BO(s) freed
