@@ -1,0 +1,14 @@
+start 07:38:09
+staged build_id = "v0.11.0-dev-287-gd02d271f+x1ce2+o6da5" 07:38:10
+power cycle 07:38:22
+found after 30 s
+A login 07:38:52
+s1: v3d21client: PASS: triangle 1 of 1: job 1, 256x256: 18308 triangle pixels (area 18432), 47228 clear, 0 other v3d21client: PASS: a shader BO maps for reading, code as created: true v3d21client: PASS: tile 0,0 only: job 2, pixel 1,1 0xff202020 (clear), pixel 254,254 0xdeadbeef (untouched) v3d21client: 07:39:07
+s2: v3d21client: PASS: triangle 1 of 1: job 10, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other v3d21client: PASS: a shader BO maps for reading, code as created: true v3d21client: PASS: tile 0,0 only: job 11, pixel 1,1 0xff202020 (clear), pixel 254,254 0xdeadbeef (untouched) v3d21clien 07:39:19
+s3: gles-probe: GL_RENDERER VC4 V3D 2.1, GL_VERSION OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a) gles-probe: PASS: VC4 V3D 2.1, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 1.92 ms per frame RC-0  07:39:32
+s3: 10 of 10 frames right RC-0 VC4 V3D 2.1 hash 57aafac5  07:39:32
+all serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 gfxh16-clear 0 ended-after-clear 0 no-progress 0 v3d-reset 2 oom 0 todo-ioctl 1 drawcall 0 waitfailed 0 refused 40 07:39:35
+closed lines: 6; reset/gfxh lines: 3 07:39:35
+power cycle 07:39:47
+found after 28 s
+stable up build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 07:40:21
