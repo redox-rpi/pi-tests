@@ -1,0 +1,251 @@
+### glmark2-es2-null --off-screen --validate; echo RC-$?  (typing 7.8 s, total 16.5 s)
+
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen; echo RC-$?
+root:~# glmark2-es2-null --off-screen 
+root:~# glmark2-es2-null --off-screen -
+root:~# glmark2-es2-null --off-screen --
+root:~# glmark2-es2-null --off-screen --v
+root:~# glmark2-es2-null --off-screen --va
+root:~# glmark2-es2-null --off-screen --val
+root:~# glmark2-es2-null --off-screen --vali
+root:~# glmark2-es2-null --off-screen --valid
+root:~# glmark2-es2-null --off-screen --valida
+root:~# glmark2-es2-null --off-screen --validat
+root:~# glmark2-es2-null --off-screen --validate
+root:~# glmark2-es2-null --off-screen --validate;
+root:~# glmark2-es2-null --off-screen --validate; 
+root:~# glmark2-es2-null --off-screen --validate; e
+root:~# glmark2-es2-null --off-screen --validate; ec
+root:~# glmark2-es2-null --off-screen --validate; ech
+root:~# glmark2-es2-null --off-screen --validate; echo
+root:~# glmark2-es2-null --off-screen --validate; echo 
+root:~# glmark2-es2-null --off-screen --validate; echo R
+root:~# glmark2-es2-null --off-screen --validate; echo RC
+root:~# glmark2-es2-null --off-screen --validate; echo RC-
+root:~# glmark2-es2-null --off-screen --validate; echo RC-$
+root:~# glmark2-es2-null --off-screen --validate; echo RC-$?
+root:~# glmark2-es2-null --off-screen --validate; echo RC-$?
+
+v3d21d: client 7: closed; 0 BO(s) freed
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+
+
+MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+
+[INFO glmark2-es2-null@src/header/sys_ioctl/redox/drm.rs:178] TODO: unimplemented DRM ioctl(6, 0x49, ReadWrite(0x7fffffffed00, 16))
+
+Warning: Sync objects not supported, falling back to glFinish
+
+=======================================================
+
+    glmark2 2023.01
+
+=======================================================
+
+    OpenGL Information
+
+    GL_VENDOR:      Broadcom
+
+    GL_RENDERER:    VC4 V3D 2.1
+
+    GL_VERSION:     OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a)
+
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+
+    Surface Size:   800x600 windowed
+
+=======================================================
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[build] use-vbo=false:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[build] use-vbo=true:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[texture] texture-filter=nearest:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[texture] texture-filter=linear:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[texture] texture-filter=mipmap:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[shading] shading=gouraud:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[shading] shading=blinn-phong-inf:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[shading] shading=phong:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[shading] shading=cel:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Unknown
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[bump] bump-render=high-poly:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[bump] bump-render=normals:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[bump] bump-render=height:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[pulsar] light=false:quads=5:texture=false:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[desktop] effect=shadow:windows=4:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Failure
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[ideas] speed=duration:IF statement support requires updated kernel.
+
+IF statement support requires updated kernel.
+
+IF statement support requires updated kernel.
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Unknown
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[jellyfish] <default>:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Unknown
+
+Draw call returned Invalid argument.  Expect corruption.
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[terrain] <default>:IF statement support requires updated kernel.
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff930): not implemented
+
+ Validation: Unknown
+
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff690): not implemented
+
+[shadow] <default>:wait failed: -22
+
+[ERROR glmark2-es2-nullkernel::context::signal:INFO -- EXCEPTION RAISED, CPU #3, PID 56, NAME /usr/bin/glmark2-es2-null, CONTEXT 73
+@src/header/stdlib/mod.rs:120] Abort
+
+v3d21d: client 8: closed; 186 job(s) run: bin 0/24/30859 us, render 18/44/31619 us (min/median/max); wakeups 339 interrupt, 9 timer, 93 stale, 0 spin looks; 34 with a phase of 2 ms or more; slowest job 42416: bin 30859 us (1 interrupt, 3 timer, 1 stale wakeups), render 31619 us (1 interrupt, 3 timer, 0 stale wakeups), clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000; ERRSTAT after render: 0x7000 (VCDI VCMRE VCMBE); 7 call(s) refused (7 EINVAL); 75 BO(s) freed
+ion: pipeline execution error: process (56) ended by signal SIGTRAP
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 

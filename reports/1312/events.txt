@@ -1,0 +1,20 @@
+start 05:46:23
+staged build_id = "v0.11.0-dev-287-gb9116d48+x1ce2+o6da5" 05:46:23
+power cycle 05:46:36
+found after 30 s
+A login 05:47:06
+s1: vc4tri: PASS: job 1, 256x256: 18308 triangle pixels (area 18432), 47228 clear, 0 other vc4tri: PASS: job 2, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other vc4tri: PASS: all RC-0  05:47:20
+s2: gles-probe: GL_RENDERER VC4 V3D 2.1, GL_VERSION OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a) gles-probe: PASS: VC4 V3D 2.1, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 1.98 ms per frame RC-0  05:47:32
+s3:     GL_RENDERER:    VC4 V3D 2.1  05:51:45
+s4:     GL_RENDERER:    VC4 V3D 2.1  05:52:10
+s5a: gles-probe: GL_RENDERER VC4 V3D 2.1, GL_VERSION OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a) gles-probe: PASS: VC4 V3D 2.1, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 2.00 ms per frame RC-0  05:52:23
+s5b: vc4tri: PASS: job 42475, 256x256: 18308 triangle pixels (area 18432), 47228 clear, 0 other vc4tri: PASS: job 42476, 256x256: 18308 triangle pixels (area 18432), 47228 clear, 0 other vc4tri: PASS: all RC-0  05:52:34
+s3: scenes 23 success 0 failure 0 unknown 0 unsupported 0  RC- 05:52:34
+s4: scenes 0 success 0 failure 19 unknown 4 unsupported 0  RC- 05:52:34
+s2: 10 of 10 frames right RC-0 VC4 V3D 2.1 hash 57aafac5  05:52:34
+s5a: 10 of 10 frames right RC-0 VC4 V3D 2.1 hash 57aafac5  05:52:34
+all serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 gfxh16-clear 0 ended-after-clear 0 no-progress 0 v3d-reset 2 oom 0 todo-ioctl 6 05:52:37
+closed lines: 10; reset/gfxh lines: 8 05:52:37
+power cycle 05:52:49
+found after 29 s
+stable up build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 05:53:30
