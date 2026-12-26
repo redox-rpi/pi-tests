@@ -1,0 +1,63 @@
+$ pkg trigger
+  RC=0
+PASS trigger
+$ pkg --version
+  pkg 0.3.4
+  RC=0
+PASS version: pkg 0.3.4
+$ cat /etc/pkg.d/*
+  http://<addr>:8080/pkg
+  https://static.redox-os.org/pkgRC=0
+pkg.d: ['http://<addr>:8080/pkg', 'https://static.redox-os.org/pkgRC=0']
+$ pkg --yes install nano
+  Committing changes [ 25%] [00:00:00] [============>                                   ] 25/99 (0s)
+  Committing changes [ 39%] [00:00:00] [==================>                             ] 39/99 (0s)
+  Committing changes [ 54%] [00:00:00] [=========================>                      ] 53/99 (0s)
+  Committing changes [ 67%] [00:00:00] [================================>               ] 66/99 (0s)
+  Committing changes [ 81%] [00:00:00] [======================================>         ] 80/99 (0s)
+  Committing changes [ 95%] [00:00:00] [=============================================>  ] 94/99 (0s)
+  Commit complete.
+  RC=0
+$ exists -f /usr/bin/nano && echo there
+  there
+  RC=0
+PASS install: nano
+$ pkg --yes remove nano
+  Committing changes [ 17%] [00:00:00] [========>                                       ] 17/99 (0s)
+  Committing changes [ 18%] [00:00:00] [========>                                       ] 18/99 (0s)
+  Committing changes [ 19%] [00:00:00] [=========>                                      ] 19/99 (0s)
+  Committing changes [ 42%] [00:00:00] [====================>                           ] 42/99 (0s)
+  Committing changes [ 65%] [00:00:00] [===============================>                ] 64/99 (0s)
+  Committing changes [ 88%] [00:00:00] [==========================================>     ] 87/99 (0s)
+  Commit complete.
+  RC=0
+$ exists -f /usr/bin/nano && echo there
+  RC=1
+PASS remove
+$ mkdir -p /etc/pkg; echo zlib > /etc/pkg/hold
+  RC=0
+$ pkg --yes update zlib
+  zlib is held (etc/pkg/hold), keeping the installed version
+  Fetching  [100%] [00:00:00] [=========================================================] 0/0 (0s)
+  Fetching metadata [100%] [00:00:00] [=================================================] 0/0 (0s)
+  Fetch complete.
+  RC=0
+PASS hold: Fetching metadata [100%] [00:00:00] [=================================================] 0/0 (0s); Fetch complete.; RC=0
+$ rm /etc/pkg/hold
+  RC=0
+$ mkdir -p /tmp/r/etc/pkg.d; cp /etc/pkg.d/* /tmp/r/etc/pkg.d/
+  RC=0
+$ pkg --root /tmp/r --yes install nano
+  Committing changes [ 69%] [00:00:00] [===============================>              ] 145/209 (0s)
+  Committing changes [ 76%] [00:00:00] [==================================>           ] 158/209 (0s)
+  Committing changes [ 81%] [00:00:00] [=====================================>        ] 169/209 (0s)
+  Committing changes [ 87%] [00:00:00] [=======================================>      ] 181/209 (0s)
+  Committing changes [ 92%] [00:00:00] [==========================================>   ] 193/209 (0s)
+  Committing changes [ 98%] [00:00:00] [=============================================>] 205/209 (0s)
+  Commit complete.
+  RC=0
+$ exists -f /tmp/r/usr/bin/nano && echo there; exists -d /tmp/r/tmp/pkg_download && echo leftover; exists -d /tmp/pkg_download && echo rootleft
+  there
+  RC=1
+PASS root: there RC=1
+SUMMARY pkg checks: 6 of 6 pass
