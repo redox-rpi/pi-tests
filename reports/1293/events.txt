@@ -1,0 +1,11 @@
+start 12:14:27
+booted build: redox-rpi v0.11.0-dev-372-g1cf58618+xa894+oc98d (direct, 2026-12-25T23:35:09Z) 12:14:27
+(1) revision 0x00902120|BCM43430B0.hcd|BCM4343A2.hcd|BCM4345C0.hcd|BCM4345C5.hcd|0|0|             total      used      free|Mem:        492672     93952    398720| 12:15:11
+(2) power: WL_ON (/scheme/gpio/41/value) was 0, switched on|power: cycled|uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 2209, firmware build 0|U 1|1|1| 12:15:23
+(3) S 1|scan: LE for 10 s, through btd|C 1|inquiry: 10 s, through btd|chip failed|firmware 0|adapter |baud |connected 0|starts 0|audio none|changes 4| 12:15:48
+(4) W 0| sdiod lines 49 (kept, no names) 12:16:24
+(4) 8|chip failed|firmware 0|starts 0|changes 4|S2 1|scan: LE for 10 s, through btd|WO 0|S3 1|scan: LE for 5 s, through btd| 12:16:59
+(5)              total      used      free|Mem:        492672    101008    391664|30    0     0     UB    #1    F          00:00:00.01 00:00:00.03 581 KB  164 KB  3.57 MB /usr/lib/drivers/bcm2835-btuartd|30    0     0     US    #2    F          00:00:06.75 00:00:06.75 581 KB  164 KB  3.57 MB /usr/lib/drivers/bcm2835-btuartd|32    0     0     UB    #1    F          00:00:00.04 00:00:00.07 625 KB  264 KB  5.70 MB /usr/bin/bcm-hcid|32    0     0     US    #3    F          00:00:00.18 00:00:00.30 625 KB  264 KB  5.70 MB /usr/bin/bcm-hcid|32    0     0     US    #3    F          00:00:00.11 00:00:00.11 625 KB  264 KB  5.70 MB /usr/bin/bcm-hcid|33    0     0     UB    #1    F          00:00:00.00 00:00:00.03 1.79 MB 324 KB  8.88 MB /usr/bin/btd|33    0     0     UB    #1    F          00:00:00.00 00:00:00.00 1.79 MB 324 KB  8.88 MB /usr/bin/btd|33    0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.79 MB 324 KB  8.88 MB /usr/bin/btd|33    0     0     UB    #3    F          00:00:00.03 00:00:00.09 1.79 MB 324 KB  8.88 MB /usr/bin/btd| 12:17:08
+(6) reboot: login redox-rpi v0.11.0-dev-372-g1cf58618+xa894+oc98d (direct, 2026-12-25T23:35:09Z) 12:17:19
+(6) S4 1|scan: LE for 5 s, through btd|chip failed|firmware 0|starts 0|changes 2| 12:17:57
+(7) serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, starts 1 12:18:00
