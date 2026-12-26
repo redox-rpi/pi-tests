@@ -1,0 +1,28 @@
+start 02:14:04
+(0) staged stable image + new efi 4a9ae2102470 02:14:04
+power cycle 02:14:16
+(0) first kernel line: kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at; login yes; redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 02:14:44
+staged build_id = "v0.11.0-dev-299-gccbf1e7c+x7064+oc98d" 02:14:44
+power on 02:14:56
+(1) login prompt after 28.20 s from power-on 02:15:24
+(1) redox-rpi v0.11.0-dev-299-gccbf1e7c+x7064+oc98d (netboot, 2026-12-26T02:10:35Z) 02:15:46
+(1) init ready lines: 1 02:15:46
+(2) regression-set rc=0 PASS 24 FAIL 0 SKIP 7; service-sleep: PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.3 ms 02:19:33
+(3) status output lines 20 02:19:51
+(4) sshd-keys:  02:24:52
+(4) run 1: 1798251918.467 hi 1798251922.569 bye  02:25:22
+(4) run 2: 1798251923.466 hi 1798251927.569 bye  02:25:27
+(4) run 3: 1798251928.414 hi 1798251932.516 bye  02:25:32
+(4) ssh -tt without key:  |⏎                                                                                root:~# root:~# root:~# | 02:25:44
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED EXCEPTION 0, FATAL 0 02:25:55
+(5) S 0; lines ; scan: LE for 5 s, through btd; Wi-Fi off lines in boot: 1 bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml) 02:26:21
+boot 2 (relibc) 02:26:21
+staged build_id = "v0.11.0-dev-296-g3fad66f2+xbaf2+o6da5" 02:26:21
+boot2: redox-rpi v0.11.0-dev-296-g3fad66f2+xbaf2+o6da5 (netboot, 2026-12-25T23:56:34Z) 02:27:02
+(6) RELIBC-TESTS rc=1 02:28:02
+(6) compare rc=1; NEW 3; 361 tests, 11 failed (8 known, 0 flaky, 3 new), 2 fixed 02:28:02
+(6) signals: stackoverflow ran 1, sigaltstack_min ran 1; in failures: 0 02:28:02
+(7) pi-test rc=0 PASS starts: 0 of 300 failed 02:28:27
+serial boot2: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 02:28:30
+power cycle 02:28:42
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 02:29:17
