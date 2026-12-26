@@ -1,0 +1,16 @@
+start 12:47:34
+sha ok 12:47:34
+build: redox-rpi v0.11.0-dev-376-g5403f845+xa894+oc98d (direct, 2026-12-26T12:25:59Z)
+
+ 12:47:34
+(1) 338c2c6631131f516bfc7e64ef0872bd0402e1f98ef9d0c900eef0c814d90a25  /usr/lib/firmware/brcm/BCM43430B0.hcd|CP 0|338c2c6631131f516bfc7e64ef0872bd0402e1f98ef9d0c900eef0c814d90a25  /usr/lib/firmware/brcm/BCM43430B0.hcd.orig| 12:48:05
+(2) UPLOAD OK resends 0; all 825 lines sent, 0 chunk resends 16:19:14
+(2) D 0|55071227c94d86369d04f9aff3bbfd4197a78a53dc350295123e1a8b048bba8f  /tmp/syn.hcd|-rw-r--r-- 1 root root 46979 Dec 26 17:10 /tmp/syn.hcd| 16:19:29
+(2) CP2 0|55071227c94d86369d04f9aff3bbfd4197a78a53dc350295123e1a8b048bba8f  /usr/lib/firmware/brcm/BCM43430B0.hcd| 16:19:48
+(3) power: cycled|uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low|reset: answered on try 1|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 2209, firmware build 0|firmware: /usr/lib/firmware/brcm/BCM43430B0.hcd, 184 records in 4295 ms|version: Bluetooth 4.2 (HCI 8, LMP 8), manufacturer 15 (Broadcom), subversion 2209, firmware build 1042|uart: 925925 baud (asked for 921600)|U 0|chip failed|firmware 0|baud |starts 0| 16:20:00
+(4) reboot: login 16:20:11
+(4) chip off|firmware 0|baud |starts 0|S 1|scan: LE for 5 s, through btd|I 0|inquiry: 5 s, through btd|inquiry: 0 devices|chip on|firmware 1042|baud 925925|starts 5| 16:22:04
+(5) R 0|RM 1|338c2c6631131f516bfc7e64ef0872bd0402e1f98ef9d0c900eef0c814d90a25  /usr/lib/firmware/brcm/BCM43430B0.hcd| 16:22:40
+(5) old file back: sum matches 16:22:40
+(5) reboot: login 16:22:52
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, starts 2 16:22:57

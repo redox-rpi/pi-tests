@@ -1,0 +1,87 @@
+### bt up; echo U $?  (typing 2.4 s, total 8.7 s)
+
+root:~# base64 -d /tmp/syn.b64 > /tmp/syn.hcd; echo D $?; sha256sum /tmp/syn.hcd; ls -l /tmp/syn.hcd
+root:~# bt scan 5 > /tmp/le4; echo S4 $?; grep "^scan:" /tmp/le4
+root:~# bt scan 5 > /tmp/le4; echo S4 $?; grep "^scan:" /tmp/le4
+root:~# bt u
+root:~# bt up
+root:~# bt up;
+root:~# bt up; 
+root:~# bt up; e
+root:~# bt up; ec
+root:~# bt up; ech
+root:~# bt up; echo
+root:~# bt up; echo 
+root:~# bt up; echo U
+root:~# bt up; echo U 
+root:~# bt up; echo U $
+root:~# bt up; echo U $?
+root:~# bt up; echo U $?
+
+power: cycled
+
+uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low
+
+reset: answered on try 1
+
+version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 2209, firmware build 0
+
+firmware: /usr/lib/firmware/brcm/BCM43430B0.hcd, 184 records in 4295 ms
+
+version: Bluetooth 4.2 (HCI 8, LMP 8), manufacturer 15 (Broadcom), subversion 2209, firmware build 1042
+
+uart: 925925 baud (asked for 921600)
+
+up
+
+U 0
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 
+### cat /scheme/bt/status  (typing 3.2 s, total 3.5 s)
+
+root:~# cp /tmp/syn.hcd /usr/lib/firmware/brcm/BCM43430B0.hcd; echo CP2 $?; sha256sum /usr/lib/firmware/brcm/BCM43430B0.hcd
+root:~# cat /tmp/c.b64 >> /tmp/syn.b64; echo A-OK
+root:~# cat /tmp/c.b64 >> /tmp/syn.b64; echo A-OK
+root:~# cat /tmp/c.b64 >> /tmp/syn.b64; echo A-OK
+root:~# cat /tmp/c.b64 >> /tmp/syn.b64; echo A-OK
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+root:~# cat /scheme/bt/status
+
+chip failed
+
+firmware 0
+
+adapter 
+
+baud 
+
+connected 0
+
+starts 0
+
+audio none
+
+changes 2
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 
