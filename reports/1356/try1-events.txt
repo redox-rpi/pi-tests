@@ -1,0 +1,11 @@
+start 18:00:10
+(1) chip failed|firmware 0|starts 5| 18:00:20
+(2) Packages to update:|  ~ bt| Downloading bt.pkgar [ 33%] [00:00:01] [>] 1.24 MiB/3.72 MiB (984.29 KiB/s, 3s) Downloading bt.pkgar [ 35%] [00:00:01] [>] 1.28 MiB/3.72 MiB (985.41 KiB/s, 3s) Downloading bt.pkgar [ 36%] [00:00:01] |P 0| already exists 5 18:00:47
+(2) check: 0|2| 18:01:05
+(3) reboot: redox-rpi v0.11.0-dev-376-g5403f845+xa894+oc98d (direct, 2026-12-26T12:25:59Z) 18:02:35
+(3) ### ls /usr/lib/firmware/brcm  (typing 3.8 s, total 4.7 s)|BCM43430B0.hcd		     brcmfmac43436-sdio.txt|BCM4343A2.hcd		     brcmfmac43436s-sdio.bin|BCM4345C0.hcd		     brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt|BCM4345C5.hcd		     brcmfmac43456-sdio.bin|SYN43430A1.hcd		     cyfmac43455-sdio-minimal.bin|chip off|firmware 0|starts 0| 18:02:46
+(4) ### head -1 /scheme/rpi-firmware/governor  (typing 5.6 s, total 5.9 s)|mode ondemand|bcm-uart: hci0: start failed: no answer to HCI command fc4c|power: cycled|uart: core clock 250000000 Hz set by firmware (firmware measures 250000000), 115313 baud, flow auto-low|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 2209, firmware build 0|U 1|### head -1 /scheme/rpi-firmware/governor  (typing 5.6 s, total 5.9 s)|mode ondemand|chip off|firmware 0|starts 0| 18:03:07
+(5) bt: the chip was reset twice during the scan|S1 1|scan: LE for 5 s, through btd|S2 1|scan: LE for 5 s, through btd|I 0|inquiry: 5 s, through btd|inquiry: 0 devices|chip on|firmware 1042|starts 8| 18:04:50
+(6) starting it again 3, keeping the running build 0, loading it again failed 0, start failed 5, fc4c 7 18:04:53
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 18:04:53
+afterwards: RM 0| 18:05:01

@@ -1,0 +1,11 @@
+start 18:15:41
+(1)  18:15:49
+(2) Packages to install:|  + bluetooth|  + bt|P 0| already exists 0 18:16:24
+(2) check: 1|2| 18:16:42
+(3) reboot: redox-rpi v0.11.0-dev-376-g5403f845+xa894+oc98d (direct, 2026-12-26T12:25:59Z) 18:18:12
+(3) ### ls /usr/lib/firmware/brcm  (typing 3.8 s, total 4.7 s)|BCM43430B0.hcd		     brcmfmac43436-sdio.txt|BCM4343A2.hcd		     brcmfmac43436s-sdio.bin|BCM4345C0.hcd		     brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt|BCM4345C5.hcd		     brcmfmac43456-sdio.bin|SYN43430A1.hcd		     cyfmac43455-sdio-minimal.bin|chip off|firmware 0|starts 0| 18:18:23
+(4) ### head -1 /scheme/rpi-firmware/governor  (typing 5.6 s, total 5.9 s)|mode ondemand|rpi-firmwared: governor performance|power: governor performance while Bluetooth runs (was ondemand)|power: cycled|uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 2209, firmware build 0|firmware: /usr/lib/firmware/brcm/SYN43430A1.hcd, 184 records in 4289 ms|version: Bluetooth 4.2 (HCI 8, LMP 8), manufacturer 15 (Broadcom), subversion 2209, firmware build 1042|uart: 925925 baud (asked for 921600)|U 0|### head -1 /scheme/rpi-firmware/governor  (typing 5.6 s, total 5.9 s)|mode performance|chip off|firmware 0|starts 0| 18:18:48
+(5) S1 0|scan: LE for 5 s, through btd|scan: 23 reports|scan: 14 devices|S2 0|scan: LE for 5 s, through btd|scan: 8 reports|scan: 5 devices|I 0|inquiry: 5 s, through btd|inquiry: 0 devices|chip on|firmware 1042|starts 1| 18:19:32
+(6) starting it again 0, keeping the running build 0, loading it again failed 0, start failed 0, fc4c 0 18:19:35
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 18:19:35
+afterwards: RM 0| 18:19:43

@@ -1,0 +1,13 @@
+start 18:09:27
+(1)  18:10:06
+(2) remove:   - bt|RM 0| 18:10:26
+(2) rm: RF 0|ls: cannot access '/usr/bin/bt': No such file or directory| 18:11:05
+(2) bcm2835-sdiod: 2083 frames in, 177 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit|error: Download error: Other ureq error: io: Transport endpoint is not connected (os error 107)|P 1| already exists 0 18:12:27
+(2) check:  18:12:45
+(3) reboot: redox-rpi v0.11.0-dev-376-g5403f845+xa894+oc98d (direct, 2026-12-26T12:25:59Z) 18:14:15
+(3) ### ls /usr/lib/firmware/brcm  (typing 3.8 s, total 4.7 s)|BCM43430B0.hcd		     brcmfmac43436-sdio.txt|BCM4343A2.hcd		     brcmfmac43436s-sdio.bin|BCM4345C0.hcd		     brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt|BCM4345C5.hcd		     brcmfmac43456-sdio.bin|SYN43430A1.hcd		     cyfmac43455-sdio-minimal.bin| 18:14:26
+(4) ### head -1 /scheme/rpi-firmware/governor  (typing 5.6 s, total 5.9 s)|mode ondemand|### head -1 /scheme/rpi-firmware/governor  (typing 5.6 s, total 5.9 s)|mode ondemand| 18:14:44
+(5)  18:15:13
+(6) starting it again 0, keeping the running build 0, loading it again failed 0, start failed 0, fc4c 0 18:15:16
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 18:15:16
+afterwards: RM 0| 18:15:25
