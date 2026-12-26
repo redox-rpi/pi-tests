@@ -1,0 +1,48 @@
+2026-12-26T23-20-12.184+01:00 [@usbhubd:161 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T23-20-12.185+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T23-20-12.188+01:00 [@xhcid::xhci::device::slot:159 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+]0;root: /home/rootroot:~# e]0;root: /home/rootroot:~# ec]0;root: /home/rootroot:~# ech]0;root: /home/rootroot:~# echo]0;root: /home/rootroot:~# echo ]0;root: /home/rootroot:~# echo "]0;root: /home/rootroot:~# echo "1]0;root: /home/rootroot:~# echo "1.]0;root: /home/rootroot:~# echo "1.4]0;root: /home/rootroot:~# echo "1.4 ]0;root: /home/rootroot:~# echo "1.4 d]0;root: /home/rootroot:~# echo "1.4 di2026-12-26T23-20-13.941+01:00 [@xhcid::xhci::device::slot:256 ERROR] Failed to address device at slot 5 (port 1.1.3), completion code 0x4
+2026-12-26T23-20-13.944+01:00 [@xhcid::xhci::device:161 ERROR] Failed to address device for port 1.1.3: `I/O error`
+2026-12-26T23-20-13.948+01:00 [@usbhubd:174 WARN] port 1.1.3: attach failed (i/o error: I/O error (os error 5)), resetting the port and trying again
+2026-12-26T23-20-13.951+01:00 [@usbhubd:364 INFO] reset port 3
+]0;root: /home/rootroot:~# echo "1.4 dis]0;root: /home/rootroot:~# echo "1.4 disa]0;root: /home/rootroot:~# echo "1.4 disab]0;root: /home/rootroot:~# echo "1.4 disabl]0;root: /home/rootroot:~# echo "1.4 disable]0;root: /home/rootroot:~# echo "1.4 disable"]0;root: /home/rootroot:~# echo "1.4 disable" ]0;root: /home/rootroot:~# echo "1.4 disable" >]0;root: /home/rootroot:~# echo "1.4 disable" > ]0;root: /home/rootroot:~# echo "1.4 disable" > /]0;root: /home/rootroot:~# echo "1.4 disable" > /t]0;root: /home/rootroot:~# echo "1.4 disable" > /tm2026-12-26T23-20-15.689+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.2 endp EndpNum(1) In 4 bytes slot 3 dci 3 trb 0x2938000 waiting 33.6 s; ctx state 1 trdp 0x2938001 (a 0x60001 b 0x4003e)
+]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/u]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/us]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usb]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbh]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhu]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhub]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-c]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cy]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cyc]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycl]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 disable" > /tmp/usbhubd-cycle
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 2026-12-26T23-20-19.018+01:00 [@usbhubd:276 INFO] usb-trace: port 1.4 disable off (test)
+2026-12-26T23-20-19.053+01:00 [@xhcid::xhci::transfer:156 WARN] port 1.1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-20-19.056+01:00 [@xhcid::xhci::transfer::irq_reactor:570 INFO] usb-trace: early event dropped unmatched: slot 2 ep 1 ptr 0x2932030 cc 1 len 0
+2026-12-26T23-20-19.058+01:00 [@xhcid::xhci::transfer::irq_reactor:579 INFO] usb-trace: early event kept: slot 2 ep 1 ptr 0x2932000 cc 27 len 0 (now 1)
+2026-12-26T23-20-20.153+01:00 [@xhcid::xhci::transfer:179 WARN] port 1.1: no event for the stopped CUSTOM_DEVICE_REQ
+2026-12-26T23-20-20.157+01:00 [@usbhubd:373 WARN] port 3: reset failed: i/o error: Connection timed out (os error 110)
+2026-12-26T23-20-20.161+01:00 [@xhcid::xhci::transfer::irq_reactor:418 INFO] usb-trace: early event matched late (#2): slot 2 ep 1 ptr 0x2932000 cc 27 len 0
+2026-12-26T23-20-20.164+01:00 [@xhcid::xhci::transfer::irq_reactor:579 INFO] usb-trace: early event kept: slot 2 ep 1 ptr 0x2932020 cc 1 len 0 (now 1)
+2026-12-26T23-20-20.166+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040004000000A3, status: 00000008, control: 00030840 } failed with event Trb { data: 0000000002932000, status: 1B000000, control: 02018001 }
+2026-12-26T23-20-20.170+01:00 [@usbhubd:251 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-20-21.201+01:00 [@usbhubd:161 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T23-20-21.204+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T23-20-21.207+01:00 [@xhcid::xhci::device::slot:159 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T23-20-22.961+01:00 [@xhcid::xhci::device::slot:256 ERROR] Failed to address device at slot 5 (port 1.1.3), completion code 0x4
+2026-12-26T23-20-22.963+01:00 [@xhcid::xhci::device:161 ERROR] Failed to address device for port 1.1.3: `I/O error`
+2026-12-26T23-20-22.968+01:00 [@usbhubd:167 ERROR] port 1.1.3: attach failed 3 times (i/o error: I/O error (os error 5)), leaving it until the device is unplugged
+2026-12-26T23-20-25.691+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.2 endp EndpNum(1) In 4 bytes slot 3 dci 3 trb 0x2938000 waiting 43.6 s; ctx state 1 trdp 0x2938001 (a 0x60001 b 0x4003e)
+2026-12-26T23-20-28.055+01:00 [@xhcid::xhci::transfer:156 WARN] port 1.1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-20-28.057+01:00 [@xhcid::xhci::transfer::irq_reactor:570 INFO] usb-trace: early event dropped unmatched: slot 2 ep 1 ptr 0x2932020 cc 1 len 0
+2026-12-26T23-20-28.060+01:00 [@xhcid::xhci::transfer::irq_reactor:579 INFO] usb-trace: early event kept: slot 2 ep 1 ptr 0x29320e0 cc 27 len 0 (now 1)
+2026-12-26T23-20-29.155+01:00 [@xhcid::xhci::transfer:179 WARN] port 1.1: no event for the stopped CUSTOM_DEVICE_REQ
+2026-12-26T23-20-29.159+01:00 [@usbhubd:386 WARN] port 3: disable failed: i/o error: Connection timed out (os error 110)
+2026-12-26T23-20-29.163+01:00 [@xhcid::xhci::transfer::irq_reactor:418 INFO] usb-trace: early event matched late (#3): slot 2 ep 1 ptr 0x29320e0 cc 27 len 0
+2026-12-26T23-20-29.165+01:00 [@xhcid::xhci::transfer::irq_reactor:579 INFO] usb-trace: early event kept: slot 2 ep 1 ptr 0x2932010 cc 1 len 0 (now 1)
+2026-12-26T23-20-29.168+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040004000000A3, status: 00000008, control: 00030840 } failed with event Trb { data: 00000000029320E0, status: 1B000000, control: 02018000 }
+2026-12-26T23-20-29.172+01:00 [@usbhubd:251 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T23-20-30.182+01:00 [@usbhubd:258 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T23-20-35.257+01:00 [@xhcid::xhci::transfer:156 WARN] port 1.1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T23-20-35.261+01:00 [@xhcid::xhci::transfer::irq_reactor:570 INFO] usb-trace: early event dropped unmatched: slot 2 ep 1 ptr 0x2932010 cc 1 len 0
+2026-12-26T23-20-35.263+01:00 [@xhcid::xhci::transfer::irq_reactor:579 INFO] usb-trace: early event kept: slot 2 ep 1 ptr 0x29320e0 cc 27 len 0 (now 1)
+2026-12-26T23-20-35.694+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.2 endp EndpNum(1) In 4 bytes slot 3 dci 3 trb 0x2938000 waiting 53.6 s; ctx state 1 trdp 0x2938001 (a 0x60001 b 0x4003e)
+2026-12-26T23-20-36.357+01:00 [@xhcid::xhci::transfer:179 WARN] port 1.1: no event for the stopped CUSTOM_DEVICE_REQ
+2026-12-26T23-20-36.360+01:00 [@usbhubd:251 WARN] port 4: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T23-20-37.366+01:00 [@xhcid::xhci::transfer::irq_reactor:418 INFO] usb-trace: early event matched late (#4): slot 2 ep 1 ptr 0x29320e0 cc 27 len 0
+2026-12-26T23-20-37.368+01:00 [@xhcid::xhci::transfer::irq_reactor:579 INFO] usb-trace: early event kept: slot 2 ep 1 ptr 0x2932010 cc 1 len 0 (now 1)
+2026-12-26T23-20-37.371+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040001000000A3, status: 00000008, control: 00030841 } failed with event Trb { data: 00000000029320E0, status: 1B000000, control: 02018000 }
+2026-12-26T23-20-37.375+01:00 [@usbhubd:251 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+vc4d: check: after 60 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2048 active 2048 stat 0xa00c42fd (mode 2, frame 4)
+netstack-watch: alive at 60 s, idle for 0 s, 2452 events (901 network), 892 frames in
