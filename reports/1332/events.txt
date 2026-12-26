@@ -1,0 +1,19 @@
+start 12:38:43
+staged build_id = "v0.11.0-dev-298-ge556e21f+x412e+o6da5" 12:38:44
+power cycle 12:38:56
+found after 30 s
+A login 12:39:26
+s1a: root:~# vroot:~# vcroot:~# vc4vc4d: check: after 5 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa001c036 (mode 2, frame 28) vc4tri: PASS: job 1, 256x256: 18308 triangle pixels (area 18432), 47228 clear, 0 other vc4tri: PASS: refused GEM_CLOSE of a handle that is not ours: No such file or directory (as it should) vc4tri: PASS: refused MMAP_BO of a handle that is not ours: No such file or directory (as it should) vc4tri: PASS: refused CREATE_BO o 12:39:40
+s1b: v3d21client: PASS: triangle 1 of 1: job 3, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other v3d21client: PASS: refused a BO handle of another open file (10) in SUBMIT_CL: ENOENT (expected ENOENT) v3d21client: PASS: refused MMAP_BO of another file's BO: ENOENT (expected ENOENT) v3d21client: PASS: refused a writable mapping of a shader BO: EACCES (expected EACCES) v3d21client: PASS: a shader BO maps for reading, code as created: true v3d21client: PASS: mprotect of a shader BO mapp 12:39:53
+s2: root:~# groot:~# glroot:~# gleroot:~# glesroot:~# gles-root:~# gles-troot:~# gles-teroot:~# gles-texroot:~# gles-tex root:~# gles-tex 1root:~# gles-tex 10vc4d: check: after 30 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xc0037438 (mode 3, frame 55) gles-tex: GL_RENDERER VC4 V3D 2.1, GL_VERSION OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a) gles-tex: PASS: VC4 V3D 2.1, 10 of 10 frames right (texture, depth test, colour and depth kept between jobs),  12:40:05
+s3a: prime-probe: GL_RENDERER VC4 V3D 2.1 prime-probe: FAIL: PRIME_FD_TO_HANDLE of vc4d's buffer on the render node (errno 22, EGL error 0x3000, GL error 0x0) RC-1  12:40:17
+s3b: prime-probe: GL_RENDERER VC4 V3D 2.1 prime-probe: frame 0: 0 pattern pixels left, 0 pixels differ from glReadPixels, cube 278824 of 1048576 pixels, hash 992e2a0a vc4d: check: after 60 s: PASS frames advance, errors [], ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa000000d (mode 2, frame 0) prime-probe: 300 frames at 1024x1024, 6.73 ms per frame (render+glFinish 6.12, SET_CRTC 0.61), import of 2 buffers 29.8 ms prime-probe: PASS: VC4 V3D 2.1, 1024v3d21d: client 11: closed; 302 jo 12:40:34
+s4: rc=1 in 0 s:  12:40:36
+steps rc=0 12:48:40
+(3out): GL_RENDERER: VC4 V3D 2.1 glmark2 Score: 52  FPS 33 12:48:40
+(3) rc file: RC-0; bad lines 0 12:48:40
+still answers 12:48:41
+all serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 refused 4 drawcall 0 12:48:44
+power cycle 12:48:57
+found after 28 s
+stable up build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 12:49:30

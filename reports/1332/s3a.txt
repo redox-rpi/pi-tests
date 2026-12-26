@@ -1,0 +1,57 @@
+### prime-probe; echo RC-$?  (typing 3.5 s, total 4.1 s)
+
+root:~# p
+root:~# pr
+root:~# pri
+root:~# prim
+root:~# prime
+root:~# prime-
+root:~# prime-p
+root:~# prime-pr
+root:~# prime-pro
+root:~# prime-prob
+root:~# prime-probe
+root:~# prime-probe;
+root:~# prime-probe; 
+root:~# prime-probe; e
+root:~# prime-probe; ec
+root:~# prime-probe; ech
+root:~# prime-probe; echo
+root:~# prime-probe; echo 
+root:~# prime-probe; echo R
+root:~# prime-probe; echo RC
+root:~# prime-probe; echo RC-
+root:~# prime-probe; echo RC-$
+root:~# prime-probe; echo RC-$?
+root:~# prime-probe; echo RC-$?
+
+prime-probe: VT 3
+
+prime-probe: connector 27, CRTC 22, mode 1920x1080
+
+v3d21d: client 7: closed; 0 BO(s) freed
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+
+
+MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:201] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7fffffffec20, 16))
+
+prime-probe: EGL_EXT_image_dma_buf_import yes, _modifiers yes
+
+prime-probe: GL_RENDERER VC4 V3D 2.1
+
+v3d21d: client 9: PRIME import refused: page 1 at 0x22ee000, not contiguous after 0x23bb000: V3D 2.1 has no MMU
+prime-probe: FAIL: PRIME_FD_TO_HANDLE of vc4d's buffer on the render node (errno 22, EGL error 0x3000, GL error 0x0)
+
+v3d21d: client 8: closed; 0 BO(s) freed
+v3d21d: client 9: closed; 1 call(s) refused (1 EINVAL); 0 BO(s) freed
+RC-1
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 
