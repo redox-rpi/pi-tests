@@ -1,0 +1,16 @@
+start 08:51:39
+staged build_id = "v0.11.0-dev-286-gdf73ae68+x0a7b+o6da5" 08:51:39
+power cycle 08:51:51
+found after 30 s
+A: redox-rpi v0.11.0-dev-286-gdf73ae68+x0a7b+o6da5 (netboot, 2026-12-26T08:39:08Z) | cpus 4 CPUs online | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 08:52:46
+A: redox-rpi v0.11.0-dev-286-gdf73ae68+x0a7b+o6da5 (netboot, 2026-12-26T08:39:08Z) | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 08:52:46
+s0: vc4tri: PASS: all RC-0 gles-tex: PASS: VC4 V3D 2.1, 10 of 10 frames right (texture, depth test, colour and depth kept between jobs), hash d27969c5, 4.19 ms per frame RC-0  08:52:56
+s1: vc4shot: channel 1 1920x1080, list at 2048, 1 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa00183d4 (mode 2, frame 24) prime-probe: GL_RENDERER VC4 V3D 2.1 v3d21d: client 7: PRIME import: BO 1, 8294400 bytes at 0x7800000 v3d21d: client 6: PRIME import: BO 1, 8294400 bytes at 0x7800000 v3d21d: client 6: PRIME import: BO 3, 8294400 bytes at 0x8800000 vc4shot: wrote /tmp/prime.ppm (6220817 bytes) vc4shot: channel 1 1920x1080, list at 2304, 1 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2048 stat 0xa00373fd (mode 2, frame 55) vc4shot: wrote /tmp/prime2.ppm (6220817 bytes) prime-probe: 3000 frames at 1920x1080, 11.87 ms per frame (render+glFinish 11.54, SET_C 08:53:56
+prime.ppm: got 6220817 bytes 08:54:31
+prime2.ppm: got 6220817 bytes 08:55:10
+desktop steps rc=0: vc4tri: PASS: job 3025, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other vc4tri: PASS: refused GEM_CLOSE of a handle that is not ours: No such file or directory (as it should) vc4tri: PASS: refused MMAP_BO of a handle that is not ours: No such file or directory (as it should) vc4tri: PASS: refused CREATE_BO of 0 bytes: Invalid argument (as it should) vc4tri: PASS: refused GET_PARAM 99: Invalid argument (as it should) vc4tri: PASS: refused CREATE_SHADER_BO without a program end: Invalid argument (as it should) vc4tri: PASS: refused SUBMIT_CL with a handle that is not ours: No such file or directory (as it should) vc4tri: PASS: refused SUBMIT_CL whose bin list does not end wit 08:59:37
+still answers 08:59:38
+all serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 v3d-reset-job 0 refused 2 prime-refused 0 08:59:41
+power cycle 08:59:53
+found after 29 s
+stable up build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 09:00:27

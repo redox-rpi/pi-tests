@@ -1,0 +1,265 @@
+### 1: ls /scheme; vc4tri; echo RC-$?  (0.4 s)
+chan	   disk.usb-dwc2+2-scsi	 gpio	 kernel.acpi	      null	    shm	  uds_dgram
+data	   display.vc4		 i2c	 kernel.dtb	      pipe	    spi	  uds_stream
+ddc	   display.vesa		 icmp	 log		      proc	    sudo  usb0
+debug	   displaymode		 initfs	 logging	      pty	    sys	  v3d
+dhcpd	   event		 input	 memory		      rand	    tcp	  zero
+disk.live  fbcon.2		 ip	 netcfg		      rpi-firmware  time
+disk.mmc   file			 irq	 network.usb_lan78xx  serio	    udp
+vc4tri: /dev/dri/renderD128: V3D_IDENT0 0x02443356, madvise 0
+vc4tri: PASS: job 3025, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other
+vc4tri: PASS: refused GEM_CLOSE of a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused MMAP_BO of a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused CREATE_BO of 0 bytes: Invalid argument (as it should)
+vc4tri: PASS: refused GET_PARAM 99: Invalid argument (as it should)
+vc4tri: PASS: refused CREATE_SHADER_BO without a program end: Invalid argument (as it should)
+vc4tri: PASS: refused SUBMIT_CL with a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused SUBMIT_CL whose bin list does not end with a flush: Invalid argument (as it should)
+vc4tri: PASS: refused SUBMIT_CL that renders into a shader BO: Invalid argument (as it should)
+[INFO vc4tri@src/header/sys_ioctl/redox/drm.rs:201] TODO: unimplemented DRM ioctl(5, 0x46, ReadWrite(0x7ffffffffa58, 16))
+vc4tri: PASS: refused GET_HANG_STATE (not passed on): Invalid argument (as it should)
+vc4tri: PASS: refused CREATE_BO with an 8-byte struct: Invalid argument (as it should)
+vc4tri: PASS: job 3026, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other
+vc4tri: PASS: all
+RC-0
+### 2a: desktop --yes  (1.9 s)
+Redox desktop (beta)
+Super+F2   back to the text console
+desktop    on the console: back to the desktop
+Super+T    a terminal
+Exit (launcher menu): back to the console,
+the desktop ends
+Known limits:
+- Slow: everything draws in software; dragging a
+window costs much of a core.
+- Exit (in the launcher menu) ends it and gives
+its memory back.
+- No browser, one screen resolution, no HDMI hotplug.
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+### 2b: pointer-bench --type user  (1.1 s)
+ion: command not found: pointer-bench
+### 2e0: pointer-bench --keys enter  (1.1 s)
+ion: command not found: pointer-bench
+### 2e1: pointer-bench --keys enter  (1.1 s)
+ion: command not found: pointer-bench
+### 2e2: pointer-bench --keys enter  (1.1 s)
+ion: command not found: pointer-bench
+### 3: grep -a -E 'GL|ERROR' /tmp/desktop.log; echo RC-$?  (0.3 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+2026-12-26T09-55-14.350+01:00 [orbital@orbital::compositor::gl:367 WARN] GL compositing on the GPU
+RC-0
+### 4term: pointer-bench --super t  (1.0 s)
+ion: command not found: pointer-bench
+### 4gd: gles-demo --window --frames 0 &> /tmp/gd.txt &  (0.3 s)
+ion: bg [0] 126
+### 4shot: vc4shot /tmp/desk.ppm; sleep 2; vc4shot /tmp/desk2.ppm; echo RC-$?  (6.9 s)
+vc4shot: channel 1 1920x1080, list at 2304, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa00061ac (mode 2, frame 6)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3372220416, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3416702976, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/desk.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2304, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa003d0e7 (mode 2, frame 61)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3372220416, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3416702976, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/desk2.ppm (6220817 bytes)
+RC-0
+### ps0: ps  (0.3 s)
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR    #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #3    F          00:00:00.04 00:00:00.00 85.0 KB 388 KB  1.33 MB initfs
+0     0     0     UB    #1    F          00:00:00.33 00:00:00.01 165 KB  848 KB  1.86 MB procmgr
+0     0     0     UB    #1    F          00:00:00.37 00:00:00.00 105 KB  1.28 MB 2.25 MB initnsmgr
+1     0     0     UB    #1    F          00:00:00.13 00:00:00.20 873 KB  72.0 KB 1.86 MB /scheme/initfs/bin/init
+2     0     0     UB    #0    F          00:00:00.00 00:00:00.00 597 KB  156 KB  3.58 MB /scheme/initfs/bin/logd
+2     0     0     UB    #3    F          00:00:00.01 00:00:00.00 597 KB  156 KB  3.58 MB /scheme/initfs/bin/logd
+3     0     0     UB    #1    F          00:00:00.00 00:00:00.00 593 KB  248 KB  1.76 MB /scheme/initfs/bin/randd
+4     0     0     UB    #3    F          00:00:00.00 00:00:00.00 525 KB  132 KB  1.56 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 449 KB  132 KB  1.50 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #3    F          00:00:00.00 00:00:00.00 557 KB  132 KB  1.62 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #1    F          00:00:00.00 00:00:00.00 449 KB  304 KB  1.66 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.75 MB 128 KB  2.77 MB /scheme/initfs/bin/ramfs
+9     0     0     US    #1    F          00:00:00.00 00:00:00.00 637 KB  224 KB  5.65 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #0    F          00:00:02.23 00:00:00.15 637 KB  224 KB  5.65 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #2    F          00:00:00.84 00:00:00.84 637 KB  224 KB  5.65 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #0    F          00:00:00.00 00:00:00.00 641 KB  124 KB  1.68 MB /scheme/initfs/bin/inputd
+11    0     0     UB    #1    F          00:00:00.36 00:00:00.01 553 KB  136 KB  1.61 MB /scheme/initfs/bin/lived
+12    0     0     UB    #3    F          00:00:00.19 00:00:00.04 669 KB  120 KB  1.67 MB /scheme/initfs/bin/vesad
+13    0     0     UB    #2    F          00:00:00.79 00:00:00.96 11.0 MB 172 KB  14.1 MB /scheme/initfs/bin/fbbootlogd
+14    0     0     UB    #0    F          00:00:00.27 00:00:00.09 605 KB  96.0 KB 1.61 MB /scheme/initfs/bin/bcm2835-sdhos
+17    0     0     UB    #2    F          00:00:04.37 00:00:02.43 20.5 MB 76.0 KB 20.9 MB /scheme/initfs/bin/redoxfs
+19    0     0     UB    #0    F          00:00:00.35 00:00:00.12 529 KB  212 KB  1.65 MB /usr/bin/ptyd
+21    0     0     UB    #1    F          00:00:00.00 00:00:00.00 625 KB  132 KB  1.68 MB /usr/bin/sudo
+23    0     0     UB    #2    F          00:00:02.72 00:00:01.44 1.06 MB 168 KB  2.06 MB /usr/bin/dwc2d
+23    0     0     US    #3    F          00:00:00.09 00:00:00.32 1.06 MB 168 KB  2.06 MB /usr/bin/dwc2d
+24    0     0     UB    #0    F          00:00:00.62 00:00:00.22 4.47 MB 16.1 MB 25.4 MB /usr/bin/vc4d
+24    0     0     UB    #0    F          00:00:00.00 00:00:00.00 4.47 MB 16.1 MB 25.4 MB /usr/bin/vc4d
+24    0     0     US    #3    F          00:00:02.39 00:00:02.41 4.47 MB 16.1 MB 25.4 MB /usr/bin/vc4d
+25    0     0     UB    #0    F          00:00:15.16 00:00:08.13 5.93 MB 14.2 MB 21.5 MB /usr/bin/v3d21d
+26    0     0     UB    #1    F          00:00:00.08 00:00:00.05 3.76 MB 8.05 MB 14.7 MB /usr/bin/fbcond
+27    0     0     UB    #3    F          00:00:00.80 00:00:00.92 789 KB  128 KB  1.80 MB /usr/bin/getty
+28    0     0     UB    #0    F          00:00:00.00 00:00:00.00 541 KB  96.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+29    0     0     UB    #1    F          00:00:00.00 00:00:00.00 541 KB  96.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+30    0     0     UB    #2    F          00:00:00.00 00:00:00.00 545 KB  96.0 KB 1.55 MB /usr/bin/bcm2835-spid
+31    0     0     US    #0    F          00:00:00.14 00:00:00.20 797 KB  112 KB  2.81 MB /usr/bin/logsink
+32    0     0     UB    #2    F          00:00:02.17 00:00:03.37 2.42 MB 344 KB  7.68 MB /usr/bin/netstack
+32    0     0     US    #0    F          00:00:00.00 00:00:00.00 2.42 MB 344 KB  7.68 MB /usr/bin/netstack
+32    0     0     US    #1    F          00:00:00.04 00:00:00.05 2.42 MB 344 KB  7.68 MB /usr/bin/netstack
+34    0     0     UB    #1    F          00:00:00.00 00:00:00.06 789 KB  128 KB  1.80 MB /usr/bin/getty
+36    0     0     UB    #3    F          00:00:00.04 00:00:00.17 3.05 MB 108 KB  3.61 MB /usr/bin/redoxfs
+37    0     0     UB    #0    F          00:00:00.00 00:00:00.01 1.20 MB 184 KB  2.35 MB /usr/bin/login
+39    0     0     US    #0    F          00:00:00.00 00:00:00.02 749 KB  128 KB  1.87 MB /usr/bin/timesync
+40    0     0     US    #2    F          00:00:00.15 00:00:00.21 649 KB  120 KB  1.68 MB /usr/bin/usbmountd
+41    0     0     UB    #1    F          00:00:00.00 00:00:00.02 973 KB  96.0 KB 1.92 MB /usr/bin/dhcpd
+42    0     0     UB    #2    F          00:00:00.00 00:00:00.00 841 KB  328 KB  7.89 MB /usr/bin/devshd
+42    0     0     UB    #1    F          00:00:00.00 00:00:00.00 841 KB  328 KB  7.89 MB /usr/bin/devshd
+42    0     0     UB    #0    F          00:00:00.00 00:00:00.01 841 KB  328 KB  7.89 MB /usr/bin/devshd
+42    0     0     UB    #2    F          00:00:00.12 00:00:00.20 841 KB  328 KB  7.89 MB /usr/bin/devshd
+44    0     0     UB    #1    F          00:00:00.26 00:00:00.28 1.26 MB 116 KB  2.29 MB /usr/bin/login
+45    0     0     UB    #1    F          00:00:00.01 00:00:00.03 4.13 MB 128 KB  5.42 MB /usr/bin/fatfsd
+46    0     0     UB    #1    F          00:00:00.13 00:00:00.18 3.01 MB 140 KB  4.14 MB /usr/bin/ion
+80    0     0     UB    #1    F          00:00:00.26 00:00:00.27 1.25 MB 120 KB  2.29 MB /usr/bin/login
+81    0     0     UB    #0    F          00:00:00.27 00:00:00.42 205 KB  3.09 MB 6.14 MB /usr/bin/ion
+81    0     0     US    #2    F          00:00:00.01 00:00:00.03 205 KB  3.09 MB 6.14 MB /usr/bin/ion
+90    0     0     UB    #1    F          00:00:00.00 00:00:00.00 3.01 MB 76.0 KB 4.00 MB /usr/bin/desktop
+92    0     0     UB    #0    F          00:00:01.99 00:00:01.06 35.9 MB 17.2 MB 56.4 MB /usr/bin/orbital
+92    0     0     UB    #0    F          00:00:00.00 00:00:00.00 35.9 MB 17.2 MB 56.4 MB /usr/bin/orbital
+95    0     0     US    #2    F          00:00:00.04 00:00:00.06 157 KB  3.00 MB 6.01 MB /usr/bin/desktop-session
+95    0     0     US    #3    F          00:00:00.04 00:00:00.06 157 KB  3.00 MB 6.01 MB /usr/bin/desktop-session
+96    0     0     UB    #1    F          00:00:00.00 00:00:00.00 165 KB  2.91 MB 4.00 MB /usr/bin/desktop-session
+97    0     0     UB    #3    F          00:00:00.00 00:00:00.00 165 KB  2.91 MB 4.00 MB /usr/bin/desktop-session
+98    0     0     UB    #1    F          00:00:00.01 00:00:00.03 4.84 MB 120 KB  6.04 MB /usr/bin/oomnotice
+99    0     0     UB    #0    F          00:00:00.09 00:00:00.17 7.93 MB 616 KB  9.68 MB /usr/bin/launcher
+107   0     0     UB    #3    F          00:00:00.00 00:00:00.00 161 KB  2.99 MB 6.01 MB /usr/bin/desktop-session
+108   0     0     UB    #1    F          00:00:00.03 00:00:00.08 4.75 MB 3.11 MB 9.10 MB /usr/bin/orbterm
+109   0     0     UB    #1    F          00:00:00.01 00:00:00.02 3.00 MB 76.0 KB 4.00 MB /usr/bin/desktop-welcome
+113   0     0     UB    #2    F          00:00:00.00 00:00:00.04 10.5 MB 188 KB  11.6 MB /usr/bin/head
+126   0     0     UB    #1    F          00:00:00.00 00:00:00.00 193 KB  3.02 MB 4.13 MB /usr/bin/ion
+127   0     0     UB    #0    F          00:00:07.86 00:00:11.78 30.1 MB 1.91 MB 33.1 MB /usr/bin/gles-demo
+133   0     0     UR+   #1    F          00:00:00.01 00:00:00.04 3.82 MB 120 KB  5.04 MB /usr/bin/ps
+### gles-demo pid 127
+### 5kill: kill 127; echo RC-$?  (0.5 s)
+RC-0
+### 5v: gles-demo --frames 60 --dump /tmp/gv; echo RC-$?  (1.5 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO gles-demo@src/header/sys_ioctl/redox/drm.rs:201] TODO: unimplemented DRM ioctl(7, 0x49, ReadWrite(0x7fffffffecf0, 16))
+gles-demo: GL_RENDERER VC4 V3D 2.1
+gles-demo: PASS: VC4 V3D 2.1, 60 frames right, window no, first frame hash 6a57ab1d, last f2de43ab, 11.27 ms per frame (GL 6.86, window 0.00)
+RC-0
+### 5s: LIBGL_ALWAYS_SOFTWARE=1 gles-demo --frames 60 --dump /tmp/gs; echo RC-$?  (2.0 s)
+gles-demo: GL_RENDERER softpipe
+gles-demo: PASS: softpipe, 60 frames right, window no, first frame hash ab8011d9, last 9388f063, 14.59 ms per frame (GL 10.06, window 0.00)
+RC-0
+### 5cmp: gles-demo --compare /tmp/gv-last.ppm /tmp/gs-last.ppm; echo RC-$?  (0.4 s)
+gles-demo: PASS: compare /tmp/gv-last.ppm /tmp/gs-last.ppm: 151 of 65536 pixels differ by more than 8 (0.23 %), largest difference 223
+RC-0
+### 5ls: ls -l /tmp/gv* /tmp/gs*  (0.3 s)
+-rw-r--r-- 1 root root 196623 Dec 26 09:56 /tmp/gs-first.ppm
+-rw-r--r-- 1 root root 196623 Dec 26 09:56 /tmp/gs-last.ppm
+-rw-r--r-- 1 root root 196623 Dec 26 09:56 /tmp/gv-first.ppm
+-rw-r--r-- 1 root root 196623 Dec 26 09:56 /tmp/gv-last.ppm
+### 6ps: ps  (5.1 s)
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR    #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR    #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #3    F          00:00:00.04 00:00:00.00 85.0 KB 388 KB  1.33 MB initfs
+0     0     0     UB    #0    F          00:00:00.36 00:00:00.02 165 KB  824 KB  1.83 MB procmgr
+0     0     0     UB    #1    F          00:00:00.38 00:00:00.00 105 KB  1.31 MB 2.28 MB initnsmgr
+1     0     0     UB    #1    F          00:00:00.13 00:00:00.20 873 KB  72.0 KB 1.86 MB /scheme/initfs/bin/init
+2     0     0     UB    #0    F          00:00:00.00 00:00:00.00 597 KB  156 KB  3.58 MB /scheme/initfs/bin/logd
+2     0     0     UB    #0    F          00:00:00.01 00:00:00.00 597 KB  156 KB  3.58 MB /scheme/initfs/bin/logd
+3     0     0     UB    #1    F          00:00:00.00 00:00:00.00 601 KB  264 KB  1.78 MB /scheme/initfs/bin/randd
+4     0     0     UB    #3    F          00:00:00.00 00:00:00.00 525 KB  132 KB  1.56 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 449 KB  132 KB  1.50 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #3    F          00:00:00.00 00:00:00.00 557 KB  132 KB  1.62 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #1    F          00:00:00.00 00:00:00.00 449 KB  332 KB  1.69 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.75 MB 128 KB  2.77 MB /scheme/initfs/bin/ramfs
+9     0     0     US    #1    F          00:00:00.00 00:00:00.00 637 KB  224 KB  5.65 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #2    F          00:00:02.27 00:00:00.15 637 KB  224 KB  5.65 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #0    F          00:00:00.88 00:00:00.88 637 KB  224 KB  5.65 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #0    F          00:00:00.00 00:00:00.00 641 KB  124 KB  1.68 MB /scheme/initfs/bin/inputd
+11    0     0     UB    #2    F          00:00:00.43 00:00:00.01 553 KB  136 KB  1.61 MB /scheme/initfs/bin/lived
+12    0     0     UB    #3    F          00:00:00.19 00:00:00.04 669 KB  120 KB  1.67 MB /scheme/initfs/bin/vesad
+13    0     0     UB    #2    F          00:00:00.79 00:00:00.96 11.0 MB 172 KB  14.1 MB /scheme/initfs/bin/fbbootlogd
+14    0     0     UB    #0    F          00:00:00.27 00:00:00.09 605 KB  96.0 KB 1.61 MB /scheme/initfs/bin/bcm2835-sdhos
+17    0     0     UB    #2    F          00:00:05.04 00:00:02.93 20.5 MB 84.0 KB 20.9 MB /scheme/initfs/bin/redoxfs
+19    0     0     UB    #0    F          00:00:00.42 00:00:00.12 541 KB  200 KB  1.65 MB /usr/bin/ptyd
+21    0     0     UB    #1    F          00:00:00.00 00:00:00.00 625 KB  132 KB  1.68 MB /usr/bin/sudo
+23    0     0     UB    #0    F          00:00:02.81 00:00:01.46 1.06 MB 168 KB  2.06 MB /usr/bin/dwc2d
+23    0     0     US    #0    F          00:00:00.09 00:00:00.33 1.06 MB 168 KB  2.06 MB /usr/bin/dwc2d
+24    0     0     UB    #2    F          00:00:00.62 00:00:00.22 4.47 MB 16.1 MB 25.4 MB /usr/bin/vc4d
+24    0     0     UB    #0    F          00:00:00.00 00:00:00.00 4.47 MB 16.1 MB 25.4 MB /usr/bin/vc4d
+24    0     0     US    #3    F          00:00:02.39 00:00:02.41 4.47 MB 16.1 MB 25.4 MB /usr/bin/vc4d
+25    0     0     UB    #2    F          00:00:15.38 00:00:08.25 5.66 MB 13.0 MB 20.0 MB /usr/bin/v3d21d
+26    0     0     UB    #1    F          00:00:00.08 00:00:00.05 3.76 MB 8.05 MB 14.7 MB /usr/bin/fbcond
+27    0     0     UB    #2    F          00:00:00.80 00:00:00.93 789 KB  128 KB  1.80 MB /usr/bin/getty
+28    0     0     UB    #0    F          00:00:00.00 00:00:00.00 541 KB  96.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+29    0     0     UB    #1    F          00:00:00.00 00:00:00.00 541 KB  96.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+30    0     0     UB    #2    F          00:00:00.00 00:00:00.00 545 KB  96.0 KB 1.55 MB /usr/bin/bcm2835-spid
+31    0     0     US    #1    F          00:00:00.15 00:00:00.21 797 KB  112 KB  2.81 MB /usr/bin/logsink
+32    0     0     UB    #0    F          00:00:02.32 00:00:03.55 2.42 MB 344 KB  7.68 MB /usr/bin/netstack
+32    0     0     US    #0    F          00:00:00.00 00:00:00.00 2.42 MB 344 KB  7.68 MB /usr/bin/netstack
+32    0     0     US    #1    F          00:00:00.04 00:00:00.05 2.42 MB 344 KB  7.68 MB /usr/bin/netstack
+34    0     0     UB    #1    F          00:00:00.00 00:00:00.06 789 KB  128 KB  1.80 MB /usr/bin/getty
+36    0     0     UB    #3    F          00:00:00.04 00:00:00.17 3.05 MB 108 KB  3.61 MB /usr/bin/redoxfs
+37    0     0     UB    #0    F          00:00:00.00 00:00:00.01 1.20 MB 184 KB  2.35 MB /usr/bin/login
+39    0     0     US    #0    F          00:00:00.00 00:00:00.02 749 KB  128 KB  1.87 MB /usr/bin/timesync
+40    0     0     US    #0    F          00:00:00.15 00:00:00.22 649 KB  120 KB  1.68 MB /usr/bin/usbmountd
+41    0     0     UB    #1    F          00:00:00.00 00:00:00.02 973 KB  96.0 KB 1.92 MB /usr/bin/dhcpd
+42    0     0     UB    #2    F          00:00:00.00 00:00:00.00 841 KB  328 KB  7.89 MB /usr/bin/devshd
+42    0     0     UB    #1    F          00:00:00.00 00:00:00.00 841 KB  328 KB  7.89 MB /usr/bin/devshd
+42    0     0     UB    #0    F          00:00:00.00 00:00:00.01 841 KB  328 KB  7.89 MB /usr/bin/devshd
+42    0     0     UB    #0    F          00:00:00.18 00:00:00.32 841 KB  328 KB  7.89 MB /usr/bin/devshd
+44    0     0     UB    #1    F          00:00:00.26 00:00:00.28 1.26 MB 116 KB  2.29 MB /usr/bin/login
+45    0     0     UB    #1    F          00:00:00.01 00:00:00.03 4.13 MB 128 KB  5.42 MB /usr/bin/fatfsd
+46    0     0     UB    #1    F          00:00:00.13 00:00:00.18 3.01 MB 140 KB  4.14 MB /usr/bin/ion
+80    0     0     UB    #1    F          00:00:00.26 00:00:00.27 1.25 MB 120 KB  2.29 MB /usr/bin/login
+81    0     0     UB    #0    F          00:00:00.39 00:00:00.61 3.10 MB 136 KB  4.14 MB /usr/bin/ion
+90    0     0     UB    #1    F          00:00:00.00 00:00:00.00 3.01 MB 76.0 KB 4.00 MB /usr/bin/desktop
+92    0     0     UB    #2    F          00:00:02.06 00:00:01.10 36.1 MB 17.0 MB 56.4 MB /usr/bin/orbital
+92    0     0     UB    #0    F          00:00:00.00 00:00:00.00 36.1 MB 17.0 MB 56.4 MB /usr/bin/orbital
+95    0     0     US    #3    F          00:00:00.04 00:00:00.06 157 KB  3.00 MB 6.01 MB /usr/bin/desktop-session
+95    0     0     US    #0    F          00:00:00.05 00:00:00.07 157 KB  3.00 MB 6.01 MB /usr/bin/desktop-session
+96    0     0     UB    #1    F          00:00:00.00 00:00:00.00 165 KB  2.91 MB 4.00 MB /usr/bin/desktop-session
+97    0     0     UB    #3    F          00:00:00.00 00:00:00.00 165 KB  2.91 MB 4.00 MB /usr/bin/desktop-session
+98    0     0     UB    #1    F          00:00:00.01 00:00:00.03 4.84 MB 120 KB  6.04 MB /usr/bin/oomnotice
+99    0     0     UB    #2    F          00:00:00.10 00:00:00.18 7.93 MB 616 KB  9.68 MB /usr/bin/launcher
+107   0     0     UB    #3    F          00:00:00.00 00:00:00.00 161 KB  2.99 MB 6.01 MB /usr/bin/desktop-session
+108   0     0     UB    #2    F          00:00:00.03 00:00:00.08 4.75 MB 3.11 MB 9.10 MB /usr/bin/orbterm
+109   0     0     UB    #1    F          00:00:00.01 00:00:00.02 3.00 MB 76.0 KB 4.00 MB /usr/bin/desktop-welcome
+113   0     0     UB    #2    F          00:00:00.00 00:00:00.04 10.5 MB 188 KB  11.6 MB /usr/bin/head
+147   0     0     UR+   #1    F          00:00:00.00 00:00:00.03 3.82 MB 120 KB  5.04 MB /usr/bin/ps
+### gd: cat /tmp/gd.txt  (0.3 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO gles-demo@src/header/sys_ioctl/redox/drm.rs:201] TODO: unimplemented DRM ioctl(6, 0x49, ReadWrite(0x7fffffffecf0, 16))
+gles-demo: GL_RENDERER VC4 V3D 2.1
+### dlog: cat /tmp/desktop.log  (0.3 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO orbital@src/header/sys_ioctl/redox/drm.rs:201] TODO: unimplemented DRM ioctl(11, 0x49, ReadWrite(0x7fffffffd740, 16))
+2026-12-26T09-55-14.350+01:00 [orbital@orbital::compositor::gl:367 WARN] GL compositing on the GPU
+[INFO orbital@src/header/sys_ioctl/redox/drm.rs:201] TODO: unimplemented DRM ioctl(11, 0x49, ReadWrite(0x7fffffffe050, 16))
+ion: bg [0] 97
+failed to load icon None
+### sum: sha256sum /tmp/desk.ppm /tmp/desk2.ppm /tmp/gv*.ppm /tmp/gs*.ppm  (0.6 s)
+590c2ba27d885f396811e1ff6a757d4b0759d05146553779969fb1c16f8ceee1  /tmp/desk.ppm
+58b6f133a86fe2ec30eea397a92657d03ff5e67077b3dafdce3802cf73006ffe  /tmp/desk2.ppm
+f1c24866f9f9c748226a23b573cd5dc4e7e7607f66f591074ce21596598545e9  /tmp/gv-first.ppm
+199d1e733a2106d4c7c3659212d077648b47d98b169417f799704dfe5247ec5b  /tmp/gv-last.ppm
+b945603817d31af92ce906f4c33fc96e6cf8d034df8a3dbf10fda0d057257e4c  /tmp/gs-first.ppm
+f3517bfa3dad91ee6a9aeb5b2489b117f00d44b47b7720a7c3a9a65213acbb7e  /tmp/gs-last.ppm
+### fetched /tmp/desk.ppm: 6220817 bytes, stats (1920, 1080, 0.5623757295875825, 507)
+### fetched /tmp/desk2.ppm: 6220817 bytes, stats (1920, 1080, 0.5623757295875825, 505)
+### fetched /tmp/gv-first.ppm: 196623 bytes, stats (256, 256, 0.7345936131581758, 4)
+### fetched /tmp/gv-last.ppm: 196623 bytes, stats (256, 256, 0.7359820570330022, 4)
+### fetched /tmp/gs-first.ppm: 196623 bytes, stats (256, 256, 0.7343800064082024, 6)
+### fetched /tmp/gs-last.ppm: 196623 bytes, stats (256, 256, 0.7355548435330557, 7)
