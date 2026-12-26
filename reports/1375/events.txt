@@ -1,0 +1,22 @@
+staged ~/redox-rpi-usb/keep/p1626b-pi400-090cbe05 (build_id = "v0.11.0-dev-166-g090cbe05+xfb1a+oc98d") 22:32:32
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-166-g090cbe05+xfb1a+oc98d (netboot, 2026-12-26T20:55:47Z) 22:33:25
+(1) boot: login 22:33:25
+(1) usbhidd spawned for 1.4 at boot: 2 22:34:16
+(2) round 1: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 7 s 22:34:42
+(2) round 2: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 7 s 22:35:08
+(2) round 3: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 7 s 22:35:34
+(2) round 4: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 7 s 22:36:00
+(2) round 5: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 1 s 22:36:36
+(2) round 6: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 7 s 22:37:02
+(2) round 7: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 7 s 22:37:28
+(2) round 8: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 7 s 22:37:54
+(2) round 9: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 7 s 22:38:19
+(2) round 10: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 7 s 22:38:46
+(2) round 11: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 1 s 22:39:21
+(2) round 12: power on port 4 1, split errors (status 24) 2, attach 1.4 1, usbhidd spawned 2, status not read 0, still running 0, after 7 s 22:39:47
+(3) ps usbhidd lines: 3 22:39:50
+(3) pi-test rc=1: FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to file '/scheme/data/pi-test.txt': No such device (os error 19)|PASS starts: 0 of 300 failed| 22:40:15
+serial: panicked at 1, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, still running 0 22:40:15
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 22:40:15
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 22:41:03
+usual image back: login 22:41:03

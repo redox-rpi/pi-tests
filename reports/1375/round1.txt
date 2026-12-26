@@ -1,0 +1,48 @@
+]0;root: /home/rootroot:~# e]0;root: /home/rootroot:~# ec]0;root: /home/rootroot:~# ech]0;root: /home/rootroot:~# echo]0;root: /home/rootroot:~# echo ]0;root: /home/rootroot:~# echo "]0;root: /home/rootroot:~# echo "1vc4d: check: after 60 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2176 active 2176 stat 0xa00dc291 (mode 2, frame 28)
+]0;root: /home/rootroot:~# echo "1.netstack-watch: alive at 60 s, idle for 0 s, 2455 events (901 network), 895 frames in
+]0;root: /home/rootroot:~# echo "1.4]0;root: /home/rootroot:~# echo "1.4 ]0;root: /home/rootroot:~# echo "1.4 p]0;root: /home/rootroot:~# echo "1.4 po]0;root: /home/rootroot:~# echo "1.4 pow]0;root: /home/rootroot:~# echo "1.4 powe]0;root: /home/rootroot:~# echo "1.4 power]0;root: /home/rootroot:~# echo "1.4 power"]0;root: /home/rootroot:~# echo "1.4 power" ]0;root: /home/rootroot:~# echo "1.4 power" >]0;root: /home/rootroot:~# echo "1.4 power" > ]0;root: /home/rootroot:~# echo "1.4 power" > /]0;root: /home/rootroot:~# echo "1.4 power" > /t]0;root: /home/rootroot:~# echo "1.4 power" > /tm]0;root: /home/rootroot:~# echo "1.4 power" > /tmp]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/u]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/us]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usb]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbh]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbhu]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbhub]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbhubd]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbhubd-]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbhubd-c]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbhubd-cy]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbhubd-cyc]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbhubd-cycl]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbhubd-cycle]0;root: /home/rootroot:~# echo "1.4 power" > /tmp/usbhubd-cycle
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 2026-12-26T23-34-22.373+01:00 [@usbhubd:276 INFO] usb-trace: port 1.4 power off (test)
+2026-12-26T23-34-22.400+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002942000, status: 00200005, control: 00000425 } failed with event Trb { data: 0000000002941000, status: 24000005, control: 05058000 }
+2026-12-26T23-34-22.404+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2941000 left after 41.4 s
+2026-12-26T23-34-22.407+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+2026-12-26T23-34-22.406+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002943000, status: 00200008, control: 00000425 } failed with event Trb { data: 0000000002940010, status: 24000008, control: 05038000 }
+2026-12-26T23-34-22.414+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2940010 left after 41.4 s
+2026-12-26T23-34-22.416+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+2026-12-26T23-34-24.548+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.2 endp EndpNum(1) In 4 bytes slot 3 dci 3 trb 0x2938000 waiting 63.6 s; ctx state 1 trdp 0x2938001 (a 0x60001 b 0x4003e)
+2026-12-26T23-34-26.387+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(0x0))
+2026-12-26T23-34-26.390+01:00 [@usbhubd:296 INFO] power on port 4
+2026-12-26T23-34-26.395+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 56 for port 1.4
+2026-12-26T23-34-26.399+01:00 [@xhcid::xhci::device:297 INFO] driver process 56 for port 1.4 ended: exit status: 1
+2026-12-26T23-34-26.402+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 57 for port 1.4
+2026-12-26T23-34-26.406+01:00 [@xhcid::xhci::device:297 INFO] driver process 57 for port 1.4 ended: exit status: 1
+2026-12-26T23-34-27.419+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-26T23-34-27.422+01:00 [@usbhubd:339 INFO] reset port 4
+2026-12-26T23-34-28.436+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T23-34-28.460+01:00 [@usbhubd:161 INFO] attach port 1.4 at xHCI speed 2
+2026-12-26T23-34-28.462+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-26T23-34-28.467+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T23-34-28.469+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-26T23-34-28.542+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+2026-12-26T23-34-28.567+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-26T23-34-28.579+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-26T23-34-28.606+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-26T23-34-28.609+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-26T23-34-28.611+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-26T23-34-28.619+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-26T23-34-28.619+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-26T23-34-28.624+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T23-34-28.645+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-26T23-34-28.692+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-26T23-34-32.551+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2940000 waiting 3.9 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T23-34-32.553+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x293f010 waiting 3.9 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T23-34-34.555+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.2 endp EndpNum(1) In 4 bytes slot 3 dci 3 trb 0x2938000 waiting 73.6 s; ctx state 1 trdp 0x2938001 (a 0x60001 b 0x4003e)
