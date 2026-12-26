@@ -1,0 +1,18 @@
+start 15:12:41
+staged ~/redox-rpi-usb/keep/p922-pi400-f0cd1ad0 (build_id = "v0.11.0-dev-164-gf0cd1ad0+xfb1a+oc98d") 15:12:41
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-164-gf0cd1ad0+xfb1a+oc98d (netboot, 2026-12-26T14:55:17Z) 15:13:28
+serial ps0 done 15:13:54
+(1) usbhidd after boot: 53 0 0 UB #0 F 00:00:00.00 00:00:00.01 753 KB 112 KB 1.79 MB /usr/lib/drivers/us|54 0 0 UB #2 F 00:00:00.00 00:00:00.01 753 KB 112 KB 1.79 MB /usr/lib/drivers/us| 15:13:54
+serial c1 done 15:14:02
+serial ps1 done 15:14:36
+(2) round 1: usbhidd 63 0 0 UB #0 F 00:00:00.02 00:00:00.04 753 KB 112 KB 1.79 MB /usr/lib/drivers/us|64 0 0 UB #2 F 00:00:00.01 00:00:00.03 753 KB 112 KB 1.79 MB /usr/lib/drivers/us| 15:14:36
+serial c2 done 15:16:14
+serial ps2 done 15:16:47
+(2) round 2: usbhidd 71 0 0 UB #0 F 00:00:00.01 00:00:00.04 753 KB 112 KB 1.79 MB /usr/lib/drivers/us|72 0 0 UB #0 F 00:00:00.01 00:00:00.03 753 KB 112 KB 1.79 MB /usr/lib/drivers/us| 15:16:47
+serial c3 done 15:18:25
+serial ps3 done 15:18:58
+(2) round 3: usbhidd 79 0 0 UB #0 F 00:00:00.01 00:00:00.03 753 KB 112 KB 1.79 MB /usr/lib/drivers/us|80 0 0 UB #2 F 00:00:00.01 00:00:00.03 753 KB 112 KB 1.79 MB /usr/lib/drivers/us| 15:18:58
+serial: killing 6, ended 6, still running 0, attach 1.4 4, panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 15:19:04
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 15:19:04
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 15:19:39
+usual image back: login 15:19:39
