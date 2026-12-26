@@ -1,0 +1,138 @@
+
+vc4d: check: after 60 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2176 active 2176 stat 0xa00bc2f6 (mode 2, frame 60)
+[src/initnsmgr.rs:62 WARN] Scheme orbital not found in namespace
+[src/initnsmgr.rs:62 WARN] Scheme ddc not found in namespace
+vc4d: check: after 120 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2176 active 2176 stat 0xa0000007 (mode 2, frame 0)
+vc4d: vblank: 60 interrupts; flips shown on the interrupt 58, on the timer 1
+2026-12-26T17-14-29.862Z [smolnetd@netstack::router:62 WARN] No route found for destination: <addr>
+vc4d: no primary plane, firmware list again
+2026-12-26T17-18-08.271Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+2026-12-26T17-18-08.384Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+2026-12-26T17-18-08.792Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+2026-12-26T17-18-08.887Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+2026-12-26T17-18-09.023Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+2026-12-26T17-18-09.080Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+fbbootlogd: another VT is active, display released
+2026-12-26T17-18-10.760Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+2026-12-26T17-18-10.895Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+2026-12-26T17-18-10.999Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+2026-12-26T17-18-11.112Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+[src/initnsmgr.rs:140 WARN] nsmgr: scheme orbital ended, registering it again
+[src/initnsmgr.rs:140 WARN] nsmgr: scheme orbital ended, registering it again
+kernel::syscall::fs:WARN -- funmap passed length 0x21fc00 instead of 0x220000
+vc4d: vblank: 600 interrupts; flips shown on the interrupt 446, on the timer 4
+kernel::syscall::fs:WARN -- funmap passed length 0x21fc00 instead of 0x220000
+2026-12-26T17-24-29.871Z [smolnetd@netstack::router:55 WARN] No route found for destination: <addr>
+kernel::syscall::fs:WARN -- funmap passed length 0x21fc00 instead of 0x220000
+kernel::syscall::fs:WARN -- funmap passed length 0x6400 instead of 0x7000
+[src/initnsmgr.rs:62 WARN] Scheme ddc not found in namespace
+[src/initnsmgr.rs:140 WARN] nsmgr: scheme orbital ended, registering it again
+kernel::syscall::fs:WARN -- funmap passed length 0x21fc00 instead of 0x220000
+kernel::syscall::fs:WARN -- funmap passed length 0x21fc00 instead of 0x220000
+kernel::syscall::fs:WARN -- funmap passed length 0x21fc00 instead of 0x220000
+kernel::syscall::fs:WARN -- funmap passed length 0x21fc00 instead of 0x220000
+kernel::syscall::fs:WARN -- funmap passed length 0x6400 instead of 0x7000
+kernel::arch::aarch64::interrupt::exception:ERROR -- FATAL: Not an SVC induced synchronous exception (ty=111100)
+FAR_EL1: 0x7e08
+ELR_EL1: 00000000005E3478
+SPSR_EL1: 0000000080000000
+ESR_EL1: 00000000F2000001
+SP_EL0: 00007FFFFFFFD650
+X0:    0000000000000000
+X1:    0000000000000000
+X2:    0000000000620098
+X3:    0000000000000002
+X4:    00007FFFFFFFD430
+X5:    0000000000000003
+X6:    0000000000000000
+X7:    0000000000000000
+X8:    0000000000000001
+X9:    0000000000000000
+X10:   0000000000000000
+X11:   FFFFFFFFFFFFFFFF
+X12:   0000000000653EFC
+X13:   0000000000000018
+X14:   0000000000003131
+X15:   000000000098967F
+X16:   0000000000000001
+X17:   00007FFFFFFFCF10
+X18:   8080808080808080
+X19:   0000000000000001
+X20:   0000000000000001
+X21:   0000000000013290
+X22:   0000000000012FF0
+X23:   00000000005B3ABC
+X24:   00007FFFFFFFEED0
+X25:   00000000000132A8
+X26:   00007FFFFFFFE240
+X27:   0000000000007D20
+X28:   00007FFFFFFFE620
+X29:   00007FFFFFFFD650
+X30:   000000000040A028
+  FP 00007fffffffd650: PC 0000000000409954
+  FP 00007fffffffd660: PC 000000000040a2f8
+  FP 00007fffffffd670: PC 0000000000404388
+  FP 00007fffffffd680: PC 0000000000409960
+  FP 00007fffffffd690: PC 00000000005af548
+  FP 00007fffffffd710: PC 00000000005b3880
+  FP 00007fffffffd770: PC 00000000005b383c
+  FP 00007fffffffd7b0: PC 0000000000400e80
+  FP 00007fffffffd7f0: PC 00000000005bce9c
+  FP 00007fffffffd840: PC 0000000000463c7c
+  FP 00007fffffffec00: PC 00000000004638c0
+  FP 00007ffffffff1d0: PC 000000000047c688
+  FP 00007ffffffffcd0: PC 0000000000481558
+  FP 00007ffffffffd40: PC 00000000005e43d0
+  <Invalid next frame pointer 0x000000002aec891d; stack walk ended>
+  FP ffff80001865fd10: PC ffffff0000039cd4
+    FFFFFF0000036E80+2E54
+    <kernel::arch::aarch64::interrupt::handler::InterruptStack>::trace
+  FP ffff80001865fdc0: PC ffffff00000a4cc4
+    FFFFFF00000A49EC+02D8
+    kernel::arch::aarch64::interrupt::exception::synchronous_exception_at_el0::inner
+  FP ffff80001865fe80: PC ffffff0000099ea4
+    FFFFFF0000099E40+0064
+    synchronous_exception_at_el0
+  FP ffff80001865fee0: PC 00000000f2000001
+  00007fffffffd650: GUARD PAGE
+kernel::context::signal:INFO -- EXCEPTION RAISED, CPU #0, PID 277, NAME /usr/bin/ion, CONTEXT 325
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Desktop: `pkg install rpi-desktop`, then type `desktop`.
+Games for it: `pkg install sopwith` (7 MB) or `pkg install ri-li` (140 MB).
+
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# c]0;root: /home/rootroot:~# ca]0;root: /home/rootroot:~# cat]0;root: /home/rootroot:~# cat ]0;root: /home/rootroot:~# cat /]0;root: /home/rootroot:~# cat /h]0;root: /home/rootroot:~# cat /ho]0;root: /home/rootroot:~# cat /hom]0;root: /home/rootroot:~# cat /home]0;root: /home/rootroot:~# cat /home/]0;root: /home/rootroot:~# cat /home/u]0;root: /home/rootroot:~# cat /home/us]0;root: /home/rootroot:~# cat /home/use]0;root: /home/rootroot:~# cat /home/user]0;root: /home/rootroot:~# cat /home/user/]0;root: /home/rootroot:~# cat /home/user/v]0;root: /home/rootroot:~# cat /home/user/vp]0;root: /home/rootroot:~# cat /home/user/vp-]0;root: /home/rootroot:~# cat /home/user/vp-w]0;root: /home/rootroot:~# cat /home/user/vp-wi]0;root: /home/rootroot:~# cat /home/user/vp-win]0;root: /home/rootroot:~# cat /home/user/vp-wind]0;root: /home/rootroot:~# cat /home/user/vp-windo]0;root: /home/rootroot:~# cat /home/user/vp-window]0;root: /home/rootroot:~# cat /home/user/vp-window.]0;root: /home/rootroot:~# cat /home/user/vp-window.t]0;root: /home/rootroot:~# cat /home/user/vp-window.tx]0;root: /home/rootroot:~# cat /home/user/vp-window.txt]0;root: /home/rootroot:~# cat /home/user/vp-window.txt ]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /h]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /ho]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /hom]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/u]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/us]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/use]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/v]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp-]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp-f]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp-fu]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp-ful]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp-full]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp-full.]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp-full.t]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp-full.tx]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp-full.txt]0;root: /home/rootroot:~# cat /home/user/vp-window.txt /home/user/vp-full.txt
+vidplay: video h264 1280x720 yuv420p, 30.00 fps, 3.0 Mbit/s; sound aac 48000 Hz, 2 channels
+vidplay: h264 1280x720, 30.00 fps, 30.0 s, sound aac, in a window of 960x580
+vidplay: PASS: 600 of 605 frames shown in 20.01 s, 0 late, 0 skipped, off the clock by 9.9 ms (at most 14.1 ms), 0 gaps in the sound, paused for 0.0 s
+vidplay: window 960x580: 30.0 frames a second, 5.9 ms a frame to convert and scale
+vidplay: video h264 1280x720 yuv420p, 30.00 fps, 3.0 Mbit/s; sound aac 48000 Hz, 2 channels
+vidplay: h264 1280x720, 30.00 fps, 30.0 s, sound aac, in a window of 960x580
+vidplay: PASS: 599 of 604 frames shown in 20.03 s, 0 late, 1 skipped, off the clock by 26.8 ms (at most 63.2 ms), 0 gaps in the sound, paused for 0.0 s
+vidplay: window 1920x1080, full screen: 29.9 frames a second, 18.2 ms a frame to convert and scale
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# e]0;root: /home/rootroot:~# ex]0;root: /home/rootroot:~# exi]0;root: /home/rootroot:~# exit]0;root: /home/rootroot:~# exit
+2026-12-26T17-30-30.283Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.11.0-dev-150-gc6bf8f50+x4aa4+o1751 (sdcard, 2026-12-23T13:39:43Z)
+experiments: cosmic-apps-source(pkg) desktop(pkg) desktop-via-pkg keyboard-de netsurf(pkg) orbital(pkg) orbital-apps(pkg) pi400 pi400-mem pkg-hold pkg-repo redox-fatfs2 rpi-fb sound timesync tuxtype(pkg) wifi
+
+⏎                                                                                redox login: redox login: 2026-12-26T17-30-30.427Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+fbbootlogd: another VT is active, display released
+2026-12-26T17-30-33.586Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+2026-12-26T17-30-33.731Z [@inputd:169 WARN] switch to non-existent VT #3 was requested
+vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+fbbootlogd: another VT is active, display released
