@@ -1,0 +1,15 @@
+start 15:37:38 (network boot, no card)
+sha ok 15:37:38
+staged ~/redox-rpi-graphics/keep/gm19-netboot (build_id = "v0.11.0-dev-291-g03f710e4+x1276+o6da5") 15:37:38
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-291-g03f710e4+x1276+o6da5 (netboot, 2026-12-26T15:23:06Z) 15:38:19
+build up: login 15:38:19
+(1) gles-probe: GL_RENDERER V3D 4.2.14, GL_VERSION OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)|gles-probe: PASS: V3D 4.2.14, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 0.65 ms per frame|RC-0| 15:38:46
+(2) v3dprobe: v3dd: PASS: 100 of 100 jobs through /scheme/v3d right, 20 us average, 70 us max (daemon side)|RC-0|v3dprobe: render: PASS: a red triangle on 0xffff8020, drawn by the QPUs through bin and render control lists|v3dprobe: render: PASS: 100 of 100 CopyShaders frames through /scheme/v3d right, 76 us average, 202 us max (bin + render, daemon side)|RC-0| 15:39:09
+(3)  FPS: 21 FrameTime: 48.814 ms| FPS: 8 FrameTime: 130.980 ms| FPS: 10 FrameTime: 100.648 ms|                                  glmark2 Score: 12 |RC-0| 15:40:01
+(4) RC-0| Success 27 Failure 0 Unknown 6 15:40:22
+(5)     GL_RENDERER:    V3D 4.2.14|                                  glmark2 Score: 83 |RC-0| FPS lines 33 16:00:28
+(6) gles-probe: GL_RENDERER V3D 4.2.14, GL_VERSION OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)|gles-probe: PASS: V3D 4.2.14, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 0.69 ms per frame|RC-0| 16:00:33
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, v3dd lines 12, CREATE_BO 0, v3dd reset 2, timeout 0, mmu 3, unimplemented DRM ioctl 28207 16:00:36
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 16:00:36
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 16:01:12
+usual image back: login 16:01:12

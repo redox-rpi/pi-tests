@@ -1,0 +1,6 @@
+v3dd: V3D 42 powered up
+v3dd: interrupt: /scheme/irq/phandle-1/0,74,4
+v3dd: MMU on: v3dd's page table at 0x4000000, scratch page at 0x3d51000
+v3dd: ready: /scheme/v3d
+v3dprobe: v3dd: stats: bos 21 frees 20 jobs 110 cl_jobs 10 failed 0 mmu_faults 0 resets 0 job_us_max 81 outomem 0 overflow_chunks 1 spaces 1 spaces_made 2 space_loaded 2 irq /scheme/irq/phandle-1/0,74,4 irqs 120 irq_wakeups 113 timer_wakeups 7 maps 7 unmaps 7 live_bos 0 submitted 110 done_through 110 queued 0 running - zombies 0 pieces_bos 0
+v3dprobe: render: v3dd stats: bos 31 frees 30 jobs 210 cl_jobs 110 failed 0 mmu_faults 0 resets 0 job_us_max 202 outomem 0 overflow_chunks 1 spaces 1 spaces_made 3 space_loaded 3 irq /scheme/irq/phandle-1/0,74,4 irqs 320 irq_wakeups 320 timer_wakeups 107 maps 7 unmaps 7 live_bos 0 submitted 210 done_through 210 queued 0 running - zombies 0 pieces_bos 0
