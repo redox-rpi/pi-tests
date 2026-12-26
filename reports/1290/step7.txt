@@ -1,0 +1,53 @@
+1 headset <headphones> (classic, connected)
+    Fetching  [  0%] [00:00:00] [                                     ] 0/2 (0s)    Fetching metadata [  0%] [00:00:00] [                             ] 0/2 (0s)    Fetching rpi-desktop [  0%] [00:00:00] [                          ] 0/2 (0s)    Fetching rpi-desktop [ 50%] [00:00:00] [=============>            ] 1/2 (0s)    Fetching bluetooth-app [ 50%] [00:00:00] [============>           ] 1/2 (0s)    Fetching bluetooth-app [100%] [00:00:00] [========================] 2/2 (0s)    Fetching bluetooth-app [ 20%] [00:00:00] [====>                  ] 2/10 (0s)    Fetching orbital [ 20%] [00:00:00] [=====>                       ] 2/10 (0s)    Fetching orbital [ 30%] [00:00:00] [========>                    ] 3/10 (0s)    Fetching orbdata [ 30%] [00:00:00] [========>                    ] 3/10 (0s)    Fetching orbdata [ 40%] [00:00:00] [===========>                 ] 4/10 (0s)    Fetching orbterm [ 40%] [00:00:00] [===========>                 ] 4/10 (0s)    Fetching orbterm [ 50%] [00:00:00] [==============>              ] 5/10 (0s)    Fetching orbutils [ 50%] [00:00:00] [==============>             ] 5/10 (0s)    Fetching orbutils [ 60%] [00:00:00] [================>           ] 6/10 (0s)    Fetching desktop-runas [ 60%] [00:00:00] [=============>         ] 6/10 (0s)    Fetching desktop-runas [ 70%] [00:00:00] [================>      ] 7/10 (0s)    Fetching oomnotice [ 70%] [00:00:00] [==================>        ] 7/10 (0s)    Fetching oomnotice [ 80%] [00:00:00] [=====================>     ] 8/10 (0s)    Fetching oomnotice [ 90%] [00:00:00] [========================>  ] 9/10 (0s)Fetch complete.
+
+Packages to install:
+  + bluetooth-app
+  + desktop-runas
+  + oomnotice
+  + orbdata
+  + orbital
+  + orbterm
+  + orbutils
+  + rpi-desktop
+
+  Download size:  15.4 MB
+  Install size:   15.4 MB
+
+  Committing  [  0%] [00:00:00] [                                    ] 0/62 (0s)  Committing changes [  0%] [00:00:00] [                             ] 0/62 (0s)  Committing changes [  2%] [00:00:00] [>                            ] 1/62 (0s)  Committing changes [  3%] [00:00:00] [>                            ] 2/62 (0s)  Committing changes [  5%] [00:00:00] [=>                           ] 3/62 (0s)  Committing changes [  6%] [00:00:00] [=>                           ] 4/62 (0s)  Committing changes [  8%] [00:00:00] [==>                          ] 5/62 (0s)  Committing changes [ 10%] [00:00:00] [==>                          ] 6/62 (0s)  Committing changes [ 11%] [00:00:00] [===>                         ] 7/62 (0s)  Committing changes [ 13%] [00:00:00] [===>                         ] 8/62 (0s)  Committing changes [ 15%] [00:00:00] [====>                        ] 9/62 (0s)  Committing changes [ 16%] [00:00:00] [====>                       ] 10/62 (0s)  Committing changes [ 18%] [00:00:00] [====>                       ] 11/62 (0s)  Committing changes [ 19%] [00:00:00] [=====>                      ] 12/62 (0s)  Committing changes [ 21%] [00:00:00] [=====>                      ] 13/62 (0s)  Committing changes [ 23%] [00:00:00] [======>                     ] 14/62 (0s)  Committing changes [ 24%] [00:00:00] [======>                     ] 15/62 (0s)  Committing changes [ 26%] [00:00:00] [=======>                    ] 16/62 (0s)  Committing changes [ 27%] [00:00:00] [=======>                    ] 17/62 (0s)  Committing changes [ 29%] [00:00:00] [========>                   ] 18/62 (0s)  Committing changes [ 35%] [00:00:00] [=========>                  ] 22/62 (0s)  Committing changes [ 74%] [00:00:00] [====================>       ] 46/62 (0s)Commit complete.
+K 0
+⏎                                                                                root:~# root:~# 
+1 classic held - headset <headphones>
+⏎                                                                                root:~# root:~# 
+1 classic connected audio headset <headphones>
+T3 0
+⏎                                                                                root:~# root:~# 
+route hw (sound card)
+output hdmi
+outputs hdmi
+default hdmi (built-in)
+stream sbc 44100 Hz JointStereo 16 blocks 8 subbands Loudness bitpool 39, 250 kbit/s, 7 frames per packet
+ring 0 of 1408 frames
+streams 2
+packets 0
+frames 0
+underruns 0
+late 0
+resyncs 0
+sink_errors 0
+⏎                                                                                root:~# root:~# 
+bt
+O2 0
+audiod: btaudio: playing to the Bluetooth headphones
+T4 0
+⏎                                                                                root:~# root:~# 
+LIST-END
+chip on
+firmware 1108
+adapter hci0
+baud 919095
+connected 0
+starts 1
+audio none
+changes 15
+⏎                                                                                root:~# root:~# 
