@@ -1,0 +1,20 @@
+start 23:22:45
+sha ok 23:22:48
+staged build_id = "v0.11.0-dev-345-geabf300a+x7da2+o6da5" 23:22:48
+boot: redox-rpi v0.11.0-dev-345-geabf300a+x7da2+o6da5 (netboot, 2026-12-26T23:08:29Z) 23:23:24
+(1) RELIBC-TESTS rc=0 23:24:20
+(1) compare rc=0; NEW 0; 363 tests, 0 failed (0 known, 0 flaky, 0 new), 2 fixed 23:24:20
+(1) NEW/FAIL:  23:24:20
+(2) fetch C-0; rc=129 0/5, other rc: rc=0 rc=0 rc=0 rc=0 rc=0 ; SIGTRAP 0; EXCEPTION RAISED 0; ESR F2000001 0 23:24:54
+(3) R-0 P-0 ; errors 0 23:25:11
+(3) K-0 A-0  23:26:31
+(3) sshd start: D-0 23:26:33
+(3) ssh 1 rc=0: login-ok  23:26:42
+(3) ssh 2 rc=0: login-ok  23:26:43
+(3) ssh 3 rc=0: login-ok  23:26:44
+(3) ssh -tt rc=0: dev  filesystem.toml  include  nonexistent  ssl	   usr| 23:27:02
+(3) key and repo file removed: RM-0 23:27:03
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 23:27:34
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 23:27:37
+power cycle 23:27:49
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 23:28:24
