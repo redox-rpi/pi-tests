@@ -1,0 +1,27 @@
+v3dd: V3D 42 powered up
+v3dd: interrupt: /scheme/irq/phandle-1/0,74,4
+v3dd: MMU on: v3dd's page table at 0x5000000, scratch page at 0x4c4d000
+v3dd: ready: /scheme/v3d
+experiments: glmark2 kerncheck mesa-v3d netstack-watch oom-test pi400 scanf-pipe service-sleep v3d-ioctl v3d-power v3dd
+v3dd: state: CT0CS 0x20 CT0CA 0x1015d20, CT1CS 0x0 CT1CA 0xd4f1ed, BFC 0x2c, RFC 0x2c, CTL_INT_STS 0x8
+v3dd: csd: CSD_STATUS 0x0, CTL_INT_STS 0x8, HUB_INT_STS 0x0, GMP_STATUS 0x30
+v3dd: csd: MMU_CTL 0x60d0c01, MMU_VIO_ADDR 0x0 (address 0x0), MMU_VIO_ID 0x0
+v3dd: reset: V3D_ERR_STAT 0x1000
+v3dd: reset: done, MMU set up again (resets so far: 1)
+v3dd: job failed: bin job: out of memory after 16 overflow chunks; V3D reset
+v3dd: state: CT0CS 0x20 CT0CA 0x100aa38, CT1CS 0x0 CT1CA 0x0, BFC 0x0, RFC 0x0, CTL_INT_STS 0x8
+v3dd: csd: CSD_STATUS 0x0, CTL_INT_STS 0x8, HUB_INT_STS 0x0, GMP_STATUS 0x30
+v3dd: csd: MMU_CTL 0x60d0c01, MMU_VIO_ADDR 0x0 (address 0x0), MMU_VIO_ID 0x0
+v3dd: reset: V3D_ERR_STAT 0x1000
+v3dd: reset: done, MMU set up again (resets so far: 2)
+v3dd: job failed: bin job: out of memory after 16 overflow chunks; V3D reset
+v3dd: state: CT0CS 0x20 CT0CA 0x100ba38, CT1CS 0x0 CT1CA 0x0, BFC 0x0, RFC 0x0, CTL_INT_STS 0x8
+v3dd: csd: CSD_STATUS 0x0, CTL_INT_STS 0x8, HUB_INT_STS 0x0, GMP_STATUS 0x30
+v3dd: csd: MMU_CTL 0x60d0c01, MMU_VIO_ADDR 0x0 (address 0x0), MMU_VIO_ID 0x0
+v3dd: reset: V3D_ERR_STAT 0x1000
+v3dd: reset: done, MMU set up again (resets so far: 3)
+v3dd: job failed: bin job: out of memory after 16 overflow chunks; V3D reset
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# v]0;root: /home/rootroot:~# v3]0;root: /home/rootroot:~# v3d]0;root: /home/rootroot:~# v3dp]0;root: /home/rootroot:~# v3dpr]0;root: /home/rootroot:~# v3dpro]0;root: /home/rootroot:~# v3dprob]0;root: /home/rootroot:~# v3dprobe]0;root: /home/rootroot:~# v3dprobe ]0;root: /home/rootroot:~# v3dprobe -]0;root: /home/rootroot:~# v3dprobe --]0;root: /home/rootroot:~# v3dprobe --v]0;root: /home/rootroot:~# v3dprobe --vi]0;root: /home/rootroot:~# v3dprobe --via]0;root: /home/rootroot:~# v3dprobe --via-]0;root: /home/rootroot:~# v3dprobe --via-v]0;root: /home/rootroot:~# v3dprobe --via-v3]0;root: /home/rootroot:~# v3dprobe --via-v3d]0;root: /home/rootroot:~# v3dprobe --via-v3dd]0;root: /home/rootroot:~# v3dprobe --via-v3dd ]0;root: /home/rootroot:~# v3dprobe --via-v3dd -]0;root: /home/rootroot:~# v3dprobe --via-v3dd --]0;root: /home/rootroot:~# v3dprobe --via-v3dd --l]0;root: /home/rootroot:~# v3dprobe --via-v3dd --lo]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loo]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loop]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1;]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; e]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; ec]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; ech]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo R]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo RC]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo RC-]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo RC-$]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo RC-$?
+v3dprobe: v3dd: BOs: code 0x100000, uniforms 0x101000, result 0x102000
+v3dprobe: v3dd: stats: bos 12710 frees 12694 jobs 4627 cl_jobs 4626 failed 3 mmu_faults 0 resets 3 job_us_max 8171 outomem 45 overflow_chunks 16 spaces 1 spaces_made 8 space_loaded 8 irq /scheme/irq/phandle-1/0,74,4 irqs 9294 irq_wakeups 9293 timer_wakeups 2254 maps 12639 unmaps 12639 live_bos 0 submitted 4627 done_through 4627 queued 0 running - zombies 0 pieces_bos 0
+v3dprobe: v3dd: PASS: 1 of 1 jobs through /scheme/v3d right, 14 us average, 14 us max (daemon side)

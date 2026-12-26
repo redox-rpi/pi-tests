@@ -1,0 +1,17 @@
+start 17:38:26 (network boot, no card)
+sha ok 17:38:27
+staged ~/redox-rpi-graphics/keep/gm19-netboot (build_id = "v0.11.0-dev-291-g03f710e4+x1276+o6da5") 17:38:27
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-291-g03f710e4+x1276+o6da5 (netboot, 2026-12-26T15:23:06Z) 17:39:20
+build up: login 17:39:20
+(1) [build] duration=5:[INFO glmark2-es2-null@src/header/sys_ioctl/redox/drm.rs:183] TODO: unimplemented DRM ioctl(6, 0xc1, ReadWrite(0x7ffffffff958, 24))| FPS: 111 FrameTime: 9.032 ms|RC-0| drm-unimpl 556 17:39:59
+(2) [build] duration=5:netstack-watch: alive at 60 s, idle for 0 s, 1983 events (878 network), 886 frames in| FPS: 16064 FrameTime: 0.062 ms|RC-0| drm-unimpl 0 17:40:18
+(3) [build] duration=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff950): not implemented| FPS: 440 FrameTime: 2.278 ms|RC-0| drm-unimpl 0 17:40:36
+(4) [build] duration=5:[INFO glmark2-es2-null@src/header/sys_ioctl/redox/drm.rs:183] TODO: unimplemented DRM ioctl(6, 0xc1, ReadWrite(0x7ffffffff958, 24))| FPS: 111 FrameTime: 9.032 ms|RC-0| drm-unimpl 556 17:40:53
+(5) [build] duration=5:[INFO glmark2-es2-null@src/header/sys_ioctl/redox/drm.rs:183] TODO: unimplemented DRM ioctl(6, 0xc1, ReadWrite(0x7ffffffff948, 24))| FPS: 111 FrameTime: 9.032 ms|RC-0| drm-unimpl 556 17:41:12
+(6) [build] duration=5:[INFO glmark2-es2-null@src/header/sys_ioctl/redox/drm.rs:183] TODO: unimplemented DRM ioctl(6, 0xc1, ReadWrite(0x7ffffffff948, 24))| FPS: 111 FrameTime: 9.032 ms|RC-0| drm-unimpl 556 17:41:45
+(7) gles-probe: PASS: V3D 4.2.14, 200 of 200 frames right, 2080 red pixels, hash 57aafac5, 0.39 ms per frame|RC-0| drm-unimpl 0 17:41:51
+(8) v3dprobe: v3dd: stats: bos 12710 frees 12694 jobs 4627 cl_jobs 4626 failed 3 mmu_faults 0 resets 3 job_us_max 8171 outomem 45 overflow_chunks 16 spaces 1 spaces_made 8 space_loaded 8 irq /scheme/irq/p|v3dprobe: v3dd: PASS: 1 of 1 jobs through /scheme/v3d right, 14 us average, 14 us max (daemon side)|RC-0| 17:41:58
+serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, v3dd lines 27, v3dd reset 10, timeout 0, unimplemented DRM ioctl 2224 17:42:01
+row 325 files back (build_id = "v0.10.0-dev-132-ga0355293+x5d1b+o6da5") 17:42:01
+boot: login, U-Boot retries 0, banner: redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 (netboot, 2026-12-17T03:52:55Z) 17:42:49
+usual image back: login 17:42:49
