@@ -1,0 +1,393 @@
+### pkg --yes update bluetooth bt bt-firmware; echo P $?  (typing 7.8 s, total 17.1 s)
+
+root:~# pkg updatedwc2d: USB works again after 1 restart(s); timeouts 2 halt-failures 5 restarts 1 device-resets 0 suppressed 0
+dwc2d: drop: 61.8 s ago: first timeout: address 3 on channel 4
+dwc2d: drop: 61.8 s ago: HFNUM 0x1d4b3fff>0x1d4b3fff GINTSTS 0x75008829 GINTMSK 0x2000000 HAINT 0x0 HPRT0 0x100a GRSTCTL 0x80000000 GNPTXSTS 0x80400 HPTXSTS 0x25070400 GAHBCFG 0x21 GUSBCFG 0x20401400 PCGCCTL 0x0
+dwc2d: drop: 61.8 s ago: ch0 idle address 1 endpoint 0 out HCCHAR 0x500040 HCINT 0x0>0x0 HCTSIZ 0x0>0x0 HCDMA 0xc3a82000>0xc3a82000
+dwc2d: drop: 61.8 s ago: ch3 idle address 2 endpoint 1 in HCCHAR 0x9e8808 HCINT 0x0>0x0 HCTSIZ 0x80080008>0x80080008 HCDMA 0xc4888000>0xc4888000
+dwc2d: drop: 61.8 s ago: ch4 busy address 3 endpoint 1 in HCCHAR 0x80de8804 HCINT 0x0>0x0 HCTSIZ 0x80004>0x80004 HCDMA 0xc48f3000>0xc48f3000
+dwc2d: drop: 60.9 s ago: controller stuck (a channel did not halt), restart 1 (core reset): timeouts 1 halt-failures 2 restarts 0 device-resets 0 suppressed 0; GINTSTS 0x75008829 HPRT0 0x100a HFNUM 0x1d4b3fff GRSTCTL 0x80000000 GNPTXSTS 0x80400 HPTXSTS 0x25070400 HAINT 0x0; ch0 HCCHAR 0x500040 HCINT 0x0 HCTSIZ 0x0; ch3 HCCHAR 0x9e8808 HCINT 0x0 HCTSIZ 0x80080008; ch4 HCCHAR 0xc0de8804 HCINT 0x0 HCTSIZ 0x80004
+dwc2d: drop: now: throttled 0x00000000
+dwc2d: drop: now: arm_clock 1000000000
+
+root:~# pkg update
+root:~# pkg update
+root:~# pkg update
+root:~# pkg -
+root:~# pkg --
+root:~# pkg --y
+root:~# pkg --ye
+root:~# pkg --yes
+root:~# pkg --yes 
+root:~# pkg --yes u
+root:~# pkg --yes up
+root:~# pkg --yes upd
+root:~# pkg --yes upda
+root:~# pkg --yes updat
+root:~# pkg --yes update
+root:~# pkg --yes update 
+root:~# pkg --yes update b
+root:~# pkg --yes update bl
+root:~# pkg --yes update blu
+root:~# pkg --yes update blue
+root:~# pkg --yes update bluet
+root:~# pkg --yes update blueto
+root:~# pkg --yes update bluetoo
+root:~# pkg --yes update bluetoot
+root:~# pkg --yes update bluetooth
+root:~# pkg --yes update bluetooth 
+root:~# pkg --yes update bluetooth b
+root:~# pkg --yes update bluetooth bt
+root:~# pkg --yes update bluetooth bt 
+root:~# pkg --yes update bluetooth bt b
+root:~# pkg --yes update bluetooth bt bt
+root:~# pkg --yes update bluetooth bt bt-
+root:~# pkg --yes update bluetooth bt bt-f
+root:~# pkg --yes update bluetooth bt bt-fi
+root:~# pkg --yes update bluetooth bt bt-fir
+root:~# pkg --yes update bluetooth bt bt-firm
+root:~# pkg --yes update bluetooth bt bt-firmw
+root:~# pkg --yes update bluetooth bt bt-firmwa
+root:~# pkg --yes update bluetooth bt bt-firmwar
+root:~# pkg --yes update bluetooth bt bt-firmware
+root:~# pkg --yes update bluetooth bt bt-firmware;
+root:~# pkg --yes update bluetooth bt bt-firmware; 
+root:~# pkg --yes update bluetooth bt bt-firmware; e
+root:~# pkg --yes update bluetooth bt bt-firmware; ec
+root:~# pkg --yes update bluetooth bt bt-firmware; ech
+root:~# pkg --yes update bluetooth bt bt-firmware; echo
+root:~# pkg --yes update bluetooth bt bt-firmware; echo 
+root:~# pkg --yes update bluetooth bt bt-firmware; echo P
+root:~# pkg --yes update bluetooth bt bt-firmware; echo P 
+root:~# pkg --yes update bluetooth bt bt-firmware; echo P $
+root:~# pkg --yes update bluetooth bt bt-firmware; echo P $?
+root:~# pkg --yes update bluetooth bt bt-firmware; echo P $?
+
+    Fetching  [  0%] [00:00:00] [                                     ] 0/2 (0s)
+    Fetching metadata [  0%] [00:00:00] [                             ] 0/2 (0s)
+    Fetching bt [  0%] [00:00:00] [                                   ] 0/2 (0s)
+    Fetching bt [ 50%] [00:00:00] [=================>                 ] 1/2 (0s)
+    Fetching bt-firmware [ 50%] [00:00:00] [=============>            ] 1/2 (0s)
+    Fetching bt-firmware [100%] [00:00:00] [==========================] 2/2 (0s)
+
+Fetch complete.
+
+
+
+Packages to update:
+
+  ~ bt
+
+  ~ bt-firmware
+
+
+
+  Download size:  3.93 MB
+
+  Install size:   3.93 MB
+
+  Uninstall size: 3.89 MB
+
+
+
+ Downloading  [  0%] [00:00:00] [                     ] 0 B/3.72 MiB (0 B/s, 0s)
+ Downloading bt.pkgar [  0%] [00:00:00] [             ] 0 B/3.72 MiB (0 B/s, 0s)
+ Downloading bt.pkgar [  0%] [00:00:00] [] 8.00 KiB/3.72 MiB (210.85 KiB/s, 18s)
+ Downloading bt.pkgar [  0%] [00:00:00] [] 11.95 KiB/3.72 MiB (213.06 KiB/s, 18s)                                                                               
+
+ Downloading bt.pkgar [  1%] [00:00:00] [] 19.95 KiB/3.72 MiB (220.36 KiB/s, 17s)                                                                               
+
+ Downloading bt.pkgar [  1%] [00:00:00] [] 27.95 KiB/3.72 MiB (228.76 KiB/s, 17s)                                                                               
+
+ Downloading bt.pkgar [  1%] [00:00:00] [] 35.95 KiB/3.72 MiB (238.70 KiB/s, 16s)                                                                               
+
+ Downloading bt.pkgar [  1%] [00:00:00] [] 43.95 KiB/3.72 MiB (250.29 KiB/s, 15s)                                                                               
+
+ Downloading bt.pkgar [  1%] [00:00:00] [] 49.14 KiB/3.72 MiB (263.74 KiB/s, 14s)                                                                               
+
+ Downloading bt.pkgar [  1%] [00:00:00] [] 55.78 KiB/3.72 MiB (340.29 KiB/s, 11s)                                                                               
+
+ Downloading bt.pkgar [  2%] [00:00:00] [] 63.78 KiB/3.72 MiB (519.58 KiB/s, 7s)
+ Downloading bt.pkgar [  2%] [00:00:00] [] 71.72 KiB/3.72 MiB (526.72 KiB/s, 7s)
+ Downloading bt.pkgar [  2%] [00:00:00] [] 73.05 KiB/3.72 MiB (542.93 KiB/s, 7s)
+ Downloading bt.pkgar [  2%] [00:00:00] [] 81.05 KiB/3.72 MiB (590.75 KiB/s, 6s)
+ Downloading bt.pkgar [  2%] [00:00:00] [] 83.92 KiB/3.72 MiB (596.40 KiB/s, 6s)
+ Downloading bt.pkgar [  2%] [00:00:00] [] 91.92 KiB/3.72 MiB (671.33 KiB/s, 6s)
+ Downloading bt.pkgar [  3%] [00:00:00] [] 99.92 KiB/3.72 MiB (676.02 KiB/s, 5s)
+ Downloading bt.pkgar [  3%] [00:00:00] [] 107.92 KiB/3.72 MiB (681.49 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [  3%] [00:00:00] [] 110.48 KiB/3.72 MiB (686.27 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [  3%] [00:00:00] [] 118.48 KiB/3.72 MiB (787.25 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [  3%] [00:00:00] [] 119.78 KiB/3.72 MiB (789.06 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [  3%] [00:00:00] [] 121.11 KiB/3.72 MiB (807.65 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [  4%] [00:00:00] [] 134.39 KiB/3.72 MiB (813.78 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [  4%] [00:00:00] [] 166.26 KiB/3.72 MiB (819.47 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [  6%] [00:00:00] [] 211.70 KiB/3.72 MiB (821.02 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [  7%] [00:00:00] [] 247.56 KiB/3.72 MiB (819.28 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [  7%] [00:00:00] [] 280.73 KiB/3.72 MiB (813.61 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [  8%] [00:00:00] [] 298.00 KiB/3.72 MiB (793.15 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [  8%] [00:00:00] [] 315.26 KiB/3.72 MiB (789.24 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 10%] [00:00:00] [] 362.00 KiB/3.72 MiB (779.86 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 10%] [00:00:00] [] 391.50 KiB/3.72 MiB (770.07 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 11%] [00:00:00] [] 407.43 KiB/3.72 MiB (757.71 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 11%] [00:00:00] [] 429.98 KiB/3.72 MiB (753.36 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 12%] [00:00:00] [] 441.96 KiB/3.72 MiB (733.76 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [ 12%] [00:00:00] [] 445.92 KiB/3.72 MiB (725.49 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [ 14%] [00:00:00] [] 517.92 KiB/3.72 MiB (719.64 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [ 15%] [00:00:00] [] 555.07 KiB/3.72 MiB (716.33 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [ 15%] [00:00:00] [] 588.56 KiB/3.72 MiB (711.79 KiB/s, 5s)                                                                               
+
+ Downloading bt.pkgar [ 16%] [00:00:00] [] 621.73 KiB/3.72 MiB (708.51 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 18%] [00:00:01] [] 684.40 KiB/3.72 MiB (706.65 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 19%] [00:00:01] [] 705.65 KiB/3.72 MiB (704.69 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 19%] [00:00:01] [] 732.21 KiB/3.72 MiB (702.66 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 20%] [00:00:01] [] 763.01 KiB/3.72 MiB (700.78 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 20%] [00:00:01] [] 770.98 KiB/3.72 MiB (697.79 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 21%] [00:00:01] [] 789.57 KiB/3.72 MiB (694.66 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 21%] [00:00:01] [] 813.48 KiB/3.72 MiB (691.71 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 22%] [00:00:01] [] 829.41 KiB/3.72 MiB (688.32 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 22%] [00:00:01] [] 853.32 KiB/3.72 MiB (684.90 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 23%] [00:00:01] [] 881.46 KiB/3.72 MiB (681.68 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 24%] [00:00:01] [] 905.37 KiB/3.72 MiB (678.59 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 24%] [00:00:01] [] 921.30 KiB/3.72 MiB (675.36 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 25%] [00:00:01] [] 940.15 KiB/3.72 MiB (671.84 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 25%] [00:00:01] [] 962.72 KiB/3.72 MiB (668.65 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 26%] [00:00:01] [] 999.91 KiB/3.72 MiB (665.37 KiB/s, 4s)                                                                               
+
+ Downloading bt.pkgar [ 27%] [00:00:01] [] 1013.19 KiB/3.72 MiB (653.24 KiB/s, 4s)                                                                              
+
+ Downloading bt.pkgar [ 27%] [00:00:01] [] 1021.19 KiB/3.72 MiB (649.72 KiB/s, 4s)                                                                              
+
+ Downloading bt.pkgar [ 27%] [00:00:01] [>] 1.01 MiB/3.72 MiB (649.67 KiB/s, 4s)
+ Downloading bt.pkgar [ 27%] [00:00:01] [>] 1.01 MiB/3.72 MiB (649.63 KiB/s, 4s)
+ Downloading bt.pkgar [ 29%] [00:00:01] [>] 1.07 MiB/3.72 MiB (646.97 KiB/s, 4s)
+ Downloading bt.pkgar [ 30%] [00:00:02] [>] 1.11 MiB/3.72 MiB (644.57 KiB/s, 4s)
+ Downloading bt.pkgar [ 31%] [00:00:02] [>] 1.16 MiB/3.72 MiB (642.11 KiB/s, 4s)
+ Downloading bt.pkgar [ 33%] [00:00:02] [>] 1.21 MiB/3.72 MiB (640.81 KiB/s, 4s)
+ Downloading bt.pkgar [ 34%] [00:00:02] [>] 1.26 MiB/3.72 MiB (639.09 KiB/s, 4s)
+ Downloading bt.pkgar [ 35%] [00:00:02] [>] 1.30 MiB/3.72 MiB (638.26 KiB/s, 4s)
+ Downloading bt.pkgar [ 36%] [00:00:02] [>] 1.32 MiB/3.72 MiB (637.36 KiB/s, 4s)
+ Downloading bt.pkgar [ 37%] [00:00:02] [>] 1.36 MiB/3.72 MiB (636.32 KiB/s, 4s)
+ Downloading bt.pkgar [ 37%] [00:00:02] [>] 1.39 MiB/3.72 MiB (635.59 KiB/s, 4s)
+ Downloading bt.pkgar [ 38%] [00:00:02] [>] 1.43 MiB/3.72 MiB (634.86 KiB/s, 4s)
+ Downloading bt.pkgar [ 39%] [00:00:02] [>] 1.46 MiB/3.72 MiB (634.21 KiB/s, 4s)
+ Downloading bt.pkgar [ 40%] [00:00:02] [>] 1.47 MiB/3.72 MiB (633.39 KiB/s, 4s)
+ Downloading bt.pkgar [ 40%] [00:00:02] [>] 1.50 MiB/3.72 MiB (632.69 KiB/s, 4s)
+ Downloading bt.pkgar [ 41%] [00:00:02] [>] 1.53 MiB/3.72 MiB (631.82 KiB/s, 4s)
+ Downloading bt.pkgar [ 42%] [00:00:02] [>] 1.56 MiB/3.72 MiB (631.22 KiB/s, 4s)
+ Downloading bt.pkgar [ 44%] [00:00:02] [>] 1.62 MiB/3.72 MiB (630.71 KiB/s, 3s)
+ Downloading bt.pkgar [ 46%] [00:00:02] [>] 1.70 MiB/3.72 MiB (630.55 KiB/s, 3s)
+ Downloading bt.pkgar [ 47%] [00:00:02] [>] 1.74 MiB/3.72 MiB (630.63 KiB/s, 3s)
+ Downloading bt.pkgar [ 48%] [00:00:02] [>] 1.77 MiB/3.72 MiB (630.82 KiB/s, 3s)
+ Downloading bt.pkgar [ 49%] [00:00:02] [>] 1.83 MiB/3.72 MiB (631.13 KiB/s, 3s)
+ Downloading bt.pkgar [ 50%] [00:00:03] [>] 1.84 MiB/3.72 MiB (630.28 KiB/s, 3s)
+ Downloading bt.pkgar [ 50%] [00:00:03] [>] 1.85 MiB/3.72 MiB (629.88 KiB/s, 3s)
+ Downloading bt.pkgar [ 50%] [00:00:03] [>] 1.86 MiB/3.72 MiB (629.88 KiB/s, 3s)
+ Downloading bt.pkgar [ 50%] [00:00:03] [>] 1.87 MiB/3.72 MiB (629.88 KiB/s, 3s)
+ Downloading bt.pkgar [ 53%] [00:00:03] [>] 1.97 MiB/3.72 MiB (630.01 KiB/s, 3s)
+ Downloading bt.pkgar [ 54%] [00:00:03] [>] 2.00 MiB/3.72 MiB (630.33 KiB/s, 3s)
+ Downloading bt.pkgar [ 55%] [00:00:03] [>] 2.04 MiB/3.72 MiB (630.68 KiB/s, 3s)
+ Downloading bt.pkgar [ 55%] [00:00:03] [>] 2.06 MiB/3.72 MiB (630.94 KiB/s, 3s)
+ Downloading bt.pkgar [ 56%] [00:00:03] [>] 2.08 MiB/3.72 MiB (630.97 KiB/s, 3s)
+ Downloading bt.pkgar [ 56%] [00:00:03] [>] 2.10 MiB/3.72 MiB (631.05 KiB/s, 3s)
+ Downloading bt.pkgar [ 57%] [00:00:03] [>] 2.14 MiB/3.72 MiB (631.14 KiB/s, 3s)
+ Downloading bt.pkgar [ 58%] [00:00:03] [>] 2.17 MiB/3.72 MiB (631.28 KiB/s, 3s)
+ Downloading bt.pkgar [ 60%] [00:00:03] [>] 2.22 MiB/3.72 MiB (631.45 KiB/s, 2s)
+ Downloading bt.pkgar [ 60%] [00:00:03] [>] 2.25 MiB/3.72 MiB (631.64 KiB/s, 2s)
+ Downloading bt.pkgar [ 61%] [00:00:03] [>] 2.28 MiB/3.72 MiB (631.78 KiB/s, 2s)
+ Downloading bt.pkgar [ 62%] [00:00:03] [>] 2.30 MiB/3.72 MiB (631.92 KiB/s, 2s)
+ Downloading bt.pkgar [ 62%] [00:00:03] [>] 2.31 MiB/3.72 MiB (631.97 KiB/s, 2s)
+ Downloading bt.pkgar [ 63%] [00:00:03] [>] 2.32 MiB/3.72 MiB (631.91 KiB/s, 2s)
+ Downloading bt.pkgar [ 63%] [00:00:03] [>] 2.35 MiB/3.72 MiB (631.79 KiB/s, 2s)
+ Downloading bt.pkgar [ 64%] [00:00:03] [>] 2.38 MiB/3.72 MiB (631.66 KiB/s, 2s)
+ Downloading bt.pkgar [ 65%] [00:00:03] [>] 2.40 MiB/3.72 MiB (631.48 KiB/s, 2s)
+ Downloading bt.pkgar [ 65%] [00:00:04] [>] 2.42 MiB/3.72 MiB (631.27 KiB/s, 2s)
+ Downloading bt.pkgar [ 66%] [00:00:04] [>] 2.44 MiB/3.72 MiB (631.00 KiB/s, 2s)
+ Downloading bt.pkgar [ 66%] [00:00:04] [>] 2.46 MiB/3.72 MiB (630.64 KiB/s, 2s)
+ Downloading bt.pkgar [ 66%] [00:00:04] [>] 2.47 MiB/3.72 MiB (629.19 KiB/s, 2s)
+ Downloading bt.pkgar [ 67%] [00:00:04] [>] 2.48 MiB/3.72 MiB (628.57 KiB/s, 2s)
+ Downloading bt.pkgar [ 67%] [00:00:04] [>] 2.48 MiB/3.72 MiB (628.56 KiB/s, 2s)
+ Downloading bt.pkgar [ 68%] [00:00:04] [>] 2.54 MiB/3.72 MiB (628.16 KiB/s, 2s)
+ Downloading bt.pkgar [ 69%] [00:00:04] [>] 2.55 MiB/3.72 MiB (627.66 KiB/s, 2s)
+ Downloading bt.pkgar [ 69%] [00:00:04] [>] 2.57 MiB/3.72 MiB (627.09 KiB/s, 2s)
+ Downloading bt.pkgar [ 70%] [00:00:04] [>] 2.59 MiB/3.72 MiB (626.08 KiB/s, 2s)
+ Downloading bt.pkgar [ 70%] [00:00:04] [>] 2.59 MiB/3.72 MiB (625.78 KiB/s, 2s)
+ Downloading bt.pkgar [ 70%] [00:00:04] [>] 2.62 MiB/3.72 MiB (625.06 KiB/s, 2s)
+ Downloading bt.pkgar [ 71%] [00:00:04] [>] 2.64 MiB/3.72 MiB (624.31 KiB/s, 2s)
+ Downloading bt.pkgar [ 72%] [00:00:04] [>] 2.66 MiB/3.72 MiB (623.38 KiB/s, 2s)
+ Downloading bt.pkgar [ 72%] [00:00:04] [>] 2.67 MiB/3.72 MiB (622.74 KiB/s, 2s)
+ Downloading bt.pkgar [ 73%] [00:00:04] [>] 2.70 MiB/3.72 MiB (621.91 KiB/s, 2s)
+ Downloading bt.pkgar [ 73%] [00:00:04] [>] 2.73 MiB/3.72 MiB (621.13 KiB/s, 2s)
+ Downloading bt.pkgar [ 74%] [00:00:04] [>] 2.75 MiB/3.72 MiB (620.34 KiB/s, 2s)
+ Downloading bt.pkgar [ 75%] [00:00:04] [>] 2.77 MiB/3.72 MiB (619.51 KiB/s, 2s)
+ Downloading bt.pkgar [ 75%] [00:00:04] [>] 2.80 MiB/3.72 MiB (618.76 KiB/s, 2s)
+ Downloading bt.pkgar [ 77%] [00:00:05] [>] 2.85 MiB/3.72 MiB (617.39 KiB/s, 1s)
+ Downloading bt.pkgar [ 77%] [00:00:05] [>] 2.85 MiB/3.72 MiB (617.23 KiB/s, 1s)
+ Downloading bt.pkgar [ 77%] [00:00:05] [>] 2.86 MiB/3.72 MiB (616.43 KiB/s, 1s)
+ Downloading bt.pkgar [ 77%] [00:00:05] [>] 2.88 MiB/3.72 MiB (615.56 KiB/s, 1s)
+ Downloading bt.pkgar [ 78%] [00:00:05] [>] 2.89 MiB/3.72 MiB (614.73 KiB/s, 1s)
+ Downloading bt.pkgar [ 78%] [00:00:05] [>] 2.91 MiB/3.72 MiB (613.85 KiB/s, 1s)
+ Downloading bt.pkgar [ 79%] [00:00:05] [>] 2.93 MiB/3.72 MiB (611.89 KiB/s, 1s)
+ Downloading bt.pkgar [ 79%] [00:00:05] [>] 2.93 MiB/3.72 MiB (611.09 KiB/s, 1s)
+ Downloading bt.pkgar [ 80%] [00:00:05] [>] 2.99 MiB/3.72 MiB (610.83 KiB/s, 1s)
+ Downloading bt.pkgar [ 81%] [00:00:05] [>] 3.01 MiB/3.72 MiB (609.95 KiB/s, 1s)
+ Downloading bt.pkgar [ 81%] [00:00:05] [>] 3.03 MiB/3.72 MiB (609.09 KiB/s, 1s)
+ Downloading bt.pkgar [ 82%] [00:00:05] [>] 3.05 MiB/3.72 MiB (608.25 KiB/s, 1s)
+ Downloading bt.pkgar [ 83%] [00:00:05] [>] 3.09 MiB/3.72 MiB (607.15 KiB/s, 1s)
+ Downloading bt.pkgar [ 84%] [00:00:05] [>] 3.13 MiB/3.72 MiB (606.60 KiB/s, 1s)
+ Downloading bt.pkgar [ 85%] [00:00:05] [>] 3.16 MiB/3.72 MiB (605.86 KiB/s, 1s)
+ Downloading bt.pkgar [ 87%] [00:00:05] [>] 3.22 MiB/3.72 MiB (605.25 KiB/s, 1s)
+ Downloading bt.pkgar [ 88%] [00:00:05] [>] 3.26 MiB/3.72 MiB (604.80 KiB/s, 1s)
+ Downloading bt.pkgar [ 89%] [00:00:05] [>] 3.32 MiB/3.72 MiB (604.26 KiB/s, 1s)
+ Downloading bt.pkgar [ 92%] [00:00:05] [>] 3.42 MiB/3.72 MiB (604.00 KiB/s, 1s)
+ Downloading bt.pkgar [ 94%] [00:00:05] [>] 3.50 MiB/3.72 MiB (603.95 KiB/s, 0s)
+ Downloading bt.pkgar [ 96%] [00:00:06] [>] 3.56 MiB/3.72 MiB (603.99 KiB/s, 0s)
+ Downloading bt.pkgar [ 97%] [00:00:06] [>] 3.60 MiB/3.72 MiB (604.13 KiB/s, 0s)
+ Downloading bt.pkgar [ 98%] [00:00:06] [>] 3.66 MiB/3.72 MiB (604.34 KiB/s, 0s)
+ Downloading bt.pkgar [100%] [00:00:06] [>] 3.72 MiB/3.72 MiB (604.72 KiB/s, 0s)
+    Checking  [100%] [00:00:00] [=====================================] 0/0 (0s)
+    Checking bt [100%] [00:00:00] [===================================] 0/0 (0s)
+  Extracting  [  0%] [00:00:00] [                                     ] 0/5 (0s)
+  Extracting bt [  0%] [00:00:00] [                                   ] 0/5 (0s)
+  Extracting bt [ 20%] [00:00:00] [=======>                           ] 1/5 (0s)
+  Extracting bt [ 40%] [00:00:00] [==============>                    ] 2/5 (0s)
+  Extracting bt [ 60%] [00:00:00] [=====================>             ] 3/5 (0s)
+  Extracting bt [ 80%] [00:00:00] [============================>      ] 4/5 (0s)
+  Extracting bt [100%] [00:00:00] [===================================] 5/5 (0s)
+ Downloading  [  0%] [00:00:00] [                   ] 0 B/223.13 KiB (0 B/s, 0s)
+ Downloading bt-firmware.pkgar [  0%] [00:00:00] [  ] 0 B/223.13 KiB (0 B/s, 0s)
+ Downloading bt-firmware.pkgar [  4%] [00:00:00] [] 8.00 KiB/223.13 KiB (236.20 KiB/s, 1s)                                                                      
+
+ Downloading bt-firmware.pkgar [  5%] [00:00:00] [] 10.62 KiB/223.13 KiB (237.98 KiB/s, 1s)                                                                     
+
+ Downloading bt-firmware.pkgar [  8%] [00:00:00] [] 18.62 KiB/223.13 KiB (246.56 KiB/s, 1s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 12%] [00:00:00] [] 26.62 KiB/223.13 KiB (256.08 KiB/s, 1s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 16%] [00:00:00] [] 34.62 KiB/223.13 KiB (267.55 KiB/s, 1s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 19%] [00:00:00] [] 42.62 KiB/223.13 KiB (281.40 KiB/s, 1s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 21%] [00:00:00] [] 46.48 KiB/223.13 KiB (296.24 KiB/s, 1s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 24%] [00:00:00] [] 54.48 KiB/223.13 KiB (391.73 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 26%] [00:00:00] [] 57.11 KiB/223.13 KiB (404.48 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 29%] [00:00:00] [] 65.11 KiB/223.13 KiB (599.77 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 32%] [00:00:00] [] 70.39 KiB/223.13 KiB (606.48 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 32%] [00:00:00] [] 71.72 KiB/223.13 KiB (621.72 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 33%] [00:00:00] [] 73.05 KiB/223.13 KiB (631.68 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 35%] [00:00:00] [] 77.28 KiB/223.13 KiB (670.51 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 37%] [00:00:00] [] 82.59 KiB/223.13 KiB (725.34 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 39%] [00:00:00] [] 87.91 KiB/223.13 KiB (757.17 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 40%] [00:00:00] [] 89.23 KiB/223.13 KiB (771.69 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 44%] [00:00:00] [] 97.23 KiB/223.13 KiB (776.43 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 45%] [00:00:00] [] 99.86 KiB/223.13 KiB (776.77 KiB/s, 0s)                                                                     
+
+ Downloading bt-firmware.pkgar [ 48%] [00:00:00] [] 107.86 KiB/223.13 KiB (779.60 KiB/s, 0s)                                                                    
+
+ Downloading bt-firmware.pkgar [ 60%] [00:00:00] [] 134.42 KiB/223.13 KiB (794.62 KiB/s, 0s)                                                                    
+
+ Downloading bt-firmware.pkgar [ 68%] [00:00:00] [] 151.66 KiB/223.13 KiB (789.84 KiB/s, 0s)                                                                    
+
+ Downloading bt-firmware.pkgar [ 80%] [00:00:00] [] 179.58 KiB/223.13 KiB (770.80 KiB/s, 0s)                                                                    
+
+ Downloading bt-firmware.pkgar [ 87%] [00:00:00] [] 194.16 KiB/223.13 KiB (677.39 KiB/s, 0s)                                                                    
+
+ Downloading bt-firmware.pkgar [ 91%] [00:00:00] [] 202.16 KiB/223.13 KiB (670.98 KiB/s, 0s)                                                                    
+
+ Downloading bt-firmware.pkgar [ 91%] [00:00:00] [] 203.45 KiB/223.13 KiB (670.69 KiB/s, 0s)                                                                    
+
+ Downloading bt-firmware.pkgar [ 98%] [00:00:00] [] 219.64 KiB/223.13 KiB (657.15 KiB/s, 0s)                                                                    
+
+    Checking  [100%] [00:00:00] [=====================================] 0/0 (0s)
+    Checking bt-firmware [100%] [00:00:00] [==========================] 0/0 (0s)
+  Extracting  [  0%] [00:00:00] [                                     ] 0/6 (0s)
+  Extracting bt-firmware [  0%] [00:00:00] [                          ] 0/6 (0s)
+  Extracting bt-firmware [ 17%] [00:00:00] [====>                     ] 1/6 (0s)
+  Extracting bt-firmware [ 33%] [00:00:00] [========>                 ] 2/6 (0s)
+  Extracting bt-firmware [ 50%] [00:00:00] [=============>            ] 3/6 (0s)
+  Extracting bt-firmware [ 67%] [00:00:00] [=================>        ] 4/6 (0s)
+  Extracting bt-firmware [ 83%] [00:00:00] [=====================>    ] 5/6 (0s)
+  Extracting bt-firmware [100%] [00:00:00] [==========================] 6/6 (0s)
+Some transactions are ignored:
+
+  -> usr/bin/bcm-hcid by "<repo>_bt.pkgar" (already exists)
+
+  -> usr/bin/bt by "<repo>_bt.pkgar" (already exists)
+
+  -> usr/bin/btd by "<repo>_bt.pkgar" (already exists)
+
+  -> usr/bin/hci-tcpd by "<repo>_bt.pkgar" (already exists)
+
+  -> usr/bin/legotrain by "<repo>_bt.pkgar" (already exists)
+
+  -> usr/lib/firmware/brcm/BCM43430B0.hcd by "<repo>_bt-firmware.pkgar" (already exists)
+
+  -> usr/lib/firmware/brcm/BCM4343A2.hcd by "<repo>_bt-firmware.pkgar" (already exists)
+
+  -> usr/lib/firmware/brcm/BCM4345C0.LICENCE.cypress by "<repo>_bt-firmware.pkgar" (already exists)
+
+  -> usr/lib/firmware/brcm/BCM4345C0.hcd by "<repo>_bt-firmware.pkgar" (already exists)
+
+  -> usr/lib/firmware/brcm/BCM4345C5.hcd by "<repo>_bt-firmware.pkgar" (already exists)
+
+
+
+Download complete.
+
+  Committing  [  0%] [00:00:00] [                                     ] 0/1 (0s)
+  Committing changes [  0%] [00:00:00] [                              ] 0/1 (0s)
+  Committing changes [100%] [00:00:00] [==============================] 1/1 (0s)
+Commit complete.
+
+P 0
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 
