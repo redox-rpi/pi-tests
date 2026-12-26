@@ -1,0 +1,442 @@
+2026-12-26T20-20-18.907+01:00 [@usbhubd:161 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T20-20-18.908+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T20-20-18.910+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T20-20-20.350+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2941000 waiting 3.5 s; ctx state 1 trdp 0x2941001 (a 0x60001 b 0x5003e)
+2026-12-26T20-20-20.351+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x2940010 waiting 3.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x8003e)
+2026-12-26T20-20-20.351+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 3.3 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-20-20.352+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 3.3 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-20-20.716+01:00 [@xhcid::xhci::device::slot:241 ERROR] Failed to address device at slot 6 (port 1.1.3), completion code 0x4
+2026-12-26T20-20-20.717+01:00 [@xhcid::xhci::device:161 ERROR] Failed to address device for port 1.1.3: `I/O error`
+2026-12-26T20-20-20.718+01:00 [@usbhubd:174 WARN] port 1.1.3: attach failed (i/o error: I/O error (os error 5)), resetting the port and trying again
+2026-12-26T20-20-20.719+01:00 [@usbhubd:359 INFO] reset port 3
+2026-12-26T20-20-21.752+01:00 [@usbhubd:161 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T20-20-21.753+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T20-20-21.756+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+vc4d: check: after 10 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2048 active 2048 stat 0xa007439b (mode 2, frame 52)
+2026-12-26T20-20-23.563+01:00 [@xhcid::xhci::device::slot:241 ERROR] Failed to address device at slot 6 (port 1.1.3), completion code 0x4
+2026-12-26T20-20-23.564+01:00 [@xhcid::xhci::device:161 ERROR] Failed to address device for port 1.1.3: `I/O error`
+2026-12-26T20-20-23.566+01:00 [@usbhubd:167 ERROR] port 1.1.3: attach failed 3 times (i/o error: I/O error (os error 5)), leaving it until the device is unplugged
+2026-12-26T20-20-23.574+01:00 [@usbhubd:339 INFO] reset port 4
+2026-12-26T20-20-23.752+01:00 [@xhcid::xhci::watch:77 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x2940010 done after 6.9 s, cc 1
+2026-12-26T20-20-23.753+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x2940010 left after 6.9 s
+[src/initnsmgr.rs:62 WARN] Scheme audio not found in namespace
+[src/initnsmgr.rs:62 WARN] Scheme orbital not found in namespace
+[src/initnsmgr.rs:62 WARN] Scheme ddc not found in namespace
+2026-12-26T20-20-24.589+01:00 [@usbhubd:258 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-20-24.596+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-20-24.617+01:00 [@usbhubd:161 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-26T20-20-24.618+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-26T20-20-24.620+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T20-20-24.620+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-26T20-20-24.644+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-26T20-20-24.657+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.4, interface 0
+2026-12-26T20-20-24.658+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-26T20-20-24.659+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T20-20-24.664+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-26T20-20-28.353+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x29400b0 waiting 3.8 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x8003e)
+2026-12-26T20-20-28.353+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 6 dci 3 trb 0x294b000 waiting 3.7 s; ctx state 1 trdp 0x294b001 (a 0x60001 b 0x4003e)
+2026-12-26T20-20-30.354+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2941000 waiting 13.5 s; ctx state 1 trdp 0x2941001 (a 0x60001 b 0x5003e)
+2026-12-26T20-20-30.355+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 13.3 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-20-30.355+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 13.3 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-20-35.978+01:00 [@xhcid::xhci::watch:77 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x29400b0 done after 11.4 s, cc 1
+2026-12-26T20-20-35.979+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x29400b0 left after 11.4 s
+2026-12-26T20-20-35.980+01:00 [@usbhidd:170 INFO] usb-trace: usbhidd usb.pci-0000-01-00.0_xhci_1.1.1_0_hid reports 12
+2026-12-26T20-20-38.356+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 6 dci 3 trb 0x294b000 waiting 13.7 s; ctx state 1 trdp 0x294b001 (a 0x60001 b 0x4003e)
+2026-12-26T20-20-39.357+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x29400d0 waiting 3.2 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x8003e)
+2026-12-26T20-20-39.525+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002942000, status: 00200008, control: 00000425 } failed with event Trb { data: 00000000029400D0, status: 24000008, control: 04038000 }
+2026-12-26T20-20-39.527+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x29400d0 left after 3.4 s
+2026-12-26T20-20-39.528+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+2026-12-26T20-20-39.528+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 000000000294C000, status: 00200004, control: 00000425 } failed with event Trb { data: 000000000294B000, status: 24000004, control: 06038000 }
+2026-12-26T20-20-39.530+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 000000000293F000, status: 00200005, control: 00000425 } failed with event Trb { data: 0000000002941000, status: 24000005, control: 04058000 }
+2026-12-26T20-20-39.532+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 6 dci 3 trb 0x294b000 left after 14.9 s
+2026-12-26T20-20-39.533+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+2026-12-26T20-20-39.533+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2941000 left after 22.7 s
+2026-12-26T20-20-39.535+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+2026-12-26T20-20-39.742+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-20-39.744+01:00 [@xhcid::xhci::device:276 INFO] port 1.1.1: detached with its hub on port 1.1
+2026-12-26T20-20-39.745+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 54 for port 1.1.1
+2026-12-26T20-20-39.746+01:00 [@xhcid::xhci::device:297 INFO] driver process 54 for port 1.1.1 ended: exit status: 1
+2026-12-26T20-20-39.747+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 55 for port 1.1.1
+2026-12-26T20-20-39.748+01:00 [@xhcid::xhci::device:297 INFO] driver process 55 for port 1.1.1 ended: exit status: 1
+2026-12-26T20-20-39.750+01:00 [@xhcid::xhci::device:276 INFO] port 1.1.4: detached with its hub on port 1.1
+2026-12-26T20-20-39.751+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 61 for port 1.1.4
+2026-12-26T20-20-39.752+01:00 [@xhcid::xhci::device:297 INFO] driver process 61 for port 1.1.4 ended: exit status: 1
+2026-12-26T20-20-39.754+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 52 for port 1.1
+2026-12-26T20-20-39.756+01:00 [@xhcid::xhci::device:297 INFO] driver process 52 for port 1.1 ended: signal: 9 (SIGKILL)
+2026-12-26T20-20-40.358+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 23.3 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-20-40.359+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 23.3 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+vc4d: check: after 30 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2048 active 2048 stat 0xa0038007 (mode 2, frame 56)
+2026-12-26T20-20-50.360+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 33.3 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-20-50.362+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 33.3 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-20-53.881+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-20-53.884+01:00 [@usbhubd:339 INFO] reset port 1
+2026-12-26T20-20-54.898+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-20-54.922+01:00 [@usbhubd:161 INFO] attach port 1.1 at xHCI speed 3
+2026-12-26T20-20-54.924+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-26T20-20-54.928+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T20-20-54.947+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-26T20-20-54.986+01:00 [@usbhubd:101 INFO] usb-trace: hub characteristics 0x00e0 (power switching ganged)
+2026-12-26T20-20-54.995+01:00 [@usbhubd:296 INFO] power on port 1
+2026-12-26T20-20-55.001+01:00 [@usbhubd:296 INFO] power on port 2
+2026-12-26T20-20-55.008+01:00 [@usbhubd:296 INFO] power on port 3
+2026-12-26T20-20-55.014+01:00 [@usbhubd:296 INFO] power on port 4
+2026-12-26T20-20-56.018+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-26T20-20-56.022+01:00 [@usbhubd:339 INFO] reset port 1
+2026-12-26T20-20-56.029+01:00 [@usbhubd:258 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-26T20-20-56.035+01:00 [@usbhubd:258 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-26T20-20-56.041+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-26T20-20-57.047+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-20-57.070+01:00 [@usbhubd:161 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-26T20-20-57.073+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-26T20-20-57.077+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T20-20-57.080+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 2 parent_port_num 1
+2026-12-26T20-20-57.140+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+2026-12-26T20-20-57.165+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-26T20-20-57.177+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 0
+2026-12-26T20-20-57.196+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-26T20-20-57.199+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T20-20-57.204+01:00 [@usbhubd:339 INFO] reset port 3
+2026-12-26T20-20-57.207+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 1
+2026-12-26T20-20-57.211+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-26T20-20-57.216+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-26T20-20-57.218+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-26T20-20-57.234+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-26T20-20-57.270+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-26T20-20-58.222+01:00 [@usbhubd:258 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-20-58.244+01:00 [@usbhubd:161 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T20-20-58.245+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T20-20-58.246+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T20-20-58.267+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "SCSI over USB" for port 1.1.3 iface 0 alternate 0 class 8.6 proto 80
+USB SCSI driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.3, protocol 80
+BOT_MAX_LUN 0
+2026-12-26T20-20-58.296+01:00 [@usbhubd:339 INFO] reset port 4
+Inquiry version: 2
+usbscsid: port 1.1.3: 15728640 blocks of 512 bytes (7680 MiB)
+removing handle: id: 2, Some(List([48, 10]))
+2026-12-26T20-20-59.309+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-20-59.333+01:00 [@usbhubd:161 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-26T20-20-59.335+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-26T20-20-59.339+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T20-20-59.342+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-26T20-20-59.368+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-26T20-20-59.403+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.4, interface 0
+2026-12-26T20-20-59.406+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-26T20-20-59.408+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T20-20-59.415+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+removing handle: id: 3, Some(List([48, 10]))
+removing handle: id: 4, Some(Disk(0))
+usbmountd: /scheme/disk.usb-usb.pci-0000-01-00.0_xhci+1.1.3-scsi/0 (FAT) on /scheme/usb1
+fatfsd: /scheme/disk.usb-usb.pci-0000-01-00.0_xhci+1.1.3-scsi/0 Fat32, label "REDOX", 512 byte blocks
+fatfsd: serving /scheme/usb1 after 12 ms
+2026-12-26T20-21-00.364+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 43.3 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-21-00.365+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 43.3 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-00.365+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 3.1 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-21-02.366+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f020 waiting 3.6 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-04.368+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f0d0 waiting 3.8 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-21-10.371+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 53.3 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-21-10.373+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 53.3 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-10.375+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 13.1 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+vc4d: check: after 60 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2304 active 2304 stat 0xa00543c6 (mode 2, frame 20)
+netstack-watch: alive at 60 s, idle for 0 s, 2859 events (1164 network), 1188 frames in
+2026-12-26T20-21-12.377+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f020 waiting 13.6 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-14.379+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f0d0 waiting 13.8 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-21-20.381+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 63.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-21-20.383+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 63.3 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-20.385+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 23.1 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-21-22.387+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f020 waiting 23.6 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-24.390+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f0d0 waiting 23.8 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-21-26.290+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002950000, status: 00200004, control: 00000425 } failed with event Trb { data: 000000000294F0D0, status: 24000004, control: 07038000 }
+2026-12-26T20-21-26.295+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f0d0 left after 25.7 s
+2026-12-26T20-21-26.297+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+2026-12-26T20-21-26.667+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-21-26.671+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 66 for port 1.1.4
+2026-12-26T20-21-26.675+01:00 [@xhcid::xhci::device:297 INFO] driver process 66 for port 1.1.4 ended: exit status: 1
+2026-12-26T20-21-28.464+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002942000, status: 00200005, control: 00000425 } failed with event Trb { data: 0000000002940000, status: 24000005, control: 04058000 }
+2026-12-26T20-21-28.468+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002941000, status: 00200008, control: 00000424 } failed with event Trb { data: 000000000293F020, status: 24000008, control: 04038000 }
+2026-12-26T20-21-28.472+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 left after 31.2 s
+2026-12-26T20-21-28.475+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f020 left after 29.7 s
+2026-12-26T20-21-28.475+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+2026-12-26T20-21-28.480+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+Error: failed to get report
+
+Caused by:
+    0: i/o error: Bad file number (os error 9)
+    1: Bad file number (os error 9)
+2026-12-26T20-21-28.693+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040001000000A3, status: 00000008, control: 00030841 } failed with event Trb { data: 00000000029320A0, status: 04000008, control: 02018000 }
+2026-12-26T20-21-28.697+01:00 [@usbhubd:251 WARN] port 1: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T20-21-28.701+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040002000000A3, status: 00000008, control: 00030841 } failed with event Trb { data: 00000000029320D0, status: 04000008, control: 02018000 }
+2026-12-26T20-21-28.705+01:00 [@usbhubd:251 WARN] port 2: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T20-21-30.392+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 73.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-21-30.394+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 73.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-33.734+01:00 [@xhcid::xhci::transfer:156 WARN] port 1.1: CUSTOM_DEVICE_REQ timed out after 5 s, stopping endpoint 0
+2026-12-26T20-21-33.737+01:00 [@xhcid::xhci::transfer:577 ERROR] STOP_ENDPOINT command (TRB Trb { data: 0000000000000000, status: 00000000, control: 02013C01 }) failed with event trb Trb { data: 00000000028EA4D0, status: 13000000, control: 02008400 }
+2026-12-26T20-21-33.741+01:00 [@xhcid::xhci::transfer:168 WARN] port 1.1: endpoint 0 not stopped (I/O error), resetting it
+2026-12-26T20-21-33.747+01:00 [@usbhubd:251 WARN] port 3: status not read: IoError(Os { code: 110, kind: TimedOut, message: "Connection timed out" }), trying again
+2026-12-26T20-21-33.749+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-21-33.753+01:00 [@xhcid::xhci::transfer:599 ERROR] CONTROL_TRANSFER transfer Trb { data: 00040004000000A3, status: 00000008, control: 00030840 } failed with event Trb { data: 0000000002932040, status: 04000008, control: 02018000 }
+2026-12-26T20-21-33.758+01:00 [@xhcid::xhci::device:276 INFO] port 1.1.1: detached with its hub on port 1.1
+2026-12-26T20-21-33.758+01:00 [@usbhubd:251 WARN] port 4: status not read: IoError(Os { code: 5, kind: Uncategorized, message: "I/O error" }), trying again
+2026-12-26T20-21-33.762+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 63 for port 1.1.1
+2026-12-26T20-21-33.768+01:00 [@xhcid::xhci::device:297 INFO] driver process 63 for port 1.1.1 ended: exit status: 1
+2026-12-26T20-21-33.771+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 64 for port 1.1.1
+2026-12-26T20-21-33.775+01:00 [@xhcid::xhci::device:297 INFO] driver process 64 for port 1.1.1 ended: exit status: 1
+2026-12-26T20-21-33.778+01:00 [@xhcid::xhci::device:276 INFO] port 1.1.3: detached with its hub on port 1.1
+2026-12-26T20-21-33.780+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 65 for port 1.1.3
+2026-12-26T20-21-33.785+01:00 [@xhcid::xhci::device:297 INFO] driver process 65 for port 1.1.3 ended: signal: 9 (SIGKILL)
+2026-12-26T20-21-33.788+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 62 for port 1.1
+2026-12-26T20-21-33.792+01:00 [@xhcid::xhci::device:297 INFO] driver process 62 for port 1.1 ended: signal: 9 (SIGKILL)
+2026-12-26T20-21-40.397+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 83.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-21-40.399+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 83.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-40.860+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-21-40.864+01:00 [@usbhubd:339 INFO] reset port 1
+2026-12-26T20-21-41.878+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-21-41.902+01:00 [@usbhubd:161 INFO] attach port 1.1 at xHCI speed 3
+2026-12-26T20-21-41.904+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-26T20-21-41.908+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T20-21-41.927+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-26T20-21-41.964+01:00 [@usbhubd:101 INFO] usb-trace: hub characteristics 0x00e0 (power switching ganged)
+2026-12-26T20-21-41.975+01:00 [@usbhubd:296 INFO] power on port 1
+2026-12-26T20-21-41.981+01:00 [@usbhubd:296 INFO] power on port 2
+2026-12-26T20-21-41.987+01:00 [@usbhubd:296 INFO] power on port 3
+2026-12-26T20-21-41.994+01:00 [@usbhubd:296 INFO] power on port 4
+2026-12-26T20-21-42.998+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-26T20-21-43.002+01:00 [@usbhubd:339 INFO] reset port 1
+2026-12-26T20-21-43.009+01:00 [@usbhubd:258 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-26T20-21-43.015+01:00 [@usbhubd:258 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-26T20-21-43.021+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-26T20-21-44.026+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-21-44.050+01:00 [@usbhubd:161 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-26T20-21-44.053+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-26T20-21-44.056+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T20-21-44.059+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 2 parent_port_num 1
+2026-12-26T20-21-44.120+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+2026-12-26T20-21-44.143+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-26T20-21-44.157+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 0
+2026-12-26T20-21-44.178+01:00 [@usbhubd:339 INFO] reset port 3
+2026-12-26T20-21-44.182+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 1
+2026-12-26T20-21-44.182+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-26T20-21-44.186+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T20-21-44.186+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-26T20-21-44.189+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-26T20-21-44.194+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-26T20-21-44.198+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-26T20-21-44.250+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-26T20-21-45.192+01:00 [@usbhubd:258 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-21-45.216+01:00 [@usbhubd:161 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T20-21-45.219+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T20-21-45.223+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T20-21-45.246+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "SCSI over USB" for port 1.1.3 iface 0 alternate 0 class 8.6 proto 80
+USB SCSI driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.3, protocol 80
+2026-12-26T20-21-45.276+01:00 [@usbhubd:339 INFO] reset port 4
+BOT_MAX_LUN 0
+Inquiry version: 2
+usbscsid: port 1.1.3: 15728640 blocks of 512 bytes (7680 MiB)
+[src/initnsmgr.rs:140 WARN] nsmgr: scheme disk.usb-usb.pci-0000-01-00.0_xhci+1.1.3-scsi ended, registering it again
+2026-12-26T20-21-46.288+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-21-46.310+01:00 [@usbhubd:161 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-26T20-21-46.311+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-26T20-21-46.312+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T20-21-46.313+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-26T20-21-46.337+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-26T20-21-46.350+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.4, interface 0
+2026-12-26T20-21-46.351+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-26T20-21-46.352+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T20-21-46.357+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-26T20-21-47.401+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 3.2 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-21-49.403+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f060 waiting 3.5 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-49.405+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 waiting 3.0 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-21-50.407+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 93.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-21-50.410+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 93.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-57.412+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 13.2 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-21-59.414+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f060 waiting 13.5 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-21-59.416+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 waiting 13.0 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-21-59.809+01:00 [@xhcid::xhci::watch:77 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 done after 13.4 s, cc 1
+2026-12-26T20-21-59.812+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 left after 13.4 s
+2026-12-26T20-21-59.815+01:00 [@usbhidd:170 INFO] usb-trace: usbhidd usb.pci-0000-01-00.0_xhci_1.1.4_0_hid reports 1
+2026-12-26T20-22-00.418+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 103.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-22-00.420+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 103.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-22-03.422+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f0c0 waiting 3.5 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-22-07.425+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 23.2 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-22-09.427+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f060 waiting 23.5 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-22-10.429+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 113.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-22-10.431+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 113.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+vc4d: check: after 120 s: PASS frames advance, errors [], ctrl 0x87800438 bkgnd 0x81000000 list 2048 active 2048 stat 0xa0098007 (mode 2, frame 24)
+netstack-watch: alive at 120 s, idle for 0 s, 4431 events (2220 network), 2259 frames in
+2026-12-26T20-22-12.386+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002942000, status: 00200008, control: 00000424 } failed with event Trb { data: 000000000293F060, status: 24000008, control: 04038000 }
+2026-12-26T20-22-12.390+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002950000, status: 00200004, control: 00000425 } failed with event Trb { data: 000000000294F0C0, status: 24000004, control: 07038000 }
+2026-12-26T20-22-12.394+01:00 [@xhcid::xhci::transfer:599 ERROR] EXECUTE_TRANSFER transfer Trb { data: 0000000002941000, status: 00200005, control: 00000425 } failed with event Trb { data: 0000000002940000, status: 24000005, control: 04058000 }
+2026-12-26T20-22-12.398+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f060 left after 26.5 s
+2026-12-26T20-22-12.401+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+2026-12-26T20-22-12.401+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f0c0 left after 12.5 s
+2026-12-26T20-22-12.403+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-22-12.405+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 left after 28.2 s
+2026-12-26T20-22-12.405+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+2026-12-26T20-22-12.411+01:00 [@xhcid::xhci::device:276 INFO] port 1.1.1: detached with its hub on port 1.1
+2026-12-26T20-22-12.411+01:00 [@usbhidd::device::report_reader:58 WARN] failed to get report: i/o error: I/O error (os error 5), trying again
+2026-12-26T20-22-12.420+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 69 for port 1.1.1
+2026-12-26T20-22-12.424+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 70 for port 1.1.1
+2026-12-26T20-22-12.426+01:00 [@xhcid::xhci::device:297 INFO] driver process 69 for port 1.1.1 ended: signal: 9 (SIGKILL)
+2026-12-26T20-22-12.430+01:00 [@xhcid::xhci::device:276 INFO] port 1.1.3: detached with its hub on port 1.1
+2026-12-26T20-22-12.432+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 71 for port 1.1.3
+2026-12-26T20-22-12.436+01:00 [@xhcid::xhci::device:297 INFO] driver process 70 for port 1.1.1 ended: signal: 9 (SIGKILL)
+2026-12-26T20-22-12.438+01:00 [@xhcid::xhci::device:276 INFO] port 1.1.4: detached with its hub on port 1.1
+2026-12-26T20-22-12.441+01:00 [@xhcid::xhci::device:297 INFO] driver process 71 for port 1.1.3 ended: signal: 9 (SIGKILL)
+2026-12-26T20-22-12.443+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 72 for port 1.1.4
+2026-12-26T20-22-12.447+01:00 [@xhcid::xhci::device:297 INFO] driver process 72 for port 1.1.4 ended: signal: 9 (SIGKILL)
+2026-12-26T20-22-12.450+01:00 [@xhcid::xhci::device:287 INFO] killing driver process 68 for port 1.1
+2026-12-26T20-22-12.454+01:00 [@xhcid::xhci::device:297 INFO] driver process 68 for port 1.1 ended: signal: 9 (SIGKILL)
+2026-12-26T20-22-20.434+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 123.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-22-20.436+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 123.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-22-28.607+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-22-28.611+01:00 [@usbhubd:339 INFO] reset port 1
+2026-12-26T20-22-29.625+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-22-29.649+01:00 [@usbhubd:161 INFO] attach port 1.1 at xHCI speed 3
+2026-12-26T20-22-29.651+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-26T20-22-29.656+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T20-22-29.674+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-26T20-22-29.712+01:00 [@usbhubd:101 INFO] usb-trace: hub characteristics 0x00e0 (power switching ganged)
+2026-12-26T20-22-29.721+01:00 [@usbhubd:296 INFO] power on port 1
+2026-12-26T20-22-29.727+01:00 [@usbhubd:296 INFO] power on port 2
+2026-12-26T20-22-29.733+01:00 [@usbhubd:296 INFO] power on port 3
+2026-12-26T20-22-29.740+01:00 [@usbhubd:296 INFO] power on port 4
+2026-12-26T20-22-30.438+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 133.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-22-30.440+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 133.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-22-30.744+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-26T20-22-30.748+01:00 [@usbhubd:339 INFO] reset port 1
+2026-12-26T20-22-30.754+01:00 [@usbhubd:258 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-26T20-22-30.760+01:00 [@usbhubd:258 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-26T20-22-30.767+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-26T20-22-31.772+01:00 [@usbhubd:258 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-22-31.796+01:00 [@usbhubd:161 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-26T20-22-31.798+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-26T20-22-31.802+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T20-22-31.805+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 2 parent_port_num 1
+2026-12-26T20-22-31.865+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+2026-12-26T20-22-31.890+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-26T20-22-31.902+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 0
+2026-12-26T20-22-31.920+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-26T20-22-31.923+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T20-22-31.930+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 1
+2026-12-26T20-22-31.934+01:00 [@usbhubd:339 INFO] reset port 3
+2026-12-26T20-22-31.936+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-26T20-22-31.939+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-26T20-22-31.941+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-26T20-22-31.960+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-26T20-22-31.980+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-26T20-22-32.966+01:00 [@usbhubd:258 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-22-32.990+01:00 [@usbhubd:161 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T20-22-32.992+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T20-22-32.996+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T20-22-33.019+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "SCSI over USB" for port 1.1.3 iface 0 alternate 0 class 8.6 proto 80
+USB SCSI driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.3, protocol 80
+2026-12-26T20-22-33.047+01:00 [@usbhubd:339 INFO] reset port 4
+BOT_MAX_LUN 0
+Inquiry version: 2
+usbscsid: port 1.1.3: 15728640 blocks of 512 bytes (7680 MiB)
+[src/initnsmgr.rs:140 WARN] nsmgr: scheme disk.usb-usb.pci-0000-01-00.0_xhci+1.1.3-scsi ended, registering it again
+2026-12-26T20-22-34.061+01:00 [@usbhubd:258 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T20-22-34.085+01:00 [@usbhubd:161 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-26T20-22-34.087+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-26T20-22-34.091+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T20-22-34.094+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-26T20-22-34.120+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-26T20-22-34.155+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.4, interface 0
+2026-12-26T20-22-34.158+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-26T20-22-34.160+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T20-22-34.167+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-26T20-22-34.700+01:00 [@xhcid::xhci::watch:77 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f010 done after 2.7 s, cc 1
+2026-12-26T20-22-35.442+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 3.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-22-37.445+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 waiting 3.3 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-22-39.447+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f020 waiting 3.9 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-22-40.449+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 143.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-22-40.451+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 143.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-22-45.454+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 13.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-22-47.456+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 waiting 13.3 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-22-49.458+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f020 waiting 14.0 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-22-50.461+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 153.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-22-50.463+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 153.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-22-55.465+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 23.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-22-56.150+01:00 [@xhcid::xhci::watch:77 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 done after 22.0 s, cc 1
+2026-12-26T20-22-56.153+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 left after 22.0 s
+2026-12-26T20-22-56.156+01:00 [@usbhidd:170 INFO] usb-trace: usbhidd usb.pci-0000-01-00.0_xhci_1.1.4_0_hid reports 1
+2026-12-26T20-22-58.503+01:00 [@xhcid::xhci::watch:77 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f020 done after 23.0 s, cc 1
+2026-12-26T20-22-58.505+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f020 left after 23.0 s
+2026-12-26T20-22-58.508+01:00 [@usbhidd:170 INFO] usb-trace: usbhidd usb.pci-0000-01-00.0_xhci_1.1.1_0_hid reports 18
+2026-12-26T20-23-00.467+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 163.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-00.468+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 163.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-23-03.468+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f010 waiting 3.1 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-23-04.471+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f0a0 waiting 4.0 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-23-05.473+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 33.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-10.475+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 173.4 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-10.477+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 173.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+netstack-watch: alive at 180 s, idle for 0 s, 5796 events (3135 network), 3179 frames in
+2026-12-26T20-23-13.337+01:00 [@xhcid::xhci::watch:77 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f0a0 done after 12.8 s, cc 1
+2026-12-26T20-23-13.340+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f0a0 left after 12.8 s
+2026-12-26T20-23-13.343+01:00 [@usbhidd:170 INFO] usb-trace: usbhidd usb.pci-0000-01-00.0_xhci_1.1.4_0_hid reports 476
+2026-12-26T20-23-13.479+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f010 waiting 13.1 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-23-15.481+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 43.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-20.484+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 183.5 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-20.486+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 183.4 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-23-23.347+01:00 [@usbhidd:170 INFO] usb-trace: usbhidd usb.pci-0000-01-00.0_xhci_1.1.4_0_hid reports 1620
+2026-12-26T20-23-23.488+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f010 waiting 23.1 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-23-25.491+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 53.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-26.493+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f050 waiting 3.1 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-23-30.495+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 193.5 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-30.497+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 193.5 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-23-31.733+01:00 [@xhcid::xhci::watch:77 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f050 done after 8.3 s, cc 1
+2026-12-26T20-23-31.736+01:00 [@xhcid::xhci::watch:90 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f050 left after 8.3 s
+2026-12-26T20-23-33.499+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f010 waiting 33.1 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-23-35.502+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 63.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-36.504+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 waiting 3.4 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+redox login: 
+
+⏎                                                                                redox login: redox login: 2026-12-26T20-23-40.506+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 203.5 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-40.508+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 203.5 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Welcome to Redox OS!
+ 
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# c]0;root: /home/rootroot:~# ca]0;root: /home/rootroot:~# cat]0;root: /home/rootroot:~# cat 2026-12-26T20-23-43.510+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f010 waiting 43.1 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+]0;root: /home/rootroot:~# cat /]0;root: /home/rootroot:~# cat /s]0;root: /home/rootroot:~# cat /sc]0;root: /home/rootroot:~# cat /sch]0;root: /home/rootroot:~# cat /sche]0;root: /home/rootroot:~# cat /schem]0;root: /home/rootroot:~# cat /scheme]0;root: /home/rootroot:~# cat /scheme/]0;root: /home/rootroot:~# cat /scheme/n]0;root: /home/rootroot:~# cat /scheme/ne]0;root: /home/rootroot:~# cat /scheme/net]0;root: /home/rootroot:~# cat /scheme/netc]0;root: /home/rootroot:~# cat /scheme/netcf2026-12-26T20-23-45.511+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 73.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+]0;root: /home/rootroot:~# cat /scheme/netcfg]0;root: /home/rootroot:~# cat /scheme/netcfg/]0;root: /home/rootroot:~# cat /scheme/netcfg/i]0;root: /home/rootroot:~# cat /scheme/netcfg/if]0;root: /home/rootroot:~# cat /scheme/netcfg/ifa]0;root: /home/rootroot:~# cat /scheme/netcfg/ifac]0;root: /home/rootroot:~# cat /scheme/netcfg/iface2026-12-26T20-23-46.513+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 waiting 13.4 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/e]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/et]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/a]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/ad]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/add]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/l]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/li]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/lis]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/list]0;root: /home/rootroot:~# cat /scheme/netcfg/ifaces/eth0/addr/list
+<addr>/24
+<v6>/64
+<v6>/64
+<v6>/64
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 2026-12-26T20-23-50.515+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 213.5 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-50.516+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 213.5 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-23-53.517+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f010 waiting 53.1 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-23-55.518+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 83.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-23-56.519+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 waiting 23.4 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
+2026-12-26T20-24-00.520+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(2) In 5 bytes slot 5 dci 5 trb 0x2946000 waiting 223.5 s; ctx state 1 trdp 0x2946001 (a 0x60001 b 0x5003e)
+2026-12-26T20-24-00.521+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.4 endp EndpNum(1) In 8 bytes slot 5 dci 3 trb 0x2945010 waiting 223.5 s; ctx state 1 trdp 0x2945001 (a 0x60001 b 0x8003e)
+2026-12-26T20-24-03.522+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(1) In 8 bytes slot 4 dci 3 trb 0x293f010 waiting 63.1 s; ctx state 1 trdp 0x293f001 (a 0x60001 b 0x8003e)
+2026-12-26T20-24-05.523+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.1 endp EndpNum(2) In 5 bytes slot 4 dci 5 trb 0x2940000 waiting 93.5 s; ctx state 1 trdp 0x2940001 (a 0x60001 b 0x5003e)
+2026-12-26T20-24-06.524+01:00 [@xhcid::xhci::watch:141 INFO] usb-trace: port 1.1.4 endp EndpNum(1) In 4 bytes slot 7 dci 3 trb 0x294f000 waiting 33.4 s; ctx state 1 trdp 0x294f001 (a 0x60001 b 0x4003e)
