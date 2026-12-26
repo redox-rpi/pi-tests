@@ -1,0 +1,178 @@
+### 1: desktop --yes  (1.8 s)
+Redox desktop (beta)
+Super+F2   back to the text console
+desktop    on the console: back to the desktop
+Super+T    a terminal
+Exit (launcher menu): back to the console,
+the desktop ends
+Known limits:
+- Slow: everything draws in software; dragging a
+window costs much of a core.
+- Exit (in the launcher menu) ends it and gives
+its memory back.
+- No browser, one screen resolution, no HDMI hotplug.
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+### 1log: grep -a -E 'GL|ERROR' /tmp/desktop.log; echo RC-$?  (0.3 s)
+RC-1
+### 2: REDOX_EGL_STATS=1 glmark2-es2-redox -b shading:duration=15 -b build:duration=15 &> /tmp/m1.txt; echo RC-$?  (31.0 s)
+RC-0
+### 2out: cat /tmp/m1.txt  (0.3 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO glmark2-es2-redox@src/header/sys_ioctl/redox/drm.rs:201] TODO: unimplemented DRM ioctl(7, 0x49, ReadWrite(0x7fffffffecb0, 16))
+=======================================================
+glmark2 2023.01
+=======================================================
+OpenGL Information
+GL_VENDOR:      Broadcom
+GL_RENDERER:    VC4 V3D 2.1
+GL_VERSION:     OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a)
+Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+Surface Size:   800x600 windowed
+=======================================================
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6a0): not implemented
+[shading] duration=15:redox: window copy mode alpha
+redox: window stats per swap (us): frame 31510 map 40 copy 16624 unmap 8 sync 7215
+redox: window stats per swap (us): frame 31090 map 38 copy 16777 unmap 8 sync 7250
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff940): not implemented
+FPS: 33 FrameTime: 31.077 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6a0): not implemented
+[build] duration=15:redox: window stats per swap (us): frame 30793 map 38 copy 16778 unmap 7 sync 6693
+redox: window stats per swap (us): frame 30349 map 37 copy 16730 unmap 7 sync 6844
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff940): not implemented
+FPS: 34 FrameTime: 29.915 ms
+=======================================================
+glmark2 Score: 32
+=======================================================
+### 2copy: grep -a ',copy,' /var/log/vc4d-trace.csv ^>/dev/null | tail -n 30  (0.4 s)
+81153919,copy,47,603,0xa002f25b,0x00000000,40,40,800,600,2260
+81182871,copy,49,307,0xa0031133,0x00000000,40,40,800,600,2271
+81211726,copy,51,7,0xa0033007,0x00000000,40,40,800,600,2150
+81240742,copy,52,839,0xa0034347,0x00000000,40,40,800,600,2274
+81269670,copy,54,541,0xa003621d,0x00000000,40,40,800,600,2275
+81298590,copy,56,243,0xa00380f3,0x00000000,40,40,800,600,2365
+81327626,copy,57,1078,0xa0039436,0x00000000,40,40,800,600,2390
+81356723,copy,59,792,0xa003b318,0x00000000,40,40,800,600,2385
+81385465,copy,61,482,0xa003d1e2,0x00000000,40,40,800,600,2264
+81414336,copy,63,181,0xa003f0b5,0x00000000,40,40,800,600,2255
+81443280,copy,0,1010,0xa00003f2,0x00000000,40,40,800,600,2269
+81472289,copy,2,718,0xa00022ce,0x00000000,40,40,800,600,2250
+81501142,copy,4,416,0xa00041a0,0x00000000,40,40,800,600,2274
+81530092,copy,6,120,0xa0006078,0x00000000,40,40,800,600,2186
+81559259,copy,7,964,0xa00073c4,0x00000000,40,40,800,600,2452
+81588210,copy,9,667,0xa000929b,0x00000000,40,40,800,600,2375
+81617709,copy,11,409,0xa000b199,0x00000000,40,40,800,600,2372
+81646623,copy,13,111,0xa000d06f,0x00000000,40,40,800,600,2267
+81675508,copy,14,935,0xa000e3a7,0x00000000,40,40,800,600,2327
+81704311,copy,16,630,0xa0010276,0x00000000,40,40,800,600,2262
+81733109,copy,18,323,0xa0012143,0x00000000,40,40,800,600,2261
+81761920,copy,20,18,0xa0014012,0x00000000,40,40,800,600,2159
+81790954,copy,21,853,0xa0015355,0x00000000,40,40,800,600,2263
+81819815,copy,23,551,0xa0017227,0x00000000,40,40,800,600,2269
+81848740,copy,25,254,0xa00190fe,0x00000000,40,40,800,600,2252
+81877776,copy,27,7,0xa001b007,0x00000000,40,40,800,600,2346
+81906906,copy,28,805,0xa001c325,0x00000000,40,40,800,600,2393
+81935672,copy,30,496,0xa001e1f0,0x00000000,40,40,800,600,2260
+81985305,copy,33,472,0xa00211d8,0x00000000,40,12,1432,888,6908
+82017920,copy,35,423,0xa00231a7,0x00000000,0,12,1920,1068,7257
+### 2defer: grep -a ',defer,' /var/log/vc4d-trace.csv ^>/dev/null | tail -n 15  (0.4 s)
+76196595,defer,6,109,0xa000606d,0x00000000,40,40,800,600,2296
+76228086,defer,8,7,0xa0008007,0x00000000,40,40,800,600,2328
+76259912,defer,9,1007,0xa00093ef,0x00000000,40,40,800,600,2639
+76291557,defer,11,894,0xa000b37e,0x00000000,40,40,800,600,2418
+76323150,defer,13,776,0xa000d308,0x00000000,40,40,800,600,2383
+77033777,defer,56,369,0xa0038171,0x00000000,0,40,1920,1040,7199
+77075566,defer,58,939,0xa003a3ab,0x00000000,0,40,1920,1040,7234
+77109314,defer,60,967,0xa003c3c7,0x00000000,40,40,800,600,2731
+77140840,defer,62,845,0xa003e34d,0x00000000,40,40,800,600,2416
+77172530,defer,0,734,0xa00002de,0x00000000,40,40,800,600,2578
+78028109,defer,52,7,0xa0034007,0x00000000,0,40,1920,1040,9583
+78060154,defer,53,1024,0xa0035400,0x00000000,0,40,1920,1040,7372
+79032105,defer,48,256,0xa0030100,0x00000000,0,40,1920,1040,7255
+80031697,defer,44,228,0xa002c0e4,0x00000000,0,40,1920,1040,7304
+81032250,defer,40,265,0xa0028109,0x00000000,0,40,1920,1040,7307
+### 2ncopy: grep -a -c ',copy,' /var/log/vc4d-trace.csv  (0.3 s)
+1070
+### 2ndefer: grep -a -c ',defer,' /var/log/vc4d-trace.csv  (0.3 s)
+188
+### 2head: head -n 3 /var/log/vc4d-trace.csv; ls -l /var/log/vc4d-trace.csv  (0.4 s)
+t_us,event,frame,line,stat,dispstat,x,y,w,h,us
+12028,frame,43,26,0xa002b01a,0x00000000,0,0,0,0,10612
+27505,damage,43,1070,0x8002b42e,0x00000000,0,0,0,0,0
+-rw-r--r-- 1 root root 498074 Dec 26 11:54 /var/log/vc4d-trace.csv
+### 3: REDOX_EGL_STATS=1 REDOX_EGL_COPY=memcpy glmark2-es2-redox -b shading:duration=15 -b build:duration=15 &> /tmp/m2.txt; echo RC-$?  (35.8 s)
+RC-0
+### 3out: cat /tmp/m2.txt  (5.2 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO glmark2-es2-redox@src/header/sys_ioctl/redox/drm.rs:201] TODO: unimplemented DRM ioctl(7, 0x49, ReadWrite(0x7fffffffecb0, 16))
+=======================================================
+glmark2 2023.01
+=======================================================
+OpenGL Information
+GL_VENDOR:      Broadcom
+GL_RENDERER:    VC4 V3D 2.1
+GL_VERSION:     OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a)
+Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+Surface Size:   800x600 windowed
+=======================================================
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6a0): not implemented
+[shading] duration=15:redox: window copy mode memcpy
+redox: window stats per swap (us): frame 22235 map 40 copy 8401 unmap 3 sync 8053
+redox: window stats per swap (us): frame 22357 map 38 copy 8390 unmap 3 sync 8168
+redox: window stats per swap (us): frame 23134 map 38 copy 8349 unmap 3 sync 8603
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff940): not implemented
+FPS: 45 FrameTime: 22.490 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6a0): not implemented
+[build] duration=15:redox: window stats per swap (us): frame 21980 map 38 copy 8407 unmap 3 sync 8042
+redox: window stats per swap (us): frame 21026 map 38 copy 8417 unmap 3 sync 8114
+redox: window stats per swap (us): frame 21127 map 37 copy 8368 unmap 3 sync 8088
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff940): not implemented
+FPS: 48 FrameTime: 20.935 ms
+=======================================================
+glmark2 Score: 45
+=======================================================
+### 4: REDOX_EGL_STATS=1 REDOX_EGL_COPY=skip glmark2-es2-redox -b shading:duration=15 -b build:duration=15 &> /tmp/m3.txt; echo RC-$?  (35.8 s)
+RC-0
+### 4out: cat /tmp/m3.txt  (5.2 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO glmark2-es2-redox@src/header/sys_ioctl/redox/drm.rs:201] TODO: unimplemented DRM ioctl(7, 0x49, ReadWrite(0x7fffffffecb0, 16))
+=======================================================
+glmark2 2023.01
+=======================================================
+OpenGL Information
+GL_VENDOR:      Broadcom
+GL_RENDERER:    VC4 V3D 2.1
+GL_VERSION:     OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a)
+Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+Surface Size:   800x600 windowed
+=======================================================
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6a0): not implemented
+[shading] duration=15:redox: window copy mode skip
+redox: window stats per swap (us): frame 14328 map 0 copy 0 unmap 0 sync 7180
+redox: window stats per swap (us): frame 13985 map 0 copy 0 unmap 0 sync 8218
+redox: window stats per swap (us): frame 14230 map 0 copy 0 unmap 0 sync 8280
+redox: window stats per swap (us): frame 14520 map 0 copy 0 unmap 0 sync 7590
+redox: window stats per swap (us): frame 14123 map 0 copy 0 unmap 0 sync 7893
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff940): not implemented
+FPS: 71 FrameTime: 14.173 ms
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff6a0): not implemented
+[build] duration=15:redox: window stats per swap (us): frame 13716 map 0 copy 0 unmap 0 sync 7569
+redox: window stats per swap (us): frame 12876 map 0 copy 0 unmap 0 sync 7766
+redox: window stats per swap (us): frame 12871 map 0 copy 0 unmap 0 sync 7661
+redox: window stats per swap (us): frame 12975 map 0 copy 0 unmap 0 sync 7803
+redox: window stats per swap (us): frame 12905 map 0 copy 0 unmap 0 sync 7090
+redox: window stats per swap (us): frame 12947 map 0 copy 0 unmap 0 sync 7730
+[INFO glmark2-es2-redox@src/platform/redox/mod.rs:844] TODO: getrusage(0, 0x7ffffffff940): not implemented
+FPS: 78 FrameTime: 12.838 ms
+=======================================================
+glmark2 Score: 73
+=======================================================
+### dlog: cat /tmp/desktop.log  (0.3 s)
+ion: bg [0] 64
+failed to load icon None

@@ -1,0 +1,16 @@
+start 10:52:21
+staged build_id = "v0.11.0-dev-297-ge6141230+x412e+o6da5" 10:52:21
+power cycle 10:52:33
+found after 30 s
+A: redox-rpi v0.11.0-dev-297-ge6141230+x412e+o6da5 (netboot, 2026-12-26T10:46:42Z) | cpus 4 CPUs online | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 10:53:29
+A: redox-rpi v0.11.0-dev-297-ge6141230+x412e+o6da5 (netboot, 2026-12-26T10:46:42Z) | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 10:53:29
+steps rc=0 10:55:48
+(2out): [shading] duration=15:redox: window copy mode alpha redox: window stats per swap (us): frame 31510 map 40 copy 16624 unmap 8 sync 7215 redox: window stats per swap (us): frame 31090 map 38 copy 16777 unmap 8 sync 7250 [build] duration=15:redox: window stats per swap (us): frame 30793 map 38 copy 167 10:55:48
+(3out): [shading] duration=15:redox: window copy mode memcpy redox: window stats per swap (us): frame 22235 map 40 copy 8401 unmap 3 sync 8053 redox: window stats per swap (us): frame 22357 map 38 copy 8390 unmap 3 sync 8168 redox: window stats per swap (us): frame 23134 map 38 copy 8349 unmap 3 sync 8603 [ 10:55:48
+(4out): [shading] duration=15:redox: window copy mode skip redox: window stats per swap (us): frame 14328 map 0 copy 0 unmap 0 sync 7180 redox: window stats per swap (us): frame 13985 map 0 copy 0 unmap 0 sync 8218 redox: window stats per swap (us): frame 14230 map 0 copy 0 unmap 0 sync 8280 redox: window s 10:55:48
+RCs: RC- RC-0 RC- RC-0 RC- RC-0 ; bad lines 0 10:55:48
+still answers 10:55:50
+all serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 v3d-reset-job 0 refused 0 10:55:53
+power cycle 10:56:05
+found after 28 s
+stable up build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 10:56:39
