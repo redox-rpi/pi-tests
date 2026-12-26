@@ -1,0 +1,54 @@
+rbc> monitor: press Enter within 30 s
+ok monitor
+rbc> l 0xc1000000 66 637ADA1B
+ok send 102 bytes as hex
+ok crc32 637ADA1B
+rbc> help
+r A | w A V | s A M | c A M | d A N | l A N [C] | crc A N | g A [r0..r3] | bsta | otp N | regs | led N | reset | boot
+ok
+rbc> bsta
+bsta[0] 0x41545342
+bsta[1] 0x00040000
+bsta[2] 0x00000000
+bsta[3] 0x00000000
+tag BSTE w1 0x000003e8 size 0x0000000c
+tag BVER w1 0x000000a4 size 0x000000a4
+  version 13c4219f16dbe58c5b9946086b474baf572512bb type release date 2026/10/30 23:20:35
+tag BSTS w1 0x00000018 size 0x00000018
+tag BSTN w1 0x000000c8 size 0x000000c8
+tag BSTM w1 0x00000058 size 0x00000058
+  boot mode (0 SD, 1 net, 2 USB MSD, 3 USB dev, 4 BCM MSD) 0x00000001
+tag BUSB w1 0x00000050 size 0x00000050
+tag RDSK w1 0x00000024 size 0x00000024
+tag NVME w1 0x00000014 size 0x00000014
+tag GPSE w1 0x00000010 size 0x00000010
+tag IPV6 w1 0x00000030 size 0x00000030
+tag BPWR w1 0x00000098 size 0x00000098
+ok
+rbc> regs
+CM_VPUCTL 0x00000275
+CM_VPUDIV 0x00001000
+CM_PLLC 0x00000000
+A2W_PLLC_CTRL 0x00021037
+A2W_PLLC_FRAC 0x0008e390
+A2W_PLLC_CORE0 0x00000006
+CM_UARTCTL 0x00000291
+CM_UARTDIV 0x00004000
+ok
+rbc> r 7e003004
+ok 7E003004 0123C498
+rbc> r 7e003004
+ok 7E003004 012DDA75
+rbc> otp 11
+ok 00000011 000008B0
+rbc> otp 14
+err rows 19-26 are not read here
+rbc> crc c1000000 66
+ok crc32 637ADA1B
+rbc> g c1000000 5
+ok ret 00000105
+rbc> led 0
+ok
+rbc> led 1
+ok
+rbc> 

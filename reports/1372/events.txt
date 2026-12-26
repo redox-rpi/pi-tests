@@ -1,0 +1,19 @@
+1371 done, start 22:03:27
+marked 22:03:30
+(1) backup: 560ead37044d8493 0f2c11d0d229cb4e  22:03:30
+(1) monitor files in place 22:03:30
+(2) rbc-load rc=0: monitor open loading 102 bytes to 0xc1000000, crc32 637ADA1B, about 1 s loaded 102 bytes at 0xc1000000, crc32 637ADA1B  22:03:51
+(3) help => ok 22:03:52
+(3) bsta => ok 22:03:53
+(3) regs => ok 22:03:53
+(3) r 7e003004 => ok 7E003004 0123C498 22:03:54
+(3) r 7e003004 => ok 7E003004 012DDA75 22:03:55
+(3) otp 11 => ok 00000011 000008B0 22:03:55
+(3) otp 14 => err rows 19-26 are not read here 22:03:56
+(3) crc c1000000 66 => ok crc32 637ADA1B 22:03:58
+(3) g c1000000 5 => ok ret 00000105 after 1 s 22:04:00
+(3) led 0 => ok 22:04:01
+(3) led 1 => ok 22:04:01
+(4) restored: start4.elf: OK config.txt: OK  22:04:01
+(4) reset reply: ok reset 22:04:04
+after restore: login 1, redox-rpi v0.10.0-dev-132-ga0355293+x5d1b+o6da5 22:04:49
