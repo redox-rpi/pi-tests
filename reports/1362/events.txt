@@ -1,0 +1,29 @@
+start 20:43:52
+power on 20:44:08
+G rbc-load rc=0: ok chain 82132 bytes, start 0x80000200, SDRAM running chained monitor open  20:44:24
+G bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 22967 us 20:44:26
+G fb 780 438 20 1: ok 3.25 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern rea 20:44:30
+G rc=0 20:44:30
+M2 reset sent 20:44:30
+M2 rbc-load rc=0: ok chain 88452 bytes, start 0x80000200, SDRAM running chained monitor open  20:44:48
+M2 bs: ok 0.32 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 25076 us 20:44:50
+M2 fb 780 438 20 1: ok 3.21 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern rea 20:44:54
+M2 rc=0 20:44:54
+M3 reset sent 20:44:54
+M3 rbc-load rc=0: ok chain 88140 bytes, start 0x80000200, SDRAM running chained monitor open  20:45:11
+M3 bs: ok 0.33 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203197 us, drawing 21760 us 20:45:13
+M3 fb 780 438 20 1: ok 3.24 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 20:45:17
+M3 rc=0 20:45:17
+G2 reset sent 20:45:17
+G2 rbc-load rc=0: ok chain 82132 bytes, start 0x80000200, SDRAM running chained monitor open  20:45:34
+G2 bs: ok 0.31 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203200 us, drawing 22968 us 20:45:36
+G2 fb 780 438 20 1: ok 3.29 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 20:45:40
+G2 rc=0 20:45:40
+M3b reset sent 20:45:40
+M3b rbc-load rc=0: ok chain 88140 bytes, start 0x80000200, SDRAM running chained monitor open  20:45:58
+M3b bs: ok 0.31 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 21760 us 20:46:00
+M3b fb 780 438 20 1: ok 3.26 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 20:46:04
+M3b rc=0 20:46:04
+power on 20:46:16
+found after 28 s
+stable up: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 20:46:50
