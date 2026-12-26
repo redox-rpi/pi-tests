@@ -1,0 +1,32 @@
+PASS basics: 7 of 7 pass in 6 s
+PASS signals-stop: inputd 10, logd 2; after STOP/CONT: {'logd': '2', 'inputd': '10'}; /scheme/log line on the serial console
+SKIP waitpid: no tcc in the image (experiment tcc)
+SKIP fs-heap: no tcc in the image (experiment tcc)
+SKIP fs-wake: no tcc in the image (experiment tcc)
+PASS cp-times: cp -p: keeps the time; cp -a: keeps the time
+SKIP unix-socket: no tcc in the image (experiment tcc)
+SKIP usr-bin: no --image given (static /usr/bin check skipped)
+SKIP sig-pipe: no /usr/share/sig-pipe/check.ion or no tcc (experiments sig-pipe, tcc)
+SKIP scanf-pipe: no /usr/share/scanf-pipe/check.ion or no tcc (experiments scanf-pipe, tcc)
+SKIP kill-time: no /usr/share/kill-time/check.ion or no tcc (experiments kill-time, tcc)
+SKIP kill-heap: no tcc in the image (experiment tcc)
+SKIP old-call: no tcc in the image (experiment tcc)
+SKIP big-call: no tcc in the image (experiment tcc)
+SKIP tcc: no /usr/share/tcc-tests/run.ion or no tcc (experiment tcc)
+SKIP kill-sleep: no tcc in the image (experiment tcc)
+PASS dns: name server <addr>; unknown names: nosuch-474584.invalid 0.07 s; nosuch-474584 0.08 s (limit 3 s)
+PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.1 ms
+PASS no-route: TCP connection ends at once; name lookup ends after 6.3 s (limit 10 s); default route and name server are back
+SKIP launcher-sopwith: no /usr/share/ui/apps/68_sopwith (package sopwith, experiment orbital-apps)
+SKIP detach-heap: no tcc in the image (experiment tcc)
+SKIP futex-fork: no tcc in the image (experiment tcc)
+PASS ifconfig-mac: ifconfig shows <mac>, as netstack has it
+SKIP gamepad-console: no gamepad-test (experiment gamepad-test)
+SKIP bugreport: no /usr/bin/bugreport (experiment bugreport)
+PASS kerncheck: kerncheck sendfd-empty: EINVAL, as expected; kerncheck sendfd-huge: EINVAL, as expected; kerncheck regs-float-new: read 520 zero bytes and wrote them back, as expected; kerncheck sighandler-edge: the child set the edge offset, slept and exited 0, as expected
+PASS oom: oomtest touch: SIGKILL after 608 MiB; oomtest -t 4: SIGKILL after 608 MiB; oomtest pipe: SIGKILL after 608 MiB; no oomtest context left; used memory +8 KB
+SKIP oom-notice: no /usr/bin/oomnotice (package oomnotice)
+PASS tcp: 4 MiB from the build host in 2.2 s, 1.8 MiB/s, SHA-256 matches
+PASS end: devsh answers; used 95232 KB at the start, 94796 KB now
+PASS serial: 0 bad lines; no pcid, no rtcd
+12 pass, 0 fail, 19 skip in 58 s

@@ -1,0 +1,13 @@
+start (nightly failed) 03:34:01
+staged build_id = "v0.11.0-dev-285-g8a733ceb+xde79+o6da5" 03:34:01
+boot: redox-rpi v0.11.0-dev-285-g8a733ceb+xde79+o6da5 (netboot, 2026-12-26T02:09:08Z) 03:34:50
+wakeups 0: hotplug links busy 1 ms hotplug select-tick busy 0 ms usb timeouts 0 halt-failures 0 restarts 0 device-resets 0 suppressed 0 ; stuck lines so far: 0 03:34:51
+run 1 rc=0: PASS basics: PASS signals-stop: SKIP waitpid: SKIP fs-heap: SKIP fs-wake: PASS cp-times: SKIP unix-socket: SKIP usr-bin: SKIP sig-pipe: SKIP scanf-pipe: SKIP kill-time: SKIP kill-heap: SKIP old-call: SKIP big-call: SKIP tcc: SKIP kill-sleep: PASS dns: PASS service-sleep: PASS no-route: SKIP launcher-sopwith: SKIP detach-heap: SKIP futex-fork: PASS ifconfig-mac: SKIP gamepad-console: SKIP bugreport: PASS kerncheck: PASS oom: SKIP oom-notice: PASS tcp: PASS end: PASS serial:  | 12 pass, 0 fail, 19 skip in 53 s 03:35:45
+wakeups 1: hotplug links busy 7 ms hotplug select-tick busy 1 ms usb timeouts 0 halt-failures 0 restarts 0 device-resets 0 suppressed 0 ; stuck lines so far: 0 03:35:47
+run 2 rc=0: PASS basics: PASS signals-stop: SKIP waitpid: SKIP fs-heap: SKIP fs-wake: PASS cp-times: SKIP unix-socket: SKIP usr-bin: SKIP sig-pipe: SKIP scanf-pipe: SKIP kill-time: SKIP kill-heap: SKIP old-call: SKIP big-call: SKIP tcc: SKIP kill-sleep: PASS dns: PASS service-sleep: PASS no-route: SKIP launcher-sopwith: SKIP detach-heap: SKIP futex-fork: PASS ifconfig-mac: SKIP gamepad-console: SKIP bugreport: PASS kerncheck: PASS oom: SKIP oom-notice: PASS tcp: PASS end: PASS serial:  | 12 pass, 0 fail, 19 skip in 58 s 03:36:45
+wakeups 2: hotplug links busy 12 ms hotplug select-tick busy 2 ms usb timeouts 0 halt-failures 0 restarts 0 device-resets 0 suppressed 0 ; stuck lines so far: 0 03:36:48
+run 3 rc=0: PASS basics: PASS signals-stop: SKIP waitpid: SKIP fs-heap: SKIP fs-wake: PASS cp-times: SKIP unix-socket: SKIP usr-bin: SKIP sig-pipe: SKIP scanf-pipe: SKIP kill-time: SKIP kill-heap: SKIP old-call: SKIP big-call: SKIP tcc: SKIP kill-sleep: PASS dns: PASS service-sleep: PASS no-route: SKIP launcher-sopwith: SKIP detach-heap: SKIP futex-fork: PASS ifconfig-mac: SKIP gamepad-console: SKIP bugreport: PASS kerncheck: PASS oom: SKIP oom-notice: PASS tcp: PASS end: PASS serial:  | 12 pass, 0 fail, 19 skip in 58 s 03:37:46
+wakeups 3: hotplug links busy 19 ms hotplug select-tick busy 2 ms usb timeouts 0 halt-failures 0 restarts 0 device-resets 0 suppressed 0 ; stuck lines so far: 0 03:37:48
+all serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1; main loop stuck 0; stuck in read 0 03:37:51
+power cycle 03:38:03
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 03:38:38
