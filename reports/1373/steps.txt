@@ -1,0 +1,213 @@
+### 1: ls -l /etc/vc4d-gpu-direct; vc4tri --check-only; echo RC-$?  (0.4 s)
+-rw-r--r-- 1 root root 0 Dec 26 23:15 /etc/vc4d-gpu-direct
+vc4tri: /dev/dri/renderD128: V3D_IDENT0 0x02443356, madvise 0
+vc4tri: job 1 accepted (check only, picture not checked)
+vc4tri: PASS: refused GEM_CLOSE of a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused MMAP_BO of a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused CREATE_BO of 0 bytes: Invalid argument (as it should)
+vc4tri: PASS: refused GET_PARAM 99: Invalid argument (as it should)
+vc4tri: PASS: refused CREATE_SHADER_BO without a program end: Invalid argument (as it should)
+vc4tri: PASS: refused SUBMIT_CL with a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused SUBMIT_CL whose bin list does not end with a flush: Invalid argument (as it should)
+vc4tri: PASS: refused SUBMIT_CL that renders into a shader BO: Invalid argument (as it should)
+[INFO vc4tri@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(3, 0x46, ReadWrite(0x7ffffffffa48, 16))
+vc4tri: PASS: refused GET_HANG_STATE (not passed on): Invalid argument (as it should)
+vc4tri: PASS: refused CREATE_BO with an 8-byte struct: Invalid argument (as it should)
+vc4tri: job 2 accepted (check only, picture not checked)
+vc4tri: PASS: all
+RC-0
+### 2a: gles-probe 10; echo RC-$?  (0.6 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO gles-probe@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(6, 0x49, ReadWrite(0x7ffffffff000, 16))
+gles-probe: EGL 1.4, Mesa Project
+gles-probe: GL_RENDERER VC4 V3D 2.1, GL_VERSION OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a)
+gles-probe: PASS: VC4 V3D 2.1, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 1.95 ms per frame
+RC-0
+### 2b: gles-tex 10; echo RC-$?  (0.6 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO gles-tex@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(6, 0x49, ReadWrite(0x7fffffffefd0, 16))
+gles-tex: EGL 1.4, Mesa Project
+gles-tex: GL_RENDERER VC4 V3D 2.1, GL_VERSION OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a)
+gles-tex: PASS: VC4 V3D 2.1, 10 of 10 frames right (texture, depth test, colour and depth kept between jobs), hash d27969c5, 4.18 ms per frame
+RC-0
+### 3a: prime-probe --size 1024x1024; echo RC-$?  (2.5 s)
+prime-probe: VT 3
+prime-probe: connector 27, CRTC 22, mode 1920x1080
+prime-probe: buffers of 1024x1024 (--size), not shown
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7fffffffec10, 16))
+prime-probe: EGL_EXT_image_dma_buf_import yes, _modifiers yes
+prime-probe: GL_RENDERER VC4 V3D 2.1
+prime-probe: direct import: vc4d's buffer is BO 1 on the render node
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7ffffffff430, 16))
+prime-probe: buffer 0: handle 1, pitch 4096, 4194304 bytes, fb 30, dma-buf fd 9, imported
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7ffffffff430, 16))
+prime-probe: buffer 1: handle 2, pitch 4096, 4194304 bytes, fb 31, dma-buf fd 10, imported
+prime-probe: frame 0: 0 pattern pixels left, 0 pixels differ from glReadPixels, cube 278824 of 1048576 pixels, hash 992e2a0a
+prime-probe: 300 frames at 1024x1024, 6.22 ms per frame (render+glFinish 5.42, SET_CRTC 0.81), import of 2 buffers 27.3 ms
+prime-probe: PASS: VC4 V3D 2.1, 1024x1024, 300 frames into display buffers, frame 0 hash 992e2a0a, 6.22 ms per frame
+RC-0
+### 3b: prime-probe --show; echo RC-$?  (3.9 s)
+prime-probe: VT 3
+prime-probe: connector 27, CRTC 22, mode 1920x1080
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7fffffffec10, 16))
+prime-probe: EGL_EXT_image_dma_buf_import yes, _modifiers yes
+prime-probe: GL_RENDERER VC4 V3D 2.1
+prime-probe: direct import: vc4d's buffer is BO 1 on the render node
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7ffffffff430, 16))
+prime-probe: buffer 0: handle 1, pitch 7680, 8294400 bytes, fb 32, dma-buf fd 9, imported
+[INFO prime-probe@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(8, 0x49, ReadWrite(0x7ffffffff430, 16))
+prime-probe: buffer 1: handle 2, pitch 7680, 8294400 bytes, fb 33, dma-buf fd 10, imported
+prime-probe: frame 0: 0 pattern pixels left, 0 pixels differ from glReadPixels, cube 310116 of 2073600 pixels, hash 15e161e5
+prime-probe: 300 frames at 1920x1080, 10.70 ms per frame (render+glFinish 9.04, SET_CRTC 1.66), import of 2 buffers 44.1 ms
+prime-probe: PASS: VC4 V3D 2.1, 1920x1080, 300 frames into display buffers, frame 0 hash 15e161e5, 10.70 ms per frame
+RC-0
+### 3shot: vc4shot /tmp/prime.ppm; echo RC-$?  (2.6 s)
+vc4shot: channel 1 1920x1080, list at 2304, 1 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa0023281 (mode 2, frame 35)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3279945728, pitch: 7680, alpha: false }
+vc4shot: wrote /tmp/prime.ppm (6220817 bytes)
+RC-0
+### 4a: desktop --yes  (1.8 s)
+Redox desktop (beta)
+Super+F2   back to the text console
+desktop    on the console: back to the desktop
+Super+T    a terminal
+Exit (launcher menu): back to the console,
+the desktop ends
+Known limits:
+- Slow: everything draws in software; dragging a
+window costs much of a core.
+- Exit (in the launcher menu) ends it and gives
+its memory back.
+- No browser, one screen resolution, no HDMI hotplug.
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+### 4gd: gles-demo &> /tmp/gd.txt &  (0.3 s)
+ion: bg [0] 94
+### 4log: grep -a -E 'GL compositing|ERROR' /tmp/desktop.log; echo RC-$?  (0.3 s)
+2026-12-26T23-18-48.092+01:00 [orbital@orbital::compositor::gl:367 WARN] GL compositing on the GPU
+RC-0
+### 4shot: vc4shot /tmp/desk.ppm; echo RC-$?  (3.6 s)
+vc4shot: channel 1 1920x1080, list at 2048, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa00182a4 (mode 2, frame 24)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3338665984, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3321004032, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/desk.ppm (6220817 bytes)
+RC-0
+### 4ps: ps  (0.3 s)
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR    #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #3    F          00:00:00.04 00:00:00.00 85.0 KB 384 KB  1.33 MB initfs
+0     0     0     UB    #0    F          00:00:00.14 00:00:00.01 153 KB  804 KB  1.80 MB procmgr
+0     0     0     UB    #0    F          00:00:00.09 00:00:00.00 101 KB  676 KB  1.63 MB initnsmgr
+1     0     0     UB    #3    F          00:00:00.13 00:00:00.21 889 KB  72.0 KB 1.85 MB /scheme/initfs/bin/init
+2     0     0     UB    #1    F          00:00:00.01 00:00:00.00 609 KB  152 KB  3.64 MB /scheme/initfs/bin/logd
+2     0     0     UB    #0    F          00:00:00.00 00:00:00.00 609 KB  152 KB  3.64 MB /scheme/initfs/bin/logd
+3     0     0     UB    #0    F          00:00:00.00 00:00:00.00 585 KB  244 KB  1.74 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.00 537 KB  124 KB  1.61 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 461 KB  128 KB  1.55 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #0    F          00:00:00.00 00:00:00.00 569 KB  124 KB  1.61 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #1    F          00:00:00.00 00:00:00.00 461 KB  232 KB  1.66 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.77 MB 124 KB  2.77 MB /scheme/initfs/bin/ramfs
+9     0     0     US    #0    F          00:00:00.00 00:00:00.00 653 KB  220 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #2    F          00:00:00.26 00:00:00.02 653 KB  220 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #1    F          00:00:00.24 00:00:00.24 653 KB  220 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #1    F          00:00:00.00 00:00:00.00 653 KB  120 KB  1.67 MB /scheme/initfs/bin/inputd
+11    0     0     UB    #1    F          00:00:00.33 00:00:00.01 565 KB  132 KB  1.61 MB /scheme/initfs/bin/lived
+12    0     0     UB    #0    F          00:00:00.19 00:00:00.03 681 KB  116 KB  1.73 MB /scheme/initfs/bin/vesad
+13    0     0     UB    #0    F          00:00:00.69 00:00:00.87 11.0 MB 164 KB  14.0 MB /scheme/initfs/bin/fbbootlogd
+14    0     0     UB    #0    F          00:00:00.26 00:00:00.08 613 KB  92.0 KB 1.61 MB /scheme/initfs/bin/bcm2835-sdhos
+17    0     0     UB    #1    F          00:00:03.17 00:00:02.19 20.3 MB 76.0 KB 20.6 MB /scheme/initfs/bin/redoxfs
+19    0     0     UB    #0    F          00:00:00.15 00:00:00.03 537 KB  208 KB  1.65 MB /usr/bin/ptyd
+21    0     0     UB    #1    F          00:00:00.00 00:00:00.00 649 KB  128 KB  1.67 MB /usr/bin/sudo
+23    0     0     UB    #2    F          00:00:01.38 00:00:01.21 1013 KB 220 KB  2.10 MB /usr/bin/dwc2d
+23    0     0     US    #2    F          00:00:00.02 00:00:00.08 1013 KB 220 KB  2.10 MB /usr/bin/dwc2d
+23    0     0     UB    #1    F          00:00:00.00 00:00:00.01 1013 KB 220 KB  2.10 MB /usr/bin/dwc2d
+24    0     0     UB    #2    F          00:00:00.15 00:00:00.09 4.57 MB 16.0 MB 25.5 MB /usr/bin/vc4d
+24    0     0     UB    #2    F          00:00:00.00 00:00:00.00 4.57 MB 16.0 MB 25.5 MB /usr/bin/vc4d
+24    0     0     US    #1    F          00:00:00.77 00:00:00.78 4.57 MB 16.0 MB 25.5 MB /usr/bin/vc4d
+25    0     0     UB    #2    F          00:00:01.51 00:00:00.85 4.38 MB 12.7 MB 18.2 MB /usr/bin/v3d21d
+26    0     0     UB    #1    F          00:00:00.08 00:00:00.06 3.78 MB 8.05 MB 14.6 MB /usr/bin/fbcond
+27    0     0     UB    #3    F          00:00:00.54 00:00:00.57 809 KB  128 KB  1.86 MB /usr/bin/getty
+28    0     0     UB    #3    F          00:00:00.00 00:00:00.00 553 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+29    0     0     UB    #3    F          00:00:00.00 00:00:00.00 553 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+30    0     0     UB    #1    F          00:00:00.00 00:00:00.00 553 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-spid
+31    0     0     US    #2    F          00:00:00.06 00:00:00.08 829 KB  112 KB  2.87 MB /usr/bin/logsink
+32    0     0     UB    #2    F          00:00:00.44 00:00:00.53 2.50 MB 276 KB  7.72 MB /usr/bin/netstack
+32    0     0     US    #3    F          00:00:00.00 00:00:00.00 2.50 MB 276 KB  7.72 MB /usr/bin/netstack
+32    0     0     US    #3    F          00:00:00.01 00:00:00.01 2.50 MB 276 KB  7.72 MB /usr/bin/netstack
+34    0     0     UB    #1    F          00:00:00.00 00:00:00.05 809 KB  128 KB  1.86 MB /usr/bin/getty
+36    0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.21 MB 184 KB  2.35 MB /usr/bin/login
+37    0     0     UB    #0    F          00:00:00.04 00:00:00.16 3.07 MB 104 KB  3.61 MB /usr/bin/redoxfs
+39    0     0     US    #0    F          00:00:00.00 00:00:00.02 781 KB  124 KB  1.87 MB /usr/bin/timesync
+40    0     0     US    #3    F          00:00:00.03 00:00:00.05 665 KB  124 KB  1.74 MB /usr/bin/usbmountd
+41    0     0     UB    #2    F          00:00:00.00 00:00:00.02 1001 KB 92.0 KB 1.92 MB /usr/bin/dhcpd
+42    0     0     UB    #3    F          00:00:00.00 00:00:00.00 777 KB  332 KB  7.80 MB /usr/bin/devshd
+42    0     0     UB    #0    F          00:00:00.00 00:00:00.00 777 KB  332 KB  7.80 MB /usr/bin/devshd
+42    0     0     UB    #0    F          00:00:00.00 00:00:00.00 777 KB  332 KB  7.80 MB /usr/bin/devshd
+42    0     0     UB    #0    F          00:00:00.14 00:00:00.26 777 KB  332 KB  7.80 MB /usr/bin/devshd
+45    0     0     UB    #1    F          00:00:00.00 00:00:00.01 1.21 MB 184 KB  2.35 MB /usr/bin/login
+50    0     0     UB    #1    F          00:00:00.26 00:00:00.27 1.27 MB 120 KB  2.29 MB /usr/bin/login
+51    0     0     UB    #0    F          00:00:00.19 00:00:00.30 3.07 MB 136 KB  4.20 MB /usr/bin/ion
+70    0     0     UB    #0    F          00:00:00.00 00:00:00.00 3.04 MB 76.0 KB 4.07 MB /usr/bin/desktop
+72    0     0     UB    #2    F          00:00:00.40 00:00:00.54 36.1 MB 16.7 MB 56.1 MB /usr/bin/orbital
+72    0     0     UB    #1    F          00:00:00.00 00:00:00.00 36.1 MB 16.7 MB 56.1 MB /usr/bin/orbital
+75    0     0     US    #3    F          00:00:00.03 00:00:00.05 157 KB  3.02 MB 6.08 MB /usr/bin/desktop-session
+75    0     0     US    #1    F          00:00:00.02 00:00:00.03 157 KB  3.02 MB 6.08 MB /usr/bin/desktop-session
+76    0     0     UB    #1    F          00:00:00.00 00:00:00.00 165 KB  2.94 MB 4.07 MB /usr/bin/desktop-session
+77    0     0     UB    #0    F          00:00:00.00 00:00:00.00 165 KB  2.94 MB 4.07 MB /usr/bin/desktop-session
+78    0     0     UB    #2    F          00:00:00.06 00:00:00.13 8.03 MB 616 KB  9.78 MB /usr/bin/launcher
+79    0     0     UB    #0    F          00:00:00.01 00:00:00.02 4.94 MB 120 KB  6.14 MB /usr/bin/oomnotice
+87    0     0     UB    #3    F          00:00:00.00 00:00:00.00 161 KB  3.02 MB 6.08 MB /usr/bin/desktop-session
+88    0     0     UB    #1    F          00:00:00.02 00:00:00.09 4.85 MB 3.11 MB 9.19 MB /usr/bin/orbterm
+89    0     0     UB    #1    F          00:00:00.01 00:00:00.02 3.03 MB 76.0 KB 4.07 MB /usr/bin/desktop-welcome
+93    0     0     UB    #2    F          00:00:00.00 00:00:00.04 10.6 MB 188 KB  11.7 MB /usr/bin/head
+101   0     0     UR+   #0    F          00:00:00.00 00:00:00.03 3.92 MB 120 KB  5.14 MB /usr/bin/ps
+### 4gdout: cat /tmp/gd.txt  (0.3 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO gles-demo@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(5, 0x49, ReadWrite(0x7fffffffed00, 16))
+gles-demo: GL_RENDERER VC4 V3D 2.1
+gles-demo: PASS: VC4 V3D 2.1, 100 frames right, window no, first frame hash 6a57ab1d, last b00df797, 8.29 ms per frame (GL 6.84, window 0.00)
+### 4dlog: cat /tmp/desktop.log  (0.3 s)
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO orbital@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(10, 0x49, ReadWrite(0x7fffffffd730, 16))
+2026-12-26T23-18-48.092+01:00 [orbital@orbital::compositor::gl:367 WARN] GL compositing on the GPU
+[INFO orbital@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(10, 0x49, ReadWrite(0x7fffffffe040, 16))
+ion: bg [0] 77
+failed to load icon None
+### 4quit: desktop-quit; echo RC-$?  (1.3 s)
+RC-0
+### 5: vc4tri --check-only; echo RC-$?  (0.3 s)
+vc4tri: /dev/dri/renderD128: V3D_IDENT0 0x02443356, madvise 0
+vc4tri: job 788 accepted (check only, picture not checked)
+vc4tri: PASS: refused GEM_CLOSE of a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused MMAP_BO of a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused CREATE_BO of 0 bytes: Invalid argument (as it should)
+vc4tri: PASS: refused GET_PARAM 99: Invalid argument (as it should)
+vc4tri: PASS: refused CREATE_SHADER_BO without a program end: Invalid argument (as it should)
+vc4tri: PASS: refused SUBMIT_CL with a handle that is not ours: No such file or directory (as it should)
+vc4tri: PASS: refused SUBMIT_CL whose bin list does not end with a flush: Invalid argument (as it should)
+vc4tri: PASS: refused SUBMIT_CL that renders into a shader BO: Invalid argument (as it should)
+[INFO vc4tri@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(3, 0x46, ReadWrite(0x7ffffffffa48, 16))
+vc4tri: PASS: refused GET_HANG_STATE (not passed on): Invalid argument (as it should)
+vc4tri: PASS: refused CREATE_BO with an 8-byte struct: Invalid argument (as it should)
+vc4tri: job 789 accepted (check only, picture not checked)
+vc4tri: PASS: all
+RC-0
+### fetched /tmp/prime.ppm: 6220817 bytes, stats (1920, 1080, 0.9967626397145452, 2)
+### fetched /tmp/desk.ppm: 6220817 bytes, stats (1920, 1080, 0.5623757295875825, 480)
