@@ -1,0 +1,15 @@
+start (rerun of step 3) 22:01:47
+sha ok 22:01:48
+staged build_id = "v0.11.0-dev-338-g6f9c0391+x7da2+o6da5" 22:01:48
+boot: redox-rpi v0.11.0-dev-338-g6f9c0391+x7da2+o6da5 (netboot, 2026-12-26T21:21:14Z) 22:02:34
+(3) R-0 P-0 ; errors 0 22:02:44
+(3) K-0 A-0  22:03:09
+(3) sshd start: D-0 22:03:11
+(3) ssh 1 rc=0: login-ok  22:03:20
+(3) ssh 2 rc=0: login-ok  22:03:21
+(3) ssh 3 rc=0: login-ok  22:03:22
+(3) ssh -tt rc=0: dev  filesystem.toml  include  nonexistent  ssl	   usr| 22:03:40
+(3) key and repo file removed: RM-0 22:03:41
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 22:03:44
+power cycle 22:03:57
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 22:04:30
