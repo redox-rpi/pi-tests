@@ -1,0 +1,19 @@
+start 01:41:50
+staged build_id = "v0.11.0-dev-285-g9602f5e7+xb6bf+o6da5" 01:41:50
+power cycle 01:42:02
+found after 29 s
+A login 01:42:31
+s1: v3d21client: PASS: triangle 1 of 1: job 1, 256x256: 18308 triangle pixels (area 18432), 47228 clear, 0 other v3d21client: PASS: a shader BO maps for reading, code as created: true v3d21client: PASS: all RC 0  01:43:05
+s2: v3d21client: PASS: triangle 1 of 10: job 3, 640x480: 86116 triangle pixels (area 86400), 221084 clear, 0 other v3d21client: PASS: triangle 2 of 10: job 4, 640x480: 86116 triangle pixels (area 86400), 221084 clear, 0 other v3d21client: PASS: triangle 3 of 10: j 01:43:23
+s3: vc4tri: PASS: job 14, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other vc4tri: PASS: job 15, 256x256: 18308 triangle pixels (area 18432), 47228 clear, 0 other vc4tri: PASS: all RC 0  01:43:35
+s4: gles-probe: GL_RENDERER VC4 V3D 2.1, GL_VERSION OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a) gles-probe: PASS: VC4 V3D 2.1, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 1.95 ms per frame RC 0  01:43:47
+s5: gles-probe: GL_RENDERER VC4 V3D 2.1, GL_VERSION OpenGL ES 2.0 Mesa 24.0.8 (git-a88108f67a) gles-probe: PASS: VC4 V3D 2.1, 300 of 300 frames right, 2080 red pixels, hash 57aafac5, 1.67 ms per frame RC 0  01:44:01
+s1: PASS 19 FAIL 0 NOTE 0 RC 0 01:44:01
+s2: PASS 28 FAIL 0 NOTE 0 RC 0 01:44:01
+s4: 1.95 ms per frame 10 of 10 frames right RC 0 hash 57aafac5  01:44:01
+s5: 1.67 ms per frame 300 of 300 frames right RC 0 hash 57aafac5  01:44:01
+all serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 gfxh16-clear 0 no-progress 0 v3d-reset 2 pagefault 0 01:44:04
+closed lines: 9; reset/gfxh lines: 2 01:44:04
+power cycle 01:44:16
+found after 28 s
+stable up build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 01:44:51
