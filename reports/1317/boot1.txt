@@ -1,0 +1,132 @@
+### serial login done
+### v3d21client --lead b; echo RC-$?  (typing 4.8 s, total 5.4 s)
+
+root:~# v
+root:~# v3
+root:~# v3d
+root:~# v3d2dwc2d: link up on the LAN7800 at address 4, flow control on
+
+root:~# v3d21
+root:~# v3d21c
+root:~# v3d21clDHCP: eth0 got <addr>/24
+DHCP: default route via <addr> (eth0)
+
+root:~# v3d21cli
+root:~# v3d21clie
+root:~# v3d21clien
+root:~# v3d21client
+root:~# v3d21client 
+root:~# v3d21client -timesync: clock set to 2026-12-26 07:46:38 UTC, offset +201.313 s (pool.ntp.org (<addr>) +201.313 s, pool.ntp.org (<addr>) +201.313 s, pool.ntp.org (<addr>) +201.312 s)
+
+root:~# v3d21client --
+root:~# v3d21client --l
+root:~# v3d21client --le
+root:~# v3d21client --lea
+root:~# v3d21client --leadlogsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-netboot-08e0aa
+
+root:~# v3d21client --lead 
+root:~# v3d21client --lead b
+root:~# v3d21client --lead b;
+root:~# v3d21client --lead b; 
+root:~# v3d21client --lead b; e
+root:~# v3d21client --lead b; ec
+root:~# v3d21client --lead b; ech
+root:~# v3d21client --lead b; echo
+root:~# v3d21client --lead b; echo 
+root:~# v3d21client --lead b; echo R
+root:~# v3d21client --lead b; echo RC
+root:~# v3d21client --lead b; echo RC-
+root:~# v3d21client --lead b; echo RC-$
+root:~# v3d21client --lead b; echo RC-$?
+root:~# v3d21client --lead b; echo RC-$?
+
+v3d21client: V3D_IDENT0 0x02443356, threaded fragment shaders 0
+
+v3d21client: PASS: triangle 1 of 1: job 1, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other
+
+v3d21client: PASS: refused a BO handle of another open file (10) in SUBMIT_CL: ENOENT (expected ENOENT)
+
+v3d21client: PASS: refused MMAP_BO of another file's BO: ENOENT (expected ENOENT)
+
+v3d21d: client 3: closed; 10 BO(s) freed
+v3d21client: PASS: refused a writable mapping of a shader BO: EACCES (expected EACCES)
+
+v3d21client: PASS: a shader BO maps for reading, code as created: true
+
+v3d21client: PASS: mprotect of a shader BO mapping to writable refused: EACCES
+
+v3d21client: PASS: refused a shader BO as the render target: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a plain BO as the fragment shader: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a coordinate shader index equal to the handle count: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a shader that writes VPM_ADDR: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a branch in the bin list: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a maximum index past the vertex BO: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a render target smaller than the surface: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a sync object: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a Z/S surface: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a closed BO: ENOENT (expected ENOENT)
+
+v3d21client: PASS: refused GEM_CLOSE of a closed BO: ENOENT (expected ENOENT)
+
+v3d21client: PASS: tile 0,0 only: job 2, pixel 1,1 0xff202020 (clear), pixel 254,254 0xdeadbeef (untouched)
+
+v3d21client: PASS: depth only: job 3, the colour BO untouched: true
+
+v3d21client: PASS: refused a job with neither a colour nor a Z/S write: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a tile past the surface: EINVAL (expected EINVAL)
+
+v3d21client: PASS: refused a tile range that ends before it starts: EINVAL (expected EINVAL)
+
+v3d21client: PASS: shader branches supported: 1
+
+v3d21client: triangle with branching fragment shader variant b: other colour 0xff000000: 12 pixel(s), first at 127,33
+
+v3d21client: triangle with branching fragment shader variant b: other colour 0xaaaaaaaa: 108 pixel(s), first at 128,33
+
+v3d21client: triangle with branching fragment shader variant b: other colour 0x54000088: 16 pixel(s), first at 128,36
+
+v3d21client: triangle with branching fragment shader variant b: other colour 0xaa0703e5: 12 pixel(s), first at 130,40
+
+v3d21client: triangle with branching fragment shader variant b: other colour 0x55555555: 28 pixel(s), first at 122,44
+
+v3d21client: triangle with branching fragment shader variant b: other colour 0x00000000: 108 pixel(s), first at 128,44
+
+v3d21client: FAIL: triangle with branching fragment shader variant b: job 4, 256x256: 18096 triangle pixels (area 18432), 47104 clear, 336 other
+
+v3d21client: PASS: triangle with branching fragment shader variant a: job 5, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with branching fragment shader variant b: job 6, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with branching fragment shader variant c: job 7, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with a branching fragment shader, colour read 2 after the uniforms address reset: job 8, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with a branching fragment shader, colour read 3 after the uniforms address reset: job 9, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with a branching fragment shader, colour read 4 after the uniforms address reset: job 10, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with a branching fragment shader, colour read 6 after the uniforms address reset: job 11, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle with a non-branching fragment shader, colour read 2 after the uniforms address reset: job 12, 256x256: 18432 triangle pixels (area 18432), 47104 clear, 0 other
+
+v3d21client: PASS: triangle after the refused calls: job 13, 256x256: 18324 triangle pixels (area 18432), 47212 clear, 0 other
+
+v3d21client: FAIL: see above
+
+v3d21d: client 2: closed; 13 job(s) run: bin 6/10/28 us, render 17/115/122 us (min/median/max); wakeups 19 interrupt, 0 timer, 13 stale, 0 spin looks; 0 with a phase of 2 ms or more; slowest job 4: bin 28 us (1 interrupt, 0 timer, 0 stale wakeups), render 117 us (1 interrupt, 0 timer, 0 stale wakeups), clock: CM_V3DCTL 0x2d4 (source 4, on), CM_V3DDIV 0x2000 (divider 2.000), firmware core 250000000 400000000, v3d 250000000 300000000; ERRSTAT after render: 0x1000 (VCDI); 17 call(s) refused (4 ENOENT, 1 EACCES, 12 EINVAL); 6 BO(s) freed
+RC-1
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 

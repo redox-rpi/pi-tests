@@ -1,0 +1,23 @@
+start 07:45:50
+staged build_id = "v0.11.0-dev-287-g94e38a2e+x1ce2+o6da5" 07:45:50
+power cycle 07:46:03
+found after 30 s
+A login 07:46:33
+b1: v3d21client: triangle with branching fragment shader variant b: other colour 0xff000000: 12 pixel(s), first at 127,33 v3d21client: triangle with branching fragment shader variant b: other colour 0xaaaaaaaa: 108 pixel(s), first at 128,33 v3d21client: triangle with branching fragment shader variant b: other colour 0x54000088: 16 pixel(s), first at 128,36 v3d21client: triangle with branching fragment shader variant b: other colour 0xaa0703e5: 12 pixel(s), first at 130,40 v3d21client: triangle with  07:46:46
+found after 18 s
+boot 2 login: redox-rpi v0.11.0-dev-287-g94e38a2e+x1ce2+o6da5 (netboot, 2026-12-26T0; starts 1 07:47:36
+b2: v3d21client: FAIL: triangle with branching fragment shader variant a: SUBMIT_CL: EIO v3d21client: triangle with branching fragment shader variant a: other colour 0xaaaaaaaa: 48 pixel(s), first at 127,33 v3d21client: triangle with branching fragment shader variant a: other colour 0xaa1403e0: 8 pixel(s), first at 128,33 v3d21client: triangle with branching fragment shader variant a: other colour 0x91002260: 16 pixel(s), first at 128,36 v3d21client: triangle with branching fragment shader variant a 07:47:50
+found after 18 s
+boot 3 login: redox-rpi v0.11.0-dev-287-g94e38a2e+x1ce2+o6da5 (netboot, 2026-12-26T0; starts 1 07:48:39
+b3: v3d21client: triangle with branching fragment shader variant c: other colour 0x55555555: 24 pixel(s), first at 128,33 v3d21client: triangle with branching fragment shader variant c: other colour 0xb9403be9: 16 pixel(s), first at 128,36 v3d21client: triangle with branching fragment shader variant c: other colour 0xaaaaaaaa: 44 pixel(s), first at 130,40 v3d21client: triangle with branching fragment shader variant c: other colour 0x00000000: 44 pixel(s), first at 128,44 v3d21client: triangle with b 07:48:53
+found after 20 s
+boot 4 login: redox-rpi v0.11.0-dev-287-g94e38a2e+x1ce2+o6da5 (netboot, 2026-12-26T0; starts 1 07:49:44
+b4: v3d21client: triangle with branching fragment shader variant b: other colour 0x00000000: 68 pixel(s), first at 127,33 v3d21client: triangle with branching fragment shader variant b: other colour 0xb100051f: 16 pixel(s), first at 128,36 v3d21client: triangle with branching fragment shader variant b: other colour 0x0001bc99: 8 pixel(s), first at 125,37 v3d21client: triangle with branching fragment shader variant b: other colour 0x0001b167: 16 pixel(s), first at 124,40 v3d21client: triangle with br 07:49:58
+b4g: gles-probe: PASS: VC4 V3D 2.1, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 1.96 ms per frame RC-0  07:50:07
+boot 1 serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 refused-v3d21d 1 closed-refused 17 call(s) refused  07:50:10
+boot 2 serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 5 refused-v3d21d 1 closed-refused 17 call(s) refused  07:50:10
+boot 3 serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 refused-v3d21d 1 closed-refused 17 call(s) refused  07:50:10
+boot 4 serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 refused-v3d21d 1 closed-refused 17 call(s) refused  07:50:10
+power cycle 07:50:23
+found after 28 s
+stable up build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 07:50:57
