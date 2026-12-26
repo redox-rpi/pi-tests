@@ -1,0 +1,11 @@
+start 12:33:04
+booted build: redox-rpi v0.11.0-dev-376-g5403f845+xa894+oc98d (direct, 2026-12-26T12:25:59Z) 12:33:04
+(1) revision 0x00902120|BCM43430B0.hcd|BCM4343A2.hcd|BCM4345C0.hcd|BCM4345C5.hcd|0|0|             total      used      free|Mem:        492672     95264    397408| 12:33:29
+(2) power: WL_ON (/scheme/gpio/41/value) was 0, switched on|power: cycled|uart: core clock 400000000 Hz set by firmware (firmware measures 400000000), 115207 baud, flow auto-low|version: Bluetooth 4.1 (HCI 7, LMP 7), manufacturer 15 (Broadcom), subversion 2209, firmware build 0|firmware: /usr/lib/firmware/brcm/BCM43430B0.hcd, 174 records in 4052 ms|U 1|1|1| 12:33:47
+(3) S 1|scan: LE for 10 s, through btd|C 1|inquiry: 10 s, through btd|chip failed|firmware 0|adapter |baud |connected 0|starts 0|audio none|changes 4| 12:34:25
+(4) W 0| sdiod lines 48 (kept, no names) 12:35:01
+(4) 5|chip failed|firmware 0|starts 0|changes 4|S2 1|scan: LE for 10 s, through btd|WO 0|S3 1|scan: LE for 5 s, through btd| 12:35:48
+(5)              total      used      free|Mem:        492672     96660    396012|30    0     0     UB    #3    F          00:00:19.06 00:00:01.86 581 KB  164 KB  3.57 MB /usr/lib/drivers/bcm2835-btuartd|30    0     0     US    #1    F          00:00:27.40 00:00:27.40 581 KB  164 KB  3.57 MB /usr/lib/drivers/bcm2835-btuartd|32    0     0     UB    #0    F          00:00:00.59 00:00:17.91 669 KB  220 KB  5.70 MB /usr/bin/bcm-hcid|32    0     0     US    #0    F          00:00:00.13 00:00:00.22 669 KB  220 KB  5.70 MB /usr/bin/bcm-hcid|32    0     0     US    #0    F          00:00:00.08 00:00:00.08 669 KB  220 KB  5.70 MB /usr/bin/bcm-hcid|33    0     0     UB    #3    F          00:00:00.00 00:00:00.02 1.79 MB 324 KB  8.88 MB /usr/bin/btd|33    0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.79 MB 324 KB  8.88 MB /usr/bin/btd|33    0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.79 MB 324 KB  8.88 MB /usr/bin/btd|33    0     0     UB    #2    F          00:00:00.03 00:00:00.08 1.79 MB 324 KB  8.88 MB /usr/bin/btd| 12:35:57
+(6) reboot: login redox-rpi v0.11.0-dev-376-g5403f845+xa894+oc98d (direct, 2026-12-26T12:25:59Z) 12:36:08
+(6) S4 1|scan: LE for 5 s, through btd|chip failed|firmware 0|starts 0|changes 2| 12:36:52
+(7) serial: panicked at 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, starts 3 12:36:55
