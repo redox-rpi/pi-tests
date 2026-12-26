@@ -1,0 +1,607 @@
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Welcome to Redox OS!
+ 
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# r]0;root: /home/rootroot:~# re]0;root: /home/rootroot:~# reb]0;root: /home/rootroot:~# rebo]0;root: /home/rootroot:~# reboo]0;root: /home/rootroot:~# reboot]0;root: /home/rootroot:~# reboot
+kreset�
+
+U-Boot 2026.10 (Nov 24 2026 - 19:42:15 +0000)
+
+DRAM:  3.9 GiB
+RPI 400 (0xc03131)
+Core:  213 devices, 17 uclasses, devicetree: board
+MMC:   mmcnr@7e300000: 1, mmc@7e340000: 0
+Loading Environment from FAT...Card did not respond to voltage select! : -110
+** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   eth0: ethernet@7d580000
+
+PCIe BRCM: link up, 5.0 Gbps x1 (SSC)
+starting USB...
+USB XHCI 1.00
+Bus xhci_pci: 8 USB Device(s) found
+       scanning usb for storage devices... 2 Storage Device(s) found
+Hit any key to stop autoboot: 2Hit any key to stop autoboot: 1Hit any key to stop autoboot: 0
+DHCP client bound to address <addr> (4 ms)
+##################################################
+5146 bytes transferred in 3 ms (1.6 MiB/s)
+Bytes transferred = 5146 (141a hex)
+## Executing script at 05400000
+*** U-Boot Boot Menu ***Press UP/DOWN to move, ENTER to select, ESC to quit1. Network: pi400/2. Network: stable/0. ExitHit any key to stop autoboot: 3 Hit any key to stop autoboot: 2 Hit any key to stop autoboot: 1 redox-rpi: boot net pi400/
+redox-rpi: network boot from <addr>
+##################################################
+83499766 bytes transferred in 1484 ms (53.7 MiB/s)
+Bytes transferred = 83499766 (4fa1af6 hex)
+redox-rpi: image loaded over HTTP
+Uncompressed size: 268435456 = 0x10000000
+Created "redox"
+Block 0x0+0x80000 mapped to 0x10000000
+
+Partition Map for blkmap device 0  --   Partition Type: EFI
+
+Part	Start LBA	End LBA		Name
+	Attributes
+	Type GUID
+	Partition GUID
+  1	0x00000022	0x000007ff	"BIOS"
+	attrs:	0x0000000000000000
+	type:	21686148-6449-6e6f-744e-656564454649
+	guid:	80ea46d9-99d4-43a7-9b19-0be1fb385740
+  2	0x00000800	0x00000fff	"EFI"
+	attrs:	0x0000000000000000
+	type:	c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+	guid:	6a4e68a9-fd68-4524-bb5a-091197589e08
+  3	0x00001000	0x0007f7ff	"REDOX"
+	attrs:	0x0000000000000000
+	type:	0fc63daf-8483-4772-8e79-3d69d8477de4
+	guid:	74f2b411-4e0e-4b38-9f51-be320d16ad22
+##################################################
+166400 bytes transferred in 2 ms (79.3 MiB/s)
+Bytes transferred = 166400 (28a00 hex)
+78Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+Timeout waiting for cmd & data inhibit
+mmc1 busy timeout increasing to: 200 ms
+mmc1 busy timeout increasing to: 400 ms
+mmc1 busy timeout increasing to: 800 ms
+mmc1 busy timeout increasing to: 1600 ms
+mmc1 busy timeout increasing to: 3200 ms
+mmc1 busy timeout
+Card did not respond to voltage select! : -110
+No EFI variables loaded
+Booting /\pi400\bootloader-live.efi
+WARN - Failed to get EFI EDID from handle Handle(986549968): Status(0x8000000000000003) "unsupported"
+INFO - Currently in EL2
+Redox OS Bootloader 1.0.0 on aarch64/UEFI
+Hardware descriptor: DeviceTree(39b50000, f000)
+Looking for RedoxFS:
+WARN - Failed to find SimpleFileSystem protocol: Status(0x8000000000000003) "unsupported"
+RedoxFS 31a598c8-0359-40ed-8051-c666caa391c5: 253 MiB
+
+Output 0, best resolution: 1920x1080
+Arrow keys and enter select mode
+Press l to disable live mode
+Press e to edit boot environment
+Continuing with the selected mode in 5 seconds
+
+ 1920x1080  16:9  
+live: 0/253 MiBlive: 0/253 MiBlive: 1/253 MiBlive: 2/253 MiBlive: 3/253 MiBlive: 4/253 MiBlive: 5/253 MiBlive: 6/253 MiBlive: 7/253 MiBlive: 8/253 MiBlive: 9/253 MiBlive: 10/253 MiBlive: 11/253 MiBlive: 12/253 MiBlive: 13/253 MiBlive: 14/253 MiBlive: 15/253 MiBlive: 16/253 MiBlive: 17/253 MiBlive: 18/253 MiBlive: 19/253 MiBlive: 20/253 MiBlive: 21/253 MiBlive: 22/253 MiBlive: 23/253 MiBlive: 24/253 MiBlive: 25/253 MiBlive: 26/253 MiBlive: 27/253 MiBlive: 28/253 MiBlive: 29/253 MiBlive: 30/253 MiBlive: 31/253 MiBlive: 32/253 MiBlive: 33/253 MiBlive: 34/253 MiBlive: 35/253 MiBlive: 36/253 MiBlive: 37/253 MiBlive: 38/253 MiBlive: 39/253 MiBlive: 40/253 MiBlive: 41/253 MiBlive: 42/253 MiBlive: 43/253 MiBlive: 44/253 MiBlive: 45/253 MiBlive: 46/253 MiBlive: 47/253 MiBlive: 48/253 MiBlive: 49/253 MiBlive: 50/253 MiBlive: 51/253 MiBlive: 52/253 MiBlive: 53/253 MiBlive: 54/253 MiBlive: 55/253 MiBlive: 56/253 MiBlive: 57/253 MiBlive: 58/253 MiBlive: 59/253 MiBlive: 60/253 MiBlive: 61/253 MiBlive: 62/253 MiBlive: 63/253 MiBlive: 64/253 MiBlive: 65/253 MiBlive: 66/253 MiBlive: 67/253 MiBlive: 68/253 MiBlive: 69/253 MiBlive: 70/253 MiBlive: 71/253 MiBlive: 72/253 MiBlive: 73/253 MiBlive: 74/253 MiBlive: 75/253 MiBlive: 76/253 MiBlive: 77/253 MiBlive: 78/253 MiBlive: 79/253 MiBlive: 80/253 MiBlive: 81/253 MiBlive: 82/253 MiBlive: 83/253 MiBlive: 84/253 MiBlive: 85/253 MiBlive: 86/253 MiBlive: 87/253 MiBlive: 88/253 MiBlive: 89/253 MiBlive: 90/253 MiBlive: 91/253 MiBlive: 92/253 MiBlive: 93/253 MiBlive: 94/253 MiBlive: 95/253 MiBlive: 96/253 MiBlive: 97/253 MiBlive: 98/253 MiBlive: 99/253 MiBlive: 100/253 MiBlive: 101/253 MiBlive: 102/253 MiBlive: 103/253 MiBlive: 104/253 MiBlive: 105/253 MiBlive: 106/253 MiBlive: 107/253 MiBlive: 108/253 MiBlive: 109/253 MiBlive: 110/253 MiBlive: 111/253 MiBlive: 112/253 MiBlive: 113/253 MiBlive: 114/253 MiBlive: 115/253 MiBlive: 116/253 MiBlive: 117/253 MiBlive: 118/253 MiBlive: 119/253 MiBlive: 120/253 MiBlive: 121/253 MiBlive: 122/253 MiBlive: 123/253 MiBlive: 124/253 MiBlive: 125/253 MiBlive: 126/253 MiBlive: 127/253 MiBlive: 128/253 MiBlive: 129/253 MiBlive: 130/253 MiBlive: 131/253 MiBlive: 132/253 MiBlive: 133/253 MiBlive: 134/253 MiBlive: 135/253 MiBlive: 136/253 MiBlive: 137/253 MiBlive: 138/253 MiBlive: 139/253 MiBlive: 140/253 MiBlive: 141/253 MiBlive: 142/253 MiBlive: 143/253 MiBlive: 144/253 MiBlive: 145/253 MiBlive: 146/253 MiBlive: 147/253 MiBlive: 148/253 MiBlive: 149/253 MiBlive: 150/253 MiBlive: 151/253 MiBlive: 152/253 MiBlive: 153/253 MiBlive: 154/253 MiBlive: 155/253 MiBlive: 156/253 MiBlive: 157/253 MiBlive: 158/253 MiBlive: 159/253 MiBlive: 160/253 MiBlive: 161/253 MiBlive: 162/253 MiBlive: 163/253 MiBlive: 164/253 MiBlive: 165/253 MiBlive: 166/253 MiBlive: 167/253 MiBlive: 168/253 MiBlive: 169/253 MiBlive: 170/253 MiBlive: 171/253 MiBlive: 172/253 MiBlive: 173/253 MiBlive: 174/253 MiBlive: 175/253 MiBlive: 176/253 MiBlive: 177/253 MiBlive: 178/253 MiBlive: 179/253 MiBlive: 180/253 MiBlive: 181/253 MiBlive: 182/253 MiBlive: 183/253 MiBlive: 184/253 MiBlive: 185/253 MiBlive: 186/253 MiBlive: 187/253 MiBlive: 188/253 MiBlive: 189/253 MiBlive: 190/253 MiBlive: 191/253 MiBlive: 192/253 MiBlive: 193/253 MiBlive: 194/253 MiBlive: 195/253 MiBlive: 196/253 MiBlive: 197/253 MiBlive: 198/253 MiBlive: 199/253 MiBlive: 200/253 MiBlive: 201/253 MiBlive: 202/253 MiBlive: 203/253 MiBlive: 204/253 MiBlive: 205/253 MiBlive: 206/253 MiBlive: 207/253 MiBlive: 208/253 MiBlive: 209/253 MiBlive: 210/253 MiBlive: 211/253 MiBlive: 212/253 MiBlive: 213/253 MiBlive: 214/253 MiBlive: 215/253 MiBlive: 216/253 MiBlive: 217/253 MiBlive: 218/253 MiBlive: 219/253 MiBlive: 220/253 MiBlive: 221/253 MiBlive: 222/253 MiBlive: 223/253 MiBlive: 224/253 MiBlive: 225/253 MiBlive: 226/253 MiBlive: 227/253 MiBlive: 228/253 MiBlive: 229/253 MiBlive: 230/253 MiBlive: 231/253 MiBlive: 232/253 MiBlive: 233/253 MiBlive: 234/253 MiBlive: 235/253 MiBlive: 236/253 MiBlive: 237/253 MiBlive: 238/253 MiBlive: 239/253 MiBlive: 240/253 MiBlive: 241/253 MiBlive: 242/253 MiBlive: 243/253 MiBlive: 244/253 MiBlive: 245/253 MiBlive: 246/253 MiBlive: 247/253 MiBlive: 248/253 MiBlive: 249/253 MiBlive: 250/253 MiBlive: 251/253 MiBlive: 252/253 MiBlive: 253/253 MiB
+Switching to live disk
+usr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 0/1 MiBusr/lib/boot/kernel: 1/1 MiBusr/lib/boot/kernel: 1/1 MiB
+usr/lib/boot/initfs: 0/12 MiBusr/lib/boot/initfs: 0/12 MiBusr/lib/boot/initfs: 1/12 MiBusr/lib/boot/initfs: 2/12 MiBusr/lib/boot/initfs: 3/12 MiBusr/lib/boot/initfs: 4/12 MiBusr/lib/boot/initfs: 5/12 MiBusr/lib/boot/initfs: 6/12 MiBusr/lib/boot/initfs: 7/12 MiBusr/lib/boot/initfs: 8/12 MiBusr/lib/boot/initfs: 9/12 MiBusr/lib/boot/initfs: 10/12 MiBusr/lib/boot/initfs: 11/12 MiBusr/lib/boot/initfs: 12/12 MiBusr/lib/boot/initfs: 12/12 MiB
+kernel_entry(0x39b6c000, 0xffff800039a4c000, 0xffffff000005f228, 0x3abfbe20)
+KernelArgs {
+    kernel_base: 0x398ab000,
+    kernel_size: 0x177350,
+    stack_base: 0x39a2c000,
+    stack_size: 0x20000,
+    env_base: 0x3989b000,
+    env_size: 0x174,
+    acpi_rsdp_base: 0x39b50000,
+    acpi_rsdp_size: 0xf000,
+    areas_base: 0x39b9e030,
+    areas_size: 0x6000,
+    bootstrap_base: 0x28252000,
+    bootstrap_size: 0xc57000,
+}
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF8000FE201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 3675 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 7476 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0xfe100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x14b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x3acf1000, idmap=0x3acf2000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-gpio"
+kernel::arch::aarch64::device::irqchip:WARN -- no driver for interrupt controller "brcm,bcm2711-l2-intc"
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic: Distributor supports 4 CPUs and 256 IRQs
+kernel::arch::aarch64::device::irqchip::gic:INFO -- gic irq_range = (0, 256)
+kernel::arch::aarch64::device:INFO -- select 1 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 27 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 153
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0xfe104000 (0 ms)
+rpi-firmwared: mailbox at 0xfe00b880, revision 0x00c03131, model unknown
+rpi-firmwared: ARM clock 600 -> 1800 MHz
+rpi-firmwared: SD card slot power cycled, on at 3.3 V
+vesad: 1920x1080 stride 1920 at 0x3E2B7000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhostd: BCM2711, the card is on EMMC2; not starting
+bcm2835-sdhcid: mmc@7e340000 at bus 0x7e340000, CPU 0xfe340000, size 0x100
+bcm2835-sdhcid: EMMC2 clock 100 MHz
+bcm2835-sdhcid: SDHCI version 3, capabilities 0x45ee6432 (base clock 100 MHz), dividing 100 MHz
+bcm2835-sdhcid: no usable SD card: no card answers; no disk
+removing handle: id: 2, Some(List([48, 10]))
+init: switchroot to /usr /etc
+1970-01-01T01-00-29.206+01:00 [@hwd:18 INFO] using devicetree backend
+1970-01-01T01-00-29.226+01:00 [@pcid::cfg_access::brcmstb:109 INFO] pcid: BCM2711 PCIe at 0xfd500000, outbound CPU 0x600000000 = PCI 0xc0000000 (1024 MB), inbound PCI 0x400000000 = CPU 0x0 (4096 MB)
+1970-01-01T01-00-29.227+01:00 [@pcid::cfg_access::brcmstb:160 INFO] pcid: PCIe bridge reset 0x3 (bridge in reset)
+1970-01-01T01-00-29.231+01:00 [@pcid::cfg_access::brcmstb:171 INFO] pcid: PCIe bridge out of reset, revision 0x304
+1970-01-01T01-00-29.232+01:00 [@pcid::cfg_access::brcmstb:186 INFO] pcid: dma-ranges has an offset; inbound window PCI 0 = CPU 0 (4096 MB) instead
+1970-01-01T01-00-29.333+01:00 [@pcid::cfg_access::brcmstb:232 INFO] pcid: PCIe link up (status 0xb0)
+rpi-firmwared: VL805 at PCI 0x00100000 reset, firmware loaded
+1970-01-01T01-00-29.425+01:00 [@pcid::cfg_access::brcmstb:393 INFO] pcid: firmware loaded the VL805 firmware
+1970-01-01T01-00-29.436+01:00 [@pcid::cfg_access::brcmstb:323 INFO] pcid: 01:00.0 BAR0 at PCI 0xc0000000 (4096 bytes)
+1970-01-01T01-00-29.437+01:00 [@pcid::cfg_access::brcmstb:262 INFO] pcid: 01:00.0 reading BAR0 at CPU 0x600000000 (PCI 0xc0000000)
+1970-01-01T01-00-29.439+01:00 [@pcid::cfg_access::brcmstb:267 INFO] pcid: 01:00.0 BAR0 reads 0x01000020 (xHCI: CAPLENGTH low byte, HCIVERSION high half)
+1970-01-01T01-00-29.440+01:00 [@pcid:251 INFO] PCI SG-BS:DV.F VEND:DEVI CL.SC.IN.RV
+1970-01-01T01-00-29.441+01:00 [@pcid:348 INFO] PCI <v6>.0 14E4:2711 <addr> PciPciBridge
+1970-01-01T01-00-29.442+01:00 [@pcid:348 INFO] PCI <v6>.0 1106:3483 0C.03.30.01 UsbController Xhci
+inputd: keyboard layout de from the firmware (rpi-country-code 5)
+bcmgenetd: GENET at 0xfd580000, revision 0x06000000
+bcmgenetd: MAC <mac> from the devicetree
+bcmgenetd: port select
+bcmgenetd: MAC reset
+bcmgenetd: MAC reset done
+bcmgenetd: link up, Mbit1000
+dwc2d: BCM2711, the DWC2 port is the power input; not starting
+rpi-firmwared: V3D power on, firmware says Some(true)
+v3dd: watchdog armed: SoC reset after 10 s, around the power-up (done) and around each job
+v3dd: V3D 42 powered up
+v3dd: interrupt: /scheme/irq/phandle-1/0,74,4
+v3dd: MMU on: v3dd's page table at 0x5000000, scratch page at 0x4df4000
+v3dd: ready: /scheme/v3d
+1970-01-01T01-00-29.630+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+bcm2835-gpiod: 54 pins at 0xfe200000 (BCM2711 pulls)
+bcm2835-i2cd: bus 1 at 0xfe804000, 100 kHz (core 200 MHz)
+bcm2835-spid: bus 0 at 0xfe204000, 1000 kHz (core 200 MHz)
+1970-01-01T01-00-29.749+01:00 [@pcid_spawner:93 INFO] pcid-spawner: spawn "/usr/lib/drivers/xhcid"
+xhcid: mapping BAR0 Memory64 { addr: 25769803776, size: 4096 }
+xhcid: reading the capability registers at 0x15000
+xhcid: capability registers read, 64-byte contexts: false
+1970-01-01T01-00-29.780+01:00 [@xhcid:98 INFO] XHCI pci-0000-01-00.0 on: 0=0000000600000000 IRQ: (phandle 1, [0, 143, 4])
+logsink: no log file: the root filesystem is in RAM (DISK_LIVE_ADDR)
+1970-01-01T01-00-29.839+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1 iface 0 alternate 0 class 9.0 proto 0
+1970-01-01T01-00-29.874+01:00 [@xhcid::xhci::device::enumerator:115 INFO] Device on port 1 was attached
+1970-01-01T00-00-29.878Z [smolnetd@netstack::scheme::socket:798 WARN] listen backlog is unused: 128
+DHCP: eth0 got <addr>/24
+devshd: listening on port 2323
+DHCP: default route via <addr> (eth0)
+fbbootlogd: another VT is active, display released
+1970-01-01T01-00-29.961+01:00 [@usbhubd:252 INFO] power on port 1
+1970-01-01T01-00-29.967+01:00 [@usbhubd:252 INFO] power on port 2
+1970-01-01T01-00-29.973+01:00 [@usbhubd:252 INFO] power on port 3
+1970-01-01T01-00-29.979+01:00 [@usbhubd:252 INFO] power on port 4
+error: unrecognized subcommand 'trigger'
+
+Usage: pkg [OPTIONS] <COMMAND>
+
+For more information, try '--help'.
+init: cd "/" && env -i LD_LIBRARY_PATH="/usr/lib" PATH="/usr/bin" "pkg" "trigger" failed with exit status: 2
+redoxfs: no RedoxFS on /scheme/disk.mmc/0p1, data not mounted
+bootstrap: initfs released, 12384 KiB back to the kernel
+init: initfs released
+timesync: clock set to 2026-12-26 17:49:44 UTC from the build time
+timesync: clock set to 2026-12-26 18:08:11 UTC, offset +1107.154 s (pool.ntp.org (<addr>) +1107.156 s, pool.ntp.org (<addr>) +1107.154 s, pool.ntp.org (<addr>) +1107.154 s)
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.11.0-dev-331-g5961744d+xbbbc+o6da5 (netboot, 2026-12-26T17:49:44Z)
+experiments: chaos glmark2 kerncheck mesa-v3d netstack-watch oom-test pi400 scanf-pipe service-sleep v3d-ioctl v3d-power v3dd
+
+⏎                                                                                redox login: redox login: 2026-12-26T19-08-12.103+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-26T19-08-12.104+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-26T19-08-12.107+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-26T19-08-12.109+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-26T19-08-12.111+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-netboot-104f23
+2026-12-26T19-08-13.113+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T19-08-13.134+01:00 [@usbhubd:150 INFO] attach port 1.1 at xHCI speed 3
+2026-12-26T19-08-13.134+01:00 [@xhcid::xhci::device:115 INFO] port 1.1: speed 3 from its hub (root port speed 3)
+2026-12-26T19-08-13.137+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T19-08-13.153+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HUB" for port 1.1 iface 0 alternate 0 class 9.0 proto 1
+2026-12-26T19-08-13.166+01:00 [@usbhubd:295 INFO] reset port 3
+2026-12-26T19-08-13.178+01:00 [@usbhubd:252 INFO] power on port 1
+2026-12-26T19-08-13.182+01:00 [@usbhubd:252 INFO] power on port 2
+2026-12-26T19-08-13.186+01:00 [@usbhubd:252 INFO] power on port 3
+2026-12-26T19-08-13.190+01:00 [@usbhubd:252 INFO] power on port 4
+2026-12-26T19-08-14.182+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T19-08-14.194+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-26T19-08-14.195+01:00 [@usbhubd:295 INFO] reset port 1
+2026-12-26T19-08-14.198+01:00 [@usbhubd:247 INFO] port 2 status V2(HubPortStatusV2(POWER))
+2026-12-26T19-08-14.200+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | CONNECTION_CHANGED))
+2026-12-26T19-08-14.202+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | POWER | LOW_SPEED | CONNECTION_CHANGED))
+2026-12-26T19-08-14.203+01:00 [@usbhubd:150 INFO] attach port 1.3 at xHCI speed 3
+2026-12-26T19-08-14.203+01:00 [@xhcid::xhci::device:115 INFO] port 1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T19-08-14.206+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.3 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T19-08-14.229+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-26T19-08-15.204+01:00 [@usbhubd:247 INFO] port 1 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T19-08-15.225+01:00 [@usbhubd:150 INFO] attach port 1.1.1 at xHCI speed 2
+2026-12-26T19-08-15.226+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.1: speed 2 from its hub (root port speed 3)
+2026-12-26T19-08-15.228+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.1: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T19-08-15.229+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.1 parent_hub_slot_id 2 parent_port_num 1
+2026-12-26T19-08-15.289+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 0 alternate 0 class 3.1 proto 1
+2026-12-26T19-08-15.298+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.1 iface 1 alternate 0 class 3.0 proto 0
+2026-12-26T19-08-15.302+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 0
+2026-12-26T19-08-15.309+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.1, interface 1
+2026-12-26T19-08-15.312+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-26T19-08-15.312+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "RPI Wired Keyboard 5" serial ""
+2026-12-26T19-08-15.313+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-26T19-08-15.313+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T19-08-15.316+01:00 [@usbhubd:295 INFO] reset port 3
+2026-12-26T19-08-15.322+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-26T19-08-15.328+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-26T19-08-15.348+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T19-08-15.369+01:00 [@usbhubd:150 INFO] attach port 1.4 at xHCI speed 2
+2026-12-26T19-08-15.371+01:00 [@xhcid::xhci::device:115 INFO] port 1.4: speed 2 from its hub (root port speed 3)
+2026-12-26T19-08-15.372+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T19-08-15.373+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.4 parent_hub_slot_id 1 parent_port_num 4
+2026-12-26T19-08-15.441+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 0 alternate 0 class 3.1 proto 1
+2026-12-26T19-08-15.448+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.4 iface 1 alternate 0 class 3.0 proto 0
+2026-12-26T19-08-15.452+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 0
+2026-12-26T19-08-15.457+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-26T19-08-15.458+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T19-08-15.460+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.4, interface 1
+2026-12-26T19-08-15.468+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+2026-12-26T19-08-15.468+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "Raspberry Pi Internal Keyboard" serial ""
+2026-12-26T19-08-15.468+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-26T19-08-15.470+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x82 Interrupt In
+2026-12-26T19-08-15.490+01:00 [@usbhidd:73 INFO] interface 1: HID country code 0
+2026-12-26T19-08-15.529+01:00 [@usbhidd::input::keyboard:126 WARN] unknown usage_page 0x7 usage 0x0
+2026-12-26T19-08-16.355+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T19-08-16.376+01:00 [@usbhubd:150 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T19-08-16.377+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T19-08-16.380+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T19-08-16.384+01:00 [@xhcid::xhci::transfer:572 ERROR] GET_DESC transfer Trb { data: 0000000000000000, status: 00000000, control: 00001021 } failed with event Trb { data: 000000003B189020, status: 04000000, control: 06018001 }
+2026-12-26T19-08-16.386+01:00 [@usbhubd:163 WARN] port 1.1.3: attach failed (i/o error: I/O error (os error 5)), resetting the port and trying again
+2026-12-26T19-08-16.387+01:00 [@usbhubd:315 INFO] reset port 3
+2026-12-26T19-08-17.416+01:00 [@usbhubd:150 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T19-08-17.416+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T19-08-17.418+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T19-08-19.223+01:00 [@xhcid::xhci::device::slot:241 ERROR] Failed to address device at slot 6 (port 1.1.3), completion code 0x4
+2026-12-26T19-08-19.224+01:00 [@xhcid::xhci::device:161 ERROR] Failed to address device for port 1.1.3: `I/O error`
+2026-12-26T19-08-19.226+01:00 [@usbhubd:163 WARN] port 1.1.3: attach failed (i/o error: I/O error (os error 5)), resetting the port and trying again
+2026-12-26T19-08-19.227+01:00 [@usbhubd:315 INFO] reset port 3
+2026-12-26T19-08-20.259+01:00 [@usbhubd:150 INFO] attach port 1.1.3 at xHCI speed 3
+2026-12-26T19-08-20.260+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.3: speed 3 from its hub (root port speed 3)
+2026-12-26T19-08-20.262+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.3 parent_hub_slot_id 0 parent_port_num 0
+2026-12-26T19-08-22.069+01:00 [@xhcid::xhci::device::slot:241 ERROR] Failed to address device at slot 6 (port 1.1.3), completion code 0x4
+2026-12-26T19-08-22.070+01:00 [@xhcid::xhci::device:161 ERROR] Failed to address device for port 1.1.3: `I/O error`
+2026-12-26T19-08-22.072+01:00 [@usbhubd:156 ERROR] port 1.1.3: attach failed 3 times (i/o error: I/O error (os error 5)), leaving it until the device is unplugged
+2026-12-26T19-08-22.080+01:00 [@usbhubd:295 INFO] reset port 4
+2026-12-26T19-08-23.091+01:00 [@usbhubd:247 INFO] port 3 status V2(HubPortStatusV2(CONNECTION | POWER | HIGH_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T19-08-23.098+01:00 [@usbhubd:247 INFO] port 4 status V2(HubPortStatusV2(CONNECTION | ENABLE | POWER | LOW_SPEED | CONNECTION_CHANGED | RESET_CHANGED))
+2026-12-26T19-08-23.119+01:00 [@usbhubd:150 INFO] attach port 1.1.4 at xHCI speed 2
+2026-12-26T19-08-23.119+01:00 [@xhcid::xhci::device:115 INFO] port 1.1.4: speed 2 from its hub (root port speed 3)
+2026-12-26T19-08-23.122+01:00 [@xhcid::xhci::controller::extended:356 INFO] port 1.1.4: speed ID 2 not among the port's own IDs [3], default ID used: true
+2026-12-26T19-08-23.123+01:00 [@xhcid::xhci::device::slot:144 INFO] port 1.1.4 parent_hub_slot_id 2 parent_port_num 4
+2026-12-26T19-08-23.148+01:00 [@xhcid::xhci::device::drivers:103 INFO] Loading subdriver "USB HID" for port 1.1.4 iface 0 alternate 0 class 3.1 proto 2
+2026-12-26T19-08-23.159+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.1.4, interface 0
+2026-12-26T19-08-23.160+01:00 [@usbhidd::device::interface:24 INFO] USB HID driver: "USB Optical Mouse" serial ""
+2026-12-26T19-08-23.161+01:00 [@usbhidd::device::interface:50 WARN] using endpoint 0x81 Interrupt In
+2026-12-26T19-08-23.165+01:00 [@usbhidd:73 INFO] interface 0: HID country code 0
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Welcome to Redox OS!
+ 
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# g]0;root: /home/rootroot:~# gl]0;root: /home/rootroot:~# gle]0;root: /home/rootroot:~# gles]0;root: /home/rootroot:~# gles-]0;root: /home/rootroot:~# gles-p]0;root: /home/rootroot:~# gles-pr]0;root: /home/rootroot:~# gles-pro]0;root: /home/rootroot:~# gles-prob]0;root: /home/rootroot:~# gles-probe]0;root: /home/rootroot:~# gles-probe ]0;root: /home/rootroot:~# gles-probe 1]0;root: /home/rootroot:~# gles-probe 10]0;root: /home/rootroot:~# gles-probe 10;]0;root: /home/rootroot:~# gles-probe 10; ]0;root: /home/rootroot:~# gles-probe 10; e]0;root: /home/rootroot:~# gles-probe 10; ec]0;root: /home/rootroot:~# gles-probe 10; ech]0;root: /home/rootroot:~# gles-probe 10; echo]0;root: /home/rootroot:~# gles-probe 10; echo ]0;root: /home/rootroot:~# gles-probe 10; echo R]0;root: /home/rootroot:~# gles-probe 10; echo RC]0;root: /home/rootroot:~# gles-probe 10; echo RC-]0;root: /home/rootroot:~# gles-probe 10; echo RC-$]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+gles-probe: EGL 1.4, Mesa Project
+gles-probe: GL_RENDERER V3D 4.2.14, GL_VERSION OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)
+gles-probe: PASS: V3D 4.2.14, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 0.67 ms per frame
+RC-0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# glm]0;root: /home/rootroot:~# glma]0;root: /home/rootroot:~# glmar]0;root: /home/rootroot:~# glmark]0;root: /home/rootroot:~# glmark2]0;root: /home/rootroot:~# glmark2-]0;root: /home/rootroot:~# glmark2-e]0;root: /home/rootroot:~# glmark2-es]0;root: /home/rootroot:~# glmark2-es2]0;root: /home/rootroot:~# glmark2-es2-]0;root: /home/rootroot:~# glmark2-es2-n]0;root: /home/rootroot:~# glmark2-es2-nu]0;root: /home/rootroot:~# glmark2-es2-nul]0;root: /home/rootroot:~# glmark2-es2-null]0;root: /home/rootroot:~# glmark2-es2-null ]0;root: /home/rootroot:~# glmark2-es2-null -]0;root: /home/rootroot:~# glmark2-es2-null --]0;root: /home/rootroot:~# glmark2-es2-null --o]0;root: /home/rootroot:~# glmark2-es2-null --of]0;root: /home/rootroot:~# glmark2-es2-null --off]0;root: /home/rootroot:~# glmark2-es2-null --off-]0;root: /home/rootroot:~# glmark2-es2-null --off-s]0;root: /home/rootroot:~# glmark2-es2-null --off-sc]0;root: /home/rootroot:~# glmark2-es2-null --off-scr]0;root: /home/rootroot:~# glmark2-es2-null --off-scre]0;root: /home/rootroot:~# glmark2-es2-null --off-scree]0;root: /home/rootroot:~# glmark2-es2-null --off-screen]0;root: /home/rootroot:~# glmark2-es2-null --off-screen ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b b]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b bu]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b bui]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b buil]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:d]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:du]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:dur]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:dura]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:durat]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:durati]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duratio]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5;]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; e]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; ec]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; ech]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo R]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+Warning: Sync objects not supported, falling back to glFinish
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      Broadcom
+    GL_RENDERER:    V3D 4.2.14
+    GL_VERSION:     OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6b0): not implemented
+[build] duration=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff950): not implemented
+ FPS: 457 FrameTime: 2.191 ms
+=======================================================
+                                  glmark2 Score: 456 
+=======================================================
+RC-0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --f]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --fr]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --fra]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --fram]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-e]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-en]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end n]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end no]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end non]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b b]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b bu]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b bui]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b buil]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:d]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:du]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:dur]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:dura]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:durat]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duratinetstack-watch: alive at 60 s, idle for 0 s, 2020 events (889 network), 890 frames in
+]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duratio]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5;]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; e]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; ec]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; ech]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo
+]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo R]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      Broadcom
+    GL_RENDERER:    V3D 4.2.14
+    GL_VERSION:     OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6a0): not implemented
+[build] duration=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff940): not implemented
+ FPS: 16352 FrameTime: 0.061 ms
+=======================================================
+                                  glmark2 Score: 16351 
+=======================================================
+v3dd: state: CT0CS 0x20 CT0CA 0x158e5be, CT1CS 0x0 CT1CA 0xd4f1ed, BFC 0xf6, RFC 0xf6, CTL_INT_STS 0x8
+v3dd: csd: CSD_STATUS 0x0, CTL_INT_STS 0x8, HUB_INT_STS 0x0, GMP_STATUS 0x30
+v3dd: csd: MMU_CTL 0x60d0c01, MMU_VIO_ADDR 0x0 (address 0x0), MMU_VIO_ID 0x0
+v3dd: reset: V3D_ERR_STAT 0x1000
+v3dd: reset: done, MMU set up again (resets so far: 1)
+v3dd: job failed: bin job: out of memory after 128 overflow chunks; V3D reset
+v3dd: state: CT0CS 0x20 CT0CA 0x15872d6, CT1CS 0x0 CT1CA 0x0, BFC 0x0, RFC 0x0, CTL_INT_STS 0x8
+v3dd: csd: CSD_STATUS 0x0, CTL_INT_STS 0x8, HUB_INT_STS 0x0, GMP_STATUS 0x30
+v3dd: csd: MMU_CTL 0x60d0c01, MMU_VIO_ADDR 0x0 (address 0x0), MMU_VIO_ID 0x0
+v3dd: reset: V3D_ERR_STAT 0x1000
+v3dd: reset: done, MMU set up again (resets so far: 2)
+v3dd: job failed: bin job: out of memory after 128 overflow chunks; V3D reset
+RC-0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# v3dd: state: CT0CS 0x20 CT0CA 0x15862d6, CT1CS 0x0 CT1CA 0x0, BFC 0x0, RFC 0x0, CTL_INT_STS 0x8
+v3dd: csd: CSD_STATUS 0x0, CTL_INT_STS 0x8, HUB_INT_STS 0x0, GMP_STATUS 0x30
+v3dd: csd: MMU_CTL 0x60d0c01, MMU_VIO_ADDR 0x0 (address 0x0), MMU_VIO_ID 0x0
+v3dd: reset: V3D_ERR_STAT 0x1000
+v3dd: reset: done, MMU set up again (resets so far: 3)
+v3dd: job failed: bin job: out of memory after 128 overflow chunks; V3D reset
+netstack-watch: alive at 120 s, idle for 0 s, 3059 events (1751 network), 1732 frames in
+netstack-watch: alive at 180 s, idle for 0 s, 4020 events (2588 network), 2562 frames in
+netstack-watch: alive at 240 s, idle for 0 s, 5097 events (3542 network), 3471 frames in
+netstack-watch: alive at 300 s, idle for 0 s, 6128 events (4450 network), 4355 frames in
+netstack-watch: alive at 360 s, idle for 0 s, 7170 events (5369 network), 5267 frames in
+]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen;]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; e]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; ec]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; ech]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo R]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+Warning: Sync objects not supported, falling back to glFinish
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      Broadcom
+    GL_RENDERER:    V3D 4.2.14
+    GL_VERSION:     OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[build] use-vbo=false:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 537 FrameTime: 1.863 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[build] use-vbo=true:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 355 FrameTime: 2.821 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[texture] texture-filter=nearest:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 336 FrameTime: 2.980 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[texture] texture-filter=linear:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 332 FrameTime: 3.017 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[texture] texture-filter=mipmap:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 341 FrameTime: 2.935 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[shading] shading=gouraud:netstack-watch: alive at 420 s, idle for 0 s, 8248 events (6325 network), 6205 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 321 FrameTime: 3.117 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[shading] shading=blinn-phong-inf:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 289 FrameTime: 3.460 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[shading] shading=phong:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 262 FrameTime: 3.829 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[shading] shading=cel:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 244 FrameTime: 4.108 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[bump] bump-render=high-poly:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 214 FrameTime: 4.682 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[bump] bump-render=normals:netstack-watch: alive at 480 s, idle for 0 s, 9324 events (7278 network), 7122 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 335 FrameTime: 2.990 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[bump] bump-render=height:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 322 FrameTime: 3.111 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 193 FrameTime: 5.187 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 108 FrameTime: 9.283 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[pulsar] light=false:quads=5:texture=false:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 390 FrameTime: 2.567 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 112 FrameTime: 8.953 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[desktop] effect=shadow:windows=4:netstack-watch: alive at 540 s, idle for 0 s, 10377 events (8208 network), 8018 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 349 FrameTime: 2.871 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 185 FrameTime: 5.420 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 149 FrameTime: 6.757 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 228 FrameTime: 4.386 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[ideas] speed=duration:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 341 FrameTime: 2.940 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[jellyfish] <default>:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 191 FrameTime: 5.240 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[terrain] <default>:netstack-watch: alive at 600 s, idle for 0 s, 11517 events (9225 network), 8992 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 24 FrameTime: 42.873 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[shadow] <default>:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 71 FrameTime: 14.085 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[refract] <default>:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 22 FrameTime: 46.365 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[conditionals] fragment-steps=0:vertex-steps=0:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 388 FrameTime: 2.583 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[conditionals] fragment-steps=5:vertex-steps=0:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 269 FrameTime: 3.729 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[conditionals] fragment-steps=0:vertex-steps=5:netstack-watch: alive at 660 s, idle for 0 s, 12616 events (10201 network), 9936 frames in
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 377 FrameTime: 2.653 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[function] fragment-complexity=low:fragment-steps=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 332 FrameTime: 3.019 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[function] fragment-complexity=medium:fragment-steps=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 247 FrameTime: 4.065 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 323 FrameTime: 3.103 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 327 FrameTime: 3.063 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff6c0): not implemented
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff960): not implemented
+ FPS: 239 FrameTime: 4.194 ms
+=======================================================
+                                  glmark2 Score: 264 
+=======================================================
+RC-0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen --frame-end none -b build:duration=5; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 19]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 192]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x10]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x108]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b s]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b sh]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b sha]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shad]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shado]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadownetstack-watch: alive at 720 s, idle for 0 s, 13680 events (11142 network), 10858 frames in
+]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b r]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b re]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b ref]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refr]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refra]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refrac]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b t]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b te]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b ter]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terr]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terra
+]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrai]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain;]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; e]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; ec]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; ech]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; echo]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; echo ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; echo R]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; echo RC]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; echo RC-]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; echo RC-$]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; echo RC-$?
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+Warning: Sync objects not supported, falling back to glFinish
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      Broadcom
+    GL_RENDERER:    V3D 4.2.14
+    GL_VERSION:     OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   1920x1080 windowed
+=======================================================
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff680): not implemented
+[shadow] <default>:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff920): not implemented
+ FPS: 19 FrameTime: 53.801 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff680): not implemented
+[refract] <default>:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff920): not implemented
+ FPS: 7 FrameTime: 145.024 ms
+[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff680): not implemented
+[terrain] <default>:[INFO glmark2-es2-null@src/platform/redox/mod.rs:869] TODO: getrusage(0, 0x7ffffffff920): not implemented
+ FPS: 8 FrameTime: 137.104 ms
+=======================================================
+                                  glmark2 Score: 10 
+=======================================================
+RC-0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# v]0;root: /home/rootroot:~# v3]0;root: /home/rootroot:~# v3d]0;root: /home/rootroot:~# v3dp]0;root: /home/rootroot:~# v3dpr]0;root: /home/rootroot:~# v3dpro]0;root: /home/rootroot:~# v3dprob]0;root: /home/rootroot:~# v3dprobe]0;root: /home/rootroot:~# v3dprobe ]0;root: /home/rootroot:~# v3dprobe -]0;root: /home/rootroot:~# v3dprobe --]0;root: /home/rootroot:~# v3dprobe --v]0;root: /home/rootroot:~# v3dprobe --vi]0;root: /home/rootroot:~# v3dprobe --via]0;root: /home/rootroot:~# v3dprobe --via-]0;root: /home/rootroot:~# v3dprobe --via-v]0;root: /home/rootroot:~# v3dprobe --via-v3]0;root: /home/rootroot:~# v3dprobe --via-v3d]0;root: /home/rootroot:~# v3dprobe --via-v3dd]0;root: /home/rootroot:~# v3dprobe --via-v3dd ]0;root: /home/rootroot:~# v3dprobe --via-v3dd -]0;root: /home/rootroot:~# v3dprobe --via-v3dd --]0;root: /home/rootroot:~# v3dprobe --via-v3dd --r]0;root: /home/rootroot:~# v3dprobe --via-v3dd --re]0;root: /home/rootroot:~# v3dprobe --via-v3dd --ren]0;root: /home/rootroot:~# v3dprobe --via-v3dd --rend]0;root: /home/rootroot:~# v3dprobe --via-v3dd --rende]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render -]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --t]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --tr]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --tri]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --tria]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --trian]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triang]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangl]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle -]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --l]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --lo]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loo]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loop]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 1]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 10]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100;]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; e]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; ec]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; ech]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo R]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+v3dprobe: render: draw CopyShaders through v3dd, 100 frames
+v3dprobe: render: arena BO at 0x100000, BCL 108 bytes, RCL 151 bytes
+v3dprobe: render: |................................|
+v3dprobe: render: |................................|
+v3dprobe: render: |................................|
+v3dprobe: render: |................................|
+v3dprobe: render: |........###############.........|
+v3dprobe: render: |.........#############..........|
+v3dprobe: render: |..........###########...........|
+v3dprobe: render: |...........#########............|
+v3dprobe: render: |............#######.............|
+v3dprobe: render: |.............#####..............|
+v3dprobe: render: |..............###...............|
+v3dprobe: render: |...............#................|
+v3dprobe: render: |................................|
+v3dprobe: render: |................................|
+v3dprobe: render: |................................|
+v3dprobe: render: |................................|
+v3dprobe: render: triangle: 8192 red, 57344 clear, 0 other pixels (area 8192 expected red); base at row 64; centre 0xff0000ff; 0 wrong away from the edges, first None
+v3dprobe: render: PASS: a red triangle on 0xffff8020, drawn by the QPUs through bin and render control lists
+netstack-watch: alive at 780 s, idle for 0 s, 14641 events (11980 network), 11666 frames in
+v3dprobe: render: v3dd stats: bos 13972 frees 13844 jobs 125497 cl_jobs 125497 failed 3 mmu_faults 0 resets 3 job_us_max 92435 outomem 381 overflow_chunks 128 spaces 1 spaces_made 6 space_loaded 6 irq /scheme/irq/phandle-1/0,74,4 irqs 251360 irq_wakeups 251360 timer_wakeups 36463 maps 13592 unmaps 13592 live_bos 0 submitted 125497 done_through 125497 queued 0 running - zombies 0 pieces_bos 3
+v3dprobe: render: PASS: 100 of 100 CopyShaders frames through /scheme/v3d right, 75 us average, 185 us max (bin + render, daemon side)
+RC-0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --l]0;root: /home/rootroot:~# v3dprobe --via-v3dd --lo]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loo]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loop]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1;]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; e]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; ec]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; ech]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo ]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo R]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo RC]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo RC-]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo RC-$]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo RC-$?]0;root: /home/rootroot:~# v3dprobe --via-v3dd --loops 1; echo RC-$?
+v3dprobe: v3dd: BOs: code 0x100000, uniforms 0x101000, result 0x102000
+v3dprobe: v3dd: stats: bos 13975 frees 13847 jobs 125498 cl_jobs 125497 failed 3 mmu_faults 0 resets 3 job_us_max 92435 outomem 381 overflow_chunks 128 spaces 1 spaces_made 7 space_loaded 7 irq /scheme/irq/phandle-1/0,74,4 irqs 251361 irq_wakeups 251360 timer_wakeups 36464 maps 13592 unmaps 13592 live_bos 0 submitted 125498 done_through 125498 queued 0 running - zombies 0 pieces_bos 3
+v3dprobe: v3dd: PASS: 1 of 1 jobs through /scheme/v3d right, 21 us average, 21 us max (daemon side)
+RC-0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; echo RC-$?]0;root: /home/rootroot:~# glmark2-es2-null --off-screen -s 1920x1080 -b shadow -b refract -b terrain; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?]0;root: /home/rootroot:~# gles-probe 10; echo RC-$?
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+gles-probe: EGL 1.4, Mesa Project
+gles-probe: GL_RENDERER V3D 4.2.14, GL_VERSION OpenGL ES 3.0 Mesa 24.0.8 (git-a88108f67a)
+gles-probe: PASS: V3D 4.2.14, 10 of 10 frames right, 2080 red pixels, hash 57aafac5, 0.70 ms per frame
+RC-0
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 

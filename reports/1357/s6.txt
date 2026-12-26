@@ -1,0 +1,175 @@
+### v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?  (typing 9.5 s, total 15.8 s)
+
+root:~# v
+root:~# v3
+root:~# v3d
+root:~# v3dp
+root:~# v3dpr
+root:~# v3dpro
+root:~# v3dprob
+root:~# v3dprobe
+root:~# v3dprobe 
+root:~# v3dprobe -
+root:~# v3dprobe --
+root:~# v3dprobe --v
+root:~# v3dprobe --vi
+root:~# v3dprobe --via
+root:~# v3dprobe --via-
+root:~# v3dprobe --via-v
+root:~# v3dprobe --via-v3
+root:~# v3dprobe --via-v3d
+root:~# v3dprobe --via-v3dd
+root:~# v3dprobe --via-v3dd 
+root:~# v3dprobe --via-v3dd -
+root:~# v3dprobe --via-v3dd --
+root:~# v3dprobe --via-v3dd --r
+root:~# v3dprobe --via-v3dd --re
+root:~# v3dprobe --via-v3dd --ren
+root:~# v3dprobe --via-v3dd --rend
+root:~# v3dprobe --via-v3dd --rende
+root:~# v3dprobe --via-v3dd --render
+root:~# v3dprobe --via-v3dd --render 
+root:~# v3dprobe --via-v3dd --render -
+root:~# v3dprobe --via-v3dd --render --
+root:~# v3dprobe --via-v3dd --render --t
+root:~# v3dprobe --via-v3dd --render --tr
+root:~# v3dprobe --via-v3dd --render --tri
+root:~# v3dprobe --via-v3dd --render --tria
+root:~# v3dprobe --via-v3dd --render --trian
+root:~# v3dprobe --via-v3dd --render --triang
+root:~# v3dprobe --via-v3dd --render --triangl
+root:~# v3dprobe --via-v3dd --render --triangle
+root:~# v3dprobe --via-v3dd --render --triangle 
+root:~# v3dprobe --via-v3dd --render --triangle -
+root:~# v3dprobe --via-v3dd --render --triangle --
+root:~# v3dprobe --via-v3dd --render --triangle --l
+root:~# v3dprobe --via-v3dd --render --triangle --lo
+root:~# v3dprobe --via-v3dd --render --triangle --loo
+root:~# v3dprobe --via-v3dd --render --triangle --loop
+root:~# v3dprobe --via-v3dd --render --triangle --loops
+root:~# v3dprobe --via-v3dd --render --triangle --loops 
+root:~# v3dprobe --via-v3dd --render --triangle --loops 1
+root:~# v3dprobe --via-v3dd --render --triangle --loops 10
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100;
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; 
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; e
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; ec
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; ech
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo 
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo R
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+
+v3dprobe: render: draw CopyShaders through v3dd, 100 frames
+
+v3dprobe: render: arena BO at 0x100000, BCL 108 bytes, RCL 151 bytes
+
+v3dprobe: render: |................................|
+
+v3dprobe: render: |................................|
+
+v3dprobe: render: |................................|
+
+v3dprobe: render: |................................|
+
+v3dprobe: render: |........###############.........|
+
+v3dprobe: render: |.........#############..........|
+
+v3dprobe: render: |..........###########...........|
+
+v3dprobe: render: |...........#########............|
+
+v3dprobe: render: |............#######.............|
+
+v3dprobe: render: |.............#####..............|
+
+v3dprobe: render: |..............###...............|
+
+v3dprobe: render: |...............#................|
+
+v3dprobe: render: |................................|
+
+v3dprobe: render: |................................|
+
+v3dprobe: render: |................................|
+
+v3dprobe: render: |................................|
+
+v3dprobe: render: triangle: 8192 red, 57344 clear, 0 other pixels (area 8192 expected red); base at row 64; centre 0xff0000ff; 0 wrong away from the edges, first None
+
+v3dprobe: render: PASS: a red triangle on 0xffff8020, drawn by the QPUs through bin and render control lists
+
+netstack-watch: alive at 780 s, idle for 0 s, 14641 events (11980 network), 11666 frames in
+v3dprobe: render: v3dd stats: bos 13972 frees 13844 jobs 125497 cl_jobs 125497 failed 3 mmu_faults 0 resets 3 job_us_max 92435 outomem 381 overflow_chunks 128 spaces 1 spaces_made 6 space_loaded 6 irq /scheme/irq/phandle-1/0,74,4 irqs 251360 irq_wakeups 251360 timer_wakeups 36463 maps 13592 unmaps 13592 live_bos 0 submitted 125497 done_through 125497 queued 0 running - zombies 0 pieces_bos 3
+
+v3dprobe: render: PASS: 100 of 100 CopyShaders frames through /scheme/v3d right, 75 us average, 185 us max (bin + render, daemon side)
+
+RC-0
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 
+### v3dprobe --via-v3dd --loops 1; echo RC-$?  (typing 6.2 s, total 6.5 s)
+
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --render --triangle --loops 100; echo RC-$?
+root:~# v3dprobe --via-v3dd --l
+root:~# v3dprobe --via-v3dd --lo
+root:~# v3dprobe --via-v3dd --loo
+root:~# v3dprobe --via-v3dd --loop
+root:~# v3dprobe --via-v3dd --loops
+root:~# v3dprobe --via-v3dd --loops 
+root:~# v3dprobe --via-v3dd --loops 1
+root:~# v3dprobe --via-v3dd --loops 1;
+root:~# v3dprobe --via-v3dd --loops 1; 
+root:~# v3dprobe --via-v3dd --loops 1; e
+root:~# v3dprobe --via-v3dd --loops 1; ec
+root:~# v3dprobe --via-v3dd --loops 1; ech
+root:~# v3dprobe --via-v3dd --loops 1; echo
+root:~# v3dprobe --via-v3dd --loops 1; echo 
+root:~# v3dprobe --via-v3dd --loops 1; echo R
+root:~# v3dprobe --via-v3dd --loops 1; echo RC
+root:~# v3dprobe --via-v3dd --loops 1; echo RC-
+root:~# v3dprobe --via-v3dd --loops 1; echo RC-$
+root:~# v3dprobe --via-v3dd --loops 1; echo RC-$?
+root:~# v3dprobe --via-v3dd --loops 1; echo RC-$?
+
+v3dprobe: v3dd: BOs: code 0x100000, uniforms 0x101000, result 0x102000
+
+v3dprobe: v3dd: stats: bos 13975 frees 13847 jobs 125498 cl_jobs 125497 failed 3 mmu_faults 0 resets 3 job_us_max 92435 outomem 381 overflow_chunks 128 spaces 1 spaces_made 7 space_loaded 7 irq /scheme/irq/phandle-1/0,74,4 irqs 251361 irq_wakeups 251360 timer_wakeups 36464 maps 13592 unmaps 13592 live_bos 0 submitted 125498 done_through 125498 queued 0 running - zombies 0 pieces_bos 3
+
+v3dprobe: v3dd: PASS: 1 of 1 jobs through /scheme/v3d right, 21 us average, 21 us max (daemon side)
+
+RC-0
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 
