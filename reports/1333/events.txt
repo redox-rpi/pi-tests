@@ -1,0 +1,14 @@
+start 13:11:02
+staged build_id = "v0.11.0-dev-299-g87e7d84a+x5067+o6da5" 13:11:02
+power cycle 13:11:14
+found after 30 s
+A: redox-rpi v0.11.0-dev-299-g87e7d84a+x5067+o6da5 (netboot, 2026-12-26T11:28:28Z) | cpus 4 CPUs online | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 13:12:09
+A: redox-rpi v0.11.0-dev-299-g87e7d84a+x5067+o6da5 (netboot, 2026-12-26T11:28:28Z) | panic=0 fatal=0 relibc=0 unhandled=0 starts=1 13:12:09
+steps rc=0 13:20:57
+(3out): GL_RENDERER: VC4 V3D 2.1 glmark2 Score: 65  FPS 33 13:20:57
+(3) rc file: RC-0; bad lines 0; libEGL/MESA 6 13:20:57
+still answers 13:20:58
+all serial: panic=0 fatal=0 relibc=0 unhandled=0 starts=1 kpanic 0 v3d-reset 2 v3d-reset-job 0 refused 0 13:21:01
+power cycle 13:21:15
+found after 28 s
+stable up build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 13:21:48
