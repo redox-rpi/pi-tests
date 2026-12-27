@@ -1,0 +1,39 @@
+### cat /scheme/disk.mmc/status  (0.3 s)
+# disk 0
+## card
+type: SDHC/SDXC
+size_bytes: 15931539456
+bus_width: 4
+high_speed: true
+## clocks
+sd_clock_hz: 50000000
+core_clock_max_hz: 400000000
+## registers
+SDCMD: 0x000d
+SDCDIV: 0x006
+SDHSTS: 0x000
+SDHCFG: 0x40e
+SDEDM: 0x00010801 (fsm 1, fifo_fill 0)
+## counters
+uptime_s: 29
+read_requests: 275
+read_blocks: 6259
+read_time_us: 235183
+write_requests: 21
+write_blocks: 168
+write_time_us: 22260
+write_busy_us: 10235
+errors_command: 0
+errors_data: 0
+errors_timeout: 0
+errors_card: 0
+hsts_crc7: 0
+hsts_crc16: 0
+hsts_fifo: 0
+hsts_rew_timeout: 0
+hsts_cmd_timeout: 0
+retries: 0
+recoveries: 0
+reinits: 0
+failed_requests: 0
+last_error: none
