@@ -1,0 +1,13 @@
+start 23:04:33
+sha ok 23:04:36
+worktree 9d2fdfa1 23:04:36
+staged build_id = "v0.11.0-dev-382-g05f46806+x1e60+o6da5", efi 11fb36ed 23:04:37
+(1) login prompt after 28.24 s from power-on 23:05:17
+(1) redox-rpi v0.11.0-dev-382-g05f46806+x1e60+o6da5 (netboot, 2026-12-27T22:52:25Z) 23:05:39
+(2) run 1 rc=0 PASS ion-jobs: killed sleep 70: sleep 68 still runs, wait still waits (ion: ([1] 69) exited with 126); after killing 68: wait returned| 23:05:48
+(2) run 2 rc=0 PASS ion-jobs: killed sleep 100: sleep 98 still runs, wait still waits (ion: ([1] 99) exited with 126); after killing 98: wait returned| 23:05:56
+(2) run 3 rc=0 PASS ion-jobs: killed sleep 130: sleep 128 still runs, wait still waits (ion: ([1] 129) exited with 126); after killing 128: wait returned| 23:06:10
+(3) pi-test rc=0 PASS version: v0.11.0-dev-382-g05f46806+x1e60+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed| 23:06:26
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 23:06:29
+power cycle 23:06:41
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 23:07:15
