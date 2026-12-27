@@ -1,0 +1,15 @@
+start 15:16:02
+sha ok 15:16:04
+staged build_id = "v0.11.0-dev-383-g22fbc0fb+x4d3e+o6da5" 15:16:04
+power cycle 15:16:17
+boot: redox-rpi v0.11.0-dev-383-g22fbc0fb+x4d3e+o6da5 (netboot, 2026-12-27T15:08:18Z) 15:17:21
+(1) display.rpi|display.vesa|12    0     0     UB    #2    F          00:00:00.06 00:00:00.02 685 KB  120 KB  1.74 MB /scheme/initfs/bin/vesad|15    0     0     UB    #0    F          00:00:00.25 00:00:00.27 7.74 MB 6.96 MB 15.7 MB /scheme/initfs/bin/rpi-fbd|26    0     0     UB    #0    F          00:00:00.07 00:00:00.05 3.67 MB 7.03 MB 13.5 MB /usr/bin/fbcond| 15:17:22
+(2) ## framebuffer|width: 1824|height: 984|depth_bits: 32|pitch_bytes: 7296|stride_pixels: 1824|buffers: 1|front_buffer: 0|address: 0x3e914000|size_bytes: 7179264|## display|display_size: 1824x984|requested_size: none|edid_bytes: 256|monitor: NanoKVM|blanked: false|## settings|blits: cpu|vsync: true|handover_pending: false|## counters|uptime_s: 40|frames: 23|dma_bytes: 0|dma_time_us: 0|cpu_bytes: 163897344|cpu_time_us: 212779|vsync_waits: 0|vsync_time_us: 0|flips: 0|flip_failures: 0|mode_switches: 0|mode_switch_errors: 0|blank_changes: 2|edid_changes: 0|dma_failures: 0|last_error: none|RC 0| 15:17:23
+(3) 589 /scheme/display.rpi/status|589| 15:17:25
+(4) write: RC 0|diff=0| 15:17:26
+(4) fbshot: fbshot: 1824x984, top colour 100%, 2 colours, 5384464 bytes in /tmp/f.ppm|RC 0| 15:17:28
+(4) counters: uptime_s: 43|frames: 23|flips: 0|last_error: none|---|uptime_s: 66|frames: 23|flips: 0|last_error: none| 15:17:50
+(5) cat: /scheme/display.vesa/status: No such file or directory|RC 1| 15:17:51
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 15:17:54
+power cycle 15:18:06
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 15:18:41

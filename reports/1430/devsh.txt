@@ -1,0 +1,67 @@
+### ls /scheme ^>/dev/null | grep display; ps | grep -E 'rpi-fbd|vesad|fbcond'  (0.5 s)
+display.rpi
+display.vesa
+12    0     0     UB    #2    F          00:00:00.06 00:00:00.02 685 KB  120 KB  1.74 MB /scheme/initfs/bin/vesad
+15    0     0     UB    #0    F          00:00:00.25 00:00:00.27 7.74 MB 6.96 MB 15.7 MB /scheme/initfs/bin/rpi-fbd
+26    0     0     UB    #0    F          00:00:00.07 00:00:00.05 3.67 MB 7.03 MB 13.5 MB /usr/bin/fbcond
+### cat /scheme/display.rpi/status; echo RC $?  (0.3 s)
+## framebuffer
+width: 1824
+height: 984
+depth_bits: 32
+pitch_bytes: 7296
+stride_pixels: 1824
+buffers: 1
+front_buffer: 0
+address: 0x3e914000
+size_bytes: 7179264
+## display
+display_size: 1824x984
+requested_size: none
+edid_bytes: 256
+monitor: NanoKVM
+blanked: false
+## settings
+blits: cpu
+vsync: true
+handover_pending: false
+## counters
+uptime_s: 40
+frames: 23
+dma_bytes: 0
+dma_time_us: 0
+cpu_bytes: 163897344
+cpu_time_us: 212779
+vsync_waits: 0
+vsync_time_us: 0
+flips: 0
+flip_failures: 0
+mode_switches: 0
+mode_switch_errors: 0
+blank_changes: 2
+edid_changes: 0
+dma_failures: 0
+last_error: none
+RC 0
+### wc -c /scheme/display.rpi/status; cat /scheme/display.rpi/status | wc -c  (0.4 s)
+589 /scheme/display.rpi/status
+589
+### cp /scheme/display.rpi/status /tmp/s1; echo x > /scheme/display.rpi/status ^> /tmp/w.err; echo RC $?; cat /tmp/w.err; cat /scheme/display.rpi/status > /tmp/s2; diff /tmp/s1 /tmp/s2; echo diff=$?  (0.5 s)
+RC 0
+diff=0
+### fbshot /tmp/f.ppm; echo RC $?  (0.9 s)
+fbshot: 1824x984, top colour 100%, 2 colours, 5384464 bytes in /tmp/f.ppm
+RC 0
+### cat /tmp/s1 | grep -E 'uptime_s|frames|flips|last_error'; echo ---; cat /scheme/display.rpi/status | grep -E 'uptime_s|frames|flips|last_error'  (0.5 s)
+uptime_s: 43
+frames: 23
+flips: 0
+last_error: none
+---
+uptime_s: 66
+frames: 23
+flips: 0
+last_error: none
+### cat /scheme/display.vesa/status; echo RC $?  (0.3 s)
+cat: /scheme/display.vesa/status: No such file or directory
+RC 1
