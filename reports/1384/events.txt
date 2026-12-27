@@ -1,0 +1,14 @@
+start 00:54:42
+sha ok 00:54:45
+staged build_id = "v0.11.0-dev-345-ge412bd34+x7da2+o6da5" 00:54:45
+power cycle 00:54:58
+boot: redox-rpi v0.11.0-dev-345-ge412bd34+x7da2+o6da5 (netboot, 2026-12-27T00:25:15Z) 00:55:42
+(1) RELIBC-TESTS rc=0 00:56:37
+(1) compare rc=0; NEW 0; 363 tests, 0 failed (0 known, 0 flaky, 0 new), 2 fixed 00:56:37
+(1) NEW/FAIL:  00:56:37
+(2) fetch C-0 X-0 ; RESULT PASS 3/3, RESULT FAIL 0; utimensat OMIT/set PASS 3, futimens OMIT/NOW PASS 3 00:57:45
+(3) rc lines: rc=0 rc=0 rc=0 ; stat: 1000000000 /tmp/a.txt|1000000000 /tmp/b.txt|1000000000 /tmp/d| 00:57:45
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 00:58:11
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 00:58:14
+power cycle 00:58:27
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 00:59:01
