@@ -1,0 +1,4 @@
+### kill -s CONT 4; echo KI $?  (0.3 s)
+KI 0
+### kill -s CONT 6; echo KU $?  (0.3 s)
+KU 0

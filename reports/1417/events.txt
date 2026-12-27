@@ -1,0 +1,14 @@
+start 09:58:01
+sha ok 09:58:05
+staged build_id = "v0.11.0-dev-351-g5bcc21a0+x7da2+o6da5" 09:58:06
+power cycle 09:58:18
+boot: redox-rpi v0.11.0-dev-351-g5bcc21a0+x7da2+o6da5 (netboot, 2026-12-27T09:38:17Z) 09:59:12
+(1) udsshm rc=0: C-0||udsd ok, ipcd ok| 09:59:14
+(2) ipcd 4 udsd 6: 4 0 0 UB #0 F 00:00:00.00 00:00:00.00 537 KB 124 KB 1.61 MB /scheme/initfs/bin/ipcd|6 0 0 UB #1 F 00:00:00.00 00:00:00.00 573 KB 124 KB 1.62 MB /scheme/initfs/bin/udsd| 09:59:15
+(2) kills rc=0: KI 0 KU 0  09:59:17
+(3) after: 4 0 0 UB #3 F 00:00:00.02 00:00:00.02 537 KB 124 KB 1.61 MB /scheme/initfs/bin/ipcd|6 0 0 UB #1 F 00:00:00.03 00:00:00.03 573 KB 124 KB 1.62 MB /scheme/initfs/bin/udsd| 09:59:22
+(3) udsshm rc=0: udsd ok, ipcd ok| 09:59:24
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 09:59:50
+serial: ipcd failed 0, udsd failed 0, panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 09:59:53
+power cycle 10:00:05
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 10:00:40
