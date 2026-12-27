@@ -1,0 +1,24 @@
+start 04:31:50
+sha ok 04:31:53
+staged build_id = "v0.11.0-dev-346-g12228eb6+x7da2+o6da5" 04:31:53
+power cycle 04:32:05
+boot: redox-rpi v0.11.0-dev-346-g12228eb6+x7da2+o6da5 (netboot, 2026-12-27T04:08:49Z) 04:32:55
+(1) RELIBC-TESTS rc=0 04:33:50
+(1) compare rc=0; NEW 0; 365 tests, 0 failed (0 known, 0 flaky, 0 new), 2 fixed 04:33:50
+(1) NEW/FAIL:  04:33:50
+(1) termios/speed: # ./bins_dynamic/termios/speed #; in compare:  04:33:51
+(1) fcntl/posix_fadvise: # ./bins_dynamic/fcntl/posix_fadvise #; in compare:  04:33:51
+(2) chunk i0: 1 04:34:54
+(2) chunk i1: 1 04:35:01
+(2) chunk i2: 1 04:35:08
+(2) chunk i3: 1 04:35:16
+(2) chunk i4: 1 04:35:23
+(2) chunk i5: 1 04:35:30
+(2) chunk b0: 1 04:35:38
+(2) fetch C-0 X-0 C-0 X-0  04:35:40
+(2) include: 204 results, exit 0 204, not 0:  04:35:40
+(2) basic: 19 results, exit 0 18, not 0: termios/tcgetwinsize 1  04:35:40
+(3) pi-test rc=0 PASS starts: 0 of 300 failed| 04:36:06
+(2) serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 04:36:09
+power cycle 04:36:22
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 04:36:56
