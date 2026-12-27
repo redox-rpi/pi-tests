@@ -1,0 +1,70 @@
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Type `desktop` to start the graphical desktop (beta).
+
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# a]0;root: /home/rootroot:~# ap]0;root: /home/rootroot:~# app]0;root: /home/rootroot:~# apps]0;root: /home/rootroot:~# apps-]0;root: /home/rootroot:~# apps-p]0;root: /home/rootroot:~# apps-pi]0;root: /home/rootroot:~# apps-pit]0;root: /home/rootroot:~# apps-pite]0;root: /home/rootroot:~# apps-pites]0;root: /home/rootroot:~# apps-pitest]0;root: /home/rootroot:~# apps-pitest
+APPS: begin
+Redox desktop (beta)
+
+  Super+F2   back to the text console
+  desktop    on the console: back to the desktop
+  Super+T    a terminal
+  Exit (launcher menu): back to the console,
+             the desktop ends
+
+Known limits:
+- Slow: everything draws in software; dragging a
+  window costs much of a core.
+- Exit (in the launcher menu) ends it and gives
+  its memory back.
+- No browser, one screen resolution, no HDMI hotplug.
+
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+ion: bg [0] 89
+kernel::syscall::fs:WARN -- funmap passed length 0x53bb90 instead of 0x53c000
+netstack-watch: alive at 60 s, idle for 0 s, 1380 events (419 network), 400 frames in
+APPS: calendar runs
+rpi-fbd: screenshot 1824x984 to /tmp/apps-calendar.ppm
+APPS: shot calendar: fbshot: 1824x984, top colour 35%, 1463 colours, 5384464 bytes in /tmp/apps-calendar.ppm
+APPS: calendar log: 
+pipeline execution error: process (91) ended by signal SIGTERM
+ion: ([0] 89) exited with 126
+ion: bg [0] 102
+kernel::syscall::fs:WARN -- funmap passed length 0x53bb90 instead of 0x53c000
+APPS: timetable runs
+rpi-fbd: screenshot 1824x984 to /tmp/apps-timetable.ppm
+APPS: shot timetable: fbshot: 1824x984, top colour 41%, 1479 colours, 5384464 bytes in /tmp/apps-timetable.ppm
+APPS: timetable log: 
+pipeline execution error: process (103) ended by signal SIGTERM
+ion: ([0] 102) exited with 126
+ion: bg [0] 115
+kernel::syscall::fs:WARN -- funmap passed length 0x53bb90 instead of 0x53c000
+netstack-watch: alive at 120 s, idle for 0 s, 1961 events (866 network), 801 frames in
+APPS: clock runs
+rpi-fbd: screenshot 1824x984 to /tmp/apps-clock.ppm
+APPS: shot clock: fbshot: 1824x984, top colour 62%, 1100 colours, 5384464 bytes in /tmp/apps-clock.ppm
+APPS: clock log: clock: the alarm rings (07:30, with sound)
+pipeline execution error: process (116) ended by signal SIGTERM
+ion: ([0] 115) exited with 126
+APPS: clock alarm rang
+ion: bg [0] 129
+ion: ([0] 129) exited with 0
+kernel::syscall::fs:WARN -- funmap passed length 0xfd200 instead of 0xfe000
+rpi-fbd: screenshot 1824x984 to /tmp/apps-confirm.ppm
+APPS: shot confirm: fbshot: 1824x984, top colour 50%, 1207 colours, 5384464 bytes in /tmp/apps-confirm.ppm
+kernel::syscall::fs:WARN -- funmap passed length 0xfd200 instead of 0xfe000
+APPS: confirm enter status 0
+ion: bg [0] 138
+ion: ([0] 138) exited with 0
+kernel::syscall::fs:WARN -- funmap passed length 0xfd200 instead of 0xfe000
+netstack-watch: alive at 180 s, idle for 0 s, 2551 events (1318 network), 1193 frames in
+rpi-fbd: screenshot 1824x984 to /tmp/apps-confirm-esc.ppm
+APPS: shot confirm-esc: fbshot: 1824x984, top colour 50%, 1207 colours, 5384464 bytes in /tmp/apps-confirm-esc.ppm
+kernel::syscall::fs:WARN -- funmap passed length 0xfd200 instead of 0xfe000
+APPS: confirm esc status 1
+APPS: end
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
