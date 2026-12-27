@@ -1,0 +1,14 @@
+start 09:38:50
+sha ok 09:38:53
+staged build_id = "v0.11.0-dev-348-g42394033+x7da2+o6da5" 09:38:54
+power cycle 09:39:06
+boot: redox-rpi v0.11.0-dev-348-g42394033+x7da2+o6da5 (netboot, 2026-12-27T09:19:29Z) 09:40:00
+(1) dump rc=0: C-0||utmp: BOOT_TIME pid 0 id [~~] line [~~] user [reboot] tv 19|utmp: LOGIN_PROCESS pid 35 id [ty/1] line [pty/1] user [LOGIN] tv 20|utmp: LOGIN_PROCESS pid 43 id [ty/5] line [pty/5] user [LOGIN] tv 1798364311|utmp: USER_PROCESS pid 44 id [ty/9] line [pty/9] user [root] tv 1798364395|utmp: USER_PROCESS pid 48 id [y/66] line [pty/66] user [root] tv 1798364401|utmp: 5 records| 09:40:02
+(2) serial login: ### login prompt: ok ### after user: '                                        \r \ruser:~$ \ruser:~$ ' ### whoami ; whoami: user 09:40:07
+(2) dump rc=0: utmp: BOOT_TIME pid 0 id [~~] line [~~] user [reboot] tv 19|utmp: LOGIN_PROCESS pid 35 id [ty/1] line [pty/1] user [LOGIN] tv 20|utmp: USER_PROCESS pid 43 id [ty/5] line [pty/5] user [user] tv 1798364406|utmp: DEAD_PROCESS pid 44 id [ty/9] line [pty/9] user [] tv 1798364403|utmp: DEAD_PROCESS pid 48 id [y/66] line [pty/66] user [] tv 1798364405|utmp: USER_PROCESS pid 61 id [/338] line [pty/338] user [root] tv 1798364418|utmp: 6 records| 09:40:19
+(3) exit: new login prompt 1 09:40:20
+(3) dump rc=0: utmp: BOOT_TIME pid 0 id [~~] line [~~] user [reboot] tv 19|utmp: LOGIN_PROCESS pid 35 id [ty/1] line [pty/1] user [LOGIN] tv 20|utmp: LOGIN_PROCESS pid 66 id [ty/5] line [pty/5] user [LOGIN] tv 1798364419|utmp: DEAD_PROCESS pid 44 id [ty/9] line [pty/9] user [] tv 1798364403|utmp: DEAD_PROCESS pid 48 id [y/66] line [pty/66] user [] tv 1798364405|utmp: DEAD_PROCESS pid 61 id [/338] line [pty/338] user [] tv 1798364422|utmp: USER_PROCESS pid 67 id [/410] line [pty/410] user [root] tv 1798364431|utmp: 7 records| 09:40:31
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 09:41:02
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 09:41:05
+power cycle 09:41:18
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 09:41:51
