@@ -1,0 +1,24 @@
+start 00:31:22
+sha ok, efi new a8f6b7d5, pinned 359b45f1 00:31:22
+boot 1 staged build_id = "v0.11.0-dev-350-gc2186855+x6ab6+oc98d", efi a8f6b7d5 00:31:24
+boot 1 (1) login prompt after 28.16 s from power-on 00:32:05
+boot 1 (1) redox-rpi v0.11.0-dev-350-gc2186855+x6ab6+oc98d (netboot, 2026-12-26T23:51:20Z) 00:32:26
+boot 1 (2) regression-set rc=0 PASS 25 FAIL 0 SKIP 7; FAIL:  00:36:01
+boot 1 (3) run 1: hi bye  00:41:35
+boot 1 (3) run 2: hi bye  00:41:40
+boot 1 (3) run 3: hi bye  00:41:45
+boot 1 (3) ssh -tt: Welcome to Redox OS!| |⏎                                                                                root:~# root:~# root:~# echo PIT 00:41:56
+boot 1 (4) pi-test rc=0 PASS starts: 0 of 300 failed| 00:42:30
+boot 1 (5) panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, undefined 0, relocation 0 00:42:33
+boot 2 staged build_id = "v0.11.0-dev-347-ga05e1c18+x6ab6+oc98d", efi 359b45f1 00:42:34
+boot 2 (1) login prompt after 28.17 s from power-on 00:43:14
+boot 2 (1) redox-rpi v0.11.0-dev-347-ga05e1c18+x6ab6+oc98d (netboot, 2026-12-27T00:13:17Z) 00:43:36
+boot 2 (2) regression-set rc=0 PASS 25 FAIL 0 SKIP 7; FAIL:  00:47:21
+boot 2 (3) run 1: hi bye  00:52:54
+boot 2 (3) run 2: hi bye  00:52:59
+boot 2 (3) run 3: hi bye  00:53:04
+boot 2 (3) ssh -tt: Welcome to Redox OS!| |⏎                                                                                root:~# root:~# root:~# echo PIT 00:53:15
+boot 2 (4) pi-test rc=0 PASS starts: 0 of 300 failed| 00:53:50
+boot 2 (5) panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, undefined 0, relocation 0 00:53:53
+power cycle 00:54:05
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 00:54:39
