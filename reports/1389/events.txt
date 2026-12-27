@@ -1,0 +1,14 @@
+start (after the nightly start) 03:35:07
+sha ok 03:35:10
+staged build_id = "v0.11.0-dev-346-g58d97ffa+x7da2+o6da5" 03:35:10
+power cycle 03:35:22
+boot: redox-rpi v0.11.0-dev-346-g58d97ffa+x7da2+o6da5 (netboot, 2026-12-27T02:46:38Z) 03:36:06
+(1) RELIBC-TESTS rc=0 03:37:01
+(1) compare rc=0; NEW 0; 364 tests, 0 failed (0 known, 0 flaky, 0 new), 2 fixed 03:37:01
+(1) NEW/FAIL:  03:37:01
+(1) nftw: # ./bins_dynamic/ftw/nftw #; in compare:  03:37:07
+(2) fetch C-0 X-0 ; binaries 47, exit 0 47, not 0: ; nftw: rc=0 03:38:03
+(3) pi-test rc=0 PASS starts: 0 of 300 failed| 03:38:29
+(2) serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 03:38:32
+power cycle 03:38:45
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 03:39:19
