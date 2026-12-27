@@ -1,0 +1,16 @@
+start 11:09:52
+sha ok 11:09:54
+staged build_id = "v0.11.0-dev-351-g29cc07e5+xedba+oe40d" 11:09:55
+power cycle 11:10:07
+boot: redox-rpi v0.11.0-dev-351-g29cc07e5+xedba+oe40d (netboot, 2026-12-27T11:05:57Z) 11:10:51
+(1) ### ls /usr/bin/sshd; echo RC $?  (0.3 s)|ls: cannot access '/usr/bin/sshd': No such file or directory|RC 2| 11:10:53
+(2) repo RC 0, hold RC 0; ### pkg --yes install openssh; echo pkg=$?  (10.3 s)|Successfully run 1 trigger|pkg=0| 11:11:06
+(3) ### ls -l /etc/ssh/ /usr/lib/init.d/92_sshd.service /usr/lib/openssh/; ps | grep sshd (0.4 s)|-rw-r--r-- 1 root root 156 Dec 27 12:11 /usr/lib/init.d/92_sshd.service|-rw------- 1 root root 399 Dec 27 12:11 ssh_host_ed25519_key|-rw-r--r-- 1 root root 92 Dec 27 12:11 ssh_host_ed25519_key.pub|-rw-r--r-- 1 root root 3347 Dec 27 12:11 sshd_config|-rwxr-xr-x 1 root root 475 Dec 27 12:11 sshd-boot|-rwxr-xr-x 1 root root 813 Dec 27 12:11 sshd-postinstall|70 0 0 UB #0 F 00:00:00.00 00:00:00.00 13.0 MB 12; sshd in context: 1 11:11:09
+(4) key written RC 0 11:11:10
+(4) ssh rc=0 in .8120 s: SSH-OK|uid=0(root) gid=0(root)| 11:11:11
+(5) sshd-boot ### /usr/lib/openssh/sshd-boot; echo RC $?  (0.3 s)|RC 0|; grep -c: 1; sshd in context: 1 11:11:18
+(5) ssh rc=0 in .7985 s: SSH-OK|uid=0(root) gid=0(root)| 11:11:19
+(6) pi-test rc=0 PASS starts: 0 of 100 failed| 11:11:30
+serial: trigger lines 0, panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 11:11:33
+power cycle 11:11:46
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 11:12:20
