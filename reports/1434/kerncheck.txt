@@ -1,0 +1,21 @@
+### kerncheck scheme-dead-poll; echo rc=$?  (1.3 s)
+kerncheck scheme-dead-poll: poll() started before the service ended: rc=1 revents=0x10 after 1000 ms
+kerncheck scheme-dead-poll: poll() started after the service ended: rc=1 revents=0x10 after 0 ms
+kerncheck scheme-dead-poll: both poll() calls got POLLHUP
+rc=0
+### kerncheck scheme-dead-poll; echo rc=$?  (1.3 s)
+kerncheck scheme-dead-poll: poll() started before the service ended: rc=1 revents=0x10 after 999 ms
+kerncheck scheme-dead-poll: poll() started after the service ended: rc=1 revents=0x10 after 0 ms
+kerncheck scheme-dead-poll: both poll() calls got POLLHUP
+rc=0
+### kerncheck scheme-dead-poll; echo rc=$?  (1.3 s)
+kerncheck scheme-dead-poll: poll() started before the service ended: rc=1 revents=0x10 after 999 ms
+kerncheck scheme-dead-poll: poll() started after the service ended: rc=1 revents=0x10 after 0 ms
+kerncheck scheme-dead-poll: both poll() calls got POLLHUP
+rc=0
+### kerncheck scheme-dead; echo rc=$?  (1.1 s)
+kerncheck scheme-dead: call the service took (fsync): Err(No such device)
+kerncheck scheme-dead: queued call (write, 8 KiB): Err(No such device)
+kerncheck scheme-dead: new call (read, 8 KiB): Err(No such device)
+kerncheck scheme-dead: all three got ENODEV
+rc=0

@@ -1,0 +1,14 @@
+start 17:32:05
+sha ok, efi ed0707f7 17:32:05
+worktree f81cfb73 17:32:06
+staged build_id = "v0.11.0-dev-383-gf81cfb73+x1e60+o6da5", efi ed0707f7 17:32:07
+(1) login prompt after 28.14 s from power-on 17:32:47
+(1) redox-rpi v0.11.0-dev-383-gf81cfb73+x1e60+o6da5 (netboot, 2026-12-27T17:28:19Z) 17:33:08
+(2) run 1: kerncheck scheme-dead-poll: poll() started before the service ended: rc=1 revents=0x10 after 1000 ms|kerncheck scheme-dead-poll: poll() started after the service ended: rc=1 revents=0x10 after 0 ms|kerncheck scheme-dead-poll: both poll() calls got POLLHUP|rc=0| 17:33:10
+(2) run 2: kerncheck scheme-dead-poll: poll() started before the service ended: rc=1 revents=0x10 after 999 ms|kerncheck scheme-dead-poll: poll() started after the service ended: rc=1 revents=0x10 after 0 ms|kerncheck scheme-dead-poll: both poll() calls got POLLHUP|rc=0| 17:33:13
+(2) run 3: kerncheck scheme-dead-poll: poll() started before the service ended: rc=1 revents=0x10 after 999 ms|kerncheck scheme-dead-poll: poll() started after the service ended: rc=1 revents=0x10 after 0 ms|kerncheck scheme-dead-poll: both poll() calls got POLLHUP|rc=0| 17:33:15
+(3) kerncheck scheme-dead: call the service took (fsync): Err(No such device)|kerncheck scheme-dead: queued call (write, 8 KiB): Err(No such device)|kerncheck scheme-dead: new call (read, 8 KiB): Err(No such device)|kerncheck scheme-dead: all three got ENODEV|rc=0| 17:33:17
+(4) regression-set rc=0 PASS 14 FAIL 0 SKIP 19; FAIL:  17:35:44
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 17:35:47
+power cycle 17:35:59
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 17:36:33
