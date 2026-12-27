@@ -1,0 +1,2 @@
+### echo x > /scheme/gpio/status; echo RC $?  (1.0 s)
+ion: pipeline execution error: failed to redirect stdout to file '/scheme/gpio/status': Read-only file system (os error 30)

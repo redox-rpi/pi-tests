@@ -1,0 +1,78 @@
+### cat /scheme/gpio/status  (0.3 s)
+## controller
+pins: 54
+pull_registers: BCM2835 (write-only)
+protected_pins: 14 15 48 49 50 51 52 53
+## registers
+GPFSEL0: 0x24800900
+GPFSEL1: 0x00024024
+GPFSEL2: 0x08000000
+GPFSEL3: 0x00000000
+GPFSEL4: 0x24200924
+GPFSEL5: 0x00000924
+GPLEV0: 0xc000c1ff
+GPLEV1: 0x003ef8fc
+## pins
+gpio0: in 1 pull unknown
+gpio1: in 1 pull unknown
+gpio2: alt0 1 pull unknown
+gpio3: alt0 1 pull unknown
+gpio4: in 1 pull unknown
+gpio5: in 1 pull unknown
+gpio6: in 1 pull unknown
+gpio7: alt0 1 pull unknown
+gpio8: alt0 1 pull unknown
+gpio9: alt0 0 pull unknown
+gpio10: alt0 0 pull unknown
+gpio11: alt0 0 pull unknown
+gpio12: in 0 pull unknown
+gpio13: in 0 pull unknown
+gpio14: alt0 1 pull unknown protected
+gpio15: alt0 1 pull unknown protected
+gpio16: in 0 pull unknown
+gpio17: in 0 pull unknown
+gpio18: in 0 pull unknown
+gpio19: in 0 pull unknown
+gpio20: in 0 pull unknown
+gpio21: in 0 pull unknown
+gpio22: in 0 pull unknown
+gpio23: in 0 pull unknown
+gpio24: in 0 pull unknown
+gpio25: in 0 pull unknown
+gpio26: in 0 pull unknown
+gpio27: in 0 pull unknown
+gpio28: in 0 pull unknown
+gpio29: out 0 pull unknown
+gpio30: in 1 pull unknown
+gpio31: in 1 pull unknown
+gpio32: in 0 pull unknown
+gpio33: in 0 pull unknown
+gpio34: in 1 pull unknown
+gpio35: in 1 pull unknown
+gpio36: in 1 pull unknown
+gpio37: in 1 pull unknown
+gpio38: in 1 pull unknown
+gpio39: in 1 pull unknown
+gpio40: alt0 0 pull unknown
+gpio41: alt0 0 pull unknown
+gpio42: alt0 0 pull unknown
+gpio43: alt0 1 pull unknown
+gpio44: in 1 pull unknown
+gpio45: in 1 pull unknown
+gpio46: in 1 pull unknown
+gpio47: out 1 pull unknown
+gpio48: alt0 0 pull unknown protected
+gpio49: alt0 1 pull unknown protected
+gpio50: alt0 1 pull unknown protected
+gpio51: alt0 1 pull unknown protected
+gpio52: alt0 1 pull unknown protected
+gpio53: alt0 1 pull unknown protected
+## counters
+uptime_s: 24
+open_handles: 0
+mode_writes: 7
+value_writes: 0
+pull_writes: 0
+refused_protected: 0
+invalid_values: 0
+last_error: none

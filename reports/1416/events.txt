@@ -1,0 +1,21 @@
+start 09:54:14
+sha ok 09:54:14
+staged build_id = "v0.11.0-dev-350-g090c530a+x1e60+o6da5", efi 11fb36ed 09:54:15
+(1) login prompt after 28.15 s from power-on 09:54:56
+(1) redox-rpi v0.11.0-dev-350-g090c530a+x1e60+o6da5 (netboot, 2026-12-27T09:02:48Z) 09:55:17
+(2) st1g rc=0: ## controller|pins: 54|pull_registers: BCM2835 (write-only)|protected_pins: 14 15 48 49 50 51 52 53|## registers|GPFSEL0: 0x24800900|GPFSEL1: 0x00024024|GPFSEL2: 0x08000000|GPFSEL3: 0x00000000|GPFSEL4: 0x24200924|GPFSEL5: 0x00000924|GPLEV0: 0xc000c1ff|GPLEV1: 0x003ef8fc|## pins|gpio0: in 1 pull unknown|gpio1: in 1 pull unknown|gpio2: alt0 1 pull unknown|gpio3: alt0 1 pull unknown|gpio4: in 1 pull unknown|gpio5: in 1 pull unknown|gpio6: in 1 pull unknown|gpio7: alt0 1 pull unknown|gpio8: alt0 1 p 09:55:18
+(2) st1i rc=0: ## bus|bus: 1|core_clock_hz: 250000000|scl_hz: 100000|## registers|C: 0x00000000|S: 0x00000050|DLEN: 0x00000000|A: 0x00000000|DIV: 0x000009c4|## counters|uptime_s: 25|reads: 0|writes: 0|bytes_read: 0|bytes_written: 0|nacks: 0|clock_stretch_timeouts: 0|timeouts: 0|scans: 0|last_scan_found: none|last_error: none|## by address| 09:55:19
+(2) st1s rc=0: ## bus|bus: 0|core_clock_hz: 250000000|speed_hz: 1000000|mode: 0|## registers|CS: 0x00041000|CLK: 0x000000fa|## counters|uptime_s: 26|cs0_transfers: 0|cs0_bytes: 0|cs1_transfers: 0|cs1_bytes: 0|timeouts: 0|too_long: 0|speed_changes: 0|mode_changes: 0|invalid_values: 0|last_error: none| 09:55:21
+(2) w1 rc=0: Operation not permitted (os error 1)|RC 1| 09:55:22
+(2) w2 rc=0: Invalid argument (os error 22)|RC 1| 09:55:23
+(2) w3 rc=0: RC 0| 09:55:24
+(2) w4 rc=0: Invalid argument (os error 22)|RC 1| 09:55:26
+(2) w5 rc=0: ion: pipeline execution error: failed to redirect stdout to file '/scheme/gpio/status': Read-only file system (os error 30)| 09:55:28
+(2) st2g rc=0: ## controller|pins: 54|pull_registers: BCM2835 (write-only)|protected_pins: 14 15 48 49 50 51 52 53|## registers|GPFSEL0: 0x24800900|GPFSEL1: 0x00024024|GPFSEL2: 0x08000000|GPFSEL3: 0x00000000|GPFSEL4: 0x24200924|GPFSEL5: 0x00000924|GPLEV0: 0xc000c1ff|GPLEV1: 0x003ef4fc|## pins|gpio0: in 1 pull unknown|gpio1: in 1 pull unknown|gpio2: alt0 1 pull unknown|gpio3: alt0 1 pull unknown|gpio4: in 1 pull unknown|gpio5: in 1 pull unknown|gpio6: in 1 pull unknown|gpio7: alt0 1 pull unknown|gpio8: alt0 1 p 09:55:29
+(2) st2i rc=0: ## bus|bus: 1|core_clock_hz: 250000000|scl_hz: 100000|## registers|C: 0x00000000|S: 0xb0000051|DLEN: 0x00000000|A: 0x00000077|DIV: 0x000009c4|## counters|uptime_s: 36|reads: 0|writes: 0|bytes_read: 0|bytes_written: 0|nacks: 0|clock_stretch_timeouts: 0|timeouts: 0|scans: 2|last_scan_found: 0|last_error: none|## by address| 09:55:30
+(2) st2s rc=0: ## bus|bus: 0|core_clock_hz: 250000000|speed_hz: 1000000|mode: 0|## registers|CS: 0x00041000|CLK: 0x000000fa|## counters|uptime_s: 37|cs0_transfers: 0|cs0_bytes: 0|cs1_transfers: 0|cs1_bytes: 0|timeouts: 0|too_long: 0|speed_changes: 0|mode_changes: 0|invalid_values: 2|last_error: Invalid argument writing 2 bytes to mode (5 s ago)| 09:55:31
+(3) regression-set rc=0 PASS 14 FAIL 0 SKIP 19; FAIL: ; driver-status: PASS driver-status: 5 with a status file: bcm2835-sdhostd disk.mmc, dwc2d network.usb_lan78xx, bcm2835-gpiod gpio, bcm2835-i2cd i2c, bcm2835-spid spi; still to come: rpi-firmwared rpi-firmware (#1703)| 09:56:27
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 09:56:54
+(5) panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 09:56:57
+power cycle 09:57:09
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 09:57:43

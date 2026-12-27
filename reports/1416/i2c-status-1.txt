@@ -1,0 +1,24 @@
+### cat /scheme/i2c/status  (0.3 s)
+## bus
+bus: 1
+core_clock_hz: 250000000
+scl_hz: 100000
+## registers
+C: 0x00000000
+S: 0x00000050
+DLEN: 0x00000000
+A: 0x00000000
+DIV: 0x000009c4
+## counters
+uptime_s: 25
+reads: 0
+writes: 0
+bytes_read: 0
+bytes_written: 0
+nacks: 0
+clock_stretch_timeouts: 0
+timeouts: 0
+scans: 0
+last_scan_found: none
+last_error: none
+## by address

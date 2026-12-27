@@ -1,0 +1,21 @@
+### cat /scheme/spi/status  (0.3 s)
+## bus
+bus: 0
+core_clock_hz: 250000000
+speed_hz: 1000000
+mode: 0
+## registers
+CS: 0x00041000
+CLK: 0x000000fa
+## counters
+uptime_s: 26
+cs0_transfers: 0
+cs0_bytes: 0
+cs1_transfers: 0
+cs1_bytes: 0
+timeouts: 0
+too_long: 0
+speed_changes: 0
+mode_changes: 0
+invalid_values: 0
+last_error: none
