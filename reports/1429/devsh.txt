@@ -1,0 +1,57 @@
+### echo 'http://<addr>:8080/pkg' > /etc/pkg.d/40_redox-rpi; ls /etc/pkg.d  (0.3 s)
+40_redox-rpi  50_redox
+### grep -E '^\[installed\.|^blake3 = |^time = ' /etc/pkg/packages.toml > /tmp/s0; echo RC $?  (0.3 s)
+RC 0
+### pkg --yes update; echo upd=$?  (1.8 s)
+base: <addr> has an older build (2026-12-24T03:52:30Z) than the installed one (2026-12-27T14:46:42Z), keeping it
+bootloader: <addr> has an older build (2026-12-24T03:52:30Z) than the installed one (2026-12-27T14:46:42Z), keeping it
+kernel: <addr> has an older build (2026-12-24T03:52:30Z) than the installed one (2026-12-27T14:46:42Z), keeping it
+openssl3: <addr> has an older build (2026-12-06T20:02:14Z) than the installed one (2026-12-21T01:37:27Z), keeping it
+pkgutils: <addr> has an older build (2026-12-18T05:08:32Z) than the installed one (2026-12-27T14:46:42Z), keeping it
+reboot: <addr> has an older build (2026-12-24T03:52:30Z) than the installed one (2026-12-27T14:46:42Z), keeping it
+redox-fatfs2: <addr> has an older build (2026-12-24T03:52:30Z) than the installed one (2026-12-27T14:46:42Z), keeping it
+redoxfs: <addr> has an older build (2026-12-24T03:52:30Z) than the installed one (2026-12-27T14:46:42Z), keeping it
+relibc: <addr> has an older build (2026-12-24T03:52:30Z) than the installed one (2026-12-27T14:45:59Z), keeping it
+timesync: <addr> has an older build (2026-12-24T03:52:30Z) than the installed one (2026-12-27T14:46:42Z), keeping it
+xz: <addr> has an older build (2026-12-11T18:09:04Z) than the installed one (2026-12-27T14:46:42Z), keeping it
+zlib: <addr> has an older build (2026-11-27T03:32:17Z) than the installed one (2026-12-21T01:37:27Z), keeping it
+Fetch complete.
+Packages to update:
+~ libstdcxx 2026-11-13 -> 2026-11-13
+~ zstd 2026-11-27 -> 2026-11-27
+Download size:  7.29 MB
+Install size:   7.29 MB
+Uninstall size: 7.29 MB
+Download complete.
+Commit complete.
+upd=0
+### grep -E '^\[installed\.|^blake3 = |^time = ' /etc/pkg/packages.toml > /tmp/s1; echo RC $?  (0.3 s)
+RC 0
+### mkdir /tmp/pkgd; mv /etc/pkg.d/* /tmp/pkgd/; echo 'flat http://<addr>:8080/pkg/t1751' > /etc/pkg.d/10_t1751; ls /etc/pkg.d; pkg --yes update; echo upd2=$?  (0.8 s)
+10_t1751
+Fetch complete.
+Packages to update:
+~ kibi 2026-11-09 -> 0.3.3
+Download size:  372 KB
+Install size:   372 KB
+Uninstall size: 303 KB
+Download complete.
+Commit complete.
+upd2=0
+### grep -E '^\[installed\.|^blake3 = |^time = ' /etc/pkg/packages.toml > /tmp/s2; echo RC $?  (0.3 s)
+RC 0
+### pkg info kibi  (0.3 s)
+status:        installed
+name:          kibi
+version:       0.3.3
+installed:     0.3.3
+remote:        <addr>
+remote_path:   http://<addr>:8080/pkg/t1751
+target:        aarch64-unknown-redox
+storage_size:  381754 bytes
+network_size:  381754 bytes
+blake3:        2ca880e3e2e374da9ef813772eed21273d0f103549fdc53dca47121854bb7347
+source_id:     805819d57228cf4f2b64a7313f6d473348a4a844
+build_id:      3c9b9cd92e35d5f8ff71b3ae5ab0c4b97cd6687b
+build_time:    2026-12-27T14:54:39Z
+depends:       [none]

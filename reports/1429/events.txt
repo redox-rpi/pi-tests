@@ -1,0 +1,21 @@
+start 15:04:31
+sha ok 15:04:34
+staged build_id = "v0.11.0-dev-381-g0b5ac368+x1e60+o6da5" 15:04:35
+power cycle 15:04:47
+(1) boot: redox-rpi v0.11.0-dev-381-g0b5ac368+x1e60+o6da5 (netboot, 2026-12-27T14:45:42Z) 15:05:31
+(2) 40_redox-rpi  50_redox| 15:05:33
+(3) ### pkg --yes update; echo upd=$?  (1.8 s)
+upd=0; older-build lines: 12 15:05:38
+(4) ### mkdir /tmp/pkgd; mv /etc/pkg.d/* /tmp/pkgd/; echo 'flat http://<addr>:8080/pkg/t1751' > /etc/pkg.d/10_t1751; ls /etc/pkg.d; pkg --yes update; echo upd2=$?  (0.8 s)
+upd2=0; info: version:       0.3.3|build_time:    2026-12-27T14:54:39Z| 15:05:42
+(5) s0: 45 packages 15:05:44
+(5) s1: 45 packages 15:05:45
+(5) s2: 45 packages 15:05:46
+(5) s0 s1: packages 45, without time 0|replaced by a newer build: 0|replaced, same time: 2|  libstdcxx 2026-11-13T05:02:49Z -> 2026-11-13T05:02:49Z|  zstd 2026-11-27T03:32:17Z -> 2026-11-27T03:32:17Z|replaced by an older build: 0| 15:05:46
+(5) s1 s2: packages 45, without time 0|replaced by a newer build: 1|  kibi 2026-11-09T08:17:59Z -> 2026-12-27T14:54:39Z|replaced, same time: 0|replaced by an older build: 0| 15:05:46
+power cycle 15:05:58
+(6) reboot: redox-rpi v0.11.0-dev-381-g0b5ac368+x1e60+o6da5 (netboot, 2026-12-27T14:45:42Z) 15:06:43
+(6) pi-test rc=0 PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed| 15:06:53
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 15:06:56
+power cycle 15:07:08
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 15:07:43
