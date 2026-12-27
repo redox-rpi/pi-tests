@@ -1,0 +1,34 @@
+start 02:39:38
+power on 02:39:53
+G rbc-load rc=0: ok chain 82132 bytes, start 0x80000200, SDRAM running chained monitor open  02:40:10
+G bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 22968 us 02:40:12
+G fb 780 438 20 1: ok 3.27 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 02:40:16
+G fl START.ELF c2000000: ok 1.17 | ok START.ELF 3023104 bytes crc32 893A6167 02:40:17
+G rc=0 02:40:17
+M4 reset sent 02:40:17
+M4 rbc-load rc=0: ok chain 87672 bytes, start 0x80000200,  chained monitor open  02:40:34
+M4 bs: ok 0.31 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203197 us, drawing 21602 us 02:40:36
+M4 fb 780 438 20 1: ok 3.23 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 02:40:40
+M4 fl START.ELF c2000000: ok 1.16 | ok START.ELF 3023104 bytes crc32 893A6167 02:40:42
+M4 rc=0 02:40:42
+M5 reset sent 02:40:42
+M5 rbc-load rc=0: ok chain 88364 bytes, start 0x80000200,  chained monitor open  02:40:59
+M5 bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203197 us, drawing 21759 us 02:41:01
+M5 fb 780 438 20 1: ok 3.23 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 02:41:05
+M5 fl START.ELF c2000000: ok 1.16 | ok START.ELF 3023104 bytes crc32 893A6167 02:41:07
+M5 rc=0 02:41:07
+M4b reset sent 02:41:07
+M4b rbc-load rc=0: ok chain 87672 bytes, start 0x80000200,  chained monitor open  02:41:24
+M4b bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203197 us, drawing 21602 us 02:41:26
+M4b fb 780 438 20 1: ok 3.23 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 02:41:30
+M4b fl START.ELF c2000000: ok 1.16 | ok START.ELF 3023104 bytes crc32 893A6167 02:41:32
+M4b rc=0 02:41:32
+M5b reset sent 02:41:32
+M5b rbc-load rc=0: ok chain 88364 bytes, start 0x80000200,  chained monitor open  02:41:49
+M5b bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 21758 us 02:41:51
+M5b fb 780 438 20 1: ok 3.22 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 02:41:55
+M5b fl START.ELF c2000000: ok 1.16 | ok START.ELF 3023104 bytes crc32 893A6167 02:41:57
+M5b rc=0 02:41:57
+power on 02:42:09
+found after 28 s
+stable up: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 02:42:43
