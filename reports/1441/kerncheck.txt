@@ -1,0 +1,6 @@
+### kerncheck orphan-reap 200; echo rc=$?  (38.6 s)
+kerncheck orphan-reap: children end after their parent: 200 rounds, 0 of 800 children never collected, free 643564 -> 648184 KiB (+4620 KiB)
+kerncheck orphan-reap: children end before their parent, unwaited: 200 rounds, 0 of 800 children never collected, free 648184 -> 647244 KiB (-940 KiB)
+kerncheck orphan-reap: control: the parent waits: 200 rounds, free 647244 -> 647244 KiB (+0 KiB)
+kerncheck orphan-reap: every orphan was collected
+rc=0

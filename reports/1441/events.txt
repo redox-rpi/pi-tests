@@ -1,0 +1,12 @@
+start, waiting for 1271b 21:09:39
+1271b done 21:23:19
+sha ok, efi ed0707f7 21:23:21
+worktree f2a0be89 21:23:22
+staged build_id = "v0.11.0-dev-385-gf2a0be89+x1e60+o6da5", efi ed0707f7 21:23:22
+(1) login prompt after 28.24 s from power-on 21:24:03
+(1) redox-rpi v0.11.0-dev-385-gf2a0be89+x1e60+o6da5 (netboot, 2026-12-27T21:05:48Z) 21:24:24
+(2) kerncheck orphan-reap: children end after their parent: 200 rounds, 0 of 800 children never collected, free 643564 -> 648184 KiB (+4620 KiB)|kerncheck orphan-reap: children end before their parent, unwaited: 200 rounds, 0 of 800 children never collected, free 648184 -> 647244 KiB (-940 KiB)|kerncheck orphan-reap: control: the parent waits: 200 rounds, free 647244 -> 647244 KiB (+0 KiB)|kerncheck orphan-reap: every orphan was collected|rc=0| 21:25:03
+(3) regression-set rc=0 PASS 14 FAIL 0 SKIP 19; FAIL:  21:27:38
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 21:27:41
+power cycle 21:27:53
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 21:28:28
