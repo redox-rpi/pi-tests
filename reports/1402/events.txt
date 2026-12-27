@@ -1,0 +1,28 @@
+start 06:19:41
+sha ok 06:19:43
+staged build_id = "v0.11.0-dev-346-gea870de6+x7da2+o6da5" 06:19:43
+power cycle 06:19:56
+boot: redox-rpi v0.11.0-dev-346-gea870de6+x7da2+o6da5 (netboot, 2026-12-27T06:03:25Z) 06:20:45
+(1) RELIBC-TESTS rc=0 06:21:45
+(1) compare rc=0; NEW 0; 364 tests, 0 failed (0 known, 0 flaky, 0 new), 2 fixed 06:21:45
+(1) NEW/FAIL:  06:21:45
+(1) math_xsi: # ./bins_dynamic/math_xsi #; in compare:  06:21:46
+(2) chunk i0: 1 06:22:48
+(2) chunk i1: 1 06:22:55
+(2) chunk i2: 1 06:23:02
+(2) chunk i3: 1 06:23:09
+(2) chunk i4: 1 06:23:17
+(2) chunk i5: 1 06:23:24
+(2) chunk i6: 1 06:23:32
+(2) chunk b0: 1 06:23:39
+(2) chunk b1: 1 06:23:46
+(2) chunk b2: 1 06:23:53
+(2) chunk b3: 1 06:24:01
+(2) chunk b4: 1 06:24:08
+(2) fetch C-0 X-0 C-0 X-0  06:24:10
+(2) include: 244 results, exit 0 244, not 0:  06:24:10
+(2) basic: 177 results, exit 0 162, not 0: math/hypot 1 math/ilogbl 1 math/tgammal 1 math/log1pf 1 math/atanh 1 math/expl 1 math/lgamma 1 math/asinh 1 math/ilogb 1 math/lgammaf 1 math/powf 1 math/tanf 1 math/atan2f 1 math/ilogbf 1 math/round 1  06:24:10
+(3) pi-test rc=0 PASS starts: 0 of 300 failed| 06:24:37
+(2) serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 06:24:40
+power cycle 06:24:52
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 06:25:32
