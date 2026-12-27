@@ -1,0 +1,35 @@
+### cat /scheme/network.usb_lan78xx/status  (0.3 s)
+## controller
+GSNPSID: 0x4f54280a
+channels: 8
+GAHBCFG: 0x00000021
+GINTSTS: 0x5500880d
+GINTMSK: 0x02000000
+HPRT0: 0x0000100d (connected true, enabled true, power true, high speed)
+HFNUM: 0x0fef0b08
+## channel results
+halts: 5980
+complete: 5980
+stall: 0
+nak: 0
+nyet: 0
+xact_err: 0
+babble: 0
+ahb_err: 0
+data_toggle_err: 0
+timeouts: 0
+interrupts: 1219
+## network
+mac: <mac>
+active: network.usb_lan78xx at address 3
+adapter_3: network.usb_lan78xx link up, rank 1, in use
+multicast: 3 addresses
+rx_frames: 1239
+rx_bytes: 111188
+tx_frames: 743
+tx_bytes: 126931
+tx_dropped_no_adapter: 0
+## devices
+device_1: 0424:2514 class 0x09 high speed, depth 0
+device_2: 0424:2514 class 0x09 high speed, depth 1
+device_3: 0424:7800 class 0xff high speed, depth 2

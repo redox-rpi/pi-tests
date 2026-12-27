@@ -1,0 +1,16 @@
+start 06:51:03
+sha ok, efi ed0707f7 06:51:04
+staged build_id = "v0.11.0-dev-351-g529ceb7a+x1e60+o6da5", efi ed0707f7 06:51:05
+(1) login prompt after 28.19 s from power-on 06:51:46
+(1) redox-rpi v0.11.0-dev-351-g529ceb7a+x1e60+o6da5 (netboot, 2026-12-27T06:30:42Z) 06:52:07
+(2) ls /scheme | grep network: disk.mmc   i2c		 kernel.acpi  network.usb_lan78xx  rpi-firmware	 tcp  06:52:08
+(2) read 1 disk rc=0: type: SDHC/SDXC size_bytes: 15931539456 bus_width: 4 high_speed: true sd_clock_hz: 50000000 core_clock_max_hz: 400000000 SDCMD: 0x000d SDCDIV: 0x006 SDHSTS: 0x000 SDHCFG: 0x40e SDEDM: 0x00010801 (fsm 1, fifo_fill 0) uptime_s: 25 read_requests: 275 read_blocks: 6259 read_time_us: 237655 write_request 06:52:09
+(2) read 1 net rc=0: GSNPSID: 0x4f54280a channels: 8 GAHBCFG: 0x00000021 GINTSTS: 0x5500880d GINTMSK: 0x02000000 HPRT0: 0x0000100d (connected true, enabled true, power true, high speed) HFNUM: 0x00e33d0e halts: 3346 complete: 3346 stall: 0 nak: 0 nyet: 0 xact_err: 0 babble: 0 ahb_err: 0 data_toggle_err: 0 timeouts: 0 in 06:52:11
+(2) 1 MiB card read rc=0: head: cannot open '/scheme/disk.mmc/0' for reading: No record locks available  06:52:42
+(2) read 2 disk rc=0: type: SDHC/SDXC size_bytes: 15931539456 bus_width: 4 high_speed: true sd_clock_hz: 50000000 core_clock_max_hz: 400000000 SDCMD: 0x000d SDCDIV: 0x006 SDHSTS: 0x000 SDHCFG: 0x40e SDEDM: 0x00010801 (fsm 1, fifo_fill 0) uptime_s: 89 read_requests: 275 read_blocks: 6259 read_time_us: 237655 write_request 06:53:13
+(2) read 2 net rc=0: GSNPSID: 0x4f54280a channels: 8 GAHBCFG: 0x00000021 GINTSTS: 0x5500880d GINTMSK: 0x02000000 HPRT0: 0x0000100d (connected true, enabled true, power true, high speed) HFNUM: 0x0fef0b08 halts: 5980 complete: 5980 stall: 0 nak: 0 nyet: 0 xact_err: 0 babble: 0 ahb_err: 0 data_toggle_err: 0 timeouts: 0 in 06:53:15
+(3) regression-set rc=0 PASS 13 FAIL 0 SKIP 19; FAIL:  06:54:23
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 06:54:54
+(5) panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 06:54:57
+power cycle 06:55:10
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 06:55:44
