@@ -1,0 +1,21 @@
+start 07:06:13
+sha ok 07:06:16
+staged build_id = "v0.11.0-dev-346-g048ec12c+x7da2+o6da5" 07:06:16
+power cycle 07:06:28
+boot: redox-rpi v0.11.0-dev-346-g048ec12c+x7da2+o6da5 (netboot, 2026-12-27T06:52:48Z) 07:07:12
+(1) RELIBC-TESTS rc=0 07:08:13
+(1) compare rc=0; NEW 0; 364 tests, 0 failed (0 known, 0 flaky, 0 new), 2 fixed 07:08:13
+(1) NEW/FAIL:  07:08:13
+(1) complex_annexg: # ./bins_dynamic/complex_annexg #; in compare:  07:08:19
+(1) redox_ring_ramfs: # ./bins_dynamic/redox_ring_ramfs #; in compare:  07:08:19
+(2) chunk i0: 1 07:09:19
+(2) chunk i1: 1 07:09:26
+(2) chunk b0: 1 07:09:33
+(2) chunk b1: 1 07:09:41
+(2) fetch C-0 X-0 C-0 X-0  07:09:43
+(2) include: 72 results, exit 0 72, not 0:  07:09:43
+(2) basic: 66 results, exit 0 32, not 0: complex/cabs 1 complex/cacosf 1 complex/cacoshf 1 complex/cargf 1 complex/casin 1 complex/casinh 1 complex/catan 1 complex/catanh 1 complex/ccos 1 complex/ccosh 1 complex/cexp 1 complex/clog 1 complex/cpow 1 complex/csinf 1 complex/csinhf 1 complex/ctan 1 complex/ctanh 1 complex/cacos 1 complex/cacosh 1 complex/carg 1 complex/casinf 1 complex/casinhf 1 complex/catanf 1 complex/catanhf 1 complex/ccosf 1 complex/ccoshf 1 complex/cexpf 1 complex/clogf 1 complex/cpowf 1 complex/csin 1 complex/csinh 1 complex/csqrt 1 complex/ctanf 1 complex/ctanhf 1  07:09:43
+(3) pi-test rc=0 PASS starts: 0 of 300 failed| 07:10:09
+(2) serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 07:10:12
+power cycle 07:10:25
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 07:10:59
