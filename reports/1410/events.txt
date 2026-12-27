@@ -1,0 +1,18 @@
+start 08:44:54
+sha ok 08:44:57
+staged build_id = "v0.11.0-dev-346-g79baf372+x7da2+o6da5" 08:44:57
+power cycle 08:45:10
+boot: redox-rpi v0.11.0-dev-346-g79baf372+x7da2+o6da5 (netboot, 2026-12-27T08:32:11Z) 08:45:54
+(1) RELIBC-TESTS rc=0 08:46:49
+(1) compare rc=0; NEW 0; 364 tests, 0 failed (0 known, 0 flaky, 0 new), 2 fixed 08:46:49
+(1) NEW/FAIL:  08:46:49
+(1) bins_dynamic/utmpx: # ./bins_dynamic/utmpx #; in compare:  08:46:50
+(2) chunk i0: 1 08:47:47
+(2) chunk b0: 1 08:47:53
+(2) fetch C-0 X-0 C-0 X-0  08:47:55
+(2) include: 23 results, exit 0 23, not 0:  08:47:55
+(2) basic: 6 results, exit 0 6, not 0:  08:47:55
+(3) pi-test rc=0 PASS starts: 0 of 300 failed| 08:48:23
+(2) serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 08:48:26
+power cycle 08:48:38
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 08:49:12

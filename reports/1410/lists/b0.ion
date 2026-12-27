@@ -1,0 +1,7 @@
+cd /tmp/ot/basic
+echo "B utmpx/endutxent"; utmpx/endutxent; echo "R utmpx/endutxent $?"
+echo "B utmpx/getutxent"; utmpx/getutxent; echo "R utmpx/getutxent $?"
+echo "B utmpx/getutxid"; utmpx/getutxid; echo "R utmpx/getutxid $?"
+echo "B utmpx/getutxline"; utmpx/getutxline; echo "R utmpx/getutxline $?"
+echo "B utmpx/pututxline"; utmpx/pututxline; echo "R utmpx/pututxline $?"
+echo "B utmpx/setutxent"; utmpx/setutxent; echo "R utmpx/setutxent $?"
