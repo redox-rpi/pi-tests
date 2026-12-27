@@ -1,0 +1,28 @@
+### desktop --yes > /tmp/dt.out ^> /tmp/dt.err; echo RC $?  (1.9 s)
+RC 0
+### echo 'gles-demo --frames 0 --window > /tmp/gd.out ^> /tmp/gd.err &!' > /tmp/g.ion; ion /tmp/g.ion; echo started  (0.3 s)
+started
+### grep -a "GL compositing" /tmp/desktop.log; echo ---; cat /tmp/gd.out /tmp/gd.err | head -30; echo ---; ps | grep gles  (0.7 s)
+2026-12-27T21-46-39.049+01:00 [orbital@orbital::compositor::gl:367 WARN] GL compositing on the GPU
+---
+gles-demo: GL_RENDERER VC4 V3D 2.1
+libEGL warning: MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+MESA-LOADER: failed to retrieve device information
+[INFO gles-demo@src/header/sys_ioctl/redox/drm.rs:198] TODO: unimplemented DRM ioctl(5, 0x49, ReadWrite(0x7fffffffece0, 16))
+---
+86    0     0     UB    #1    F          00:00:04.20 00:00:06.23 30.6 MB 1.91 MB 33.6 MB /usr/bin/gles-demo
+### vc4shot /tmp/c1.ppm; echo RC $?  (3.1 s)
+vc4shot: channel 1 1920x1080, list at 1792, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 1792 active 1792 stat 0xa000714f (mode 2, frame 7)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3363831808, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3351166976, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/c1.ppm (6220817 bytes)
+RC 0
+### vc4shot /tmp/c2.ppm; echo RC $?  (3.0 s)
+vc4shot: channel 1 1920x1080, list at 1792, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 1792 active 1792 stat 0xa0027367 (mode 2, frame 39)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3363831808, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3351166976, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/c2.ppm (6220817 bytes)
+RC 0
+### desktop-quit; echo RC $?  (1.6 s)
+RC 0

@@ -1,0 +1,15 @@
+start 20:41:27
+sha ok 20:41:30
+staged build_id = "v0.11.0-dev-345-geeafc04b+x21d8+o6da5" 20:41:30
+power cycle 20:41:42
+boot: redox-rpi v0.11.0-dev-345-geeafc04b+x21d8+o6da5 (netboot, 2026-12-26T21:57:05Z) 20:42:28
+(1) desktop RC 0 20:42:31
+(2) 2026-12-27T21-42-30.378+01:00 [orbital@orbital::compositor::gl:367 WARN] GL compositing on the GPU|---|gles-demo: GL_RENDERER VC4 V3D 2.1|gles-demo: PASS: VC4 V3D 2.1, 100 frames right, window yes, first frame hash 6a57ab1d, last b00df797, 19.15 ms per frame (GL 6.65, window 12.51)|libEGL warning: MESA-LOADER: failed to retrieve device information|MESA-LOADER: failed to retrieve device information|MESA-LOADER: failed to retrieve device information|[INFO gles-demo@src/header/sys_ioctl/redox/drm.r 20:43:04
+(3) shots: ### vc4shot /tmp/c1.ppm; echo RC $?  (3.2 s) vc4shot: wrote /tmp/c1.ppm (6220817 bytes) RC 0 ### vc4shot /tmp/c2.ppm; echo RC $?  (3.0 s) vc4shot: wrote /tmp/c2.ppm (6220817 bytes) RC 0  20:43:17
+c1.ppm: got 6220817 bytes 20:43:50
+c2.ppm: got 6220817 bytes 20:44:24
+(4) RC 0| 20:44:26
+serial: v3d21d lines 27, vc4d lines 80, V3D reset 2, PRIME import refused 0, panicked 0, UNHANDLED 0, KERNEL PANIC 0 20:44:29
+png 2 20:44:29
+power cycle 20:44:42
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 20:45:16
