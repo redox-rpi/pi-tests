@@ -1,0 +1,36 @@
+start 04:42:31
+power on 04:42:46
+M10 rbc-load rc=0: ok chain 87680 bytes, start 0x80000200, SDRAM running chained monitor open  04:43:04
+M10 bs: ok 0.10 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 1303 us, drawing 15540 us 04:43:05
+M10 rc=0 04:43:05
+M12 reset sent 04:43:05
+M12 rbc-load rc=0: ok chain 87844 bytes, start 0x80000200, SDRAM running chained monitor open  04:43:23
+M12 bs: ok 0.10 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 1301 us, drawing 15540 us 04:43:24
+M12 rc=0 04:43:24
+M13 reset sent 04:43:24
+M13 rbc-load rc=0: ok chain 87696 bytes, start 0x80000200, SDRAM running chained monitor open  04:43:42
+M13 bs: ok 0.10 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 1299 us, drawing 15542 us 04:43:43
+M13 rc=0 04:43:43
+M14 reset sent 04:43:43
+M14 rbc-load rc=0: ok chain 87888 bytes, start 0x80000200, SDRAM running chained monitor open  04:44:01
+M14 bs: ok 0.10 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 1300 us, drawing 15708 us 04:44:03
+M14 rc=0 04:44:03
+M10b reset sent 04:44:03
+M10b rbc-load rc=0: ok chain 87680 bytes, start 0x80000200, SDRAM running chained monitor open  04:44:20
+M10b bs: ok 0.10 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 1300 us, drawing 15540 us 04:44:22
+M10b rc=0 04:44:22
+M12b reset sent 04:44:22
+M12b rbc-load rc=0: ok chain 87844 bytes, start 0x80000200,  chained monitor open  04:44:39
+M12b bs: ok 0.10 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 1300 us, drawing 15540 us 04:44:41
+M12b rc=0 04:44:41
+M13b reset sent 04:44:41
+M13b rbc-load rc=0: ok chain 87696 bytes, start 0x80000200, SDRAM running chained monitor open  04:44:58
+M13b bs: ok 0.10 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 1303 us, drawing 15540 us 04:45:00
+M13b rc=0 04:45:00
+M14b reset sent 04:45:00
+M14b rbc-load rc=0: ok chain 87888 bytes, start 0x80000200, SDRAM running chained monitor open  04:45:17
+M14b bs: ok 0.10 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 1299 us, drawing 15707 us 04:45:19
+M14b rc=0 04:45:19
+power on 04:45:31
+found after 28 s
+stable up: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 04:46:05
