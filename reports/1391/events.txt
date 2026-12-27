@@ -1,0 +1,20 @@
+start 03:55:18
+power on 03:55:34
+M4 rbc-load rc=0: ok chain 87672 bytes, start 0x80000200,  chained monitor open  03:55:51
+M4 bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203197 us, drawing 21600 us 03:55:53
+M4 rc=0 03:55:53
+M7 reset sent 03:55:53
+M7 rbc-load rc=0: ok chain 87888 bytes, start 0x80000200, SDRAM running chained monitor open  03:56:10
+M7 bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203199 us, drawing 21746 us 03:56:12
+M7 rc=0 03:56:12
+M4b reset sent 03:56:12
+M4b rbc-load rc=0: ok chain 87672 bytes, start 0x80000200,  chained monitor open  03:56:29
+M4b bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203197 us, drawing 21602 us 03:56:31
+M4b rc=0 03:56:31
+M7b reset sent 03:56:31
+M7b rbc-load rc=0: ok chain 87888 bytes, start 0x80000200,  chained monitor open  03:56:48
+M7b bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203197 us, drawing 21746 us 03:56:50
+M7b rc=0 03:56:50
+power on 03:57:02
+found after 28 s
+stable up: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 03:57:42
