@@ -1,0 +1,13 @@
+PASS: a server listens on port 2324
+== none
+PASS: a second server on the busy port is refused
+PASS: after kill -9 a new server gets the port
+== close
+PASS: 30 connections answered and closed (close): 30
+PASS: a second server on the busy port is refused
+PASS: after kill -9 a new server gets the port
+== reset
+PASS: 30 connections answered and closed (reset): 30
+PASS: a second server on the busy port is refused
+PASS: after kill -9 a new server gets the port
+port reuse: pass
