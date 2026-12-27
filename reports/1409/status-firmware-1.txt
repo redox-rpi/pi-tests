@@ -1,0 +1,31 @@
+### cat /scheme/rpi-firmware/status  (0.3 s)
+## mailbox
+MAIL0_STATUS: 0x40000000 (empty true)
+MAIL1_STATUS: 0x40000000 (full false)
+calls: 76
+call_time_avg_us: 30
+call_time_max_us: 284
+errors_mailbox_full: 0
+errors_timeout: 0
+errors_firmware: 0
+errors_unsupported_tag: 0
+errors_other: 0
+last_error: none
+## throttling
+flags: 0x00000000
+undervoltage: false
+arm_clock_capped: false
+throttled: false
+soft_temperature_limit: false
+reads: 6
+changes: 0
+## governor
+mode: ondemand
+target: max
+load: 13
+switches: 4
+min: 600000000
+max: 1400000000
+time_min_ms: 23138
+time_max_ms: 6409
+held: no

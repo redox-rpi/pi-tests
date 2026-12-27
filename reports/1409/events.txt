@@ -1,0 +1,13 @@
+start 08:27:53
+sha ok, efi ed0707f7 08:27:53
+staged build_id = "v0.11.0-dev-350-g8b15925f+x1e60+o6da5", efi ed0707f7 08:27:55
+(1) login prompt after 28.24 s from power-on 08:28:36
+(1) redox-rpi v0.11.0-dev-350-g8b15925f+x1e60+o6da5 (netboot, 2026-12-27T08:17:44Z) 08:29:02
+(2) firmware read 1 rc=0: MAIL0_STATUS: 0x40000000 (empty true) MAIL1_STATUS: 0x40000000 (full false) calls: 76 call_time_avg_us: 30 call_time_max_us: 284 errors_mailbox_full: 0 errors_timeout: 0 errors_firmware: 0 errors_unsupported_tag: 0 errors_other: 0 last_error: none flags: 0x00000000 undervoltage: false arm_clock_capped: false throttled: false soft_temperature_limit: false reads: 6 changes: 0 mode: ondemand target:  08:29:03
+(2) ls /scheme | grep disk: disk.live disk.mmc ; stick scheme: none 08:29:04
+(2) firmware read 2 rc=0: MAIL0_STATUS: 0x40000000 (empty true) MAIL1_STATUS: 0x40000000 (full false) calls: 77 call_time_avg_us: 30 call_time_max_us: 284 errors_mailbox_full: 0 errors_timeout: 0 errors_firmware: 0 errors_unsupported_tag: 0 errors_other: 0 last_error: none flags: 0x00000000 undervoltage: false arm_clock_capped: false throttled: false soft_temperature_limit: false reads: 7 changes: 0 mode: ondemand target:  08:29:06
+(3) regression-set rc=0 PASS 13 FAIL 0 SKIP 19; FAIL: ; driver-status:  08:30:04
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 08:30:30
+(5) panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 08:30:33
+power cycle 08:30:46
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 08:31:19
