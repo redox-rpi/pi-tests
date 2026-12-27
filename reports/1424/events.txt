@@ -1,0 +1,28 @@
+start 11:29:04
+sha ok 11:29:06
+staged build_id = "v0.11.0-dev-352-ge7171bf9+x1c11+o6da5" 11:29:06
+power cycle 11:29:18
+A boot: redox-rpi v0.11.0-dev-352-ge7171bf9+x1c11+o6da5 (netboot, 2026-12-27T11:19:47Z) 11:29:51
+A: devsh up 6 s after login 11:29:57
+A: desktop command 6 s after redox login: 11:29:57
+A: desktop RC 0 11:30:00
+A: orbital in ps 2; df: Path Size Used Free Use%|/scheme/data 960.0M 84.3M 875.7M 8%|/scheme/file 253.0M 246.0M 7.0M 97%|/scheme/logging 717.0M 170.5M 546.5M 23%|/scheme/memory 717.0M 170.5M 546.5M 23%| 11:30:15
+A serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, EXCEPTION RAISED 0, No space left 0 11:30:18
+power cycle 11:30:30
+B boot: redox-rpi v0.11.0-dev-352-ge7171bf9+x1c11+o6da5 (netboot, 2026-12-27T11:19:47Z) 11:31:02
+B: devsh up 17 s after login 11:31:19
+B: pkg RC 1; error: Download error: IO error: No space left on device (os error 28)| 11:31:25
+B: desktop command 23 s after redox login: 11:31:25
+B: desktop RC 0 11:31:27
+B: orbital in ps 2; df: Path Size Used Free Use%|/scheme/data 960.0M 84.3M 875.7M 8%|/scheme/file 253.0M 252.9M 112.0K 99%|/scheme/logging 717.0M 171.6M 545.4M 23%|/scheme/memory 717.0M 171.6M 545.4M 23%| 11:31:43
+B serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, EXCEPTION RAISED 0, No space left 1 11:31:46
+power cycle 11:31:58
+C boot: redox-rpi v0.11.0-dev-352-ge7171bf9+x1c11+o6da5 (netboot, 2026-12-27T11:19:47Z) 11:32:30
+C: devsh up 5 s after login 11:32:35
+C: pkg RC 1; error: Download error: IO error: No space left on device (os error 28)| 11:32:40
+C: desktop command 90 s after redox login: 11:34:00
+C: desktop RC 0 11:34:03
+C: orbital in ps 2; df: Path Size Used Free Use%|/scheme/data 960.0M 84.3M 875.7M 8%|/scheme/file 253.0M 252.0M 1004.0K 99%|/scheme/logging 717.0M 171.4M 545.6M 23%|/scheme/memory 717.0M 171.4M 545.6M 23%| 11:34:18
+C serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, EXCEPTION RAISED 0, No space left 1 11:34:21
+power cycle 11:34:34
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 11:35:08

@@ -1,0 +1,115 @@
+### echo 'flat http://<addr>:8080/pkg/pi400-min' > /etc/pkg.d/50_lab; echo RC $?  (0.2 s)
+RC 0
+### pkg --yes install cosmic-edit ^>/tmp/pkg.log; echo RC $?  (1.9 s)
+RC 1
+### tail -5 /tmp/pkg.log  (0.3 s)
+Download size:  26.5 MB
+Install size:   26.5 MB
+error: Download error: IO error: No space left on device (os error 28)
+### desktop --yes > /tmp/dt.out ^> /tmp/dt.err; echo RC $?  (1.9 s)
+RC 0
+### cat /tmp/dt.out /tmp/dt.err  (0.3 s)
+Redox desktop (beta)
+Super+F2   back to the text console
+desktop    on the console: back to the desktop
+Super+T    a terminal
+Exit (launcher menu): back to the console,
+the desktop ends
+Known limits:
+- Slow: everything draws in software; dragging a
+window costs much of a core.
+- Exit (in the launcher menu) ends it and gives
+its memory back.
+- No browser, one screen resolution, no HDMI hotplug.
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+### cat /tmp/desktop.log  (0.3 s)
+ion: bg [0] 81
+failed to load icon None
+### ps  (0.3 s)
+PID   EUID  EGID  STAT  CPU   AFFINITY   ACTTIME     SCHTIME     PRIVATE SHARED  VIRT    NAME
+0     0     0     RR    #0    1          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #1    2          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #2    4          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     RR+   #3    8          00:00:00.00 00:00:00.00 65.0 KB 0 B     0 B     [kmain]
+0     0     0     UB    #0    F          00:00:00.04 00:00:00.00 85.0 KB 384 KB  1.33 MB initfs
+0     0     0     UB    #0    F          00:00:00.14 00:00:00.01 165 KB  872 KB  1.88 MB procmgr
+0     0     0     UB    #0    F          00:00:00.05 00:00:00.00 105 KB  532 KB  1.49 MB initnsmgr
+1     0     0     UB    #3    F          00:00:00.13 00:00:00.21 885 KB  72.0 KB 1.85 MB /scheme/initfs/bin/init
+2     0     0     UB    #1    F          00:00:00.01 00:00:00.00 593 KB  164 KB  3.64 MB /scheme/initfs/bin/logd
+2     0     0     UB    #0    F          00:00:00.00 00:00:00.00 593 KB  164 KB  3.64 MB /scheme/initfs/bin/logd
+3     0     0     UB    #0    F          00:00:00.00 00:00:00.00 597 KB  244 KB  1.76 MB /scheme/initfs/bin/randd
+4     0     0     UB    #0    F          00:00:00.00 00:00:00.00 533 KB  124 KB  1.61 MB /scheme/initfs/bin/ipcd
+5     0     0     UB    #0    F          00:00:00.00 00:00:00.00 461 KB  128 KB  1.55 MB /scheme/initfs/bin/zerod
+6     0     0     UB    #0    F          00:00:00.00 00:00:00.00 569 KB  124 KB  1.61 MB /scheme/initfs/bin/udsd
+7     0     0     UB    #2    F          00:00:00.00 00:00:00.00 461 KB  248 KB  1.67 MB /scheme/initfs/bin/zerod
+8     0     0     UB    #3    F          00:00:00.00 00:00:00.00 1.76 MB 124 KB  2.77 MB /scheme/initfs/bin/ramfs
+9     0     0     US    #0    F          00:00:00.00 00:00:00.00 649 KB  220 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     UB    #1    F          00:00:00.00 00:00:00.00 649 KB  220 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+9     0     0     US    #3    F          00:00:00.09 00:00:00.09 649 KB  220 KB  5.64 MB /scheme/initfs/bin/rpi-firmwared
+10    0     0     UB    #1    F          00:00:00.00 00:00:00.00 649 KB  120 KB  1.67 MB /scheme/initfs/bin/inputd
+11    0     0     UB    #2    F          00:00:00.20 00:00:00.01 561 KB  132 KB  1.61 MB /scheme/initfs/bin/lived
+12    0     0     UB    #2    F          00:00:00.18 00:00:00.04 681 KB  116 KB  1.73 MB /scheme/initfs/bin/vesad
+13    0     0     UB    #3    F          00:00:00.66 00:00:00.88 11.0 MB 184 KB  14.0 MB /scheme/initfs/bin/fbbootlogd
+14    0     0     UB    #0    F          00:00:00.27 00:00:00.09 613 KB  92.0 KB 1.61 MB /scheme/initfs/bin/bcm2835-sdhos
+17    0     0     UB    #2    F          00:00:02.41 00:00:01.32 19.3 MB 76.0 KB 19.6 MB /scheme/initfs/bin/redoxfs
+19    0     0     UB    #0    F          00:00:00.10 00:00:00.02 541 KB  240 KB  1.69 MB /usr/bin/ptyd
+21    0     0     UB    #0    F          00:00:00.00 00:00:00.00 641 KB  128 KB  1.67 MB /usr/bin/sudo
+23    0     0     UB    #0    F          00:00:01.64 00:00:01.24 1.03 MB 232 KB  2.17 MB /usr/bin/dwc2d
+23    0     0     US    #1    F          00:00:00.01 00:00:00.03 1.03 MB 232 KB  2.17 MB /usr/bin/dwc2d
+23    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.03 MB 232 KB  2.17 MB /usr/bin/dwc2d
+24    0     0     UB    #1    F          00:00:00.33 00:00:00.17 16.8 MB 16.0 MB 37.6 MB /usr/bin/vc4d
+24    0     0     UB    #3    F          00:00:00.00 00:00:00.00 16.8 MB 16.0 MB 37.6 MB /usr/bin/vc4d
+24    0     0     US    #3    F          00:00:00.00 00:00:00.01 16.8 MB 16.0 MB 37.6 MB /usr/bin/vc4d
+25    0     0     UB    #1    F          00:00:00.09 00:00:00.07 3.77 MB 8.05 MB 14.6 MB /usr/bin/fbcond
+26    0     0     UB    #3    F          00:00:00.52 00:00:00.56 801 KB  128 KB  1.86 MB /usr/bin/getty
+27    0     0     UB    #1    F          00:00:00.00 00:00:00.01 549 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-gpiod
+28    0     0     UB    #0    F          00:00:00.00 00:00:00.00 553 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-i2cd
+29    0     0     UB    #1    F          00:00:00.00 00:00:00.00 553 KB  92.0 KB 1.55 MB /usr/bin/bcm2835-spid
+30    0     0     US    #3    F          00:00:00.04 00:00:00.05 813 KB  120 KB  2.87 MB /usr/bin/logsink
+31    0     0     UB    #0    F          00:00:00.93 00:00:01.26 3.51 MB 292 KB  8.87 MB /usr/bin/netstack
+31    0     0     US    #2    F          00:00:00.00 00:00:00.00 3.51 MB 292 KB  8.87 MB /usr/bin/netstack
+31    0     0     US    #1    F          00:00:00.00 00:00:00.00 3.51 MB 292 KB  8.87 MB /usr/bin/netstack
+33    0     0     UB    #1    F          00:00:00.00 00:00:00.06 801 KB  128 KB  1.86 MB /usr/bin/getty
+35    0     0     UB    #0    F          00:00:00.04 00:00:00.17 3.06 MB 104 KB  3.61 MB /usr/bin/redoxfs
+36    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1.21 MB 184 KB  2.35 MB /usr/bin/login
+38    0     0     US    #0    F          00:00:00.00 00:00:00.02 781 KB  124 KB  1.87 MB /usr/bin/timesync
+39    0     0     US    #3    F          00:00:00.01 00:00:00.02 661 KB  124 KB  1.74 MB /usr/bin/usbmountd
+40    0     0     UB    #1    F          00:00:00.00 00:00:00.03 1001 KB 92.0 KB 1.92 MB /usr/bin/dhcpd
+41    0     0     UB    #2    F          00:00:00.00 00:00:00.00 1005 KB 732 KB  19.9 MB /usr/bin/devshd
+41    0     0     US    #1    F          00:00:00.00 00:00:00.00 1005 KB 732 KB  19.9 MB /usr/bin/devshd
+41    0     0     UB    #2    F          00:00:00.00 00:00:00.01 1005 KB 732 KB  19.9 MB /usr/bin/devshd
+41    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1005 KB 732 KB  19.9 MB /usr/bin/devshd
+41    0     0     UB    #1    F          00:00:00.00 00:00:00.01 1005 KB 732 KB  19.9 MB /usr/bin/devshd
+41    0     0     US    #0    F          00:00:00.00 00:00:00.00 1005 KB 732 KB  19.9 MB /usr/bin/devshd
+41    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1005 KB 732 KB  19.9 MB /usr/bin/devshd
+41    0     0     UB    #1    F          00:00:00.00 00:00:00.01 1005 KB 732 KB  19.9 MB /usr/bin/devshd
+41    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1005 KB 732 KB  19.9 MB /usr/bin/devshd
+41    0     0     UB    #0    F          00:00:00.00 00:00:00.00 1005 KB 732 KB  19.9 MB /usr/bin/devshd
+44    0     0     UB    #3    F          00:00:00.00 00:00:00.01 1.21 MB 184 KB  2.35 MB /usr/bin/login
+74    0     0     UB    #0    F          00:00:00.00 00:00:00.00 3.03 MB 76.0 KB 4.07 MB /usr/bin/desktop
+76    0     0     UB    #1    F          00:00:00.11 00:00:00.12 9.17 MB 11.5 MB 23.9 MB /usr/bin/orbital
+76    0     0     UB    #1    F          00:00:00.00 00:00:00.00 9.17 MB 11.5 MB 23.9 MB /usr/bin/orbital
+79    0     0     US    #0    F          00:00:00.02 00:00:00.05 161 KB  3.01 MB 6.08 MB /usr/bin/desktop-session
+79    0     0     US    #1    F          00:00:00.00 00:00:00.01 161 KB  3.01 MB 6.08 MB /usr/bin/desktop-session
+80    0     0     UB    #1    F          00:00:00.00 00:00:00.00 165 KB  2.93 MB 4.07 MB /usr/bin/desktop-session
+81    0     0     UB    #2    F          00:00:00.00 00:00:00.00 165 KB  2.93 MB 4.07 MB /usr/bin/desktop-session
+82    0     0     UB    #1    F          00:00:00.05 00:00:00.13 8.24 MB 676 KB  10.1 MB /usr/bin/launcher
+83    0     0     UB    #2    F          00:00:00.01 00:00:00.03 4.94 MB 120 KB  6.14 MB /usr/bin/oomnotice
+91    0     0     UB    #1    F          00:00:00.00 00:00:00.00 165 KB  3.01 MB 6.08 MB /usr/bin/desktop-session
+92    0     0     UB    #2    F          00:00:00.02 00:00:00.13 4.84 MB 3.11 MB 9.20 MB /usr/bin/orbterm
+93    0     0     UB    #0    F          00:00:00.01 00:00:00.02 3.02 MB 76.0 KB 4.07 MB /usr/bin/desktop-welcome
+97    0     0     UB    #0    F          00:00:00.00 00:00:00.02 10.6 MB 188 KB  11.6 MB /usr/bin/head
+98    0     0     UB    #0    F          00:00:00.31 00:00:00.32 1.27 MB 120 KB  2.29 MB /usr/bin/login
+99    0     0     UB    #3    F          00:00:00.02 00:00:00.05 3.05 MB 140 KB  4.19 MB /usr/bin/ion
+103   0     0     UB    #2    F          00:00:00.26 00:00:00.28 1.27 MB 120 KB  2.29 MB /usr/bin/login
+104   0     0     UB    #0    F          00:00:00.02 00:00:00.05 3.05 MB 140 KB  4.19 MB /usr/bin/ion
+108   0     0     UB    #0    F          00:00:00.26 00:00:00.28 1.27 MB 120 KB  2.29 MB /usr/bin/login
+109   0     0     UB    #0    F          00:00:00.01 00:00:00.04 3.05 MB 136 KB  4.19 MB /usr/bin/ion
+111   0     0     UR+   #0    F          00:00:00.00 00:00:00.01 3.92 MB 120 KB  5.14 MB /usr/bin/ps
+### df -h  (0.3 s)
+Path            Size      Used      Free Use%
+/scheme/data    960.0M     84.3M    875.7M   8%
+/scheme/file    253.0M    252.9M    112.0K  99%
+/scheme/logging    717.0M    171.6M    545.4M  23%
+/scheme/memory    717.0M    171.6M    545.4M  23%
