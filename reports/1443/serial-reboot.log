@@ -1,23 +1,8 @@
-
-netstack-watch: alive at 42961 s, timer event for 0 s, 398163 events (301938 network), 296755 frames in
-2026-12-27T22-08-34.897Z [smolnetd@netstack::link::ethernet:300 ERROR] Dropped outbound packet on wlan0 (write to the driver: I/O error (os error 5)) (2 more since the last warning)
-reboot
-netstack-watch: alive at 43021 s, timer event for 0 s, 398225 events (301938 network), 296755 frames in
-2026-12-27T22-09-36.452Z [smolnetd@netstack::link::ethernet:300 ERROR] Dropped outbound packet on wlan0 (write to the driver: I/O error (os error 5)) (3 more since the last warning)
-eth0: no link
-wlan0: bound <addr> via <addr>
-⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 
+]0;root: /home/rootroot:~# 
 ⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# r]0;root: /home/rootroot:~# re]0;root: /home/rootroot:~# reb]0;root: /home/rootroot:~# rebo]0;root: /home/rootroot:~# reboo]0;root: /home/rootroot:~# reboot]0;root: /home/rootroot:~# reboot
-netstack-watch: alive at 43081 s, read from the network device for 0 s, 398289 events (301938 network), 296755 frames in
-2026-12-27T22-10-37.505Z [smolnetd@netstack::link::ethernet:300 ERROR] Dropped outbound packet on wlan0 (write to the driver: I/O error (os error 5)) (3 more since the last warning)
 removing handle: id: 8, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10, 48, 112, 50, 10]))
-2026-12-27T22-11-21.553Z [@inputd:348 ERROR] invalid path ''
-netstack-watch: alive at 43141 s, write to the network device for 0 s, 398347 events (301938 network), 296755 frames in
-2026-12-27T22-11-39.058Z [smolnetd@netstack::link::ethernet:300 ERROR] Dropped outbound packet on wlan0 (write to the driver: I/O error (os error 5)) (8 more since the last warning)
-netstack-watch: no timer event for 10 s, udp scheme request for 0 s, 398354 events (301938 network), 296755 frames in
-netstack-watch: timer events again after 13 s
-netstack-watch: no timer event for 10 s, write to the network device for 0 s, 398363 events (301938 network), 296755 frames in
-netstack-watch: timer events again after 12 s
+ddcd: edid: DDC controller at 0x3f805000
+2026-12-27T22-33-35.900Z [@inputd:348 ERROR] invalid path ''
 kreset
 rpi-boot-stub: devicetree at 0x1e495700
 rpi-boot-stub: peripherals at 0x3f000000 (devicetree /soc)
@@ -89,12 +74,12 @@ dwc2d: board address <mac> from the serial number (devicetree)
 dwc2d: controller at 0x3f980000, core id 0x4f54280a
 dwc2d: at start HPRT0 0x0 PCGCCTL 0x0
 dwc2d: host mode, 8 channels
-1970-01-01T01-00-02.518+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+1970-01-01T01-00-02.419+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
 bcm2835-gpiod: 54 pins at 0x3f200000
 bcm2835-i2cd: bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
 bcm2835-spid: bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
 dwc2d: nothing on the USB socket
-dwc2d: devices ready after 350 ms
+dwc2d: devices ready after 351 ms
 dwc2d: network address <mac>
 dwc2d: interrupt /scheme/irq/phandle-1/1,9
 bcm2835-btuartd: mini UART at 0x3f215000, 115207 baud (core 400 MHz)
@@ -134,7 +119,7 @@ experiments: bluetooth gamepad-test kerncheck netstack-watch oom-test service-sl
 
 ⏎                                                                                redox login: redox login: ddcd: BCM283x BSC2, the bus opens at the first use of /scheme/ddc
 ddcd: ddc: DDC/CI at 0x37 on /scheme/ddc
-bcm2835-sdiod: firmware written (442212 bytes in 172 ms) and read back
+bcm2835-sdiod: firmware written (442212 bytes in 173 ms) and read back
 bcm2835-sdiod: NVRAM written at 0x0007fd40 (704 bytes)
 bcm2835-sdiod: ARM started, reset vector 0x00000000
 bcm2835-sdiod: HT clock on (CHIPCLKCSR 0xd0)
@@ -148,25 +133,27 @@ bcm2835-sdiod: firmware capabilities: ap sta wme 802.11d 802.11h rm cac ampdu am
 bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
 bcm2835-sdiod: radio up
 bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
-bcm2835-sdiod: 8 networks
-bcm2835-sdiod:   ch   6  -60 dBm
-bcm2835-sdiod:   ch   6  -61 dBm
-bcm2835-sdiod:   ch  13  -68 dBm
-bcm2835-sdiod:   ch  13  -69 dBm
-bcm2835-sdiod:   ch  11  -74 dBm
-bcm2835-sdiod:   ch  11  -76 dBm
-bcm2835-sdiod:   ch   6  -82 dBm
-bcm2835-sdiod:   ch   6  -82 dBm
+bcm2835-sdiod: 9 networks
+bcm2835-sdiod:   ch   6  -55 dBm
+bcm2835-sdiod:   ch   6  -56 dBm
+bcm2835-sdiod:   ch  13  -71 dBm
+bcm2835-sdiod:   ch  13  -72 dBm
+bcm2835-sdiod:   ch   6  -74 dBm
+bcm2835-sdiod:   ch   6  -78 dBm
+bcm2835-sdiod:   ch  11  -81 dBm
+bcm2835-sdiod:   ch  11  -82 dBm
+bcm2835-sdiod:   ch   6  -83 dBm
 bcm2835-sdiod: wifi.wlan0 registered
 bcm2835-sdiod: network name from /etc/net/config.toml
 bcm2835-sdiod: joining <ssid>
 bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
-timesync: clock set to 2026-12-27 21:21:56 UTC from the saved time
+timesync: clock set to 2026-12-27 22:20:32 UTC from the saved time
 usbmountd: watching for USB disks
+fbbootlogd: another VT is active, display released
 bootstrap: initfs released, 11340 KiB back to the kernel
 init: initfs released
-fbbootlogd: another VT is active, display released
 logsink: writing the system log to /var/log/boot.log
+bcm2835-sdiod: event AUTH (3), status 2, reason 0, flags 0x0
 bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
 bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
 bcm2835-sdiod: link up (<bssid>)
@@ -179,8 +166,12 @@ bcm2835-sdiod: event JOIN (1), status 0, reason 0, flags 0x0
 bcm2835-sdiod: event SET_SSID (0), status 0, reason 0, flags 0x0
 DHCP: wlan0 got <addr>
 DHCP: default route via <addr> (wlan0)
-timesync: clock set to 2026-12-27 22:12:06 UTC, offset +3008.644 s (pool.ntp.org (<addr>) +3008.642 s, pool.ntp.org (<addr>) +3008.646 s, pool.ntp.org (<addr>) +3008.644 s)
+timesync: clock set to 2026-12-27 22:33:45 UTC, offset +790.512 s (pool.ntp.org (<addr>) +790.522 s, pool.ntp.org (<addr>) +790.501 s, pool.ntp.org (<addr>) +790.512 s)
 logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-sdcard-aebcad
+2026-12-27T22-33-46.942Z [smolnetd@netstack::link::ethernet:629 WARN] Dropped packet on wlan0 because waiting queue was full
+netstack-watch: alive at 60 s, idle for 0 s, 1432 events (417 network), 416 frames in
+bcm2835-sdiod: 424 frames in, 235 out, 0 dropped, 0 send errors; 10 waited for credit, 0 dropped without credit
+bcm2835-sdiod: event PSK_SUP (46), status 6, reason 0, flags 0x0
 redox login: 
 
 ⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
@@ -191,5 +182,5 @@ Welcome to Redox OS!
 eth0: no link
 wlan0: bound <addr> via <addr>
 ⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# pkg install tcc]0;root: /home/rootroot:~# ps]0;root: /home/rootroot:~# ps ]0;root: /home/rootroot:~# ps |]0;root: /home/rootroot:~# ps | ]0;root: /home/rootroot:~# ps | g]0;root: /home/rootroot:~# ps | gr]0;root: /home/rootroot:~# ps | gre]0;root: /home/rootroot:~# ps | grep]0;root: /home/rootroot:~# ps | grep ]0;root: /home/rootroot:~# ps | grep -]0;root: /home/rootroot:~# ps | grep -a]0;root: /home/rootroot:~# ps | grep -a ]0;root: /home/rootroot:~# ps | grep -a s]0;root: /home/rootroot:~# ps | grep -a sd]0;root: /home/rootroot:~# ps | grep -a sdi]0;root: /home/rootroot:~# ps | grep -a sdio]0;root: /home/rootroot:~# ps | grep -a sdiod]0;root: /home/rootroot:~# ps | grep -a sdiod
-30    0     0     UB    #1    F          00:00:01.41 00:00:01.40 2.05 MB 92.0 KB 3.55 MB /usr/lib/drivers/bcm2835-sdiod
+30    0     0     UB    #2    F          00:00:01.79 00:00:01.73 2.05 MB 92.0 KB 3.55 MB /usr/lib/drivers/bcm2835-sdiod
 ⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 

@@ -1,0 +1,13 @@
+start 22:16:02
+sha ok 22:16:02
+(1) ### ps > /scheme/logging/ps.txt; grep sdiod /scheme/logging/ps.txt  (typing 9.3 s, total 9.6 s)|30    0     0     UB    #2    F          00:00:02.86 00:00:02.66 2.05 MB 92.0 KB 3.55 MB /usr/lib/drivers/bcm2835-sdiod|eth0: no link|wlan0: bound <addr> via <addr>| 22:16:16
+(1) driver PID 30 22:16:16
+(2) checksum matches (sent 1162088) 22:16:46
+(3) 0| 22:17:43
+(4) joined after ~15s, wlan0: bound <addr> via <addr>|79    0     0     UB    #2    F          00:00:01.57 00:00:01.57 2.09 MB 92.0 KB 3.61 MB /scheme/logging/bcm2835-sdiod-12| 22:18:30
+(4) lines:       1 WPA2 keys in place|      1 chip ID OK (0xa9a6 rev 1)|      1 firmware /usr/lib/firmware/brcm/brcmfmac43436s-sdio.bin|      1 joined|      1 sup_wpa answers 0| 22:18:30
+(5) ### ping -c 100 <addr>; echo RC=$?  (typing 5.6 s, total 106.0 s)|100 packets transmitted, 100 packets received, 0.00% packet loss|RC=0| 22:20:16
+(6) round 1: RAM driver PID not found: stop rounds 22:20:16
+(7) driver handshake lines in RAM logs: 0 22:20:16
+(7) panicked 0 KERNEL PANIC 0 RELIBC PANIC 0 handshake 0 22:20:16
+(8) redox-rpi v0.11.0-dev-376-g5403f845+xa894+oc98d (direct, 2026-12-26T12:25:59Z) | wlan0: bound <addr> via <addr>|### ps | grep -a sdiod  (typing 2.7 s, total 3.3 s)|30    0     0     UB    #0    F          00:00:01.92 00:00:01.86 2.05 MB 92.0 KB 3.55 MB /usr/lib/drivers/bcm2835-sdiod| 22:22:07
