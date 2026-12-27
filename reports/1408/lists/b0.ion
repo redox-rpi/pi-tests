@@ -1,0 +1,9 @@
+cd /tmp/ot/basic
+echo "B aio/aio_cancel"; aio/aio_cancel; echo "R aio/aio_cancel $?"
+echo "B aio/aio_error"; aio/aio_error; echo "R aio/aio_error $?"
+echo "B aio/aio_fsync"; aio/aio_fsync; echo "R aio/aio_fsync $?"
+echo "B aio/aio_read"; aio/aio_read; echo "R aio/aio_read $?"
+echo "B aio/aio_return"; aio/aio_return; echo "R aio/aio_return $?"
+echo "B aio/aio_suspend"; aio/aio_suspend; echo "R aio/aio_suspend $?"
+echo "B aio/aio_write"; aio/aio_write; echo "R aio/aio_write $?"
+echo "B aio/lio_listio"; aio/lio_listio; echo "R aio/lio_listio $?"
