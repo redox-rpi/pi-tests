@@ -1,0 +1,9 @@
+cd /tmp/ot/basic
+echo "B sched/sched_get_priority_max"; sched/sched_get_priority_max; echo "R sched/sched_get_priority_max $?"
+echo "B sched/sched_get_priority_min"; sched/sched_get_priority_min; echo "R sched/sched_get_priority_min $?"
+echo "B sched/sched_getparam"; sched/sched_getparam; echo "R sched/sched_getparam $?"
+echo "B sched/sched_getscheduler"; sched/sched_getscheduler; echo "R sched/sched_getscheduler $?"
+echo "B sched/sched_rr_get_interval"; sched/sched_rr_get_interval; echo "R sched/sched_rr_get_interval $?"
+echo "B sched/sched_setparam"; sched/sched_setparam; echo "R sched/sched_setparam $?"
+echo "B sched/sched_setscheduler"; sched/sched_setscheduler; echo "R sched/sched_setscheduler $?"
+echo "B sched/sched_yield"; sched/sched_yield; echo "R sched/sched_yield $?"
