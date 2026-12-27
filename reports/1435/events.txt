@@ -1,0 +1,22 @@
+start, waiting for 1434 17:35:35
+1434 done 17:36:35
+sha ok 17:36:38
+worktree 37248dc4 17:36:38
+staged build_id = "v0.11.0-dev-386-g37248dc4+x1e60+o6da5" 17:36:39
+boot 1 (1): login prompt after 28.18 s 17:37:20
+boot 1: redox-rpi v0.11.0-dev-386-g37248dc4+x1e60+o6da5 (netboot, 2026-12-27T17:03:50Z) 17:37:41
+boot 1 (2): names 42/42; equal yes; sorted NO (C: NO); dups -; network: network.usb_lan78xx  17:37:43
+boot 1 (3): 'no network adapter found' 0 17:37:45
+boot 2 (1): login prompt after 28.17 s 17:38:26
+boot 2: redox-rpi v0.11.0-dev-386-g37248dc4+x1e60+o6da5 (netboot, 2026-12-27T17:03:50Z) 17:38:47
+boot 2 (2): names 42/42; equal yes; sorted NO (C: NO); dups -; network: network.usb_lan78xx  17:38:50
+boot 2 (3): 'no network adapter found' 0 17:38:52
+boot 3 (1): login prompt after 28.15 s 17:39:32
+boot 3: redox-rpi v0.11.0-dev-386-g37248dc4+x1e60+o6da5 (netboot, 2026-12-27T17:03:50Z) 17:39:53
+boot 3 (2): names 42/42; equal yes; sorted NO (C: NO); dups -; network: network.usb_lan78xx  17:39:56
+boot 3 (3): 'no network adapter found' 0 17:39:58
+(4) regression-set rc=0 PASS 14 FAIL 0 SKIP 19; FAIL:  17:42:22
+(5) pi-test rc=0 PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed| 17:42:33
+(6) serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 17:42:36
+power cycle 17:42:49
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 17:43:22
