@@ -1,0 +1,92 @@
+=== d1
+### curl -s -o /tmp/utmpdump http://<addr>:8080/pkg-test/t1438/utmpdump; echo C-$?  (0.5 s)
+C-0
+### chmod +x /tmp/utmpdump  (0.3 s)
+
+### /tmp/utmpdump  (0.3 s)
+utmp: BOOT_TIME pid 0 id [~~] line [~~] user [reboot] tv 18
+utmp: LOGIN_PROCESS pid 36 id [ty/1] line [pty/1] user [LOGIN] tv 19
+utmp: LOGIN_PROCESS pid 44 id [ty/5] line [pty/5] user [LOGIN] tv 1798394149
+utmp: USER_PROCESS pid 45 id [ty/9] line [pty/9] user [root] tv 1798394614
+utmp: USER_PROCESS pid 49 id [y/66] line [pty/66] user [root] tv 1798394620
+utmp: 5 records
+=== login
+### login prompt: ok
+### after user: ':~$ ptyd: pty 66 hangup, SIGHUP to groups [50, 52, 54, 56]\r\n'
+### whoami
+user:~$ wuser:~$ whuser:~$ whouser:~$ whoauser:~$ whoamuser:~$ whoamiuser:~$ whoami
+user
+⏎                                                                                user:~$ user:~$ 
+=== d2
+### /tmp/utmpdump  (0.3 s)
+utmp: BOOT_TIME pid 0 id [~~] line [~~] user [reboot] tv 18
+utmp: LOGIN_PROCESS pid 36 id [ty/1] line [pty/1] user [LOGIN] tv 19
+utmp: USER_PROCESS pid 44 id [ty/5] line [pty/5] user [user] tv 1798394625
+utmp: DEAD_PROCESS pid 45 id [ty/9] line [pty/9] user [] tv 1798394622
+utmp: DEAD_PROCESS pid 49 id [y/66] line [pty/66] user [] tv 1798394624
+utmp: USER_PROCESS pid 62 id [/338] line [pty/338] user [root] tv 1798394657
+utmp: 6 records
+=== exit
+### exit
+user:~$ euser:~$ exuser:~$ exiuser:~$ exituser:~$ exit
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.11.0-dev-395-g5f94510f+x1e60+o6da5 (netboot, 2026-12-27T17:50:28Z)
+experiments: chaos kerncheck netstack-watch oom-test service-sleep
+
+⏎                                                                                redox login: redox login: 
+=== d3
+### /tmp/utmpdump  (0.3 s)
+utmp: BOOT_TIME pid 0 id [~~] line [~~] user [reboot] tv 18
+utmp: LOGIN_PROCESS pid 36 id [ty/1] line [pty/1] user [LOGIN] tv 19
+utmp: LOGIN_PROCESS pid 67 id [ty/5] line [pty/5] user [LOGIN] tv 1798394659
+utmp: DEAD_PROCESS pid 45 id [ty/9] line [pty/9] user [] tv 1798394622
+utmp: DEAD_PROCESS pid 49 id [y/66] line [pty/66] user [] tv 1798394624
+utmp: DEAD_PROCESS pid 62 id [/338] line [pty/338] user [] tv 1798394661
+utmp: USER_PROCESS pid 68 id [/410] line [pty/410] user [root] tv 1798394670
+utmp: 7 records
+=== login2
+### login prompt: ok
+### after user: '                                        \r \ruser:~$ \ruser:~$ '
+### whoami
+user:~$ whoamiuser:~$ whoamiuser:~$ whoamiuser:~$ whoamiuser:~$ whoamiuser:~$ whoamiuser:~$ whoami
+user
+⏎                                                                                user:~$ user:~$ 
+=== d4
+### /tmp/utmpdump  (0.3 s)
+utmp: BOOT_TIME pid 0 id [~~] line [~~] user [reboot] tv 18
+utmp: LOGIN_PROCESS pid 36 id [ty/1] line [pty/1] user [LOGIN] tv 19
+utmp: USER_PROCESS pid 67 id [ty/5] line [pty/5] user [user] tv 1798394674
+utmp: DEAD_PROCESS pid 45 id [ty/9] line [pty/9] user [] tv 1798394622
+utmp: DEAD_PROCESS pid 49 id [y/66] line [pty/66] user [] tv 1798394624
+utmp: DEAD_PROCESS pid 62 id [/338] line [pty/338] user [] tv 1798394661
+utmp: DEAD_PROCESS pid 68 id [/410] line [pty/410] user [] tv 1798394673
+utmp: USER_PROCESS pid 77 id [/489] line [pty/489] user [root] tv 1798394686
+utmp: 8 records
+=== exit2
+### exit
+user:~$ euser:~$ exuser:~$ exiuser:~$ exituser:~$ exit
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.11.0-dev-395-g5f94510f+x1e60+o6da5 (netboot, 2026-12-27T17:50:28Z)
+experiments: chaos kerncheck netstack-watch oom-test service-sleep
+
+⏎                                                                                redox login: redox login: 
+=== d5
+### /tmp/utmpdump  (0.3 s)
+utmp: BOOT_TIME pid 0 id [~~] line [~~] user [reboot] tv 18
+utmp: LOGIN_PROCESS pid 36 id [ty/1] line [pty/1] user [LOGIN] tv 19
+utmp: LOGIN_PROCESS pid 82 id [ty/5] line [pty/5] user [LOGIN] tv 1798394688
+utmp: DEAD_PROCESS pid 45 id [ty/9] line [pty/9] user [] tv 1798394622
+utmp: DEAD_PROCESS pid 49 id [y/66] line [pty/66] user [] tv 1798394624
+utmp: DEAD_PROCESS pid 62 id [/338] line [pty/338] user [] tv 1798394661
+utmp: DEAD_PROCESS pid 68 id [/410] line [pty/410] user [] tv 1798394673
+utmp: DEAD_PROCESS pid 77 id [/489] line [pty/489] user [] tv 1798394690
+utmp: USER_PROCESS pid 83 id [/561] line [pty/561] user [root] tv 1798394699
+utmp: 9 records
