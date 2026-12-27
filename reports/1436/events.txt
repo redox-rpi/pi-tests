@@ -1,0 +1,35 @@
+start 17:45:02
+sha ok 17:45:04
+staged build_id = "v0.11.0-dev-389-gba18dc37+x70bf+o6da5" 17:45:04
+power cycle 17:45:16
+boot: redox-rpi v0.11.0-dev-389-gba18dc37+x70bf+o6da5 (netboot, 2026-12-27T16:46:16Z) 17:46:02
+(1) desktop RC 0 17:46:05
+(1) shot: vc4shot: channel 1 1920x1080, list at 2304, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa001b105 (mode 2, frame 27)|vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch: 7680, alpha: false }|vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256,  17:46:33
+(2) IF 'eth0', IPv4 found: yes; list: <addr>|<v6>|<v6>|<v6>| 17:46:35
+(2) script on the Pi: Remote host: <addr>:47657|31 /tmp/n.ion| 17:46:38
+(2) started| 17:46:39
+(3) script done: 1 17:48:11
+(3) results: Not configured|<v6>|<v6>|<v6>|---|1|1|0|0|1|1|1|1|1|1|---|<addr>|<v6>|<v6>|<v6>|---|vc4shot: channel 1 1920x1080, list at 2176, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2176 active 2176 stat 0xa000f0df 17:48:13
+n-b.ppm: got 6220817 bytes 17:48:46
+n-c1.ppm: got 6220817 bytes 17:49:20
+n-c2.ppm: got 6220817 bytes 17:49:53
+n-c3.ppm: Traceback (most recent call last):
+  File "/home/zehrer/pitest-tools/ncget.py", line 5, in <module>
+    s = socket.socket(); s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1); s.bind(("<addr>", port)); s.listen(1); s.settimeout(150)
+                                                                                  ~~~~~~^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 98] Address already in use 17:49:56
+n-c4.ppm: got 6220817 bytes 17:50:29
+n-c5.ppm: got 6220817 bytes 17:51:03
+n-c6.ppm: got 6220817 bytes 17:51:36
+n-c7.ppm: got 6220817 bytes 17:52:10
+n-c8.ppm: got 6220817 bytes 17:52:43
+n-c9.ppm: got 6220817 bytes 17:53:17
+n-c10.ppm: got 6220817 bytes 17:53:50
+n-d.ppm: got 6220817 bytes 17:54:24
+n-a.ppm: got 6220817 bytes 17:54:57
+ps:  17:54:59
+dwc2d lines: dwc2d: cycle: hub 2 port 1 power off|dwc2d: cycle: hub 2 port 1 disconnected after 100 ms|dwc2d: cycle: hub 2 port 1 power on| 17:55:02
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 17:55:02
+png 12 corners 17:55:05
+power cycle 17:55:17
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 17:55:50

@@ -1,0 +1,127 @@
+### desktop --yes > /tmp/dt.out ^> /tmp/dt.err; echo RC $?  (1.9 s)
+RC 0
+### ls /scheme/netcfg/ifaces  (0.3 s)
+eth0
+### cat /scheme/netcfg/ifaces/eth0/addr/list  (0.3 s)
+<addr>
+<v6>
+<v6>
+<v6>
+### nc <addr>:47657 > /tmp/n.ion; wc -l /tmp/n.ion  (0.4 s)
+Remote host: <addr>:47657
+31 /tmp/n.ion
+### echo 'ion /tmp/n.ion > /tmp/n.out ^> /tmp/n.err &!' > /tmp/w.ion; ion /tmp/w.ion; echo started  (0.3 s)
+started
+### cat /tmp/n-done  (0.3 s)
+done
+### cat /tmp/n-b.txt; echo ---; cat /tmp/n-c.txt; echo ---; cat /tmp/n-d.txt; echo ---; cat /tmp/n.out /tmp/n.err; ls /tmp  (0.6 s)
+Not configured
+<v6>
+<v6>
+<v6>
+---
+1
+1
+0
+0
+1
+1
+1
+1
+1
+1
+---
+<addr>
+<v6>
+<v6>
+<v6>
+---
+vc4shot: channel 1 1920x1080, list at 2176, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2176 active 2176 stat 0xa000f0df (mode 2, frame 15)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-b.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2048, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa001334e (mode 2, frame 19)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3254779904, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-c1.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2176, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2176 active 2176 stat 0xa001b0b2 (mode 2, frame 27)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-c2.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2176, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2176 active 2176 stat 0xa0027047 (mode 2, frame 39)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3254779904, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-c3.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2304, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa003302f (mode 2, frame 51)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3254779904, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-c4.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2304, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa00330a8 (mode 2, frame 51)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-c5.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2304, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2304 active 2304 stat 0xa000036d (mode 2, frame 0)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3254779904, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-c6.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2048, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa000d0b0 (mode 2, frame 13)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3254779904, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-c7.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2048, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa0019145 (mode 2, frame 25)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-c8.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2048, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2048 active 2048 stat 0xa00190c0 (mode 2, frame 25)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3254779904, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-c9.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2176, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2176 active 2176 stat 0xa002521b (mode 2, frame 37)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3254779904, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-c10.ppm (6220817 bytes)
+vc4shot: channel 1 1920x1080, list at 2176, 2 planes, ctrl 0x80780438 bkgnd 0x01000000 list 2176 active 2176 stat 0xa00002d7 (mode 2, frame 0)
+vc4shot: plane 0: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 1920, height: 1080, bus: 3263168512, pitch: 7680, alpha: false }
+vc4shot: plane 1: ListPlane { unity: true, format: 7, x: 0, y: 0, width: 64, height: 64, bus: 3332227072, pitch: 256, alpha: true }
+vc4shot: wrote /tmp/n-d.ppm (6220817 bytes)
+desktop.log   dt.out	     n-b.txt	n-c2.ppm  n-c6.ppm  n-d.ppm  n.ion	      vc4shot.ppm
+desktop.vt    dwc2d-wakeups  n-c.txt	n-c3.ppm  n-c7.ppm  n-d.txt  n.out	      w.ion
+dhcpd.status  n-a.ppm	     n-c1.ppm	n-c4.ppm  n-c8.ppm  n-done   timesync.synced
+dt.err	      n-b.ppm	     n-c10.ppm	n-c5.ppm  n-c9.ppm  n.err    usbmount
+### ps | grep -E 'orbital|launcher'  (0.3 s)
+59    0     0     UB    #1    F          00:00:01.36 00:00:00.44 9.21 MB 11.5 MB 23.9 MB /usr/bin/orbital
+59    0     0     UB    #1    F          00:00:00.00 00:00:00.00 9.21 MB 11.5 MB 23.9 MB /usr/bin/orbital
+66    0     0     UB    #0    F          00:00:00.86 00:00:02.93 8.15 MB 684 KB  11.8 MB /usr/bin/launcher
+66    0     0     US    #3    F          00:00:00.22 00:00:00.34 8.15 MB 684 KB  11.8 MB /usr/bin/launcher
+### guest script n.ion
+echo <addr> > /scheme/netcfg/ifaces/eth0/addr/rm
+sleep 6
+cat /scheme/netcfg/ifaces/eth0/addr/list > /tmp/n-b.txt
+vc4shot /tmp/n-b.ppm
+echo <addr> > /scheme/netcfg/ifaces/eth0/addr/set
+sleep 8
+echo network > /tmp/dwc2d-cycle
+cat /scheme/netcfg/ifaces/eth0/link >> /tmp/n-c.txt
+vc4shot /tmp/n-c1.ppm
+cat /scheme/netcfg/ifaces/eth0/link >> /tmp/n-c.txt
+vc4shot /tmp/n-c2.ppm
+cat /scheme/netcfg/ifaces/eth0/link >> /tmp/n-c.txt
+vc4shot /tmp/n-c3.ppm
+cat /scheme/netcfg/ifaces/eth0/link >> /tmp/n-c.txt
+vc4shot /tmp/n-c4.ppm
+cat /scheme/netcfg/ifaces/eth0/link >> /tmp/n-c.txt
+vc4shot /tmp/n-c5.ppm
+cat /scheme/netcfg/ifaces/eth0/link >> /tmp/n-c.txt
+vc4shot /tmp/n-c6.ppm
+cat /scheme/netcfg/ifaces/eth0/link >> /tmp/n-c.txt
+vc4shot /tmp/n-c7.ppm
+cat /scheme/netcfg/ifaces/eth0/link >> /tmp/n-c.txt
+vc4shot /tmp/n-c8.ppm
+cat /scheme/netcfg/ifaces/eth0/link >> /tmp/n-c.txt
+vc4shot /tmp/n-c9.ppm
+cat /scheme/netcfg/ifaces/eth0/link >> /tmp/n-c.txt
+vc4shot /tmp/n-c10.ppm
+sleep 30
+cat /scheme/netcfg/ifaces/eth0/addr/list > /tmp/n-d.txt
+vc4shot /tmp/n-d.ppm
+echo done > /tmp/n-done
