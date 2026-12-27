@@ -1,0 +1,13 @@
+start 08:03:53
+sha ok 08:03:54
+staged build_id = "v0.11.0-dev-359-g94637c01+x1c11+oc98d" 08:03:54
+power cycle 08:04:06
+boot: redox-rpi v0.11.0-dev-359-g94637c01+x1c11+oc98d (netboot, 2026-12-27T05:08:31Z) 08:04:54
+steps rc=0 08:08:03
+(1) install: RC 1; ### 1 pkg.log: cat /tmp/pkg.log; ls -l /usr/bin/cosmic-edit; df -h  (0.5 s)|+ cosmic-edit|error: Download error: IO error: No space left on device (os error 28)|ls: cannot access '/usr/bin/cosmic-edit': No such file or directory| 08:08:03
+(2) ps: orbital 0, launcher 0 08:08:03
+(5) ps: cosmic-edit 0 08:08:03
+(6) ### fetched /tmp/base.ppm: 6220817 bytes, stats (1920, 1080, 0.997140725587299, 2)|### fetched /tmp/ce.ppm: 6220817 bytes, stats (1920, 1080, 0.997140725587299, 2)|### fetched /tmp/ce2.ppm: 6220817 bytes, stats (1920, 1080, 0.997140725587299, 2)| 08:08:03
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0; vc4d lines 78, cosmic lines 0 08:08:06
+power cycle 08:08:18
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 08:08:52
