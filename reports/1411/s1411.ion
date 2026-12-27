@@ -1,0 +1,19 @@
+grep BUILD_ID /etc/redox-rpi-release
+audio-output
+echo STATS-1; cat /scheme/audiohw/stats
+echo CTX-1; grep bcm2835-audiohwd /scheme/sys/context
+for P in @split($(grep bcm2835-audiohwd /scheme/sys/context))
+  echo "P $P"
+  tone -s 6 > /scheme/audio &
+  kill -CONT $P; echo "K1 $?"; sleep 1
+  kill -CONT $P; echo "K2 $?"; sleep 1
+  kill -CONT $P; echo "K3 $?"
+  kill -STOP $P; echo "K4 $?"; sleep 1
+  kill -CONT $P; echo "K5 $?"
+  sleep 8
+  break
+end
+echo CTX-2; grep bcm2835-audiohwd /scheme/sys/context
+tone -s 1 > /scheme/audio; echo AFTER $?
+echo STATS-2; cat /scheme/audiohw/stats
+echo DONE-1411
