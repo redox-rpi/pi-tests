@@ -1,0 +1,24 @@
+start 12:58:14
+sha ok 12:58:16
+staged build_id = "v0.11.0-dev-384-g29f55503+x70bf+o6da5" 12:58:16
+power cycle 12:58:29
+boot: redox-rpi v0.11.0-dev-384-g29f55503+x70bf+o6da5 (netboot, 2026-12-27T12:43:37Z) 12:58:59
+devsh up 12:59:04
+(1) desktop RC 0 12:59:07
+(1) apps: 10_terminal  40_monitor	 60_viewer| 12:59:28
+l-before: ### vc4shot /tmp/l-before.ppm; echo RC $?  (2.7 s) vc4shot: wrote /tmp/l-before.ppm (6220817 bytes) RC 0  fetched got 6220817 bytes 13:00:06
+(2) pkg install RC 0 13:00:11
+(2) apps: 10_terminal  40_monitor	 50_calendar  60_viewer| 13:00:12
+l-after: ### vc4shot /tmp/l-after.ppm; echo RC $?  (3.9 s) vc4shot: wrote /tmp/l-after.ppm (6220817 bytes) RC 0  fetched got 6220817 bytes 13:01:01
+(3) click: RC 0| 13:01:03
+(3) ps: 137   0     0     UB    #1    F          00:00:00.03 00:00:00.12 2.53 MB 6.17 MB 9.69 MB /usr/bin/calendar| 13:01:11
+l-clicked: ### vc4shot /tmp/l-clicked.ppm; echo RC $?  (3.5 s) vc4shot: wrote /tmp/l-clicked.ppm (6220817 bytes) RC 0  fetched got 6220817 bytes 13:01:49
+(4) calendar pid '137' 13:01:51
+(4) pkg remove RC 0 13:01:59
+(4) apps after: 10_terminal  40_monitor	 60_viewer|ls: cannot access '/usr/bin/calendar': No such file or directory| 13:02:01
+l-removed: ### vc4shot /tmp/l-removed.ppm; echo RC $?  (3.1 s) vc4shot: wrote /tmp/l-removed.ppm (6220817 bytes) RC 0  fetched got 6220817 bytes 13:02:49
+(4) ps: 59    0     0     UB    #2    F          00:00:00.83 00:00:00.33 9.26 MB 11.5 MB 23.8 MB /usr/bin/orbital|59    0     0     UB    #3    F          00:00:00.00 00:00:00.00 9.26 MB 11.5 MB 23.8 MB /usr/bin/orbital|65    0     0     UB    #2    F          00:00:00.43 00:00:01.46 8.28 MB 668 KB  10.1 MB 13:02:51
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 13:02:56
+png: 4 13:02:56
+power cycle 13:03:08
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 13:03:43

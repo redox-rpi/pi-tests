@@ -1,0 +1,55 @@
+### desktop --yes > /tmp/dt.out ^> /tmp/dt.err; echo RC $?  (1.8 s)
+RC 0
+### ls /usr/share/ui/apps  (0.3 s)
+10_terminal  40_monitor	 60_viewer
+### cat /tmp/dt.out /tmp/dt.err  (0.3 s)
+Redox desktop (beta)
+Super+F2   back to the text console
+desktop    on the console: back to the desktop
+Super+T    a terminal
+Exit (launcher menu): back to the console,
+the desktop ends
+Known limits:
+- Slow: everything draws in software; dragging a
+window costs much of a core.
+- Exit (in the launcher menu) ends it and gives
+its memory back.
+- No browser, one screen resolution, no HDMI hotplug.
+desktop: starting Orbital for root, its log goes to /tmp/desktop.log
+desktop: on VT 3; Super+F2 goes back to the console, desktop or Super+F3 to the desktop
+### echo 'flat http://<addr>:8080/pkg/pi400-min-direct' > /etc/pkg.d/10_test1505; echo RC $?  (0.2 s)
+RC 0
+### pkg --yes install calendar; echo RC $?  (1.1 s)
+Fetch complete.
+Packages to install:
++ calendar 2026-12-26
+Download size:  1.85 MB
+Install size:   1.85 MB
+Download complete.
+Commit complete.
+RC 0
+### ls /usr/share/ui/apps  (0.3 s)
+10_terminal  40_monitor	 50_calendar  60_viewer
+### pointer-bench 0 --screen 1920 1080 --drag 168 1056; echo RC $?  (0.5 s)
+RC 0
+### ps | grep calendar  (0.3 s)
+137   0     0     UB    #1    F          00:00:00.03 00:00:00.12 2.53 MB 6.17 MB 9.69 MB /usr/bin/calendar
+### grep calendar /scheme/sys/context  (0.3 s)
+137   0     0     UB    #1    F          00:00:00.03 00:00:00.12 2.53 MB 6.17 MB 9.69 MB /usr/bin/calendar
+### kill 137; echo RC $?  (5.1 s)
+RC 0
+### pkg --yes remove calendar; echo RC $?  (0.4 s)
+Packages to uninstall:
+- calendar 2026-12-26
+Uninstall size: 1.85 MB
+Commit complete.
+RC 0
+### rm /etc/pkg.d/10_test1505; echo RC $?  (0.3 s)
+RC 0
+### ls /usr/share/ui/apps; ls /usr/bin/calendar  (0.4 s)
+10_terminal  40_monitor	 60_viewer
+ls: cannot access '/usr/bin/calendar': No such file or directory
+### ps | grep -E 'orbital|launcher'  (0.3 s)
+59    0     0     UB    #2    F          00:00:00.83 00:00:00.33 9.26 MB 11.5 MB 23.8 MB /usr/bin/orbital
+59    0     0     UB    #3    F          00:00:00.00 00:00:00.00 9.26 MB 11.5 MB 23.8 MB /usr/bin/orbital
+65    0     0     UB    #2    F          00:00:00.43 00:00:01.46 8.28 MB 668 KB  10.1 MB /usr/bin/launcher
