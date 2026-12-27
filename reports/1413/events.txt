@@ -1,0 +1,11 @@
+start 09:42:10
+sha ok, efi ed0707f7 09:42:10
+staged build_id = "v0.11.0-dev-347-g86aa8a64+x1e60+o6da5", efi ed0707f7 09:42:12
+(1) login prompt after 28.17 s from power-on 09:42:52
+(1) redox-rpi v0.11.0-dev-347-g86aa8a64+x1e60+o6da5 (netboot, 2026-12-27T09:09:23Z) 09:43:14
+(2) killtest rc=0: targets: 11 /scheme/initfs/bin/lived 13 /scheme/initfs/bin/fbbootlogd 14 /scheme/initfs/bin/bcm2835-sdhos 19 /usr/bin/ptyd 24 /usr/bin/fbcond 25 /usr/bin/getty 32 /usr/bin/getty 8 /scheme/initfs/bin/ramfs |sent=11 rc=0|sent=13 rc=0|sent=14 rc=0|sent=24 rc=0|sent=25 rc=0|sent=32 rc=0|sent=8 rc=0|sent=19 rc=0|alive after SIGCONT: 8 of 8; gone: none|sd card 0p0 raw read bytes: 1048576|devsh after: ok|new panics on serial: 0| 09:43:50
+(3) regression-set rc=0 PASS 13 FAIL 0 SKIP 19; FAIL:  09:44:50
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 09:45:17
+(5) panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 09:45:20
+power cycle 09:45:32
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 09:46:05
