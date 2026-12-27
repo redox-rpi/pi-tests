@@ -1,0 +1,14 @@
+grep BUILD_ID /etc/redox-rpi-release
+echo CTX-1; grep dwc2d /scheme/sys/context
+echo PING-1; ping -c 3 <buildhost>; echo PING1-RC $?
+for P in @split($(grep /usr/bin/dwc2d /scheme/sys/context))
+  echo "P $P"
+  for i in 1..=20
+    kill -s CONT $P; echo "K$i $?"; sleep 0.5
+  end
+  break
+end
+sleep 5
+echo CTX-2; grep dwc2d /scheme/sys/context
+echo PING-2; ping -c 3 <buildhost>; echo PING2-RC $?
+echo DONE-1415

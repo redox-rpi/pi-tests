@@ -1,0 +1,13 @@
+start 09:50:45
+sha ok 09:50:48
+staged build_id = "v0.11.0-dev-346-g9e42113e+x1e60+oc98d" 09:50:48
+power cycle 09:51:00
+boot: redox-rpi v0.11.0-dev-346-g9e42113e+x1e60+oc98d (netboot, 2026-12-27T08:34:28Z) 09:51:49
+(1) BUILD_ID="v0.11.0-dev-346-g9e42113e+x1e60+oc98d"; fetch C-0; ctx-1: 23 0 0 UB #3 F 00:00:01.22 00:00:01.19 1009 KB 220 KB 2.10 MB /usr/bin/dwc2d|23 0 0 US #2 F 00:00:00.00 00:00:00.03 1009 KB 220 KB 2.10 MB /usr/bin/dwc2d|23 0 0 UB #0 F 00:00:00.00 00:00:00.00 1009 KB 220 KB 2.10 MB /usr/bin/dwc2d|; P 23 09:52:37
+(2) ping before: 3 packets transmitted, 3 packets received, 0.00% packet loss  PING1-RC 0 09:52:37
+(3) kills: 20 of 20 exit 0; not 0:  09:52:37
+(4) ctx-2: 23 0 0 UB #1 F 00:00:01.71 00:00:01.66 1009 KB 220 KB 2.10 MB /usr/bin/dwc2d|23 0 0 US #2 F 00:00:00.01 00:00:00.05 1009 KB 220 KB 2.10 MB /usr/bin/dwc2d|23 0 0 UB #0 F 00:00:00.00 00:00:00.01 1009 KB 220 KB 2.10 MB /usr/bin/dwc2d|; ping after: 3 packets transmitted, 3 packets received, 0.00% packet loss  PING2-RC 0; done 1 09:52:37
+(5) pi-test rc=0 PASS starts: 0 of 300 failed| 09:53:07
+serial: failed to get an event 0, panicked 0, UNHANDLED 0, KERNEL PANIC 0 09:53:10
+power cycle 09:53:22
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 09:53:57
