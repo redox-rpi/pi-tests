@@ -1,0 +1,54 @@
+start, waiting for 1438 18:03:04
+1438 done 18:06:04
+sha ok 18:06:07
+staged without: build_id = "v0.11.0-dev-381-g9d2fdfa1+x1e60+o6da5" 18:06:08
+power cycle 18:06:21
+without-1: kernel->login 1.613 query->login 0.604 queries 2 18:06:48
+check 1: last size query at line none, login prompt at line none 18:06:48
+staged with: build_id = "v0.11.0-dev-384-gf1ab7954+x1e60+o6da5" 18:06:49
+power cycle 18:07:02
+with-2: kernel->login 1.163 query->login 0.162 queries 2 18:07:29
+staged without: build_id = "v0.11.0-dev-381-g9d2fdfa1+x1e60+o6da5" 18:07:29
+power cycle 18:07:42
+without-3: kernel->login 1.590 query->login 0.575 queries 2 18:08:09
+staged with: build_id = "v0.11.0-dev-384-gf1ab7954+x1e60+o6da5" 18:08:09
+power cycle 18:08:22
+with-4: kernel->login 1.170 query->login 0.162 queries 2 18:08:49
+staged without: build_id = "v0.11.0-dev-381-g9d2fdfa1+x1e60+o6da5" 18:08:49
+power cycle 18:09:02
+without-5: kernel->login 1.597 query->login 0.586 queries 2 18:09:29
+staged with: build_id = "v0.11.0-dev-384-gf1ab7954+x1e60+o6da5" 18:09:29
+power cycle 18:09:42
+with-6: kernel->login 1.180 query->login 0.181 queries 2 18:10:09
+power cycle 18:10:22
+with-size: kernel->login 1.094 query->login 0.090 queries 2 18:15:09
+with-size: second query answered: 0; 2 answered, root prompt 2; Traceback (most recent call last):
+  File "/home/zehrer/rpi-project/ssh/keep/getty1075-pi/lsw.py", line 5, in <module>
+    a = max(i for i, l in enumerate(L) if "ls /usr/bin" in l)
+ValueError: max() iterable argument is empty 18:15:09
+staged without: build_id = "v0.11.0-dev-381-g9d2fdfa1+x1e60+o6da5" 18:15:09
+power cycle 18:15:22
+without-size: kernel->login 1.106 query->login 0.096 queries 2 18:20:09
+without-size: second query answered: 0; 2 answered, root prompt 2; Traceback (most recent call last):
+  File "/home/zehrer/rpi-project/ssh/keep/getty1075-pi/lsw.py", line 5, in <module>
+    a = max(i for i, l in enumerate(L) if "ls /usr/bin" in l)
+ValueError: max() iterable argument is empty 18:20:09
+staged with: build_id = "v0.11.0-dev-384-gf1ab7954+x1e60+o6da5" 18:20:09
+power cycle 18:20:21
+(3) BUILD_ID="v0.11.0-dev-384-gf1ab7954+x1e60+o6da5" 18:21:13
+(3) pi-test rc=0 PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 61 processes (piped)|PASS ps-tty: 61 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed| 18:21:24
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 18:21:28
+power cycle 18:21:40
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 18:22:14
+start (size part of 1437, third try), waiting for 1439 20:34:09
+1439 done 20:37:24
+sha ok 20:37:24
+staged with: build_id = "v0.11.0-dev-384-gf1ab7954+x1e60+o6da5" 20:37:24
+power cycle 20:37:37
+with-size: kernel->login 1.138 query->login 0.112 queries 2; query 2 answered: 1; root prompt 28; ls lines 16 widest 167 20:38:25
+staged without: build_id = "v0.11.0-dev-381-g9d2fdfa1+x1e60+o6da5" 20:38:25
+power cycle 20:38:39
+without-size: kernel->login 1.135 query->login 0.110 queries 2; query 2 answered: 1; root prompt 28; ls lines 16 widest 167 20:39:27
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 20:39:30
+power cycle 20:39:42
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 20:40:16
