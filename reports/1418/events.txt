@@ -1,0 +1,12 @@
+start 10:00:45
+sha ok, efi ed0707f7 10:00:45
+staged build_id = "v0.11.0-dev-348-g5486bab5+x1e60+o6da5", efi ed0707f7 10:00:47
+(1) login prompt after 28.18 s from power-on 10:01:27
+(1) redox-rpi v0.11.0-dev-348-g5486bab5+x1e60+o6da5 (netboot, 2026-12-27T09:48:24Z) 10:01:48
+(2) ### round 1: password prompt ok, shell ok|### round 1: new 'redox login:' after 0.3 s|### round 2: password prompt ok, shell ok|### round 2: new 'redox login:' after 0.3 s|### round 3: password prompt ok, shell ok|### round 3: new 'redox login:' after 0.3 s| 10:02:05
+(3) 25 0 0 UB #0 F 00:00:00.53 00:00:00.56 865 KB 196 KB 3.90 MB /usr/bin/getty|25 0 0 UB #0 F 00:00:00.00 00:00:00.00 865 KB 196 KB 3.90 MB /usr/bin/getty|32 0 0 UB #2 F 00:00:00.00 00:00:00.05 841 KB 196 KB 3.87 MB /usr/bin/getty|32 0 0 UB #2 F 00:00:00.00 00:00:00.00 841 KB 196 KB 3.87 MB /usr/bin/getty|35 0 0 UB #2 F 00:00:00.00 00:00:00.01 1.21 MB 184 KB 2.35 MB /usr/bin/login|56 0 0 UB #1 F 00:0 10:02:06
+(3) regression-set rc=0 PASS 13 FAIL 0 SKIP 19; FAIL:  10:03:00
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 10:03:26
+(5) panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 10:03:29
+power cycle 10:03:42
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 10:04:15
