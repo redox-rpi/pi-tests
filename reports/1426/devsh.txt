@@ -1,0 +1,106 @@
+=== s2
+### ls /etc/pkg.d; cat /etc/pkg.d/40_redox-rpi /etc/pkg.d/45_redox-rpi-release /etc/pkg/hold  (0.4 s)
+40_redox-rpi  45_redox-rpi-release  50_redox
+http://<addr>:8080/pkg
+flat https://github.com/redox-rpi/pkg/releases/download/v0.10.0
+# Packages pkg keeps as installed (patches/experiments/pkg-hold).
+base
+base-initfs
+bootloader
+kernel
+relibc
+pkgutils
+=== s3
+### pkg --yes install tcc; echo pkg=$?  (3.7 s)
+Fetch complete.
+Packages to install:
++ tcc 2026-12-18
+Download size:  3.49 MB
+Install size:   3.49 MB
+Download complete.
+Commit complete.
+pkg=0
+=== s3i
+### pkg info tcc  (0.5 s)
+status:        installed
+name:          tcc
+version:       TODO
+installed:     2026-12-18
+remote:        github.com
+remote_path:   https://github.com/redox-rpi/pkg/releases/download/v0.10.0
+target:        aarch64-unknown-redox
+storage_size:  3667006 bytes
+network_size:  3667006 bytes
+blake3:        ad34cd2b895e1e31ca44d4918c31d0ce7d7403f0af63029a3501ba086f48b4b6
+source_id:     70adbb129760b77e3bdfec447c1f986def763f2c
+build_id:      e079d707b82e3581ad910843c26d5b2d595f2de8
+build_time:    2026-12-18T07:47:51Z
+depends:       [none]
+=== s3c
+### echo 'int main(void){return 42;}' > /tmp/t.c; tcc -o /tmp/t /tmp/t.c; echo tcc=$?; /tmp/t; echo run=$?  (0.4 s)
+tcc=0
+run=42
+=== s4a
+### grep -A2 -E '^\[installed\.(base|base-initfs|bootloader|kernel|relibc|pkgutils)\]' /etc/pkg/packages.toml > /tmp/held-before; echo RC $?; cat /tmp/held-before  (0.4 s)
+RC 0
+[installed.base]
+remote = "local"
+blake3 = "5e32ce90b95487fd7057db4a7c00dfd4171960e4f83e01881bf4cd83d429840c"
+--
+[installed.bootloader]
+remote = "local"
+blake3 = "c4bb2996dcd9b3e7185962a57c178b9697a60f2090b878c99b5e4711e7693eab"
+--
+[installed.kernel]
+remote = "local"
+blake3 = "6430a6814a542d70e0fab65ee4c4913d2e865988a36e725212a9446c22a392e9"
+--
+[installed.pkgutils]
+remote = "local"
+blake3 = "5cd15c3050ee62aa5bf35b3672af9e6059be5cd5a2ecf1c861a3f62e75993e94"
+--
+[installed.relibc]
+remote = "local"
+blake3 = "b3bb4def280701e15d300de25782286cd7e634a431011ab734731eaf22748461"
+=== s4
+### pkg --yes update; echo update=$?  (38.9 s)
+base is held (etc/pkg/hold), keeping the installed version
+bootloader is held (etc/pkg/hold), keeping the installed version
+kernel is held (etc/pkg/hold), keeping the installed version
+pkgutils is held (etc/pkg/hold), keeping the installed version
+relibc is held (etc/pkg/hold), keeping the installed version
+Fetch complete.
+Packages to update:
+~ bzip2 1.0.8 -> 2026-11-16
+~ coreutils 0.1.0 -> 0.1.0
+~ curl 2026-12-21 -> 2026-11-27
+~ diagread 0.1.0 -> 0.1.0
+~ extrautils 0.1.0 -> 2026-11-18
+~ i2c 0.1.0 -> 0.1.0
+~ ion 1.0.0-alpha -> 1.0.0-alpha
+~ libstdcxx 2026-11-13 -> 2026-11-13
+~ logsink 0.1.0 -> 0.1.0
+~ netutils 0.1.0 -> 0.1.0
+~ openssl3 3.5.9 -> 3.5.3
+~ reboot 0.2.0 -> 0.2.0
+~ redox-fatfs2 0.1.0 -> 0.1.0
+~ redoxfs 0.9.1 -> 0.9.1
+~ socdump 0.1.0 -> 0.1.0
+~ spi 0.1.0 -> 0.1.0
+~ timesync 0.1.0 -> 0.1.0
+~ tz 0.1.0 -> 0.1.0
+~ userutils 0.1.0 -> 0.1.0
+~ uutils 0.13.0 -> 0.13.0
+~ uutils-grep 0.2.0 -> 2026-12-18
+~ xz 5.2.13 -> 5.2.13
+~ zlib 2026-12-21 -> 2026-11-27
+~ zstd 1.5.7 -> 2026-11-27
+Download size:  77.5 MB
+Install size:   77.5 MB
+Uninstall size: 78.3 MB
+Download complete.
+Commit complete.
+update=0
+=== s4b
+### grep -A2 -E '^\[installed\.(base|base-initfs|bootloader|kernel|relibc|pkgutils)\]' /etc/pkg/packages.toml > /tmp/held-after; diff /tmp/held-before /tmp/held-after; echo diff=$?  (0.4 s)
+diff=0
