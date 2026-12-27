@@ -1,0 +1,29 @@
+start 20:50:15
+staged build_id = "v0.11.0-dev-219-geed73b5f+x3765+o6da5", efi kept 11fb36ed2fc37888 20:50:19
+power cycle 20:50:31
+found after 28 s
+(1) randd: randd: seeded from the hardware RNG at 0x3f104000 (1 ms)  | NOT SECURE 0 20:51:19
+(1) board:  20:51:19
+(1) banner: redox-rpi v0.11.0-dev-219-geed73b5f+x3765+o6da5 (netboot, 2026-12-24T16:50:14Z) | panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 20:51:19
+(2) wifi-config rc=1 20:51:43
+(2) lease wait: timeout waiting for: DHCP: wlan0 got|sdiod: FAILED | joined 0 20:54:13
+(2) joining not seen, lease not seen within 200 s | WPA2 keys in place 0 | driver does the WPA2 handshake 0 20:54:43
+(3) wlan0 router found: NO 20:54:52
+(3) RC=0 RC=0  20:55:12
+(4) round 1: timeout waiting for: DHCP: wlan0 got
+none | joined lines since off 0 20:56:41
+(4) round 2: timeout waiting for: DHCP: wlan0 got
+none | joined lines since off 0 20:58:09
+(4) round 3: timeout waiting for: DHCP: wlan0 got
+none | joined lines since off 0 20:59:37
+(4) round 4: timeout waiting for: DHCP: wlan0 got
+none | joined lines since off 0 21:01:06
+(4) round 5: timeout waiting for: DHCP: wlan0 got
+none | joined lines since off 0 21:02:34
+(5) net-setup dhcp eth0 RC=0 21:02:39
+(5) pitest rc=0: PASS version: v0.11.0-dev-219-geed73b5f+x3765+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed|PASS serial: 1180 lines of this boot: no panic, out of memor| 21:03:01
+serial: panicked=0 kernel-panic=0 relibc=0 unhandled=0 starts=1 21:03:01
+leak check: no values in 10 files (2 values checked) 21:03:01
+power cycle 21:03:14
+found after 28 s
+stable up build_id = "v0.11.0-dev-152-gbf45de04+x8a34+oc98d" 21:03:47
