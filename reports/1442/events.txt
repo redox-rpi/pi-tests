@@ -1,0 +1,16 @@
+start 21:41:35
+sha ok, efi ed0707f7 21:41:37
+worktree d76fec7c 21:41:37
+staged build_id = "v0.11.0-dev-386-gd76fec7c+x1e60+o6da5", efi ed0707f7 21:41:38
+(1) login prompt after 28.15 s from power-on 21:42:18
+(1) redox-rpi v0.11.0-dev-386-gd76fec7c+x1e60+o6da5 (netboot, 2026-12-27T21:32:19Z) 21:42:39
+(2) kill-sleep run 1: KILL-SLEEP n=600 lost=0 refused=0|kerncheck kill-sleep: 600 children killed 0-3 ms after fork: 0 kills without effect, 0 refused|rc=0| 21:42:42
+(2) futex-fork run 1: FUTEX-FORK none=5 fork=5 exec=5 child=5 shared=5 shm=5|kerncheck futex-fork: every waiter was woken in time|rc=0| 21:43:05
+(2) kill-sleep run 2: KILL-SLEEP n=600 lost=0 refused=0|kerncheck kill-sleep: 600 children killed 0-3 ms after fork: 0 kills without effect, 0 refused|rc=0| 21:43:08
+(2) futex-fork run 2: FUTEX-FORK none=5 fork=5 exec=5 child=5 shared=5 shm=5|kerncheck futex-fork: every waiter was woken in time|rc=0| 21:43:30
+(2) kill-sleep run 3: KILL-SLEEP n=600 lost=0 refused=0|kerncheck kill-sleep: 600 children killed 0-3 ms after fork: 0 kills without effect, 0 refused|rc=0| 21:43:33
+(2) futex-fork run 3: FUTEX-FORK none=5 fork=5 exec=5 child=5 shared=5 shm=5|kerncheck futex-fork: every waiter was woken in time|rc=0| 21:43:55
+(3) regression-set rc=0 PASS kill-sleep: 600 children killed 0-3 ms after fork, about when they block in pause(): 0 kills without effect, 0 refu|PASS futex-fork: waiters woken in time, of 5: no fork 5, fork 5, fork and exec 5, in the child too 5, shared memory 5, s|; scheme-dead: scheme-dead: all three got ENODEV|scheme-dead-poll: both poll() calls got POLLHUP|; PASS 16 FAIL 0 SKIP 17; FAIL:  21:46:59
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 21:47:02
+power cycle 21:47:14
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 21:47:49

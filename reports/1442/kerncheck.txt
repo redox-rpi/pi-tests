@@ -1,0 +1,30 @@
+=== s2-futex-fork-1
+### kerncheck futex-fork; echo rc=$?  (21.4 s)
+FUTEX-FORK none=5 fork=5 exec=5 child=5 shared=5 shm=5
+kerncheck futex-fork: every waiter was woken in time
+rc=0
+=== s2-futex-fork-2
+### kerncheck futex-fork; echo rc=$?  (21.4 s)
+FUTEX-FORK none=5 fork=5 exec=5 child=5 shared=5 shm=5
+kerncheck futex-fork: every waiter was woken in time
+rc=0
+=== s2-futex-fork-3
+### kerncheck futex-fork; echo rc=$?  (21.4 s)
+FUTEX-FORK none=5 fork=5 exec=5 child=5 shared=5 shm=5
+kerncheck futex-fork: every waiter was woken in time
+rc=0
+=== s2-kill-sleep-1
+### kerncheck kill-sleep; echo rc=$?  (1.9 s)
+KILL-SLEEP n=600 lost=0 refused=0
+kerncheck kill-sleep: 600 children killed 0-3 ms after fork: 0 kills without effect, 0 refused
+rc=0
+=== s2-kill-sleep-2
+### kerncheck kill-sleep; echo rc=$?  (1.9 s)
+KILL-SLEEP n=600 lost=0 refused=0
+kerncheck kill-sleep: 600 children killed 0-3 ms after fork: 0 kills without effect, 0 refused
+rc=0
+=== s2-kill-sleep-3
+### kerncheck kill-sleep; echo rc=$?  (1.9 s)
+KILL-SLEEP n=600 lost=0 refused=0
+kerncheck kill-sleep: 600 children killed 0-3 ms after fork: 0 kills without effect, 0 refused
+rc=0
