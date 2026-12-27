@@ -1,0 +1,34 @@
+start 01:35:36
+power on 01:35:52
+G rbc-load rc=0: ok chain 82132 bytes, start 0x80000200, SDRAM running chained monitor open  01:36:08
+G bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 22968 us 01:36:10
+G fb 780 438 20 1: ok 3.26 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 01:36:14
+G fl START.ELF c2000000: ok 1.16 | ok START.ELF 3023104 bytes crc32 893A6167 01:36:16
+G rc=0 01:36:16
+M3 reset sent 01:36:16
+M3 rbc-load rc=0: ok chain 88140 bytes, start 0x80000200, SDRAM running chained monitor open  01:36:33
+M3 bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 21761 us 01:36:35
+M3 fb 780 438 20 1: ok 3.25 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 01:36:39
+M3 fl START.ELF c2000000: ok 1.16 | ok START.ELF 3023104 bytes crc32 893A6167 01:36:41
+M3 rc=0 01:36:41
+M4 reset sent 01:36:41
+M4 rbc-load rc=0: ok chain 87672 bytes, start 0x80000200, SDRAM running chained monitor open  01:36:58
+M4 bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203197 us, drawing 21604 us 01:37:00
+M4 fb 780 438 20 1: ok 3.24 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 01:37:04
+M4 fl START.ELF c2000000: ok 1.16 | ok START.ELF 3023104 bytes crc32 893A6167 01:37:06
+M4 rc=0 01:37:06
+M3b reset sent 01:37:06
+M3b rbc-load rc=0: ok chain 88140 bytes, start 0x80000200, SDRAM running chained monitor open  01:37:23
+M3b bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203198 us, drawing 21760 us 01:37:25
+M3b fb 780 438 20 1: ok 3.25 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 01:37:29
+M3b fl START.ELF c2000000: ok 1.16 | ok START.ELF 3023104 bytes crc32 893A6167 01:37:31
+M3b rc=0 01:37:31
+M4b reset sent 01:37:31
+M4b rbc-load rc=0: ok chain 87672 bytes, start 0x80000200,  chained monitor open  01:37:47
+M4b bs: ok 0.30 | ok bs 640x160 16 bit at FE000000, crc32 2003C8AC, HDMI start 203197 us, drawing 21601 us 01:37:49
+M4b fb 780 438 20 1: ok 3.24 | ok fb 1920x1080 32 bit RGB at FE400000 pitch 7680, pattern readback ok, crc32 64C2FC52 01:37:53
+M4b fl START.ELF c2000000: ok 1.17 | ok START.ELF 3023104 bytes crc32 893A6167 01:37:55
+M4b rc=0 01:37:55
+power on 01:38:07
+found after 29 s
+stable up: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 01:38:41
