@@ -1,0 +1,18 @@
+start 16:38:14
+sha ok 16:38:16
+(0) server pid 1589115: 16:38:17 [slow] port 18301|16:38:17 [silent] port 18302|16:38:17 [stops] port 18303| 16:38:19
+staged build_id = "v0.11.0-dev-382-gc68a143f+x1e60+o6da5" 16:38:19
+power cycle 16:38:31
+(1) boot: redox-rpi v0.11.0-dev-382-gc68a143f+x1e60+o6da5 (netboot, 2026-12-27T16:21:59Z) 16:39:16
+(2) 0| 16:39:17
+(3) 18302: ### echo 'flat http://<addr>:18302' > /etc/pkg.d/10_t1309; date +%s; pkg --yes install terminfo; echo rc=$?; date +%s  (30.7 s)|error: Download error: no data from the server for 30 s|rc=1| took 31 s; count 0 16:39:50
+(3) 18303: ### echo 'flat http://<addr>:18303' > /etc/pkg.d/10_t1309; date +%s; pkg --yes install terminfo; echo rc=$?; date +%s  (30.8 s)|error: Download error: no data from the server for 30 s|rc=1| took 31 s; count 0 16:40:23
+(3) 18301: ### echo 'flat http://<addr>:18301' > /etc/pkg.d/10_t1309; date +%s; pkg --yes install terminfo; echo rc=$?; date +%s  (79.7 s)|Commit complete.|rc=0| took 79 s; count 1 16:41:45
+server log: 16:38:17 [slow] port 18301|16:38:17 [silent] port 18302|16:38:17 [stops] port 18303|16:39:18 [silent] GET /terminfo.toml from <addr>|16:39:18 [silent] GET /id_ed25519.pub.toml from <addr>|16:39:19 [silent] GET /terminfo.pkgar from <addr>|16:39:19 [silent] not answering|16:39:52 [stops] GET /terminfo.toml from <addr>|16:39:52 [stops] GET /terminfo.pkgar from <addr>|16:39:52 [stops] sent 8192 bytes, now nothing|16:40:25 [slow] GET /terminfo.toml from <addr>|16:40:25 [slow] GET /terminfo.pkgar from <addr>|16:40:55 [slow] pause 20 s at 122880 bytes|16:41:44 [slow] sent 239157 bytes in 79 s| 16:41:45
+power cycle 16:41:58
+(4) reboot: redox-rpi v0.11.0-dev-382-gc68a143f+x1e60+o6da5 (netboot, 2026-12-27T16:21:59Z) 16:42:42
+(4) pi-test rc=0 PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed| 16:42:52
+server stopped 16:42:53
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 16:42:56
+power cycle 16:43:08
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 16:43:43

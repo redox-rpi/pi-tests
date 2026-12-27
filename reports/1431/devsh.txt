@@ -1,0 +1,39 @@
+### mkdir /tmp/pkgd; mv /etc/pkg.d/* /tmp/pkgd/; ls /etc/pkg.d; pkg list | grep -c terminfo  (0.7 s)
+0
+### echo 'flat http://<addr>:18302' > /etc/pkg.d/10_t1309; date +%s; pkg --yes install terminfo; echo rc=$?; date +%s  (30.7 s)
+1798389558
+Fetch complete.
+Packages to install:
++ terminfo 2026-12-06
+Download size:  233 KB
+Install size:   233 KB
+error: Download error: no data from the server for 30 s
+rc=1
+1798389589
+### pkg list | grep -c terminfo  (0.4 s)
+0
+### echo 'flat http://<addr>:18303' > /etc/pkg.d/10_t1309; date +%s; pkg --yes install terminfo; echo rc=$?; date +%s  (30.8 s)
+1798389591
+Fetch complete.
+Packages to install:
++ terminfo 2026-12-06
+Download size:  233 KB
+Install size:   233 KB
+error: Download error: no data from the server for 30 s
+rc=1
+1798389622
+### pkg list | grep -c terminfo  (0.4 s)
+0
+### echo 'flat http://<addr>:18301' > /etc/pkg.d/10_t1309; date +%s; pkg --yes install terminfo; echo rc=$?; date +%s  (79.7 s)
+1798389625
+Fetch complete.
+Packages to install:
++ terminfo 2026-12-06
+Download size:  233 KB
+Install size:   233 KB
+Download complete.
+Commit complete.
+rc=0
+1798389704
+### pkg list | grep -c terminfo  (0.4 s)
+1
