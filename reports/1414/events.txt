@@ -1,0 +1,22 @@
+start 09:46:25
+sha ok 09:46:25
+staged build_id = "v0.11.0-dev-348-gabd5a9cd+x1e60+o6da5", efi 11fb36ed 09:46:27
+(1) login prompt after 28.14 s from power-on 09:47:07
+(1) redox-rpi v0.11.0-dev-348-gabd5a9cd+x1e60+o6da5 (netboot, 2026-12-27T09:19:52Z) 09:47:28
+(2) ps rc=0: netstack line: 30 0 0 UB #2 F 00:00:00.10 00:00:00.13 2.50 MB 276 KB 7.72 MB /usr/bin/netstack; PID 30 09:47:29
+(2) signal 1: devsh rc=0 KILL-1 rc=
+KILL-1 rc=0 09:47:31
+(2) signal 2: devsh rc=0 KILL-2 rc=
+KILL-2 rc=0 09:47:33
+(2) signal 3: devsh rc=0 KILL-3 rc=
+KILL-3 rc=0 09:47:40
+(2) signal 4: devsh rc=0 KILL-4 rc=
+KILL-4 rc=0 09:47:47
+(2) signal 5: devsh rc=0 KILL-5 rc=
+KILL-5 rc=0 09:47:54
+(2) ps after rc=0: netstack line: 30 0 0 UB #0 F 00:00:00.41 00:00:00.47 2.75 MB 276 KB 7.97 MB /usr/bin/netstack 09:47:59
+(3) regression-set rc=0 PASS 13 FAIL 0 SKIP 19; FAIL:  09:49:09
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 09:49:41
+(5) panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, event result is error 0 09:49:44
+power cycle 09:49:56
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z); efi stable 09:50:30
