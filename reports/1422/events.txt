@@ -1,0 +1,14 @@
+start 11:02:21
+sha ok 11:02:24
+staged build_id = "v0.11.0-dev-350-g7a769956+o6da5" 11:02:24
+power cycle 11:02:36
+boot: redox-rpi v0.11.0-dev-350-g7a769956+o6da5 (netboot, 2026-12-27T10:54:16Z) 11:03:20
+(A) ### ls /scheme | grep ddc; ddc detect; echo RC $?  (0.5 s)|ddc|ddc: no DDC/CI: write: I/O error (os error 5) (no monitor, or no DDC/CI)|RC 1|  ; ps: ### ps | grep ddcd  (0.3 s)|32    0     0     UB    #0    F          00:00:00.06 00:00:00.07 681 KB  120 KB  1.75 MB /usr/bin/ddcd| ; ddcd pids: 32 ; trigger line: 1 11:03:24
+(B) ### pkg --yes remove ddc; echo RC $?  (0.8 s)|Packages to uninstall:|- ddc 0.1.0|Uninstall size: 1.35 MB|Checking  [  0%] [00:00:00] [                                                         ] 0/3 (0s)|Checking ddc [  0%] [00:00:00] [                 ; after kill pids: ; ### ddc detect; echo RC $?  (1.0 s)|ion: command not found: ddc|  11:03:34
+(C) ### pkg --yes install ddc; echo RC $?  (0.8 s)|Fetching  [  0%] [00:00:00] [                                                         ] 0/1 (0s)|Fetching metadata [  0%] [00:00:00] [                                                 ] 0/1 (0s)|Fetching ddc [  0%] [00:00:00] [                                                      ] 0/1 (0s)|Fetching ddc [100%] [00:00:00] [============================== ; ### ddc detect; echo RC $?  (0.3 s)|ddc: no DDC/CI: write: I/O error (os error 5) (no monitor, or no DDC/CI)|RC 1|  ; ps: ### ps | grep ddcd  (0.3 s)|102   0     0     UB    #1    F          00:00:00.06 00:00:00.07 681 KB  116 KB  1.75 MB /usr/bin/ddcd| ; after 3 s: ### sleep 3; ps | grep ddcd  (3.5 s)|102   0     0     UB    #1    F          00:00:00.06 00:00:00.07 681 KB  116 KB  1.75 MB /usr/bin/ddcd| ; pids: 102  11:03:50
+(D) ### ddcd --background; echo RC $?  (0.2 s)|ddcd: display driver RpiFb: the default on this board|ddcd: /scheme/ddc is there already (vc4d or ddcd), nothing to do|RC 0|  ; pids: 102  11:03:54
+(E) ### ddc detect; echo RC $?  (0.2 s)|ddc: /scheme/ddc is not there, so ddcd does not run (and vc4d is not the display driver). Start it as root with `ddcd --background`, or reboot: its service starts it at boot|RC 1|  ; ### ddcd --background; echo RC $?  (0.3 s)|ddcd: display driver RpiFb: the default on this board|ddcd: started, /scheme/ddc is there|RC 0|  ; ### ddc detect; echo RC $?  (0.3 s)|ddc: no DDC/CI: write: I/O error (os error 5) (no monitor, or no DDC/CI)|RC 1|  ; after 3 s: ### sleep 3; ps | grep ddcd  (3.5 s)|162   0     0     UB    #2    F          00:00:00.06 00:00:00.07 681 KB  116 KB  1.75 MB /usr/bin/ddcd| ; pids: 162  11:04:10
+(F) ### rm /etc/pkg.d/10_test1741; echo RC $?  (0.3 s)|RC 0|  11:04:11
+serial: trigger lines 1, panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 11:04:14
+power cycle 11:04:26
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 11:05:00
