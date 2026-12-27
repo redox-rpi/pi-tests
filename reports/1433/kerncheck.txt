@@ -1,0 +1,18 @@
+### kerncheck scheme-dead; echo rc=$?  (1.1 s)
+kerncheck scheme-dead: call the service took (fsync): Err(No such device)
+kerncheck scheme-dead: queued call (write, 8 KiB): Err(No such device)
+kerncheck scheme-dead: new call (read, 8 KiB): Err(No such device)
+kerncheck scheme-dead: all three got ENODEV
+rc=0
+### kerncheck scheme-dead; echo rc=$?  (1.1 s)
+kerncheck scheme-dead: call the service took (fsync): Err(No such device)
+kerncheck scheme-dead: queued call (write, 8 KiB): Err(No such device)
+kerncheck scheme-dead: new call (read, 8 KiB): Err(No such device)
+kerncheck scheme-dead: all three got ENODEV
+rc=0
+### kerncheck scheme-dead; echo rc=$?  (1.1 s)
+kerncheck scheme-dead: call the service took (fsync): Err(No such device)
+kerncheck scheme-dead: queued call (write, 8 KiB): Err(No such device)
+kerncheck scheme-dead: new call (read, 8 KiB): Err(No such device)
+kerncheck scheme-dead: all three got ENODEV
+rc=0

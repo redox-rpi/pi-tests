@@ -1,0 +1,13 @@
+start 17:04:00
+sha ok, efi ed0707f7 17:04:01
+worktree 972a9251 17:04:01
+staged build_id = "v0.11.0-dev-382-g972a9251+x1e60+o6da5", efi ed0707f7 17:04:02
+(1) login prompt after 28.24 s from power-on 17:04:43
+(1) redox-rpi v0.11.0-dev-382-g972a9251+x1e60+o6da5 (netboot, 2026-12-27T16:55:52Z) 17:05:09
+(2) run 1: kerncheck scheme-dead: call the service took (fsync): Err(No such device)|kerncheck scheme-dead: queued call (write, 8 KiB): Err(No such device)|kerncheck scheme-dead: new call (read, 8 KiB): Err(No such device)|kerncheck scheme-dead: all three got ENODEV|rc=0| 17:05:11
+(2) run 2: kerncheck scheme-dead: call the service took (fsync): Err(No such device)|kerncheck scheme-dead: queued call (write, 8 KiB): Err(No such device)|kerncheck scheme-dead: new call (read, 8 KiB): Err(No such device)|kerncheck scheme-dead: all three got ENODEV|rc=0| 17:05:13
+(2) run 3: kerncheck scheme-dead: call the service took (fsync): Err(No such device)|kerncheck scheme-dead: queued call (write, 8 KiB): Err(No such device)|kerncheck scheme-dead: new call (read, 8 KiB): Err(No such device)|kerncheck scheme-dead: all three got ENODEV|rc=0| 17:05:15
+(3) regression-set rc=0 PASS 14 FAIL 0 SKIP 19; FAIL:  17:08:06
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 17:08:09
+power cycle 17:08:21
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 17:09:01
