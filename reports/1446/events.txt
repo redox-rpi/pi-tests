@@ -1,0 +1,14 @@
+start 00:11:48
+sha ok 00:11:50
+staged without: build_id = "v0.11.0-dev-381-g9d2fdfa1+x1e60+o6da5" 00:11:50
+bootargs rc=0: Image Name:   redox-rpi netboot Created:      Mon Dec 28 00:11:50 2026 Image Type:   AArch64 Linux Script (uncompressed) Data Size:    8228 Bytes = 8.04 KiB = 0.01 MiB Load Address: 00000000 Entry Poi 00:11:51
+power cycle 00:12:04
+boot 1: kernel->login 1.598 query->login 0.586 queries 2 | Starting lines 0 | Reached target 0 | switchroot 1 | login 1 00:12:31
+power cycle 00:12:44
+boot 2: kernel->login 1.626 query->login 0.616 queries 2 | Starting lines 0 | Reached target 0 | switchroot 1 | login 1 00:13:11
+power cycle 00:13:24
+boot 3: kernel->login 1.629 query->login 0.604 queries 2 | Starting lines 0 | Reached target 0 | switchroot 1 | login 1 00:13:51
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 00:13:54
+netboot.cmd/.scr restored 00:13:54
+power cycle 00:14:06
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) | INIT_LOG_LEVEL on stable boot: 0 00:14:41
