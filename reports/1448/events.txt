@@ -1,0 +1,32 @@
+start 00:42:50
+sha ok 00:42:52
+staged before: build_id = "v0.11.0-dev-381-g9d2fdfa1+x1e60+o6da5", efi 11fb36ed 00:42:52
+power cycle 00:43:06
+boot 1 before: kernel->login 1.620 switchroot->query 0.328 switchroot->login 0.941 | kernel->login 1.621 query->login 0.613 queries 2 00:43:33
+staged after: build_id = "v0.11.0-dev-382-ge5264437+x1e60+o6da5", efi ed0707f7 00:43:33
+power cycle 00:43:46
+boot 2 after: kernel->login 1.393 switchroot->query 0.175 switchroot->login 0.736 | kernel->login 1.394 query->login 0.562 queries 2 00:44:13
+staged before: build_id = "v0.11.0-dev-381-g9d2fdfa1+x1e60+o6da5", efi 11fb36ed 00:44:13
+power cycle 00:44:26
+boot 3 before: kernel->login 1.595 switchroot->query 0.330 switchroot->login 0.916 | kernel->login 1.595 query->login 0.585 queries 2 00:44:53
+staged after: build_id = "v0.11.0-dev-382-ge5264437+x1e60+o6da5", efi ed0707f7 00:44:53
+power cycle 00:45:06
+boot 4 after: kernel->login 1.382 switchroot->query 0.175 switchroot->login 0.723 | kernel->login 1.383 query->login 0.548 queries 2 00:45:33
+staged before: build_id = "v0.11.0-dev-381-g9d2fdfa1+x1e60+o6da5", efi 11fb36ed 00:45:33
+power cycle 00:45:46
+boot 5 before: kernel->login 1.583 switchroot->query 0.324 switchroot->login 0.916 | kernel->login 1.584 query->login 0.593 queries 2 00:46:13
+staged after: build_id = "v0.11.0-dev-382-ge5264437+x1e60+o6da5", efi ed0707f7 00:46:13
+power cycle 00:46:27
+boot 6 after: kernel->login 1.388 switchroot->query 0.171 switchroot->login 0.718 | kernel->login 1.389 query->login 0.547 queries 2 00:47:14
+(2) serial login: LOGIN_OK lines 1 00:47:14
+(2) pi-test rc=1  00:47:25
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 00:47:28
+power cycle 00:47:40
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 00:48:15
+(2b) pi-test rerun from a full main checkout 00:48:32
+staged after: build_id = "v0.11.0-dev-382-ge5264437+x1e60+o6da5" 00:48:33
+power cycle 00:48:45
+(2b) pi-test rc=0 PASS version: v0.11.0-dev-382-ge5264437+x1e60+o6da5|PASS manifest: build ID and libc.so hash match manifest.toml|PASS ps: 60 processes (piped)|PASS ps-tty: 60 lines straight to the terminal, rc=0|PASS sdcard: write, read back, delete on /scheme/data|PASS starts: 0 of 100 failed| 00:49:44
+serial 2b: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 00:49:47
+power cycle 00:49:59
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 00:50:33
