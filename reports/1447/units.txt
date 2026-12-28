@@ -1,0 +1,38 @@
+event after switchroot to /usr                                     b1     b2     b3  gap to next (mean)
+switchroot to /usr /etc                                         0.000  0.000  0.000     0.074
+Starting PTY daemon                                             0.074  0.074  0.074     0.026
+Starting Boot milestone: root mounted                           0.100  0.100  0.101     0.042
+Starting Sudo background handler                                0.148  0.139  0.141     0.016
+Starting Keyboard layout: KEYMAP= in cmdline.txt, else /etc/    0.158  0.159  0.160     0.014
+Starting DWC2 USB host controller driver                        0.172  0.174  0.174     0.053
+Starting Framebuffer text console 2                             0.225  0.226  0.227     0.091
+Starting Initialize terminal /scheme/debug, unless SERIAL=of    0.316  0.317  0.317     0.023
+Starting Raspberry Pi GPIO pins                                 0.340  0.339  0.341     0.025
+Starting Raspberry Pi I2C bus 1                                 0.365  0.363  0.367     0.008
+[size query 2]                                                  0.372  0.373  0.374     0.037
+Starting Raspberry Pi SPI0                                      0.413  0.408  0.408     0.041
+Reached target Basic services                                   0.450  0.451  0.451     0.006
+Starting System log to /var/log/boot.log and to a syslog ser    0.456  0.457  0.457     0.005
+Starting Network stack                                          0.461  0.462  0.462     0.016
+Starting CPU clock setting from /etc/rpi-firmware/governor      0.473  0.474  0.487     0.033
+Starting DDC/CI to the monitor on /scheme/ddc, without vc4d     0.501  0.509  0.522     0.010
+Starting Initialize terminal 2                                  0.510  0.520  0.533     0.021
+Starting Data partition on the SD card                          0.530  0.538  0.558     0.209
+Starting Time zone saved with tz                                0.721  0.779  0.754     0.026
+Starting Set the clock from the saved time and an NTP server    0.747  0.805  0.780     0.013
+Starting Mount USB sticks                                       0.760  0.818  0.793     0.024
+Starting Configure network using DHCP                           0.784  0.841  0.817     0.017
+Reached target Networking                                       0.801  0.859  0.834     0.004
+Starting Development shell on TCP port 2323                     0.806  0.863  0.838     0.014
+Reached target Initialize consoles                              0.819  0.878  0.852     0.110
+redox login:  <LOGIN PROMPT>                                    0.967  0.948  0.964     0.000
+
+largest gaps:
+  0.209  after Starting Data partition on the SD card
+  0.110  after Reached target Initialize consoles
+  0.091  after Starting Framebuffer text console 2
+  0.074  after switchroot to /usr /etc
+  0.053  after Starting DWC2 USB host controller driver
+  0.042  after Starting Boot milestone: root mounted
+  0.041  after Starting Raspberry Pi SPI0
+  0.037  after [size query 2]

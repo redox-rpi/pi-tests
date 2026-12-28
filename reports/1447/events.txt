@@ -1,0 +1,13 @@
+start 00:19:58
+sha ok 00:20:00
+staged (own efi ed0707f7): build_id = "v0.11.0-dev-381-g9d2fdfa1+x1e60+o6da5-dirty.6452f9749304" 00:20:00
+power cycle 00:20:13
+boot 1: kernel->login 1.650 query->login 0.595 queries 2 | Starting lines 37 | Reached target 7 | switchroot 1 | login 1 00:20:40
+power cycle 00:20:53
+boot 2: kernel->login 1.629 query->login 0.574 queries 2 | Starting lines 37 | Reached target 7 | switchroot 1 | login 1 00:21:20
+power cycle 00:21:33
+boot 3: kernel->login 1.645 query->login 0.590 queries 2 | Starting lines 37 | Reached target 7 | switchroot 1 | login 1 00:22:01
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 00:22:04
+netboot.cmd/.scr restored 00:22:04
+power cycle 00:22:16
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) | INIT_LOG_LEVEL on stable boot: 0 00:22:50
