@@ -1,0 +1,35 @@
+PASS basics: 7 of 7 pass in 10 s
+PASS signals-stop: inputd 10, logd 2; after STOP/CONT: {'logd': '2', 'inputd': '10'}; /scheme/log line on the serial console
+SKIP waitpid: no tcc in the image (experiment tcc)
+SKIP fs-heap: no tcc in the image (experiment tcc)
+SKIP fs-wake: no tcc in the image (experiment tcc)
+PASS cp-times: cp -p: keeps the time; cp -a: keeps the time
+SKIP unix-socket: no tcc in the image (experiment tcc)
+PASS usr-bin: 237 programs: 222 ok, 15 fail, 0 skipped (15 allowlisted)
+PASS usr-bin-run: 181 of 181 probed programs start (1 launch and keep running, e.g. monitors; 56 on the baseline, not run)
+SKIP sig-pipe: no /usr/share/sig-pipe/check.ion or no tcc (experiments sig-pipe, tcc)
+SKIP scanf-pipe: no /usr/share/scanf-pipe/check.ion or no tcc (experiments scanf-pipe, tcc)
+SKIP kill-time: no /usr/share/kill-time/check.ion or no tcc (experiments kill-time, tcc)
+SKIP kill-heap: no tcc in the image (experiment tcc)
+SKIP old-call: no tcc in the image (experiment tcc)
+SKIP big-call: no tcc in the image (experiment tcc)
+PASS lent-unmap: unmapped calls=50 bad=0 pages-left=0; readonly calls=50 bad=0 written=0; normal calls=50 bad=0; done 0
+SKIP tcc: no /usr/share/tcc-tests/run.ion or no tcc (experiment tcc)
+PASS kill-sleep: 600 children killed 0-3 ms after fork, about when they block in pause(): 0 kills without effect, 0 refused (#1201)
+PASS dns: name server <addr>; unknown names: nosuch-6165a3.invalid 0.08 s; nosuch-6165a3 0.08 s (limit 3 s)
+PASS service-sleep: sleeptest: 200 reads, mean 1.0 ms, worst 1.0 ms
+PASS no-route: TCP connection ends at once; name lookup ends after 1.1 s (limit 10 s); default route and name server are back
+SKIP launcher-sopwith: no /usr/share/ui/apps/68_sopwith (package sopwith, experiment orbital-apps)
+SKIP detach-heap: no tcc in the image (experiment tcc)
+PASS futex-fork: waiters woken in time, of 5: no fork 5, fork 5, fork and exec 5, in the child too 5, shared memory 5, shm_open 5 (#1196)
+PASS ifconfig-mac: ifconfig shows <mac>, as netstack has it
+SKIP gamepad-console: no gamepad-test (experiment gamepad-test)
+SKIP bugreport: no /usr/bin/bugreport (experiment bugreport)
+SKIP glmark2: no glmark2-es2-null (experiment glmark2)
+PASS kerncheck: kerncheck sendfd-empty: EINVAL, as expected; kerncheck sendfd-huge: EINVAL, as expected; kerncheck regs-float-new: read 520 zero bytes and wrote them back, as expected; kerncheck sighandler-edge: the child set the edge offset, slept and exited 0, as expected; kerncheck scheme-dead: all three got ENODEV; kerncheck scheme-dead-poll: both poll() calls got POLLHUP; kerncheck orphan-reap: every orphan was collected
+PASS oom: oomtest touch: SIGKILL after 608 MiB; oomtest -t 4: SIGKILL after 608 MiB; oomtest pipe: SIGKILL after 608 MiB; no oomtest context left; used memory +8 KB
+SKIP oom-notice: no /usr/bin/oomnotice (package oomnotice)
+PASS tcp: 4 MiB from the build host in 2.2 s, 1.8 MiB/s, SHA-256 matches
+PASS end: devsh answers; used 90280 KB at the start, 94076 KB now
+PASS serial: 0 bad lines; no pcid, no rtcd
+17 pass, 0 fail, 17 skip in 168 s

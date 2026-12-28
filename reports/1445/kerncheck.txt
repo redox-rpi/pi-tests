@@ -1,0 +1,24 @@
+=== s2-1
+### kerncheck lent-unmap; echo rc=$?  (0.3 s)
+LENT unmapped calls=50 bad=0 pages-left=0
+LENT readonly calls=50 bad=0 written=0
+LENT normal calls=50 bad=0
+LENT done 0
+kerncheck lent-unmap: every call ended, nothing stayed mapped or was written
+rc=0
+=== s2-2
+### kerncheck lent-unmap; echo rc=$?  (0.3 s)
+LENT unmapped calls=50 bad=0 pages-left=0
+LENT readonly calls=50 bad=0 written=0
+LENT normal calls=50 bad=0
+LENT done 0
+kerncheck lent-unmap: every call ended, nothing stayed mapped or was written
+rc=0
+=== s2-3
+### kerncheck lent-unmap; echo rc=$?  (0.3 s)
+LENT unmapped calls=50 bad=0 pages-left=0
+LENT readonly calls=50 bad=0 written=0
+LENT normal calls=50 bad=0
+LENT done 0
+kerncheck lent-unmap: every call ended, nothing stayed mapped or was written
+rc=0

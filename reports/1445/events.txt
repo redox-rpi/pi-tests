@@ -1,0 +1,13 @@
+start 00:01:17
+sha ok, efi ed0707f7 00:01:19
+worktree 0f659c88 00:01:20
+staged build_id = "v0.11.0-dev-388-g0f659c88+x1e60+o6da5", efi ed0707f7 00:01:20
+(1) login prompt after 28.16 s from power-on 00:02:01
+(1) redox-rpi v0.11.0-dev-388-g0f659c88+x1e60+o6da5 (netboot, 2026-12-27T23:49:04Z) 00:02:22
+(2) run 1: LENT unmapped calls=50 bad=0 pages-left=0|LENT readonly calls=50 bad=0 written=0|LENT normal calls=50 bad=0|LENT done 0|kerncheck lent-unmap: every call ended, nothing stayed mapped or was written|rc=0| 00:02:23
+(2) run 2: LENT unmapped calls=50 bad=0 pages-left=0|LENT readonly calls=50 bad=0 written=0|LENT normal calls=50 bad=0|LENT done 0|kerncheck lent-unmap: every call ended, nothing stayed mapped or was written|rc=0| 00:02:24
+(2) run 3: LENT unmapped calls=50 bad=0 pages-left=0|LENT readonly calls=50 bad=0 written=0|LENT normal calls=50 bad=0|LENT done 0|kerncheck lent-unmap: every call ended, nothing stayed mapped or was written|rc=0| 00:02:26
+(3) regression-set rc=0 PASS lent-unmap: unmapped calls=50 bad=0 pages-left=0; readonly calls=50 bad=0 written=0; normal calls=50 bad=0; done 0| PASS 17 FAIL 0 SKIP 17 00:05:15
+serial: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0, zero page 0, Grant::borrow 0 00:05:18
+power cycle 00:05:31
+stable: redox-rpi v0.11.0-dev-152-gbf45de04+x8a34+oc98d (netboot, 2026-12-24T03:32:51Z) 00:06:04
