@@ -1,0 +1,317 @@
+netstack-watch: alive at 320951 s, idle for 0 s, 2703001 events (2029276 network), 1981844 frames in
+bcm2835-sdiod: 1981964 frames in, 16338 out, 0 dropped, 0 send errors; 10 waited for credit, 0 dropped without credit
+rpi-boot-stub: devicetree at 0x1e425700
+rpi-boot-stub: peripherals at 0x3f000000 (devicetree /soc)
+rpi-boot-stub: devicetree 34824 bytes, copied from 0x1e425700 to 0x255000 (34824 bytes for the kernel)
+rpi-boot-stub: initramfs 0x1e42e000..0x1efef204, 12036 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 640x480 stride 640 at 0x1f8cf000
+rpi-boot-stub: from the command line: REDOXFS_UUID=48269dc3-aff3-4a66-8bb8-792748494155
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: area 0x27c000..0x1e425000 free
+rpi-boot-stub: area 0x1eff0000..0x1f000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: starting the kernel at 0xffffff000003b368
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 482 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 1052 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x9d0000, idmap=0x9d1000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0x3f104000 (1 ms)
+rpi-firmwared: mailbox at 0x3f00b880, revision 0x00902120, model Raspberry Pi Zero 2 W
+rpi-firmwared: ARM clock 600 -> 1000 MHz
+vesad: 640x480 stride 640 at 0x1F8CF000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhostd: controller at 0x3f202000
+bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200849 GPFSEL5 0x00000924
+bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+bcm2835-sdhostd: SDHC/SDXC card, 30475 MiB, 4-bit bus, high speed, up to 50 MHz
+bcm2835-sdhostd: serving /scheme/disk.mmc
+growfs: partition 3 from 64 MiB to 30152 MiB (the whole card), then restart
+kreset
+rpi-boot-stub: devicetree at 0x1e425700
+rpi-boot-stub: peripherals at 0x3f000000 (devicetree /soc)
+rpi-boot-stub: devicetree 34824 bytes, copied from 0x1e425700 to 0x255000 (34824 bytes for the kernel)
+rpi-boot-stub: initramfs 0x1e42e000..0x1efef204, 12036 KiB
+rpi-boot-stub: USB power on (was Some(0))
+rpi-boot-stub: framebuffer 640x480 stride 640 at 0x1f8cf000
+rpi-boot-stub: from the command line: REDOXFS_UUID=48269dc3-aff3-4a66-8bb8-792748494155
+rpi-boot-stub: from the command line: REDOXFS_BLOCK=0000000000000000
+rpi-boot-stub: from the command line: KEYMAP=de
+rpi-boot-stub: area 0x27c000..0x1e425000 free
+rpi-boot-stub: area 0x1eff0000..0x1f000000 free
+rpi-boot-stub: no RedoxFS image after the initfs, no live disk
+rpi-boot-stub: starting the kernel at 0xffffff000003b368
+kernel::dtb::serial:INFO -- UART Compatible { string: "arm,pl011-axi\0arm,pl011\0arm,primecell" } at 0xFFFF80003F201000 size 0x200
+kernel::arch::aarch64::start:INFO -- Redox OS starting...
+kernel::startup::memory:INFO -- Memory: 482 MB
+kernel::startup::memory:INFO -- Highest huge page level: 0
+kernel::startup::memory:INFO -- Permanently used: 1052 KB
+kernel::arch::aarch64::device:INFO -- PSCI INIT
+kernel::arch::aarch64::device::psci:INFO -- PSCI v0.2+ node not found; reset and halt through the BCM2835 watchdog
+kernel::arch::aarch64::device::bcm2835_wdt:INFO -- BCM2835 watchdog at 0x3f100000
+kernel::arch::aarch64::device:INFO -- CPU TOPOLOGY INIT
+kernel::arch::aarch64::device::cpu::topology:INFO -- DT CPU topology: 4 enabled, 0 disabled, BSP MPIDR=0x0, 3 startable secondaries
+kernel::arch::aarch64::device::cpu::boot:INFO -- BSP translation-table walks are inner-shareable: TCR_EL1=0x12b5103510
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU boot resources: 3 slots ready, trampoline=0x9d0000, idmap=0x9d1000
+kernel::arch::aarch64::device:INFO -- IRQCHIP INIT
+kernel::arch::aarch64::device::irqchip:INFO -- interrupt controller "brcm,bcm2835-gpio": no kernel driver needed
+kernel::arch::aarch64::device::irqchip::irq_bcm2836:INFO -- bcm2836 irq_range = (0, 9)
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- register bcm2835arm_ctrl as ic_idx 2's child  virq = 8
+kernel::arch::aarch64::device::irqchip::irq_bcm2835:INFO -- bcm2835 irq_range = (9, 105)
+kernel::arch::aarch64::device:INFO -- Already selected 2 as root ic
+kernel::arch::aarch64::device:INFO -- GIT INIT
+kernel::arch::aarch64::device::generic_timer:INFO -- architected timer virq = 3 (virtual)
+kernel::arch::aarch64::device:INFO -- SERIAL INIT
+kernel::arch::aarch64::device::serial:INFO -- serial_port virq = 98
+kernel::arch::aarch64::device:INFO -- RTC INIT
+kernel::arch::aarch64::device::rtc:INFO -- no PL031 RTC in the devicetree
+kernel::startup:INFO -- SECONDARY CPU INIT
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: spin-table release MPIDR=0x1 at 0xe0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #1: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: spin-table release MPIDR=0x2 at 0xe8
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #2: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: spin-table release MPIDR=0x3 at 0xf0
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: local SGI/timer self-test passed
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU logical #3: online
+kernel::arch::aarch64::device::cpu::boot:INFO -- CPU activation complete: 4 CPUs online
+init: switchroot to /scheme/initfs /scheme/initfs/etc
+randd: seeded from the hardware RNG at 0x3f104000 (1 ms)
+rpi-firmwared: mailbox at 0x3f00b880, revision 0x00902120, model Raspberry Pi Zero 2 W
+rpi-firmwared: ARM clock 600 -> 1000 MHz
+vesad: 640x480 stride 640 at 0x1F8CF000
+Finished graphical debug
+fbbootlogd: mapped display
+bcm2835-sdhostd: controller at 0x3f202000
+bcm2835-sdhostd: GPFSEL2 0x08000000 GPFSEL4 0x24200849 GPFSEL5 0x00000924
+bcm2835-sdhostd: core clock 250 MHz, up to 400 MHz
+bcm2835-sdhostd: SDHC/SDXC card, 30475 MiB, 4-bit bus, high speed, up to 50 MHz
+bcm2835-sdhostd: serving /scheme/disk.mmc
+growfs: RedoxFS on /scheme/disk.mmc/0p2 from 64 MiB to 30152 MiB
+removing handle: id: 2, Some(Disk(0))
+minimum size: 1.11 MB (1.06 MiB)
+maximum size: 31.62 GB (29.45 GiB)
+new size: 31.62 GB (29.45 GiB)
+growing by 31549554688
+redoxfs-resize: resized filesystem on /scheme/disk.mmc/0p2
+	uuid: 7265646f-7872-7069-2d64-617461000001
+	size: 31.62 GB (29.45 GiB)
+	used: 1.09 MB (1.04 MiB)
+	free: 31.62 GB (29.44 GiB)
+removing handle: id: 3, Some(Partition(0, 2))
+removing handle: id: 5, Some(Disk(0))
+removing handle: id: 6, Some(Partition(0, 0))
+removing handle: id: 4, Some(List([48, 10, 48, 112, 48, 10, 48, 112, 49, 10, 48, 112, 50, 10]))
+init: switchroot to /usr /etc
+inputd: keyboard layout de from the command line
+dwc2d: board address <x> from the serial number (devicetree)
+dwc2d: controller at 0x3f980000, core id 0x4f54280a
+dwc2d: at start HPRT0 0x0 PCGCCTL 0x0
+dwc2d: host mode, 8 channels
+1970-01-01T01-00-05.793+01:00 [@fbcond::text:40 INFO] fbcond: Performing handoff
+bcm2835-gpiod: 54 pins at 0x3f200000
+bcm2835-i2cd: bus 1 at 0x3f804000, 100 kHz (core 250 MHz)
+bcm2835-spid: bus 0 at 0x3f204000, 1000 kHz (core 250 MHz)
+dwc2d: nothing on the USB socket
+dwc2d: devices ready after 350 ms
+dwc2d: network address <x>
+dwc2d: interrupt /scheme/irq/phandle-1/1,9
+bcm2835-btuartd: mini UART at 0x3f215000, 115207 baud (core 400 MHz)
+bcm2835-sdiod: Wi-Fi off (wifi = "off" in /etc/net/config.toml)
+bcm2835-sdiod: wifi.wlan0 registered
+bcm-uart: serving /scheme/hci0
+########## Redox OS ##########
+# Login with the following:  #
+# `user`                     #
+# `root`:`password`          #
+##############################
+redox-rpi v0.11.0-dev-351-g3346c519+x3c6a+oc98d (direct, 2026-12-27T<x>Z)
+experiments: bluetooth chaos gamepad-test kerncheck netstack-watch oom-test service-sleep sshd wifi
+
+⏎                                                                                redox login: redox login: logsink: writing the system log to /var/log/boot.log
+timesync: clock set to 2026-12-27 <x> UTC from the build time
+usbmountd: watching for USB disks
+ssh-keygen: generating new host keys: RSA ECDSA ED25519 MLDSA44-ED25519 
+fbbootlogd: another VT is active, display released
+bootstrap: initfs released, 11788 KiB back to the kernel
+init: initfs released
+2026-12-27T10-02-57.416Z [smolnetd@netstack::scheme::socket:810 WARN] listen backlog is unused: 128
+Server listening on <addr> port 22.
+redox login: 
+
+⏎                                                                                redox login: redox login: redox login: rredox login: roredox login: rooredox login: rootredox login: root
+password: 
+Welcome to Redox OS!
+ 
+ion: creating history file at "/home/root/.local/share/ion/history"
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# t]0;root: /home/rootroot:~# tr]0;root: /home/rootroot:~# tru]0;root: /home/rootroot:~# true]0;root: /home/rootroot:~# true
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# n]0;root: /home/rootroot:~# ne]0;root: /home/rootroot:~# net]0;root: /home/rootroot:~# net-]0;root: /home/rootroot:~# net-s]0;root: /home/rootroot:~# net-se]0;root: /home/rootroot:~# net-set]0;root: /home/rootroot:~# net-setu]0;root: /home/rootroot:~# net-setup]0;root: /home/rootroot:~# net-setup ]0;root: /home/rootroot:~# net-setup w]0;root: /home/rootroot:~# net-setup wi]0;root: /home/rootroot:~# net-setup wif]0;root: /home/rootroot:~# net-setup wifi]0;root: /home/rootroot:~# net-setup wifi ]0;root: /home/rootroot:~# net-setup wifi h]0;root: /home/rootroot:~# net-setup wifi hi]0;root: /home/rootroot:~# net-setup wifi hid]0;root: /home/rootroot:~# net-setup wifi hidd]0;root: /home/rootroot:~# net-setup wifi hidde]0;root: /home/rootroot:~# net-setup wifi hidden]0;root: /home/rootroot:~# net-setup wifi hidden
+net-setup: network name (not shown): 
+net-setup: passphrase (not shown, empty for an open network): 
+net-setup: network name 10 bytes, passphrase 20 bytes
+net-setup: /etc/net/config.toml written
+bcm2835-sdiod: Pi Zero 2 W, EMMC at 0x3f300000
+bcm2835-sdiod: GPIO 43 function 4, GPCLK2 ctl 0x00000291 div 0x00249f00
+bcm2835-sdiod: WL_ON (GPIO 41) function 1 level false
+bcm2835-sdiod: WL_ON cycled, level true
+bcm2835-sdiod: GPFSEL3 0x3ffff492 GPFSEL4 0x24200849 GPFSEL5 0x00000924
+bcm2835-sdiod: base clock 200000000 Hz, SLOTISR_VER 0x99020000
+bcm2835-sdiod: CMD5 R4 0x20ffff00, 2 functions
+bcm2835-sdiod: card selected, RCA 0x0001
+bcm2835-sdiod: CCCR revision 0x32, capability 0x02
+bcm2835-sdiod: CIS vendor 0x02d0 device 0xa9a6
+bcm2835-sdiod: function 1 ready
+bcm2835-sdiod: ALP clock on (CHIPCLKCSR 0x68)
+bcm2835-sdiod: CMD52 chipid 0x1541a9a6: chip 0xa9a6 rev 1 cores 5
+bcm2835-sdiod: CMD53 chipid 0x1541a9a6: chip 0xa9a6 rev 1 cores 5
+bcm2835-sdiod: at 25000000 Hz, 4 bits:
+bcm2835-sdiod: CMD53 chipid 0x1541a9a6: chip 0xa9a6 rev 1 cores 5
+bcm2835-sdiod: chip ID OK (0xa9a6 rev 1)
+bcm2835-sdiod: core 0x800 rev 49 at 0x18000000, wrapper 0x18100000
+bcm2835-sdiod: core 0x812 rev 39 at 0x18001000, wrapper 0x18101000
+bcm2835-sdiod: core 0x829 rev 21 at 0x18002000, wrapper 0x18102000
+bcm2835-sdiod: core 0x82a rev 9 at 0x18003000, wrapper 0x18103000
+bcm2835-sdiod: core 0x80e rev 22 at 0x18004000, wrapper 0x18104000
+bcm2835-sdiod: ARM CM3, SOCRAM RAM 0x00000000, 512 KiB
+bcm2835-sdiod: firmware /usr/lib/firmware/brcm/brcmfmac43436s-sdio.bin, NVRAM /usr/lib/firmware/brcm/brcmfmac43436s-sdio.txt
+bcm2835-sdiod: brcmfmac43436s-sdio, 442211 bytes; NVRAM 704 bytes
+bcm2835-sdiod: firmware written (442212 bytes in 169 ms) and read back
+bcm2835-sdiod: NVRAM written at 0x0007fd40 (704 bytes)
+bcm2835-sdiod: ARM started, reset vector 0x00000000
+bcm2835-sdiod: HT clock on (CHIPCLKCSR 0xd0)
+bcm2835-sdiod: function 2 ready, firmware running
+bcm2835-sdiod: mailbox from the firmware 0x00040008
+bcm2835-sdiod: firmware version: wl0: Jun 14 2023 <x> version 7.45.96.s1 (gf031a129) FWID 01-70bd2af7 es7
+bcm2835-sdiod: mailbox from the firmware 0x00040002
+bcm2835-sdiod: MAC address <mac>
+bcm2835-sdiod: no /usr/lib/firmware/brcm/brcmfmac43436s-sdio.clm_blob, using the firmware's own regulatory data
+bcm2835-sdiod: firmware capabilities: ap sta wme 802.11d 802.11h rm cac ampdu ampdu_tx ampdu_rx amsdurx radio_pwrsave p2p proptxstatus mchan p2po anqpo dfrts txpwrcache stbc-tx stbc-rx-1ss epno pfnx wnm bsstrans mfp ndoe extsae
+bcm2835-sdiod: firmware supplicant: sup_wpa answers 0
+bcm2835-sdiod: U-APSD off (was 1), power save 0
+bcm2835-sdiod: radio up
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+bcm2835-sdiod: 8 networks
+bcm2835-sdiod:   ch   6  -62 dBm
+bcm2835-sdiod:   ch   6  -62 dBm
+bcm2835-sdiod:   ch  13  -71 dBm
+bcm2835-sdiod:   ch  13  -72 dBm
+bcm2835-sdiod:   ch   6  -74 dBm
+bcm2835-sdiod:   ch  11  -79 dBm
+bcm2835-sdiod:   ch   1  -86 dBm
+bcm2835-sdiod:   ch   1  -86 dBm
+bcm2835-sdiod: reload: Wi-Fi on
+bcm2835-sdiod: joining <ssid>
+bcm2835-sdiod: event other (54), status 0, reason 0, flags 0x0
+DHCP: reload, no change
+bcm2835-sdiod: event AUTH (3), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event ASSOC (7), status 0, reason 0, flags 0x0
+bcm2835-sdiod: link up (<bssid>)
+bcm2835-sdiod: event LINK (16), status 0, reason 0, flags 0x1
+bcm2835-sdiod: WPA2 keys in place
+bcm2835-sdiod: joined <ssid>
+bcm2835-sdiod: network.wlan0 registered, MAC <mac>
+bcm2835-sdiod: OK
+bcm2835-sdiod: event JOIN (1), status 0, reason 0, flags 0x0
+bcm2835-sdiod: event SET_SSID (0), status 0, reason 0, flags 0x0
+DHCP: wlan0 got <addr>
+DHCP: default route via <addr> (wlan0)
+Now:
+  Wi-Fi  joined the network, link up
+  wlan0  bound <addr> via <addr>
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# bcm2835-sdiod: 7 frames in, 6 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+netstack-watch: alive at 60 s, idle for 0 s, 1214 events (7 network), 7 frames in
+logsink: sending the log to the syslog server <addr>:514 (LOG_SERVER) as rpi-sdcard-aebcad
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+]0;root: /home/rootroot:~# 
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: time.cloudflare.com (<addr>:123): Connection timed out (os error 110)
+timesync: time.cloudflare.com (<addr>:123): Connection timed out (os error 110)
+timesync: no time server answered within a minute (last: time.cloudflare.com: Connection timed out (os error 110))
+timesync: trying again every 30 s
+]0;root: /home/rootroot:~# c]0;root: /home/rootroot:~# ca]0;root: /home/rootroot:~# cat]0;root: /home/rootroot:~# cat ]0;root: /home/rootroot:~# cat /]0;root: /home/rootroot:~# cat /s]0;root: /home/rootroot:~# cat /sc]0;root: /home/rootroot:~# cat /sch]0;root: /home/rootroot:~# cat /sche]0;root: /home/rootroot:~# cat /schem]0;root: /home/rootroot:~# cat /scheme]0;root: /home/rootroot:~# cat /scheme/]0;root: /home/rootroot:~# cat /scheme/d]0;root: /home/rootroot:~# cat /scheme/dh]0;root: /home/rootroot:~# cat /scheme/dhc]0;root: /home/rootroot:~# cat /scheme/dhcp]0;root: /home/rootroot:~# cat /scheme/dhcpd]0;root: /home/rootroot:~# cat /scheme/dhcpd/]0;root: /home/rootroot:~# cat /scheme/dhcpd/s]0;root: /home/rootroot:~# cat /scheme/dhcpd/st]0;root: /home/rootroot:~# cat /scheme/dhcpd/sta]0;root: /home/rootroot:~# cat /scheme/dhcpd/stat]0;root: /home/rootroot:~# cat /scheme/dhcpd/statu]0;root: /home/rootroot:~# cat /scheme/dhcpd/status]0;root: /home/rootroot:~# cat /scheme/dhcpd/status
+eth0: no link
+wlan0: bound <addr> via <addr>
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# p]0;root: /home/rootroot:~# ps]0;root: /home/rootroot:~# ps ]0;root: /home/rootroot:~# ps >]0;root: /home/rootroot:~# ps > ]0;root: /home/rootroot:~# ps > /]0;root: /home/rootroot:~# ps > /s]0;root: /home/rootroot:~# ps > /sc]0;root: /home/rootroot:~# ps > /sch]0;root: /home/rootroot:~# ps > /sche]0;root: /home/rootroot:~# ps > /schem]0;root: /home/rootroot:~# ps > /scheme]0;root: /home/rootroot:~# ps > /scheme/]0;root: /home/rootroot:~# ps > /scheme/l]0;root: /home/rootroot:~# ps > /scheme/lo]0;root: /home/rootroot:~# ps > /scheme/log]0;root: /home/rootroot:~# ps > /scheme/logg]0;root: /home/rootroot:~# ps > /scheme/loggi]0;root: /home/rootroot:~# ps > /scheme/loggin]0;root: /home/rootroot:~# ps > /scheme/logging]0;root: /home/rootroot:~# ps > /scheme/logging/]0;root: /home/rootroot:~# ps > /scheme/logging/p]0;root: /home/rootroot:~# ps > /scheme/logging/ps]0;root: /home/rootroot:~# ps > /scheme/logging/ps.]0;root: /home/rootroot:~# ps > /scheme/logging/ps.t]0;root: /home/rootroot:~# ps > /scheme/logging/ps.tx]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt;]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; ]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; g]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; gr]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; gre]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep ]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c ]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c s]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c ss]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c ssh]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd ]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /s]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /sc]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /sch]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /sche]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /schem]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/l]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/lo]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/log]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/logg]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/loggi]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/loggin]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/logging]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/logging/]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/logging/p]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/logging/ps]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/logging/ps.]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/logging/ps.t]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/logging/ps.tx]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/logging/ps.txt]0;root: /home/rootroot:~# ps > /scheme/logging/ps.txt; grep -c sshd /scheme/logging/ps.txt
+1
+⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: time.cloudflare.com (<addr>:123): Connection timed out (os error 110)
+bcm2835-sdiod: 26 frames in, 273 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+netstack-watch: alive at 120 s, idle for 0 s, 2429 events (25 network), 26 frames in
+timesync: time.cloudflare.com (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+bcm2835-sdiod: 57 frames in, 311 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+netstack-watch: alive at 180 s, idle for 0 s, 2965 events (56 network), 57 frames in
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+bcm2835-sdiod: event PSK_SUP (46), status 6, reason 0, flags 0x0
+timesync: time.cloudflare.com (<addr>:123): Connection timed out (os error 110)
+timesync: time.cloudflare.com (<addr>:123): Connection timed out (os error 110)
+bcm2835-sdiod: 82 frames in, 345 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+netstack-watch: alive at 240 s, idle for 0 s, 3434 events (81 network), 82 frames in
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+bcm2835-sdiod: 98 frames in, 367 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+netstack-watch: alive at 300 s, idle for 0 s, 3821 events (101 network), 102 frames in
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: time.cloudflare.com (<addr>:123): Connection timed out (os error 110)
+timesync: time.cloudflare.com (<addr>:123): Connection timed out (os error 110)
+bcm2835-sdiod: 137 frames in, 414 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+netstack-watch: alive at 360 s, idle for 0 s, 4393 events (136 network), 137 frames in
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: pool.ntp.org (<addr>:123): Connection timed out (os error 110)
+timesync: time.cloudflare.com (<addr>:123): Connection timed out (os error 110)
+timesync: time.cloudflare.com (<addr>:123): Connection timed out (os error 110)
+bcm2835-sdiod: 158 frames in, 443 out, 0 dropped, 0 send errors; 0 waited for credit, 0 dropped without credit
+netstack-watch: alive at 420 s, idle for 0 s, 4792 events (156 network), 158 frames in
