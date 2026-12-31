@@ -1,0 +1,17 @@
+start 15:24:12
+sha ok, efi ed0707f7 15:24:12
+worktree b87ee7c6 15:24:13
+staged build_id = "v0.11.0-dev-352-ge28790b4+x1e60+o6da5", efi ed0707f7 15:24:14
+(1) login prompt after 28.15 s from power-on 15:24:54
+(1) redox-rpi v0.11.0-dev-352-ge28790b4+x1e60+o6da5 (netboot, 2026-12-27T08:49:25Z) 15:25:15
+(2) firmware read 1 rc=0: MAIL0_STATUS: 0x40000000 (empty true) MAIL1_STATUS: 0x40000000 (full false) calls: 75 call_time_avg_us: 30 call_time_max_us: 284 errors_mailbox_full: 0 errors_timeout: 0 errors_firmware: 0 errors_unsupported_tag: 0 errors_other: 0 last_error: none flags: 0x00000000 undervoltage: false arm_clock_capped: false throttled: false soft_temperature_limit: false reads: 5 changes: 0 mode: ondemand target:  15:25:16
+(2) ls /scheme | grep disk: disk.live	 disk.mmc	 disk.usb-dwc2+2-scsi ; stick scheme: disk.usb-dwc2+2-scsi 15:25:18
+(2) stick read 1 rc=0: usb_address: 3 speed: High interface: 0 ep_in: 0x81 (max packet 512) ep_out: 0x02 (max packet 512) block_size: 512 size_bytes: 123009761280 transfer_max_bytes: 65536 read_requests: 5 read_blocks: 259 read_time_us: 6889 write_requests: 0 write_blocks: 0 write_time_us: 0 flushes: 0 retries: 0 reset_recoveries: 0 stalls_cleared: 0 failed_requests: 0 last_sense: none last_error: none  15:25:19
+(2) 1 MiB stick read rc=0: head: cannot open '/scheme/disk.usb-dwc2+2-scsi/0' for reading: No record locks available  15:25:20
+(2) stick read 2 rc=0: usb_address: 3 speed: High interface: 0 ep_in: 0x81 (max packet 512) ep_out: 0x02 (max packet 512) block_size: 512 size_bytes: 123009761280 transfer_max_bytes: 65536 read_requests: 5 read_blocks: 259 read_time_us: 6889 write_requests: 0 write_blocks: 0 write_time_us: 0 flushes: 0 retries: 0 reset_recoveries: 0 stalls_cleared: 0 failed_requests: 0 last_sense: none last_error: none  15:25:21
+(2) firmware read 2 rc=0: MAIL0_STATUS: 0x40000000 (empty true) MAIL1_STATUS: 0x40000000 (full false) calls: 77 call_time_avg_us: 30 call_time_max_us: 284 errors_mailbox_full: 0 errors_timeout: 0 errors_firmware: 0 errors_unsupported_tag: 0 errors_other: 0 last_error: none flags: 0x00000000 undervoltage: false arm_clock_capped: false throttled: false soft_temperature_limit: false reads: 7 changes: 0 mode: ondemand target:  15:25:23
+(3) regression-set rc=0 PASS 14 FAIL 0 SKIP 19; FAIL: ; driver-status: PASS driver-status: 4 with a status file: bcm2835-sdhostd disk.mmc, dwc2d network.usb_lan78xx, rpi-firmwared rpi-firmware, dwc2d disk.usb-dwc2+2-scsi; still to come: bcm2835-gpiod gpio (#1704), bcm283| 15:26:18
+(4) pi-test rc=0 PASS starts: 0 of 300 failed| 15:26:45
+(5) panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 15:26:48
+power cycle 15:27:00
+stable: redox-rpi v0.11.0-dev-389-g16f05356+xae23+oc98d (netboot, 2026-12-29T03:33:26Z); efi stable 15:27:35
