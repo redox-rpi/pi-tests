@@ -1,0 +1,39 @@
+start 15:49:07
+Pi 400 at login 15:49:08
+staged ~/redox-rpi-usb/keep/p1654-pi400-da5cbefa (build_id = "v0.11.0-dev-347-gda5cbefa+xba2b+oc98d") 15:49:30
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-347-gda5cbefa+xba2b+oc98d (netboot, 2026-12-27T11:26:09Z) 15:50:23
+serial ps1 done 15:52:02
+ps1: usbhubd 2, usbhidd 5 15:52:02
+boot 1: HID 1.4 2, HID 1.1.1 2, HID 1.2 1; attach failed 0, Failed to address 0, reset failed 0, power on failed 0 15:52:02
+boot 1: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 15:52:02
+ip found: yes 15:52:08
+pi-test rc=1: FAIL sdcard: got ion: pipeline execution error: failed to redirect stdout to file '/scheme/data/pi-test.txt': No such device (os error 19)|PASS starts: 0 of 300 failed| 15:52:30
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-347-gda5cbefa+xba2b+oc98d (netboot, 2026-12-27T11:26:09Z) 15:53:27
+serial ps2 done 15:55:06
+ps2: usbhubd 2, usbhidd 5 15:55:06
+boot 2: HID 1.4 2, HID 1.1.1 2, HID 1.2 1; attach failed 0, Failed to address 0, reset failed 0, power on failed 0 15:55:06
+boot 2: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 15:55:06
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-347-gda5cbefa+xba2b+oc98d (netboot, 2026-12-27T11:26:09Z) 15:55:56
+serial ps3 done 15:57:35
+ps3: usbhubd 2, usbhidd 5 15:57:35
+boot 3: HID 1.4 2, HID 1.1.1 2, HID 1.2 1; attach failed 0, Failed to address 0, reset failed 0, power on failed 0 15:57:35
+boot 3: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 15:57:35
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-347-gda5cbefa+xba2b+oc98d (netboot, 2026-12-27T11:26:09Z) 15:58:26
+serial ps4 done 16:00:05
+ps4: usbhubd 2, usbhidd 5 16:00:05
+boot 4: HID 1.4 2, HID 1.1.1 2, HID 1.2 1; attach failed 0, Failed to address 0, reset failed 0, power on failed 0 16:00:05
+boot 4: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 16:00:05
+boot: login, U-Boot retries 0, banner: redox-rpi v0.11.0-dev-347-gda5cbefa+xba2b+oc98d (netboot, 2026-12-27T11:26:09Z) 16:00:56
+serial ps5 done 16:02:35
+ps5: usbhubd 2, usbhidd 5 16:02:35
+boot 5: HID 1.4 2, HID 1.1.1 2, HID 1.2 1; attach failed 0, Failed to address 0, reset failed 0, power on failed 0 16:02:35
+boot 5: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 16:02:35
+serial fail done 16:02:41
+serial ps-fail done 16:03:02
+ps-fail: usbhubd 2, usbhidd 4 16:03:02
+(2) fail: ⏎                                                                                ]0;root: /home/rootroot:~# ]0;root: /home/rootroot:~# 2026-12-31T|2026-12-31T17-02-42.721+01:00 [@usbhubd:165 WARN] port 2: reset failed (i/o error: usb-trace: injected reset failure), trying again|2026-12-31T17-02-43.745+01:00 [@usbhubd:165 WARN] port 2: reset failed (i/o error: usb-trace: injected reset failure), trying again|2026-12-31T17-02-44.759+01:00 [@usbhubd:158 ERROR] port 2: reset failed 3 times (i/o error: usb-trace: injected reset failure), leaving the port alone| 16:03:02
+serial power done 16:03:08
+serial ps-power done 16:03:35
+ps-power: usbhubd 2, usbhidd 5 16:03:35
+(2) power: 2026-12-31T17-03-12.983+01:00 [@usbhubd:342 INFO] port 2: device unplugged, using the port again|2026-12-31T17-03-15.047+01:00 [@usbhubd:192 INFO] attach port 1.2 at xHCI speed 2|2026-12-31T17-03-15.117+01:00 [@usbhidd:58 INFO] USB HID driver spawned with scheme `usb.pci-0000-01-00.0_xhci`, port 1.2, interface 0| 16:03:35
+all: panicked 0, KERNEL PANIC 0, RELIBC PANIC 0, UNHANDLED 0 16:03:35
