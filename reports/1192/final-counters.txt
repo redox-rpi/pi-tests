@@ -1,0 +1,21 @@
+seconds 492191
+irq 10139008 20.6/s busy 405332 ms
+scheme 72923325 148.2/s busy 1676110 ms
+time 97799 0.2/s busy 2417793 ms
+hotplug 0 0.0/s busy 0 ms
+hotplug cycle-request busy 8923 ms
+hotplug scan busy 96532 ms
+hotplug links busy 6030 ms
+hotplug select-tick busy 15162 ms
+usb timeouts 47 halt-failures 103 restarts 8 device-resets 0 suppressed 0 late 0
+==
+62.4 s ago: first timeout: address 2 on channel 2
+62.4 s ago: HFNUM 0x134835a6>0x114735ae GINTSTS 0x54008839 GINTMSK 0x2000000 HAINT 0x0 HPRT0 0x1005 GRSTCTL 0x40000000 GNPTXSTS 0x8080400 HPTXSTS 0x80400 GAHBCFG 0x21 GUSBCFG 0x20001400 PCGCCTL 0x0
+62.4 s ago: ch0 idle address 1 endpoint 0 out HCCHAR 0x500040 HCINT 0x0>0x0 HCTSIZ 0x0>0x0 HCDMA 0xc4992000>0xc4992000
+62.4 s ago: ch1 busy address 2 endpoint 1 in HCCHAR 0x80988a00 HCINT 0x20>0x20 HCTSIZ 0xc1c07200>0xc1c07200 HCDMA 0xc9168e00>0xc9168e00
+62.4 s ago: ch2 busy address 2 endpoint 2 out HCCHAR 0x80981200 HCINT 0x0>0x0 HCTSIZ 0x4008004a>0x4008004a HCDMA 0xc0e8c000>0xc0e8c000
+61.9 s ago: controller stuck (a channel did not halt), restart 1 (core reset): timeouts 44 halt-failures 95 restarts 7 device-resets 0 suppressed 0 late 0; GINTSTS 0x54008839 HPRT0 0x1005 HFNUM 0x18df3fbc GRSTCTL 0x40000000 GNPTXSTS 0x8080400 HPTXSTS 0x80400 HAINT 0x0; ch0 HCCHAR 0x500040 HCINT 0x0 HCTSIZ 0x0; ch1 HCCHAR 0x80988a00 HCINT 0x20 HCTSIZ 0xc1c07200; ch2 HCCHAR 0xc0981200 HCINT 0x0 HCTSIZ 0x4008004a
+now: throttled 0x00000000
+now: arm_clock 999999000
+==
+5d 16h 43m 18s
