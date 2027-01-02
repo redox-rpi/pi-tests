@@ -1,0 +1,152 @@
+### serial login done
+### hotkeys --check  (typing 2.3 s, total 2.6 s)
+
+root:~# h
+root:~# ho
+root:~# hot
+root:~# hotk
+root:~# hotke
+root:~# hotkey
+root:~# hotkeys
+root:~# hotkeys 
+root:~# hotkeys -
+root:~# hotkeys --
+root:~# hotkeys --c
+root:~# hotkeys --ch
+root:~# hotkeys --che
+root:~# hotkeys --chec
+root:~# hotkeys --check
+root:~# hotkeys --check
+
+Super+1 = ddc set input #1
+
+Super+2 = ddc set input #2
+
+Super+3 = ddc set input #3
+
+Super+9 = touch /home/user/hotkeys-9
+
+Ctrl+Alt+8 = touch /home/user/hotkeys-8
+
+runs as user (uid 65536, gid 65536)
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 
+### ls -l /home/user  (typing 2.4 s, total 32.5 s, NO PROMPT)
+
+root:~# l
+root:~# ls
+root:~# ls 
+root:~# ls -
+root:~# ls -l
+root:~# ls -l 
+root:~# ls -l /
+root:~# ls -l /h
+root:~# ls -l /ho
+root:~# ls -l /hom
+root:~# ls -l /home
+root:~# ls -l /home/
+root:~# ls -l /home/u
+root:~# ls -l /home/us
+root:~# ls -l /home/use
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+
+total 32
+
+drwx------ 1 user user 0 Dec 26 21:35 Desktop
+
+drwx------ 1 user user 0 Dec 26 21:35 Documents
+
+drwx------ 1 user user 0 Dec 26 21:35 Downloads
+
+drwx------ 1 user user 0 Dec 26 21:35 Music
+
+drwx------ 1 user user 0 Dec 26 21:35 Pictures
+
+drwx------ 1 user user 0 Dec 26 21:35 Public
+
+drwx------ 1 user user 0 Dec 26 21:35 Templates
+
+drwx------ 1 user user 0 Dec 26 21:35 Videos
+
+⏎                                                                               
+ 
+root:~# 
+root:~# vc4d: no primary plane, firmware list again
+fbbootlogd: handoff requested
+fbbootlogd: mapped display
+fbbootlogd: another VT is active, display released
+### ls -l /home/root  (typing 2.4 s, total 2.7 s)
+
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/user
+root:~# ls -l /home/r
+root:~# ls -l /home/ro
+root:~# ls -l /home/roo
+root:~# ls -l /home/root
+root:~# ls -l /home/root
+
+total 0
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 
+### cat /etc/hotkeys.toml  (typing 3.2 s, total 3.5 s)
+
+root:~# c
+root:~# ca
+root:~# cat
+root:~# cat 
+root:~# cat /
+root:~# cat /e
+root:~# cat /et
+root:~# cat /etc
+root:~# cat /etc/
+root:~# cat /etc/h
+root:~# cat /etc/ho
+root:~# cat /etc/hot
+root:~# cat /etc/hotk
+root:~# cat /etc/hotke
+root:~# cat /etc/hotkey
+root:~# cat /etc/hotkeys
+root:~# cat /etc/hotkeys.
+root:~# cat /etc/hotkeys.t
+root:~# cat /etc/hotkeys.to
+root:~# cat /etc/hotkeys.tom
+root:~# cat /etc/hotkeys.toml
+root:~# cat /etc/hotkeys.toml
+
+user = "user"
+
+
+
+[keys]
+
+"Super+1" = "ddc set input #1"
+
+"Super+2" = "ddc set input #2"
+
+"Super+3" = "ddc set input #3"
+
+"Super+9" = "touch /home/user/hotkeys-9"
+
+"Ctrl+Alt+8" = "touch /home/user/hotkeys-8"
+
+⏎                                                                               
+ 
+root:~# 
+root:~# 
